@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-11-27T20:23:44.105Z",
-  "officialCheckedAt": "11/28 05:23",
+  "retrievedAt": "2026-11-28T18:02:22.497Z",
+  "officialCheckedAt": "11/29 03:02",
   "siteTopics": [
     {
       "date": "2026-11-24",
@@ -96,6 +96,16 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "被災者支援のための無料相談会の開催（司法書士・弁護士・行政書士）",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2622040",
+      "date": "2026-11-29",
+      "time": null,
+      "category": "支援・制度",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261129-9dacaa6c",
+      "archiveUrl": "official-articles/uki-20261129-9dacaa6c.html"
+    },
+    {
       "title": "熊本行政評価事務所での熊本地震の支援措置等に関するご相談の受付について",
       "url": "https://www.city.kikuchi.lg.jp/article/view/1350/18875.html",
       "date": "2026-11-28",
@@ -126,24 +136,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/yatsushiro-20261127-bad1de7e.html"
     },
     {
-      "title": "庁舎の計画停電に伴いコンビニ交付サービスを一時停止します",
-      "url": "https://localcms.city.minamata.lg.jp/page4019.html?type=top",
+      "title": "水俣市と株式会社トシヒロは「災害時における避難所運営業務等に関する協定」を締結しました",
+      "url": "https://localcms.city.minamata.lg.jp/page4976.html?type=top",
       "date": "2026-11-27",
-      "time": "09:08",
-      "category": "ライフライン",
+      "time": "09:06",
+      "category": "避難・安全",
       "municipality": "水俣市",
-      "archiveId": "minamata-20261127-8deacbf7",
-      "archiveUrl": "official-articles/minamata-20261127-8deacbf7.html"
-    },
-    {
-      "title": "2026年11月27日 令和8年熊本地震 関連情報 （11月27日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
-      "date": "2026-11-27",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261127-7d9d4e13",
-      "archiveUrl": "official-articles/uki-20261127-7d9d4e13.html"
+      "archiveId": "minamata-20261127-30fac1f6",
+      "archiveUrl": "official-articles/minamata-20261127-30fac1f6.html"
     },
     {
       "title": "減圧給水にご協力ください",

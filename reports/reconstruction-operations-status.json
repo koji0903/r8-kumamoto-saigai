@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-27T20:24:14.512Z",
+  "generatedAt": "2026-11-28T18:02:49.918Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-11-27T20:01:57.812Z",
-    "inputCount": 858,
-    "classifiedPageCount": 728,
-    "displayCandidateCount": 623,
+    "generatedAt": "2026-11-28T17:39:33.703Z",
+    "inputCount": 856,
+    "classifiedPageCount": 726,
+    "displayCandidateCount": 620,
     "deltaFromPrevious": {
-      "inputCount": 0,
-      "classifiedPageCount": 0,
+      "inputCount": -2,
+      "classifiedPageCount": -2,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 2,
+      "ageHours": 0,
       "limitHours": 336
     }
   },
@@ -56,8 +56,8 @@
         "fallback": true
       },
       "municipality_uto": {
-        "classified": 61,
-        "displayCandidates": 58,
+        "classified": 60,
+        "displayCandidates": 56,
         "fallback": true
       },
       "municipality_kamiamakusa": {
@@ -101,8 +101,8 @@
         "fallback": true
       },
       "municipality_mifune": {
-        "classified": 24,
-        "displayCandidates": 15,
+        "classified": 23,
+        "displayCandidates": 14,
         "fallback": true
       },
       "municipality_kashima": {
@@ -144,10 +144,10 @@
         "low": 42
       },
       "money": {
-        "total": 265,
+        "total": 264,
         "high": 55,
         "medium": 75,
-        "low": 135
+        "low": 134
       },
       "documents": {
         "total": 165,
@@ -180,16 +180,16 @@
         "low": 0
       },
       "daily_life": {
-        "total": 215,
+        "total": 214,
         "high": 55,
-        "medium": 158,
+        "medium": 157,
         "low": 2
       }
     },
     "confidence": {
-      "high": 268,
-      "medium": 355,
-      "low": 105
+      "high": 266,
+      "medium": 354,
+      "low": 106
     },
     "unclassifiedCount": 27,
     "excludedCount": 41,
@@ -258,7 +258,7 @@
         "title": "令和8年熊本地震被害に関する「すまいの相談窓口」の開設について",
         "url": "https://www.city.uto.lg.jp/article/view/1307/16522.html",
         "previousHash": "sha256:83be58e3c56963e18140658412145c461d5542c4e79c399f4bb85f687ef7beab",
-        "currentHash": "sha256:56d65a13cc1c5903a0188078372632a9138ff1fbd2596efa97bcc5bbe263bcde",
+        "currentHash": "sha256:e42a9ab1ef02efc8bc3cf7440865215a5af17f71b0b7cff00d274e6cb7e75ec0",
         "verificationStatus": "needs_review"
       }
     },
@@ -324,6 +324,11 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
       "count": 3
+    },
+    {
+      "code": "RETRIEVAL_ISSUE",
+      "municipalityId": "municipality_uto",
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -465,7 +470,7 @@
         "title": "令和8年熊本地震被害に関する「すまいの相談窓口」の開設について",
         "url": "https://www.city.uto.lg.jp/article/view/1307/16522.html",
         "previousHash": "sha256:83be58e3c56963e18140658412145c461d5542c4e79c399f4bb85f687ef7beab",
-        "currentHash": "sha256:56d65a13cc1c5903a0188078372632a9138ff1fbd2596efa97bcc5bbe263bcde",
+        "currentHash": "sha256:e42a9ab1ef02efc8bc3cf7440865215a5af17f71b0b7cff00d274e6cb7e75ec0",
         "verificationStatus": "needs_review"
       },
       {

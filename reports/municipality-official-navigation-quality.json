@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-27T20:01:57.812Z",
+  "generatedAt": "2026-11-28T17:39:33.703Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 858,
-  "displayCandidateCount": 623,
-  "classifiedPageCount": 728,
+  "inputCount": 856,
+  "displayCandidateCount": 620,
+  "classifiedPageCount": 726,
   "categoryReport": {
     "home": {
       "total": 183,
@@ -13,10 +13,10 @@
       "low": 42
     },
     "money": {
-      "total": 265,
+      "total": 264,
       "high": 55,
       "medium": 75,
-      "low": 135
+      "low": 134
     },
     "documents": {
       "total": 165,
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 215,
+      "total": 214,
       "high": 55,
-      "medium": 158,
+      "medium": 157,
       "low": 2
     }
   },
@@ -82,8 +82,8 @@
       "fallback": true
     },
     "municipality_uto": {
-      "classified": 61,
-      "displayCandidates": 58,
+      "classified": 60,
+      "displayCandidates": 56,
       "fallback": true
     },
     "municipality_kamiamakusa": {
@@ -127,8 +127,8 @@
       "fallback": true
     },
     "municipality_mifune": {
-      "classified": 24,
-      "displayCandidates": 15,
+      "classified": 23,
+      "displayCandidates": 14,
       "fallback": true
     },
     "municipality_kashima": {
@@ -163,9 +163,9 @@
     }
   },
   "confidence": {
-    "high": 268,
-    "medium": 355,
-    "low": 105
+    "high": 266,
+    "medium": 354,
+    "low": 106
   },
   "unclassifiedCount": 27,
   "unclassifiedItems": [
@@ -479,6 +479,13 @@
     },
     {
       "municipalityName": "宇土市",
+      "title": "宇土市立図書館開館について",
+      "url": "https://www.city.uto.lg.jp/article/view/1305/16828.html",
+      "ruleId": "facility_notice",
+      "ruleLabel": "公共施設の休止・再開・紹介"
+    },
+    {
+      "municipalityName": "宇土市",
       "title": "市民の皆様へお願いです",
       "url": "https://www.city.uto.lg.jp/article/view/1308/16473.html",
       "ruleId": "mayor_message",
@@ -490,13 +497,6 @@
       "url": "https://www.city.uto.lg.jp/article/keyword/29211.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
-    },
-    {
-      "municipalityName": "宇土市",
-      "title": "宇土市立図書館開館について",
-      "url": "https://www.city.uto.lg.jp/article/view/1305/16828.html",
-      "ruleId": "facility_notice",
-      "ruleLabel": "公共施設の休止・再開・紹介"
     },
     {
       "municipalityName": "宇土市",
@@ -591,7 +591,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年11月27日 令和8年熊本地震 関連情報 （11月27日8時00分更新）",
+      "title": "2026年11月28日 令和8年熊本地震 関連情報 （11月28日8時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -764,7 +764,7 @@
     "non_official_url": 3,
     "past_disaster_excluded": 1
   },
-  "warningCount": 28,
+  "warningCount": 29,
   "warnings": [
     {
       "code": "HTTP_404_CANDIDATE",
@@ -815,6 +815,11 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
       "count": 3
+    },
+    {
+      "code": "RETRIEVAL_ISSUE",
+      "municipalityId": "municipality_uto",
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
