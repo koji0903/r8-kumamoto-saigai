@@ -5,8 +5,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-11-28T18:02:22.497Z",
-    "officialCheckedAt": "11/29 03:02"
+    "retrievedAt": "2026-11-29T18:24:12.224Z",
+    "officialCheckedAt": "11/30 03:24"
   },
   "alerts": [
     {
@@ -65,6 +65,16 @@ window.DEMOLITION_DATA = {
     }
   ],
   "recentOfficialUpdates": [
+    {
+      "municipality": "益城町",
+      "date": "2026-11-30",
+      "time": null,
+      "title": "【１１月３０日受付終了】公費解体等に要する被災証明書（被害判定記載）の発行について",
+      "url": "https://www.town.mashiki.lg.jp/kiji0038153/index.html",
+      "category": "住まい・証明",
+      "archiveId": "mashiki-20261117-0b7ea06a",
+      "archiveUrl": "official-articles/mashiki-20261117-0b7ea06a.html"
+    },
     {
       "municipality": "氷川町",
       "date": "2026-11-24",
@@ -184,16 +194,6 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": "nishihara-20261030-820ba7e1",
       "archiveUrl": "official-articles/nishihara-20261030-820ba7e1.html"
-    },
-    {
-      "municipality": "美里町",
-      "date": "2026-10-01",
-      "time": null,
-      "title": "【令和8年熊本地震】被災家屋の解体等（公費解体）について",
-      "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/kankyou/2/3470.html",
-      "category": "その他",
-      "archiveId": null,
-      "archiveUrl": null
     },
     {
       "municipality": "八代市",

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-28T18:02:49.918Z",
+  "generatedAt": "2026-11-29T18:24:49.847Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-11-28T17:39:33.703Z",
-    "inputCount": 856,
-    "classifiedPageCount": 726,
-    "displayCandidateCount": 620,
+    "generatedAt": "2026-11-29T17:59:24.984Z",
+    "inputCount": 858,
+    "classifiedPageCount": 727,
+    "displayCandidateCount": 622,
     "deltaFromPrevious": {
-      "inputCount": -2,
-      "classifiedPageCount": -2,
+      "inputCount": 2,
+      "classifiedPageCount": 1,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 24,
       "limitHours": 336
     }
   },
@@ -61,8 +61,8 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 36,
-        "displayCandidates": 32,
+        "classified": 34,
+        "displayCandidates": 31,
         "fallback": true
       },
       "municipality_uki": {
@@ -81,8 +81,8 @@
         "fallback": true
       },
       "municipality_misato": {
-        "classified": 25,
-        "displayCandidates": 20,
+        "classified": 24,
+        "displayCandidates": 19,
         "fallback": true
       },
       "municipality_ozu": {
@@ -106,13 +106,13 @@
         "fallback": true
       },
       "municipality_kashima": {
-        "classified": 19,
-        "displayCandidates": 16,
+        "classified": 21,
+        "displayCandidates": 18,
         "fallback": true
       },
       "municipality_mashiki": {
-        "classified": 50,
-        "displayCandidates": 46,
+        "classified": 51,
+        "displayCandidates": 47,
         "fallback": true
       },
       "municipality_kosa": {
@@ -126,8 +126,8 @@
         "fallback": true
       },
       "municipality_ashikita": {
-        "classified": 3,
-        "displayCandidates": 3,
+        "classified": 4,
+        "displayCandidates": 4,
         "fallback": true
       },
       "municipality_tsunagi": {
@@ -138,27 +138,27 @@
     },
     "categoryReport": {
       "home": {
-        "total": 183,
+        "total": 185,
         "high": 72,
         "medium": 69,
-        "low": 42
+        "low": 44
       },
       "money": {
         "total": 264,
-        "high": 55,
+        "high": 56,
         "medium": 75,
-        "low": 134
+        "low": 133
       },
       "documents": {
-        "total": 165,
-        "high": 39,
+        "total": 168,
+        "high": 42,
         "medium": 29,
         "low": 97
       },
       "health_care": {
-        "total": 58,
+        "total": 59,
         "high": 20,
-        "medium": 38,
+        "medium": 39,
         "low": 0
       },
       "family_education": {
@@ -180,16 +180,16 @@
         "low": 0
       },
       "daily_life": {
-        "total": 214,
+        "total": 213,
         "high": 55,
-        "medium": 157,
+        "medium": 156,
         "low": 2
       }
     },
     "confidence": {
-      "high": 266,
-      "medium": 354,
-      "low": 106
+      "high": 270,
+      "medium": 352,
+      "low": 105
     },
     "unclassifiedCount": 27,
     "excludedCount": 41,
@@ -326,11 +326,6 @@
       "count": 3
     },
     {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_uto",
-      "count": 1
-    },
-    {
       "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_kamiamakusa",
       "message": "継続回数を確認後に表示除外を判断してください"
@@ -348,7 +343,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 4
+      "count": 5
     },
     {
       "code": "HTTP_404_CANDIDATE",

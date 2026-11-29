@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-11-28T18:02:22.497Z",
-  "officialCheckedAt": "11/29 03:02",
+  "retrievedAt": "2026-11-29T18:24:12.224Z",
+  "officialCheckedAt": "11/30 03:24",
   "siteTopics": [
     {
       "date": "2026-11-24",
@@ -96,34 +96,74 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "被災者支援のための無料相談会の開催（司法書士・弁護士・行政書士）",
-      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2622040",
-      "date": "2026-11-29",
+      "title": "令和８年熊本地震に係る「罹災証明書」「罹災届出証明書」の発行について",
+      "url": "https://www.city.kikuchi.lg.jp/article/view/1341/19286.html",
+      "date": "2026-11-30",
       "time": null,
-      "category": "支援・制度",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261129-9dacaa6c",
-      "archiveUrl": "official-articles/uki-20261129-9dacaa6c.html"
-    },
-    {
-      "title": "熊本行政評価事務所での熊本地震の支援措置等に関するご相談の受付について",
-      "url": "https://www.city.kikuchi.lg.jp/article/view/1350/18875.html",
-      "date": "2026-11-28",
-      "time": null,
-      "category": "支援・制度",
+      "category": "住まい・証明",
       "municipality": "菊池市",
-      "archiveId": "kikuchi-20261128-41ae8dc4",
-      "archiveUrl": "official-articles/kikuchi-20261128-41ae8dc4.html"
+      "archiveId": "kikuchi-20261130-8b2f2419",
+      "archiveUrl": "official-articles/kikuchi-20261130-8b2f2419.html"
     },
     {
-      "title": "【あじさいの湯】被災者への入浴支援事業について",
-      "url": "https://www.city.uto.lg.jp/article/view/1307/17115.html",
-      "date": "2026-11-28",
+      "title": "令和８年熊本地震義援金の配分について",
+      "url": "https://www.city.uto.lg.jp/article/view/1307/17389.html",
+      "date": "2026-11-30",
       "time": null,
-      "category": "ごみ・生活",
+      "category": "支援・制度",
       "municipality": "宇土市",
-      "archiveId": "uto-20261128-6e1a67e4",
-      "archiveUrl": "official-articles/uto-20261128-6e1a67e4.html"
+      "archiveId": "uto-20261130-fa77fd0d",
+      "archiveUrl": "official-articles/uto-20261130-fa77fd0d.html"
+    },
+    {
+      "title": "【令和8年熊本地震】お住まいの家の被害拡大を防止する緊急修理について",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23180.html",
+      "date": "2026-11-30",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "上天草市",
+      "archiveId": "kamiamakusa-20261130-065c8d5d",
+      "archiveUrl": "official-articles/kamiamakusa-20261130-065c8d5d.html"
+    },
+    {
+      "title": "宇城市避難所巡回バスを終了します",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2635811",
+      "date": "2026-11-30",
+      "time": null,
+      "category": "避難・安全",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261130-f36a6abd",
+      "archiveUrl": "official-articles/uki-20261130-f36a6abd.html"
+    },
+    {
+      "title": "【令和8年11月30日受付終了】令和8年熊本地震に伴う「り災証明書」「被災証明書」の発行について",
+      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/113/6030.html",
+      "date": "2026-11-30",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "嘉島町",
+      "archiveId": "kashima-20261130-752592fc",
+      "archiveUrl": "official-articles/kashima-20261130-752592fc.html"
+    },
+    {
+      "title": "（令和8年11月27日受付終了）被災した住宅の「緊急修理」の支援について【令和８年熊本地震】",
+      "url": "https://www.town.mashiki.lg.jp/kiji0038081/index.html",
+      "date": "2026-11-30",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "益城町",
+      "archiveId": "mashiki-20261130-4a0ab609",
+      "archiveUrl": "official-articles/mashiki-20261130-4a0ab609.html"
+    },
+    {
+      "title": "令和8年熊本地震における「被災証明書」の申請期限について",
+      "url": "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2115535",
+      "date": "2026-11-30",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "芦北町",
+      "archiveId": "ashikita-20261130-1f90d4cf",
+      "archiveUrl": "official-articles/ashikita-20261130-1f90d4cf.html"
     },
     {
       "title": "熊本県八代市",
@@ -204,46 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "御船町",
       "archiveId": "mifune-20261126-827bb44d",
       "archiveUrl": "official-articles/mifune-20261126-827bb44d.html"
-    },
-    {
-      "title": "令和8年熊本地震（7月28日発生）に関する情報（11月25日16時更新）",
-      "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
-      "date": "2026-11-25",
-      "time": "16:00",
-      "category": "その他",
-      "municipality": "美里町",
-      "archiveId": "misato-20261125-a8f621b2",
-      "archiveUrl": "official-articles/misato-20261125-a8f621b2.html"
-    },
-    {
-      "title": "令和8年熊本地震 被災市町任期付職員合同採用試験のご案内",
-      "url": "https://www.city.koshi.lg.jp/kiji00326022/index.html",
-      "date": "2026-11-25",
-      "time": "10:22",
-      "category": "その他",
-      "municipality": "合志市",
-      "archiveId": "koshi-20261125-2748a2c2",
-      "archiveUrl": "official-articles/koshi-20261125-2748a2c2.html"
-    },
-    {
-      "title": "令和８年熊本地震に関する県民アンケートについて",
-      "url": "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html",
-      "date": "2026-11-25",
-      "time": null,
-      "category": "その他",
-      "municipality": "大津町",
-      "archiveId": "muni-20261125-a06d5626",
-      "archiveUrl": "official-articles/muni-20261125-a06d5626.html"
-    },
-    {
-      "title": "「罹災証明書」「被災証明書」の発行について",
-      "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035059/index.html",
-      "date": "2026-11-24",
-      "time": "18:14",
-      "category": "住まい・証明",
-      "municipality": "菊陽町",
-      "archiveId": "kikuyo-20261124-82235f44",
-      "archiveUrl": "official-articles/kikuyo-20261124-82235f44.html"
     }
   ],
   "prefectureUpdates": [

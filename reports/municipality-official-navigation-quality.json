@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-11-28T17:39:33.703Z",
+  "generatedAt": "2026-11-29T17:59:24.984Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 856,
-  "displayCandidateCount": 620,
-  "classifiedPageCount": 726,
+  "inputCount": 858,
+  "displayCandidateCount": 622,
+  "classifiedPageCount": 727,
   "categoryReport": {
     "home": {
-      "total": 183,
+      "total": 185,
       "high": 72,
       "medium": 69,
-      "low": 42
+      "low": 44
     },
     "money": {
       "total": 264,
-      "high": 55,
+      "high": 56,
       "medium": 75,
-      "low": 134
+      "low": 133
     },
     "documents": {
-      "total": 165,
-      "high": 39,
+      "total": 168,
+      "high": 42,
       "medium": 29,
       "low": 97
     },
     "health_care": {
-      "total": 58,
+      "total": 59,
       "high": 20,
-      "medium": 38,
+      "medium": 39,
       "low": 0
     },
     "family_education": {
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 214,
+      "total": 213,
       "high": 55,
-      "medium": 157,
+      "medium": 156,
       "low": 2
     }
   },
@@ -87,8 +87,8 @@
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 36,
-      "displayCandidates": 32,
+      "classified": 34,
+      "displayCandidates": 31,
       "fallback": true
     },
     "municipality_uki": {
@@ -107,8 +107,8 @@
       "fallback": true
     },
     "municipality_misato": {
-      "classified": 25,
-      "displayCandidates": 20,
+      "classified": 24,
+      "displayCandidates": 19,
       "fallback": true
     },
     "municipality_ozu": {
@@ -132,13 +132,13 @@
       "fallback": true
     },
     "municipality_kashima": {
-      "classified": 19,
-      "displayCandidates": 16,
+      "classified": 21,
+      "displayCandidates": 18,
       "fallback": true
     },
     "municipality_mashiki": {
-      "classified": 50,
-      "displayCandidates": 46,
+      "classified": 51,
+      "displayCandidates": 47,
       "fallback": true
     },
     "municipality_kosa": {
@@ -152,8 +152,8 @@
       "fallback": true
     },
     "municipality_ashikita": {
-      "classified": 3,
-      "displayCandidates": 3,
+      "classified": 4,
+      "displayCandidates": 4,
       "fallback": true
     },
     "municipality_tsunagi": {
@@ -163,9 +163,9 @@
     }
   },
   "confidence": {
-    "high": 266,
-    "medium": 354,
-    "low": 106
+    "high": 270,
+    "medium": 352,
+    "low": 105
   },
   "unclassifiedCount": 27,
   "unclassifiedItems": [
@@ -305,7 +305,7 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036908/index.html"
     }
   ],
-  "outOfScopeCount": 62,
+  "outOfScopeCount": 63,
   "outOfScopeByRule": {
     "donation_appeal": 2,
     "disaster_preparedness": 11,
@@ -314,7 +314,7 @@
     "budget_notice": 3,
     "overall_guide": 5,
     "hq_meeting_material": 3,
-    "index_page": 13,
+    "index_page": 14,
     "mutual_aid": 1,
     "weather_warning": 2,
     "mayor_message": 1,
@@ -479,13 +479,6 @@
     },
     {
       "municipalityName": "宇土市",
-      "title": "宇土市立図書館開館について",
-      "url": "https://www.city.uto.lg.jp/article/view/1305/16828.html",
-      "ruleId": "facility_notice",
-      "ruleLabel": "公共施設の休止・再開・紹介"
-    },
-    {
-      "municipalityName": "宇土市",
       "title": "市民の皆様へお願いです",
       "url": "https://www.city.uto.lg.jp/article/view/1308/16473.html",
       "ruleId": "mayor_message",
@@ -497,6 +490,13 @@
       "url": "https://www.city.uto.lg.jp/article/keyword/29211.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
+    },
+    {
+      "municipalityName": "宇土市",
+      "title": "宇土市立図書館開館について",
+      "url": "https://www.city.uto.lg.jp/article/view/1305/16828.html",
+      "ruleId": "facility_notice",
+      "ruleLabel": "公共施設の休止・再開・紹介"
     },
     {
       "municipalityName": "宇土市",
@@ -523,6 +523,13 @@
       "municipalityName": "宇土市",
       "title": "キーワード「補助金」の記事一覧",
       "url": "https://www.city.uto.lg.jp/article/keyword/240.html",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
+    },
+    {
+      "municipalityName": "宇土市",
+      "title": "キーワード「商品券」の記事一覧",
+      "url": "https://www.city.uto.lg.jp/article/keyword/125.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
@@ -764,7 +771,7 @@
     "non_official_url": 3,
     "past_disaster_excluded": 1
   },
-  "warningCount": 29,
+  "warningCount": 28,
   "warnings": [
     {
       "code": "HTTP_404_CANDIDATE",
@@ -817,11 +824,6 @@
       "count": 3
     },
     {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_uto",
-      "count": 1
-    },
-    {
       "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_kamiamakusa",
       "message": "継続回数を確認後に表示除外を判断してください"
@@ -839,7 +841,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 4
+      "count": 5
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -913,5 +915,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 728
+  "previousClassifiedPageCount": 726
 }
