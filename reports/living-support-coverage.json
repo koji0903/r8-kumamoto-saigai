@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-29T10:07:34+09:00",
+  "generatedAt": "2026-11-30T10:53:12+09:00",
   "municipalities": [
     {
       "id": "uto",
@@ -27,12 +27,25 @@
       "name": "宇城市",
       "page": "uki-living-support.html",
       "cardCount": 55,
-      "candidateCount": 46,
+      "candidateCount": 47,
       "listedCount": 33,
       "siblingCount": 0,
-      "knownCount": 12,
+      "knownCount": 11,
       "indexErrors": [],
-      "unlisted": [],
+      "unlisted": [
+        {
+          "title": "固定資産税の減免（令和8年11月30日更新）",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/zeikin/koteishisanzei/2652528",
+          "coverage": "unlisted",
+          "reason": ""
+        },
+        {
+          "title": "保育料の減免（令和8年11月5日更新）",
+          "url": "https://www.city.uki.kumamoto.jp/kosodate/hoikuen/2647579",
+          "coverage": "unlisted",
+          "reason": ""
+        }
+      ],
       "staleCandidates": []
     },
     {
@@ -100,7 +113,7 @@
   "indexErrorDetails": [],
   "summary": {
     "cardCount": 328,
-    "unlistedCount": 3,
+    "unlistedCount": 5,
     "deadLinkCount": 1,
     "blockedLinkCount": 0,
     "indexErrorCount": 0,
