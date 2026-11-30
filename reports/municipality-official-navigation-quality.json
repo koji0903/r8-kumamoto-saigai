@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-11-30T14:18:18.644Z",
+  "generatedAt": "2026-11-30T21:39:36.815Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 843,
-  "displayCandidateCount": 608,
-  "classifiedPageCount": 713,
+  "inputCount": 837,
+  "displayCandidateCount": 604,
+  "classifiedPageCount": 708,
   "categoryReport": {
     "home": {
-      "total": 177,
+      "total": 178,
       "high": 68,
-      "medium": 68,
-      "low": 41
+      "medium": 67,
+      "low": 43
     },
     "money": {
-      "total": 260,
-      "high": 55,
-      "medium": 73,
+      "total": 258,
+      "high": 56,
+      "medium": 70,
       "low": 132
     },
     "documents": {
-      "total": 161,
-      "high": 39,
+      "total": 163,
+      "high": 41,
       "medium": 30,
       "low": 92
     },
     "health_care": {
-      "total": 59,
-      "high": 20,
-      "medium": 39,
+      "total": 57,
+      "high": 19,
+      "medium": 38,
       "low": 0
     },
     "family_education": {
-      "total": 76,
+      "total": 74,
       "high": 12,
-      "medium": 31,
+      "medium": 29,
       "low": 33
     },
     "work_business": {
-      "total": 78,
+      "total": 79,
       "high": 20,
-      "medium": 58,
+      "medium": 59,
       "low": 0
     },
     "agriculture_fishery": {
-      "total": 21,
-      "high": 5,
+      "total": 22,
+      "high": 6,
       "medium": 16,
       "low": 0
     },
     "daily_life": {
-      "total": 210,
+      "total": 208,
       "high": 54,
-      "medium": 154,
+      "medium": 152,
       "low": 2
     }
   },
@@ -62,8 +62,8 @@
       "fallback": true
     },
     "municipality_yatsushiro": {
-      "classified": 145,
-      "displayCandidates": 119,
+      "classified": 144,
+      "displayCandidates": 118,
       "fallback": true
     },
     "municipality_minamata": {
@@ -87,8 +87,8 @@
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 34,
-      "displayCandidates": 31,
+      "classified": 33,
+      "displayCandidates": 30,
       "fallback": true
     },
     "municipality_uki": {
@@ -107,38 +107,38 @@
       "fallback": true
     },
     "municipality_misato": {
-      "classified": 24,
+      "classified": 23,
       "displayCandidates": 19,
       "fallback": true
     },
     "municipality_ozu": {
-      "classified": 1,
-      "displayCandidates": 1,
+      "classified": 0,
+      "displayCandidates": 0,
       "fallback": true
     },
     "municipality_kikuyo": {
-      "classified": 22,
+      "classified": 21,
       "displayCandidates": 17,
       "fallback": true
     },
     "municipality_nishihara": {
-      "classified": 12,
-      "displayCandidates": 11,
+      "classified": 11,
+      "displayCandidates": 10,
       "fallback": true
     },
     "municipality_mifune": {
-      "classified": 24,
-      "displayCandidates": 14,
+      "classified": 23,
+      "displayCandidates": 13,
       "fallback": true
     },
     "municipality_kashima": {
-      "classified": 21,
-      "displayCandidates": 18,
+      "classified": 22,
+      "displayCandidates": 19,
       "fallback": true
     },
     "municipality_mashiki": {
-      "classified": 51,
-      "displayCandidates": 47,
+      "classified": 50,
+      "displayCandidates": 46,
       "fallback": true
     },
     "municipality_kosa": {
@@ -147,27 +147,27 @@
       "fallback": true
     },
     "municipality_hikawa": {
-      "classified": 58,
-      "displayCandidates": 50,
+      "classified": 57,
+      "displayCandidates": 49,
       "fallback": true
     },
     "municipality_ashikita": {
-      "classified": 2,
-      "displayCandidates": 2,
+      "classified": 3,
+      "displayCandidates": 3,
       "fallback": true
     },
     "municipality_tsunagi": {
-      "classified": 8,
-      "displayCandidates": 7,
+      "classified": 10,
+      "displayCandidates": 8,
       "fallback": true
     }
   },
   "confidence": {
-    "high": 259,
-    "medium": 349,
-    "low": 105
+    "high": 261,
+    "medium": 343,
+    "low": 104
   },
-  "unclassifiedCount": 26,
+  "unclassifiedCount": 25,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -208,11 +208,6 @@
       "municipalityName": "八代市",
       "title": "⚠️一部公園の利用予約について（球磨川河川緑地・北部中央公園・東片自然公園・緑公園・鏡ヶ池公園・新八代駅がめさん公園・龍峯やまびこ公園の一部 以外）",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00326995/index.html"
-    },
-    {
-      "municipalityName": "八代市",
-      "title": "弾道ミサイルを想定した避難行動等の実施について（お願い）",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00327367/index.html"
     },
     {
       "municipalityName": "八代市",
@@ -304,12 +299,12 @@
   "outOfScopeByRule": {
     "donation_appeal": 2,
     "disaster_preparedness": 11,
-    "facility_notice": 9,
+    "facility_notice": 8,
     "assembly_petition": 1,
     "budget_notice": 3,
     "overall_guide": 5,
     "hq_meeting_material": 3,
-    "index_page": 14,
+    "index_page": 15,
     "mutual_aid": 1,
     "weather_warning": 2,
     "mayor_message": 1,
@@ -348,13 +343,6 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "政府への要望活動（令和８年熊本地震に関する緊急要望）",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00326975/index.html",
-      "ruleId": "assembly_petition",
-      "ruleLabel": "議会・請願・要望活動"
-    },
-    {
-      "municipalityName": "八代市",
       "title": "中国北海市長から東北地方太平洋沖地震への見舞い手紙",
       "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji0031239/index.html",
       "ruleId": "disaster_preparedness",
@@ -366,6 +354,13 @@
       "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji003351/index.html",
       "ruleId": "disaster_preparedness",
       "ruleLabel": "平時の防災・今後への備え"
+    },
+    {
+      "municipalityName": "八代市",
+      "title": "政府への要望活動（令和8年熊本地震に関する緊急要望）",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00326975/index.html",
+      "ruleId": "assembly_petition",
+      "ruleLabel": "議会・請願・要望活動"
     },
     {
       "municipalityName": "八代市",
@@ -450,6 +445,13 @@
       "url": "https://www.city.yamaga.kumamoto.jp/kiji0033173/index.html",
       "ruleId": "disaster_preparedness",
       "ruleLabel": "平時の防災・今後への備え"
+    },
+    {
+      "municipalityName": "山鹿市",
+      "title": "震度速報 12月01日 6時1分",
+      "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "菊池市",
@@ -697,13 +699,6 @@
       "ruleLabel": "公共施設の休止・再開・紹介"
     },
     {
-      "municipalityName": "益城町",
-      "title": "益城町地域共生センターカタル利用再開のお知らせ【令和８年熊本地震】",
-      "url": "https://www.town.mashiki.lg.jp/kiji0038238/index.html",
-      "ruleId": "facility_notice",
-      "ruleLabel": "公共施設の休止・再開・紹介"
-    },
-    {
       "municipalityName": "甲佐町",
       "title": "『広報こうさ』号外第1報(令和8年熊本地震関連情報)",
       "url": "https://www.town.kosa.lg.jp/q/aview/255/13555.html",
@@ -766,7 +761,7 @@
     "non_official_url": 3,
     "past_disaster_excluded": 1
   },
-  "warningCount": 26,
+  "warningCount": 28,
   "warnings": [
     {
       "code": "HTTP_404_CANDIDATE",
@@ -786,7 +781,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yatsushiro",
-      "count": 2
+      "count": 4
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -836,7 +831,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 6
+      "count": 8
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -856,6 +851,16 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_ozu",
+      "count": 1
+    },
+    {
+      "code": "HTTP_404_CANDIDATE",
+      "municipalityId": "municipality_kikuyo",
+      "message": "継続回数を確認後に表示除外を判断してください"
+    },
+    {
+      "code": "RETRIEVAL_ISSUE",
+      "municipalityId": "municipality_kikuyo",
       "count": 1
     },
     {
@@ -896,9 +901,9 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 4
+      "count": 6
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 718
+  "previousClassifiedPageCount": 713
 }

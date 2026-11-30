@@ -5,8 +5,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-11-30T14:38:14.925Z",
-    "officialCheckedAt": "11/30 23:38"
+    "retrievedAt": "2026-11-30T22:00:23.429Z",
+    "officialCheckedAt": "12/1 07:00"
   },
   "alerts": [
     {
@@ -176,16 +176,6 @@ window.DEMOLITION_DATA = {
       "archiveUrl": null
     },
     {
-      "municipality": "益城町",
-      "date": "2026-10-02",
-      "time": "18:01",
-      "title": "自費解体・撤去に要する費用の償還について【令和８年熊本地震】",
-      "url": "https://www.town.mashiki.lg.jp/kiji0038215/index.html",
-      "category": "その他",
-      "archiveId": null,
-      "archiveUrl": null
-    },
-    {
       "municipality": "西原村",
       "date": "2026-10-01",
       "time": "00:00",
@@ -194,6 +184,16 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": "nishihara-20261030-820ba7e1",
       "archiveUrl": "official-articles/nishihara-20261030-820ba7e1.html"
+    },
+    {
+      "municipality": "益城町",
+      "date": "2026-10-01",
+      "time": null,
+      "title": "自費解体・撤去に要する費用の償還について【令和８年熊本地震】",
+      "url": "https://www.town.mashiki.lg.jp/kiji0038215/index.html",
+      "category": "その他",
+      "archiveId": null,
+      "archiveUrl": null
     },
     {
       "municipality": "八代市",

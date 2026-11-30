@@ -1,18 +1,18 @@
 # 暮らしの再建 運用ステータス
 
 - 状態: **ACTION_REQUIRED**
-- 生成: 2026-11-30T14:38:47.113Z
+- 生成: 2026-11-30T22:01:01.458Z
 - sitePhase: **emergency**
-- 収集: 843件 / 分類 713件 / 表示候補 608件
+- 収集: 837件 / 分類 708件 / 表示候補 604件
 - fallback: 21/21
-- 未分類: 26件
-- low confidence: 105件
+- 未分類: 25件
+- low confidence: 104件
 - manual override: 2件
 - 鮮度（公式ナビ）: fresh
 - 鮮度（厳密制度）: fresh
 - 厳密制度source変更: 7件（変更時は needs_review）
 - ACTION_REQUIRED: 7件
-- WARNING: 26件
+- WARNING: 28件
 
 ## ACTION_REQUIRED
 - STRICT_SOURCE_CHANGED: 内閣府防災担当からの各都道府県等への通知等
@@ -24,6 +24,8 @@
 - STRICT_SOURCE_CHANGED: 令和8年熊本地震で被災された方に対する支援制度について（氷川町）
 
 ## WARNING
+- HTTP_404_CANDIDATE
+- RETRIEVAL_ISSUE
 - HTTP_404_CANDIDATE
 - RETRIEVAL_ISSUE
 - HTTP_404_CANDIDATE
