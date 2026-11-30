@@ -81,12 +81,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-19T21:51:32.610Z"
   },
   "https://www.city.yamaga.kumamoto.jp/bousai/kiji0033160/index.html": {
-    "id": "yamaga-20261111-d9b95a4a",
-    "htmlPath": "official-articles/yamaga-20261111-d9b95a4a.html",
+    "id": "yamaga-20261130-d9b95a4a",
+    "htmlPath": "official-articles/yamaga-20261130-d9b95a4a.html",
     "title": "令和８年熊本地震における支援の状況について",
     "municipality": "山鹿市",
-    "date": "2026-11-11",
-    "retrievedAt": "2026-11-11T17:34:51.890Z"
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T14:38:23.983Z"
   },
   "https://www.town.mifune.kumamoto.jp/page9397.html": {
     "id": "mifune-20261015-c1f8f16e",
@@ -193,12 +193,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-20T08:58:22.718Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036846/index.html": {
-    "id": "hikawa-20261024-425e281a",
-    "htmlPath": "official-articles/hikawa-20261024-425e281a.html",
+    "id": "hikawa-20261130-425e281a",
+    "htmlPath": "official-articles/hikawa-20261130-425e281a.html",
     "title": "令和8年熊本地震営農再開支援事業に伴う事業要望調査の受付について",
     "municipality": "氷川町",
-    "date": "2026-10-24",
-    "retrievedAt": "2026-10-24T05:03:22.629Z"
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T14:38:22.431Z"
   },
   "https://www.town.ozu.kumamoto.jp/page/27698.html": {
     "id": "muni-20261014-279eab66",
@@ -1639,5 +1639,29 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "山鹿市",
     "date": "2026-11-30",
     "retrievedAt": "2026-11-30T04:50:14.280Z"
+  },
+  "https://localcms.city.minamata.lg.jp/page4958.html?type=top": {
+    "id": "minamata-20261130-c84d97c1",
+    "htmlPath": "official-articles/minamata-20261130-c84d97c1.html",
+    "title": "水俣市水道事業指定給水装置工事事業者",
+    "municipality": "水俣市",
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T14:38:25.682Z"
+  },
+  "https://www.city.kumamoto.jp/kiji00373148/index.html": {
+    "id": "kumamoto-20261130-d2cdd43d",
+    "htmlPath": "official-articles/kumamoto-20261130-d2cdd43d.html",
+    "title": "【令和8年熊本地震】NPO法人バルビーによる巡回訪問について",
+    "municipality": "熊本市",
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T14:38:26.698Z"
+  },
+  "https://www.town.mifune.kumamoto.jp/page9543.html": {
+    "id": "mifune-20261130-1b6f2f2c",
+    "htmlPath": "official-articles/mifune-20261130-1b6f2f2c.html",
+    "title": "【重要】7月28日に発生した地震に伴う御船町公共施設の利用について※一部施設再開（11月30日時点）",
+    "municipality": "御船町",
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T14:38:28.123Z"
   }
 };

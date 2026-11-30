@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-11-30T04:29:55.016Z",
+  "generatedAt": "2026-11-30T14:18:18.644Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 848,
-  "displayCandidateCount": 614,
-  "classifiedPageCount": 718,
+  "inputCount": 843,
+  "displayCandidateCount": 608,
+  "classifiedPageCount": 713,
   "categoryReport": {
     "home": {
-      "total": 181,
-      "high": 70,
+      "total": 177,
+      "high": 68,
       "medium": 68,
-      "low": 43
+      "low": 41
     },
     "money": {
-      "total": 261,
+      "total": 260,
       "high": 55,
-      "medium": 74,
+      "medium": 73,
       "low": 132
     },
     "documents": {
-      "total": 165,
-      "high": 41,
+      "total": 161,
+      "high": 39,
       "medium": 30,
-      "low": 94
+      "low": 92
     },
     "health_care": {
       "total": 59,
@@ -32,13 +32,13 @@
     },
     "family_education": {
       "total": 76,
-      "high": 13,
+      "high": 12,
       "medium": 31,
-      "low": 32
+      "low": 33
     },
     "work_business": {
-      "total": 79,
-      "high": 21,
+      "total": 78,
+      "high": 20,
       "medium": 58,
       "low": 0
     },
@@ -77,13 +77,13 @@
       "fallback": true
     },
     "municipality_kikuchi": {
-      "classified": 11,
-      "displayCandidates": 8,
+      "classified": 10,
+      "displayCandidates": 7,
       "fallback": true
     },
     "municipality_uto": {
-      "classified": 60,
-      "displayCandidates": 56,
+      "classified": 61,
+      "displayCandidates": 57,
       "fallback": true
     },
     "municipality_kamiamakusa": {
@@ -92,8 +92,8 @@
       "fallback": true
     },
     "municipality_uki": {
-      "classified": 102,
-      "displayCandidates": 87,
+      "classified": 101,
+      "displayCandidates": 86,
       "fallback": true
     },
     "municipality_amakusa": {
@@ -122,12 +122,12 @@
       "fallback": true
     },
     "municipality_nishihara": {
-      "classified": 13,
-      "displayCandidates": 12,
+      "classified": 12,
+      "displayCandidates": 11,
       "fallback": true
     },
     "municipality_mifune": {
-      "classified": 23,
+      "classified": 24,
       "displayCandidates": 14,
       "fallback": true
     },
@@ -142,18 +142,18 @@
       "fallback": true
     },
     "municipality_kosa": {
-      "classified": 33,
-      "displayCandidates": 28,
+      "classified": 32,
+      "displayCandidates": 27,
       "fallback": true
     },
     "municipality_hikawa": {
-      "classified": 59,
-      "displayCandidates": 51,
+      "classified": 58,
+      "displayCandidates": 50,
       "fallback": true
     },
     "municipality_ashikita": {
-      "classified": 4,
-      "displayCandidates": 4,
+      "classified": 2,
+      "displayCandidates": 2,
       "fallback": true
     },
     "municipality_tsunagi": {
@@ -163,21 +163,16 @@
     }
   },
   "confidence": {
-    "high": 265,
+    "high": 259,
     "medium": 349,
-    "low": 104
+    "low": 105
   },
-  "unclassifiedCount": 27,
+  "unclassifiedCount": 26,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
       "title": "03_R8熊本地震第1回_審議結果（PDF：208.7キロバイト）",
       "url": "https://www.city.kumamoto.jp/kiji00373095/3_73095_522307_up_q1atgohe.pdf"
-    },
-    {
-      "municipalityName": "熊本市",
-      "title": "【令和8年熊本地震】NPO法人バルビーによる巡回訪問について",
-      "url": "https://www.city.kumamoto.jp/kiji00373148/index.html"
     },
     {
       "municipalityName": "熊本市",
@@ -193,6 +188,11 @@
       "municipalityName": "熊本市",
       "title": "令和8年熊本地震 心の復興事業",
       "url": "https://www.city.kumamoto.jp/kiji00373712/index.html"
+    },
+    {
+      "municipalityName": "熊本市",
+      "title": "【令和8年熊本地震】NPO法人バルビーによる巡回訪問について",
+      "url": "https://www.city.kumamoto.jp/kiji00373148/index.html"
     },
     {
       "municipalityName": "八代市",
@@ -233,11 +233,6 @@
       "municipalityName": "宇土市",
       "title": "【お知らせとお願い】不審なメールやメッセージにご注意ください！",
       "url": "https://www.city.uto.lg.jp/article/view/1310/17200.html"
-    },
-    {
-      "municipalityName": "宇土市",
-      "title": "令和8年熊本地震 震災復興本部会議",
-      "url": "https://www.city.uto.lg.jp/article/view/1310/17418.html"
     },
     {
       "municipalityName": "宇土市",
@@ -765,10 +760,10 @@
       "ruleLabel": "広報紙・その配布"
     }
   ],
-  "excludedCount": 40,
+  "excludedCount": 41,
   "excludedByType": {
     "duplicate_url": 37,
-    "non_official_url": 2,
+    "non_official_url": 3,
     "past_disaster_excluded": 1
   },
   "warningCount": 26,
@@ -781,7 +776,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kumamoto",
-      "count": 2
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -901,9 +896,9 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 3
+      "count": 4
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 727
+  "previousClassifiedPageCount": 718
 }
