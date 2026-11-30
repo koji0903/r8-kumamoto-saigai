@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-29T18:24:49.847Z",
+  "generatedAt": "2026-11-30T04:50:42.972Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-11-29T17:59:24.984Z",
-    "inputCount": 858,
-    "classifiedPageCount": 727,
-    "displayCandidateCount": 622,
+    "generatedAt": "2026-11-30T04:29:55.016Z",
+    "inputCount": 848,
+    "classifiedPageCount": 718,
+    "displayCandidateCount": 614,
     "deltaFromPrevious": {
-      "inputCount": 2,
-      "classifiedPageCount": 1,
+      "inputCount": -10,
+      "classifiedPageCount": -9,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 24,
+      "ageHours": 35,
       "limitHours": 336
     }
   },
@@ -76,8 +76,8 @@
         "fallback": true
       },
       "municipality_koshi": {
-        "classified": 11,
-        "displayCandidates": 10,
+        "classified": 1,
+        "displayCandidates": 1,
         "fallback": true
       },
       "municipality_misato": {
@@ -86,8 +86,8 @@
         "fallback": true
       },
       "municipality_ozu": {
-        "classified": 0,
-        "displayCandidates": 0,
+        "classified": 1,
+        "displayCandidates": 1,
         "fallback": true
       },
       "municipality_kikuyo": {
@@ -138,22 +138,22 @@
     },
     "categoryReport": {
       "home": {
-        "total": 185,
-        "high": 72,
-        "medium": 69,
-        "low": 44
+        "total": 181,
+        "high": 70,
+        "medium": 68,
+        "low": 43
       },
       "money": {
-        "total": 264,
-        "high": 56,
-        "medium": 75,
-        "low": 133
+        "total": 261,
+        "high": 55,
+        "medium": 74,
+        "low": 132
       },
       "documents": {
-        "total": 168,
-        "high": 42,
-        "medium": 29,
-        "low": 97
+        "total": 165,
+        "high": 41,
+        "medium": 30,
+        "low": 94
       },
       "health_care": {
         "total": 59,
@@ -162,37 +162,37 @@
         "low": 0
       },
       "family_education": {
-        "total": 77,
-        "high": 14,
+        "total": 76,
+        "high": 13,
         "medium": 31,
         "low": 32
       },
       "work_business": {
-        "total": 78,
-        "high": 20,
+        "total": 79,
+        "high": 21,
         "medium": 58,
         "low": 0
       },
       "agriculture_fishery": {
-        "total": 22,
+        "total": 21,
         "high": 5,
-        "medium": 17,
+        "medium": 16,
         "low": 0
       },
       "daily_life": {
-        "total": 213,
-        "high": 55,
-        "medium": 156,
+        "total": 210,
+        "high": 54,
+        "medium": 154,
         "low": 2
       }
     },
     "confidence": {
-      "high": 270,
-      "medium": 352,
-      "low": 105
+      "high": 265,
+      "medium": 349,
+      "low": 104
     },
     "unclassifiedCount": 27,
-    "excludedCount": 41,
+    "excludedCount": 40,
     "overrideCount": 2
   },
   "actions": [
@@ -283,7 +283,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kumamoto",
-      "count": 1
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -343,7 +343,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 5
+      "count": 6
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -353,16 +353,6 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_amakusa",
-      "count": 1
-    },
-    {
-      "code": "HTTP_404_CANDIDATE",
-      "municipalityId": "municipality_koshi",
-      "message": "継続回数を確認後に表示除外を判断してください"
-    },
-    {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_koshi",
       "count": 1
     },
     {

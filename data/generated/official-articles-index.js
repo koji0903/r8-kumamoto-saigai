@@ -9,12 +9,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-24T07:25:04.761Z"
   },
   "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699": {
-    "id": "uki-20261127-7d9d4e13",
-    "htmlPath": "official-articles/uki-20261127-7d9d4e13.html",
-    "title": "2026年11月27日 令和8年熊本地震 関連情報 （11月27日8時00分更新）",
+    "id": "uki-20261130-7d9d4e13",
+    "htmlPath": "official-articles/uki-20261130-7d9d4e13.html",
+    "title": "2026年11月30日 令和8年熊本地震 関連情報 （11月30日10時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-11-27",
-    "retrievedAt": "2026-11-27T05:42:52.199Z"
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T04:50:16.845Z"
   },
   "https://localcms.city.minamata.lg.jp/page4895.html?type=top": {
     "id": "minamata-20261019-81bdc420",
@@ -297,20 +297,20 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261127-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261127-bad1de7e.html",
+    "id": "yatsushiro-20261130-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261130-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-11-27",
-    "retrievedAt": "2026-11-27T05:42:48.244Z"
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T04:50:13.086Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
-    "id": "kikuchi-20261021-f5f1e2ae",
-    "htmlPath": "official-articles/kikuchi-20261021-f5f1e2ae.html",
-    "title": "2026年10月21日 令和８年熊本地震における災害義援金の配分について",
+    "id": "kikuchi-20261130-f5f1e2ae",
+    "htmlPath": "official-articles/kikuchi-20261130-f5f1e2ae.html",
+    "title": "令和８年熊本地震における災害義援金の配分について",
     "municipality": "菊池市",
-    "date": "2026-10-21",
-    "retrievedAt": "2026-10-21T22:08:08.437Z"
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T04:50:19.744Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/124/6187.html": {
     "id": "kashima-20261021-4505291e",
@@ -529,12 +529,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-18T21:00:13.666Z"
   },
   "https://www.city.kumamoto.jp/kiji00372143/index.html": {
-    "id": "kumamoto-20261102-0f9bc22b",
-    "htmlPath": "official-articles/kumamoto-20261102-0f9bc22b.html",
+    "id": "kumamoto-20261130-0f9bc22b",
+    "htmlPath": "official-articles/kumamoto-20261130-0f9bc22b.html",
     "title": "＜2026年7月熊本地震＞ 災害救助法 「住家の緊急の修理」制度の案内",
     "municipality": "熊本市",
-    "date": "2026-11-02",
-    "retrievedAt": "2026-11-02T19:52:35.074Z"
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T04:50:18.438Z"
   },
   "https://www.town.mashiki.lg.jp/kinkyu.html": {
     "id": "mashiki-20261119-d37a53b5",
@@ -1449,12 +1449,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-24T07:25:11.631Z"
   },
   "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html": {
-    "id": "muni-20261126-a06d5626",
-    "htmlPath": "official-articles/muni-20261126-a06d5626.html",
+    "id": "muni-20261130-a06d5626",
+    "htmlPath": "official-articles/muni-20261130-a06d5626.html",
     "title": "令和８年熊本地震に関する県民アンケートについて",
     "municipality": "大津町",
-    "date": "2026-11-26",
-    "retrievedAt": "2026-11-29T18:24:30.600Z"
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T04:50:20.881Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/102/13787.html": {
     "id": "kosa-20261124-3115ae84",
@@ -1631,5 +1631,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "芦北町",
     "date": "2026-11-30",
     "retrievedAt": "2026-11-29T18:24:29.341Z"
+  },
+  "https://www.city.yamaga.kumamoto.jp/kiji0033346/index.html": {
+    "id": "yamaga-20261130-1fdb690d",
+    "htmlPath": "official-articles/yamaga-20261130-1fdb690d.html",
+    "title": "令和８年度熊本地震に関する 県民アンケートについて",
+    "municipality": "山鹿市",
+    "date": "2026-11-30",
+    "retrievedAt": "2026-11-30T04:50:14.280Z"
   }
 };

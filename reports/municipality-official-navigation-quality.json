@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-11-29T17:59:24.984Z",
+  "generatedAt": "2026-11-30T04:29:55.016Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 858,
-  "displayCandidateCount": 622,
-  "classifiedPageCount": 727,
+  "inputCount": 848,
+  "displayCandidateCount": 614,
+  "classifiedPageCount": 718,
   "categoryReport": {
     "home": {
-      "total": 185,
-      "high": 72,
-      "medium": 69,
-      "low": 44
+      "total": 181,
+      "high": 70,
+      "medium": 68,
+      "low": 43
     },
     "money": {
-      "total": 264,
-      "high": 56,
-      "medium": 75,
-      "low": 133
+      "total": 261,
+      "high": 55,
+      "medium": 74,
+      "low": 132
     },
     "documents": {
-      "total": 168,
-      "high": 42,
-      "medium": 29,
-      "low": 97
+      "total": 165,
+      "high": 41,
+      "medium": 30,
+      "low": 94
     },
     "health_care": {
       "total": 59,
@@ -31,27 +31,27 @@
       "low": 0
     },
     "family_education": {
-      "total": 77,
-      "high": 14,
+      "total": 76,
+      "high": 13,
       "medium": 31,
       "low": 32
     },
     "work_business": {
-      "total": 78,
-      "high": 20,
+      "total": 79,
+      "high": 21,
       "medium": 58,
       "low": 0
     },
     "agriculture_fishery": {
-      "total": 22,
+      "total": 21,
       "high": 5,
-      "medium": 17,
+      "medium": 16,
       "low": 0
     },
     "daily_life": {
-      "total": 213,
-      "high": 55,
-      "medium": 156,
+      "total": 210,
+      "high": 54,
+      "medium": 154,
       "low": 2
     }
   },
@@ -102,8 +102,8 @@
       "fallback": true
     },
     "municipality_koshi": {
-      "classified": 11,
-      "displayCandidates": 10,
+      "classified": 1,
+      "displayCandidates": 1,
       "fallback": true
     },
     "municipality_misato": {
@@ -112,8 +112,8 @@
       "fallback": true
     },
     "municipality_ozu": {
-      "classified": 0,
-      "displayCandidates": 0,
+      "classified": 1,
+      "displayCandidates": 1,
       "fallback": true
     },
     "municipality_kikuyo": {
@@ -163,9 +163,9 @@
     }
   },
   "confidence": {
-    "high": 270,
-    "medium": 352,
-    "low": 105
+    "high": 265,
+    "medium": 349,
+    "low": 104
   },
   "unclassifiedCount": 27,
   "unclassifiedItems": [
@@ -220,6 +220,11 @@
       "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326422/index.html"
     },
     {
+      "municipalityName": "山鹿市",
+      "title": "令和８年度熊本地震に関する 県民アンケートについて",
+      "url": "https://www.city.yamaga.kumamoto.jp/kiji0033346/index.html"
+    },
+    {
       "municipalityName": "宇土市",
       "title": "裁判によらず話し合いで解決へ～司法書士による震災調停（ＡＤＲ）～",
       "url": "https://www.city.uto.lg.jp/article/view/1310/17157.html"
@@ -258,11 +263,6 @@
       "municipalityName": "宇城市",
       "title": "2026年11月16日 【職員募集】被災市町任期付職員合同採用試験実施 宇城市（事務職）を募集します",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2655703"
-    },
-    {
-      "municipalityName": "合志市",
-      "title": "令和8年熊本地震 被災市町任期付職員合同採用試験のご案内",
-      "url": "https://www.city.koshi.lg.jp/kiji00326022/index.html"
     },
     {
       "municipalityName": "美里町",
@@ -486,13 +486,6 @@
     },
     {
       "municipalityName": "宇土市",
-      "title": "キーワード「2026」の記事一覧",
-      "url": "https://www.city.uto.lg.jp/article/keyword/29211.html",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
-    },
-    {
-      "municipalityName": "宇土市",
       "title": "宇土市立図書館開館について",
       "url": "https://www.city.uto.lg.jp/article/view/1305/16828.html",
       "ruleId": "facility_notice",
@@ -511,6 +504,13 @@
       "url": "https://www.city.uto.lg.jp/article/view/1304/17076.html",
       "ruleId": "facility_notice",
       "ruleLabel": "公共施設の休止・再開・紹介"
+    },
+    {
+      "municipalityName": "宇土市",
+      "title": "キーワード「2026」の記事一覧",
+      "url": "https://www.city.uto.lg.jp/article/keyword/29211.html",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "宇土市",
@@ -598,7 +598,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年11月28日 令和8年熊本地震 関連情報 （11月28日8時00分更新）",
+      "title": "2026年11月30日 令和8年熊本地震 関連情報 （11月30日10時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -765,13 +765,13 @@
       "ruleLabel": "広報紙・その配布"
     }
   ],
-  "excludedCount": 41,
+  "excludedCount": 40,
   "excludedByType": {
     "duplicate_url": 37,
-    "non_official_url": 3,
+    "non_official_url": 2,
     "past_disaster_excluded": 1
   },
-  "warningCount": 28,
+  "warningCount": 26,
   "warnings": [
     {
       "code": "HTTP_404_CANDIDATE",
@@ -781,7 +781,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kumamoto",
-      "count": 1
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -841,7 +841,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 5
+      "count": 6
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -851,16 +851,6 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_amakusa",
-      "count": 1
-    },
-    {
-      "code": "HTTP_404_CANDIDATE",
-      "municipalityId": "municipality_koshi",
-      "message": "継続回数を確認後に表示除外を判断してください"
-    },
-    {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_koshi",
       "count": 1
     },
     {
@@ -915,5 +905,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 726
+  "previousClassifiedPageCount": 727
 }
