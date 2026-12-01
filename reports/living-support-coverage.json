@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-30T10:53:12+09:00",
+  "generatedAt": "2026-12-01T18:20:54+09:00",
   "municipalities": [
     {
       "id": "uto",
@@ -27,14 +27,20 @@
       "name": "宇城市",
       "page": "uki-living-support.html",
       "cardCount": 55,
-      "candidateCount": 47,
-      "listedCount": 33,
+      "candidateCount": 49,
+      "listedCount": 34,
       "siblingCount": 0,
       "knownCount": 11,
       "indexErrors": [],
       "unlisted": [
         {
-          "title": "固定資産税の減免（令和8年11月30日更新）",
+          "title": "個人市民税・県民税（住民税）の減免（令和8年12月1日更新）",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/zeikin/2654249",
+          "coverage": "unlisted",
+          "reason": ""
+        },
+        {
+          "title": "固定資産税の減免（令和8年12月1日更新）",
           "url": "https://www.city.uki.kumamoto.jp/kurashi/zeikin/koteishisanzei/2652528",
           "coverage": "unlisted",
           "reason": ""
@@ -53,12 +59,19 @@
       "name": "氷川町",
       "page": "hikawa-living-support.html",
       "cardCount": 48,
-      "candidateCount": 45,
-      "listedCount": 35,
+      "candidateCount": 44,
+      "listedCount": 33,
       "siblingCount": 0,
       "knownCount": 10,
       "indexErrors": [],
-      "unlisted": [],
+      "unlisted": [
+        {
+          "title": "令和8年熊本地震に係る町税・後期高齢者医療保険料・介護保険料の減免について",
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036918/index.html",
+          "coverage": "unlisted",
+          "reason": ""
+        }
+      ],
       "staleCandidates": []
     },
     {
@@ -66,18 +79,12 @@
       "name": "八代市",
       "page": "yatsushiro-living-support.html",
       "cardCount": 48,
-      "candidateCount": 19,
-      "listedCount": 10,
+      "candidateCount": 18,
+      "listedCount": 9,
       "siblingCount": 0,
-      "knownCount": 7,
+      "knownCount": 8,
       "indexErrors": [],
       "unlisted": [
-        {
-          "title": "～障がい者手帳をお持ちの方へ～ 運転免許取得助成のご案内",
-          "url": "https://www.city.yatsushiro.lg.jp/kiji00327337/index.html",
-          "coverage": "unlisted",
-          "reason": ""
-        },
         {
           "title": "八代市安心相談確保事業（緊急通報装置の貸与）について",
           "url": "https://www.city.yatsushiro.lg.jp/kiji003638/index.html",
@@ -107,14 +114,26 @@
       "url": "https://www.city.kumamoto.jp/kiji00370581/index.html",
       "status": 404,
       "error": ""
+    },
+    {
+      "page": "uki-living-support.html",
+      "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2651118",
+      "status": 404,
+      "error": ""
+    },
+    {
+      "page": "hikawa-living-support.html",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036802/index.html",
+      "status": 404,
+      "error": ""
     }
   ],
   "blockedLinks": [],
   "indexErrorDetails": [],
   "summary": {
     "cardCount": 328,
-    "unlistedCount": 5,
-    "deadLinkCount": 1,
+    "unlistedCount": 6,
+    "deadLinkCount": 3,
     "blockedLinkCount": 0,
     "indexErrorCount": 0,
     "staleCandidateCount": 0
