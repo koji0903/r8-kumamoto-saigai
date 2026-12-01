@@ -9,12 +9,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-24T07:25:04.761Z"
   },
   "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699": {
-    "id": "uki-20261130-7d9d4e13",
-    "htmlPath": "official-articles/uki-20261130-7d9d4e13.html",
-    "title": "2026年11月30日 令和8年熊本地震 関連情報 （11月30日10時00分更新）",
+    "id": "uki-20261201-7d9d4e13",
+    "htmlPath": "official-articles/uki-20261201-7d9d4e13.html",
+    "title": "2026年12月1日 令和8年熊本地震 関連情報 （12月1日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-11-30",
-    "retrievedAt": "2026-11-30T04:50:16.845Z"
+    "date": "2026-12-01",
+    "retrievedAt": "2026-12-01T00:33:40.760Z"
   },
   "https://localcms.city.minamata.lg.jp/page4895.html?type=top": {
     "id": "minamata-20261019-81bdc420",
@@ -65,12 +65,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-23T04:19:27.569Z"
   },
   "https://www.city.kumamoto.jp/kiji00373157/index.html": {
-    "id": "kumamoto-20261020-6d24c9ba",
-    "htmlPath": "official-articles/kumamoto-20261020-6d24c9ba.html",
+    "id": "kumamoto-20261201-6d24c9ba",
+    "htmlPath": "official-articles/kumamoto-20261201-6d24c9ba.html",
     "title": "熊本市災害ボランティアセンター閉所のお知らせ",
     "municipality": "熊本市",
-    "date": "2026-10-20",
-    "retrievedAt": "2026-10-20T08:58:19.925Z"
+    "date": "2026-12-01",
+    "retrievedAt": "2026-12-01T00:33:42.103Z"
   },
   "https://www.city.uto.lg.jp/article/view/1303/16352.html": {
     "id": "uto-20261017-1f205c0b",
@@ -473,12 +473,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-18T12:13:53.287Z"
   },
   "https://www.town.kikuyo.lg.jp/bousai/kiji0035802/index.html": {
-    "id": "kikuyo-20261019-8c2e5a67",
-    "htmlPath": "official-articles/kikuyo-20261019-8c2e5a67.html",
-    "title": "令和8年熊本地震災害義援金の第1次配分について",
+    "id": "kikuyo-20261201-8c2e5a67",
+    "htmlPath": "official-articles/kikuyo-20261201-8c2e5a67.html",
+    "title": "令和8年熊本地震災害義援金の配分について",
     "municipality": "菊陽町",
-    "date": "2026-10-19",
-    "retrievedAt": "2026-10-24T05:03:27.774Z"
+    "date": "2026-12-01",
+    "retrievedAt": "2026-12-01T00:33:38.723Z"
   },
   "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6024": {
     "id": "mifune-20261025-2922d2d8",
@@ -1001,12 +1001,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-07T18:07:20.801Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036771/index.html": {
-    "id": "hikawa-20261108-a6c44feb",
-    "htmlPath": "official-articles/hikawa-20261108-a6c44feb.html",
+    "id": "hikawa-20261201-a6c44feb",
+    "htmlPath": "official-articles/hikawa-20261201-a6c44feb.html",
     "title": "令和8年熊本地震に係る住宅の応急修理のご案内",
     "municipality": "氷川町",
-    "date": "2026-11-08",
-    "retrievedAt": "2026-11-08T06:34:48.910Z"
+    "date": "2026-12-01",
+    "retrievedAt": "2026-12-01T00:33:37.446Z"
   },
   "https://www.city.yatsushiro.lg.jp/kiji00326955/index.html": {
     "id": "yatsushiro-20261109-702d6cb4",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-11-30T22:00:38.294Z"
+    "retrievedAt": "2026-12-01T00:33:43.610Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1695,5 +1695,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "芦北町",
     "date": "2026-11-05",
     "retrievedAt": "2026-11-30T22:00:39.341Z"
+  },
+  "https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/kankyou/2/3470.html": {
+    "id": "misato-20261130-d8aad96c",
+    "htmlPath": "official-articles/misato-20261130-d8aad96c.html",
+    "title": "【令和8年熊本地震】被災家屋の解体等（公費解体）について",
+    "municipality": "美里町",
+    "date": "2026-11-30",
+    "retrievedAt": "2026-12-01T00:33:45.154Z"
   }
 };

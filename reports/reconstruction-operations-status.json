@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-30T22:01:01.458Z",
+  "generatedAt": "2026-12-01T00:34:05.762Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-11-30T21:39:36.815Z",
-    "inputCount": 837,
-    "classifiedPageCount": 708,
-    "displayCandidateCount": 604,
+    "generatedAt": "2026-12-01T00:09:33.904Z",
+    "inputCount": 838,
+    "classifiedPageCount": 710,
+    "displayCandidateCount": 606,
     "deltaFromPrevious": {
-      "inputCount": -6,
-      "classifiedPageCount": -5,
-      "unclassifiedCount": -1
+      "inputCount": 1,
+      "classifiedPageCount": 2,
+      "unclassifiedCount": 0
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 3,
       "limitHours": 336
     }
   },
@@ -81,8 +81,8 @@
         "fallback": true
       },
       "municipality_misato": {
-        "classified": 23,
-        "displayCandidates": 19,
+        "classified": 24,
+        "displayCandidates": 20,
         "fallback": true
       },
       "municipality_ozu": {
@@ -91,8 +91,8 @@
         "fallback": true
       },
       "municipality_kikuyo": {
-        "classified": 21,
-        "displayCandidates": 17,
+        "classified": 22,
+        "displayCandidates": 18,
         "fallback": true
       },
       "municipality_nishihara": {
@@ -138,15 +138,15 @@
     },
     "categoryReport": {
       "home": {
-        "total": 178,
+        "total": 179,
         "high": 68,
-        "medium": 67,
+        "medium": 68,
         "low": 43
       },
       "money": {
-        "total": 258,
+        "total": 259,
         "high": 56,
-        "medium": 70,
+        "medium": 71,
         "low": 132
       },
       "documents": {
@@ -188,7 +188,7 @@
     },
     "confidence": {
       "high": 261,
-      "medium": 343,
+      "medium": 345,
       "low": 104
     },
     "unclassifiedCount": 25,

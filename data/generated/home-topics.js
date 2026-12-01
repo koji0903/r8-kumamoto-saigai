@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-11-30T22:00:23.429Z",
-  "officialCheckedAt": "12/1 07:00",
+  "retrievedAt": "2026-12-01T00:33:30.720Z",
+  "officialCheckedAt": "12/1 09:33",
   "siteTopics": [
     {
       "date": "2026-11-24",
@@ -96,6 +96,46 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "令和8年熊本地震に係る住宅の応急修理のご案内",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036771/index.html",
+      "date": "2026-12-01",
+      "time": "09:24",
+      "category": "住まい・証明",
+      "municipality": "氷川町",
+      "archiveId": "hikawa-20261201-a6c44feb",
+      "archiveUrl": "official-articles/hikawa-20261201-a6c44feb.html"
+    },
+    {
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "date": "2026-12-01",
+      "time": "09:06",
+      "category": "その他",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261201-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261201-bad1de7e.html"
+    },
+    {
+      "title": "令和8年熊本地震災害義援金の配分について",
+      "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035802/index.html",
+      "date": "2026-12-01",
+      "time": "08:41",
+      "category": "支援・制度",
+      "municipality": "菊陽町",
+      "archiveId": "kikuyo-20261201-8c2e5a67",
+      "archiveUrl": "official-articles/kikuyo-20261201-8c2e5a67.html"
+    },
+    {
+      "title": "2026年12月1日 令和8年熊本地震 関連情報 （12月1日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
+      "date": "2026-12-01",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261201-7d9d4e13",
+      "archiveUrl": "official-articles/uki-20261201-7d9d4e13.html"
+    },
+    {
       "title": "震度速報 12月01日 6時1分",
       "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
       "date": "2026-12-01",
@@ -106,16 +146,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/yamaga-20261201-ed5178f4.html"
     },
     {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-01",
-      "time": "00:00",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261201-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261201-bad1de7e.html"
-    },
-    {
       "title": "【12月15日受付終了】令和8年熊本地震における「り災証明書」等の申請期限について",
       "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032063/index.html",
       "date": "2026-12-01",
@@ -124,6 +154,16 @@ window.HOME_TOPICS = {
       "municipality": "西原村",
       "archiveId": "nishihara-20261201-fbd579b2",
       "archiveUrl": "official-articles/nishihara-20261201-fbd579b2.html"
+    },
+    {
+      "title": "熊本市災害ボランティアセンター閉所のお知らせ",
+      "url": "https://www.city.kumamoto.jp/kiji00373157/index.html",
+      "date": "2026-12-01",
+      "time": null,
+      "category": "支援・制度",
+      "municipality": "熊本市",
+      "archiveId": "kumamoto-20261201-6d24c9ba",
+      "archiveUrl": "official-articles/kumamoto-20261201-6d24c9ba.html"
     },
     {
       "title": "令和８年熊本地震に関する県民アンケートについて",
@@ -156,16 +196,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/tsunagi-20261201-9957a80e.html"
     },
     {
-      "title": "令和8年熊本地震営農再開支援事業に伴う事業要望調査の受付について",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036846/index.html",
-      "date": "2026-11-30",
-      "time": "18:43",
-      "category": "支援・制度",
-      "municipality": "氷川町",
-      "archiveId": "hikawa-20261130-425e281a",
-      "archiveUrl": "official-articles/hikawa-20261130-425e281a.html"
-    },
-    {
       "title": "水俣市水道事業指定給水装置工事事業者",
       "url": "https://localcms.city.minamata.lg.jp/page4958.html?type=top",
       "date": "2026-11-30",
@@ -174,26 +204,6 @@ window.HOME_TOPICS = {
       "municipality": "水俣市",
       "archiveId": "minamata-20261130-c84d97c1",
       "archiveUrl": "official-articles/minamata-20261130-c84d97c1.html"
-    },
-    {
-      "title": "【令和8年熊本地震】NPO法人バルビーによる巡回訪問について",
-      "url": "https://www.city.kumamoto.jp/kiji00373148/index.html",
-      "date": "2026-11-30",
-      "time": "17:00",
-      "category": "その他",
-      "municipality": "熊本市",
-      "archiveId": "kumamoto-20261130-d2cdd43d",
-      "archiveUrl": "official-articles/kumamoto-20261130-d2cdd43d.html"
-    },
-    {
-      "title": "2026年11月30日 令和8年熊本地震 関連情報 （11月30日10時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
-      "date": "2026-11-30",
-      "time": "10:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261130-7d9d4e13",
-      "archiveUrl": "official-articles/uki-20261130-7d9d4e13.html"
     },
     {
       "title": "令和８年熊本地震に係る「罹災証明書」「罹災届出証明書」の発行について",
@@ -216,6 +226,16 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uto-20261130-fa77fd0d.html"
     },
     {
+      "title": "【令和8年熊本地震】被災家屋の解体等（公費解体）について",
+      "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/kankyou/2/3470.html",
+      "date": "2026-11-30",
+      "time": null,
+      "category": "その他",
+      "municipality": "美里町",
+      "archiveId": "misato-20261130-d8aad96c",
+      "archiveUrl": "official-articles/misato-20261130-d8aad96c.html"
+    },
+    {
       "title": "【重要】7月28日に発生した地震に伴う御船町公共施設の利用について※一部施設再開（11月30日時点）",
       "url": "https://www.town.mifune.kumamoto.jp/page9543.html",
       "date": "2026-11-30",
@@ -224,26 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "御船町",
       "archiveId": "mifune-20261130-1b6f2f2c",
       "archiveUrl": "official-articles/mifune-20261130-1b6f2f2c.html"
-    },
-    {
-      "title": "（令和8年11月27日受付終了）被災した住宅の「緊急修理」の支援について【令和８年熊本地震】",
-      "url": "https://www.town.mashiki.lg.jp/kiji0038081/index.html",
-      "date": "2026-11-30",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "益城町",
-      "archiveId": "mashiki-20261130-4a0ab609",
-      "archiveUrl": "official-articles/mashiki-20261130-4a0ab609.html"
-    },
-    {
-      "title": "減圧給水にご協力ください",
-      "url": "https://www.city.amakusa.kumamoto.jp/kiji00314961/index.html",
-      "date": "2026-11-27",
-      "time": null,
-      "category": "ライフライン",
-      "municipality": "天草市",
-      "archiveId": "amakusa-20261127-8d00a464",
-      "archiveUrl": "official-articles/amakusa-20261127-8d00a464.html"
     }
   ],
   "prefectureUpdates": [
