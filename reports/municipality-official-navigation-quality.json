@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-01T12:09:14.484Z",
+  "generatedAt": "2026-12-01T21:53:39.142Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 841,
-  "displayCandidateCount": 608,
-  "classifiedPageCount": 712,
+  "inputCount": 839,
+  "displayCandidateCount": 607,
+  "classifiedPageCount": 711,
   "categoryReport": {
     "home": {
-      "total": 180,
+      "total": 179,
       "high": 68,
       "medium": 68,
-      "low": 44
+      "low": 43
     },
     "money": {
-      "total": 260,
+      "total": 259,
       "high": 55,
       "medium": 74,
-      "low": 131
+      "low": 130
     },
     "documents": {
-      "total": 163,
+      "total": 162,
       "high": 41,
-      "medium": 30,
+      "medium": 29,
       "low": 92
     },
     "health_care": {
@@ -31,14 +31,14 @@
       "low": 0
     },
     "family_education": {
-      "total": 73,
+      "total": 72,
       "high": 12,
-      "medium": 28,
+      "medium": 27,
       "low": 33
     },
     "work_business": {
-      "total": 79,
-      "high": 20,
+      "total": 80,
+      "high": 21,
       "medium": 59,
       "low": 0
     },
@@ -62,8 +62,8 @@
       "fallback": true
     },
     "municipality_yatsushiro": {
-      "classified": 143,
-      "displayCandidates": 118,
+      "classified": 144,
+      "displayCandidates": 119,
       "fallback": true
     },
     "municipality_minamata": {
@@ -87,8 +87,8 @@
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 32,
-      "displayCandidates": 29,
+      "classified": 31,
+      "displayCandidates": 28,
       "fallback": true
     },
     "municipality_uki": {
@@ -127,8 +127,8 @@
       "fallback": true
     },
     "municipality_mifune": {
-      "classified": 23,
-      "displayCandidates": 13,
+      "classified": 22,
+      "displayCandidates": 12,
       "fallback": true
     },
     "municipality_kashima": {
@@ -163,8 +163,8 @@
     }
   },
   "confidence": {
-    "high": 261,
-    "medium": 347,
+    "high": 262,
+    "medium": 345,
     "low": 104
   },
   "unclassifiedCount": 25,
@@ -295,7 +295,7 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036908/index.html"
     }
   ],
-  "outOfScopeCount": 63,
+  "outOfScopeCount": 62,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 11,
@@ -304,7 +304,7 @@
     "budget_notice": 3,
     "overall_guide": 5,
     "hq_meeting_material": 3,
-    "index_page": 15,
+    "index_page": 14,
     "mutual_aid": 1,
     "weather_warning": 2,
     "mayor_message": 1,
@@ -445,13 +445,6 @@
       "url": "https://www.city.yamaga.kumamoto.jp/kiji0033173/index.html",
       "ruleId": "disaster_preparedness",
       "ruleLabel": "平時の防災・今後への備え"
-    },
-    {
-      "municipalityName": "山鹿市",
-      "title": "震度速報 12月01日 6時1分",
-      "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "菊池市",
@@ -801,7 +794,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yamaga",
-      "count": 1
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -905,5 +898,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 710
+  "previousClassifiedPageCount": 712
 }

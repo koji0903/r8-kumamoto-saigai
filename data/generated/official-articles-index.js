@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-01T12:33:24.734Z"
+    "retrievedAt": "2026-12-01T22:13:11.411Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",

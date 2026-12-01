@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T12:33:47.945Z",
+  "generatedAt": "2026-12-01T22:13:30.149Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-01T12:09:14.484Z",
-    "inputCount": 841,
-    "classifiedPageCount": 712,
-    "displayCandidateCount": 608,
+    "generatedAt": "2026-12-01T21:53:39.142Z",
+    "inputCount": 839,
+    "classifiedPageCount": 711,
+    "displayCandidateCount": 607,
     "deltaFromPrevious": {
-      "inputCount": 3,
-      "classifiedPageCount": 2,
+      "inputCount": -2,
+      "classifiedPageCount": -1,
       "unclassifiedCount": 0
     }
   },
@@ -36,8 +36,8 @@
         "fallback": true
       },
       "municipality_yatsushiro": {
-        "classified": 143,
-        "displayCandidates": 118,
+        "classified": 144,
+        "displayCandidates": 119,
         "fallback": true
       },
       "municipality_minamata": {
@@ -61,8 +61,8 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 32,
-        "displayCandidates": 29,
+        "classified": 31,
+        "displayCandidates": 28,
         "fallback": true
       },
       "municipality_uki": {
@@ -101,8 +101,8 @@
         "fallback": true
       },
       "municipality_mifune": {
-        "classified": 23,
-        "displayCandidates": 13,
+        "classified": 22,
+        "displayCandidates": 12,
         "fallback": true
       },
       "municipality_kashima": {
@@ -138,21 +138,21 @@
     },
     "categoryReport": {
       "home": {
-        "total": 180,
+        "total": 179,
         "high": 68,
         "medium": 68,
-        "low": 44
+        "low": 43
       },
       "money": {
-        "total": 260,
+        "total": 259,
         "high": 55,
         "medium": 74,
-        "low": 131
+        "low": 130
       },
       "documents": {
-        "total": 163,
+        "total": 162,
         "high": 41,
-        "medium": 30,
+        "medium": 29,
         "low": 92
       },
       "health_care": {
@@ -162,14 +162,14 @@
         "low": 0
       },
       "family_education": {
-        "total": 73,
+        "total": 72,
         "high": 12,
-        "medium": 28,
+        "medium": 27,
         "low": 33
       },
       "work_business": {
-        "total": 79,
-        "high": 20,
+        "total": 80,
+        "high": 21,
         "medium": 59,
         "low": 0
       },
@@ -187,8 +187,8 @@
       }
     },
     "confidence": {
-      "high": 261,
-      "medium": 347,
+      "high": 262,
+      "medium": 345,
       "low": 104
     },
     "unclassifiedCount": 25,
@@ -236,7 +236,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:4894022c96ea17437a085982fd6cee335d75413f70cb4b885b23f442bdee9e3b",
+        "currentHash": "sha256:55c62c705475330d50b269404a290404adf971668b70f9836036227ba6b6ddea",
         "verificationStatus": "needs_review"
       }
     },
@@ -313,7 +313,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yamaga",
-      "count": 1
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -449,7 +449,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:4894022c96ea17437a085982fd6cee335d75413f70cb4b885b23f442bdee9e3b",
+        "currentHash": "sha256:55c62c705475330d50b269404a290404adf971668b70f9836036227ba6b6ddea",
         "verificationStatus": "needs_review"
       },
       {

@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-01T12:33:03.474Z",
-  "officialCheckedAt": "12/1 21:33",
+  "retrievedAt": "2026-12-01T22:13:05.163Z",
+  "officialCheckedAt": "12/2 07:13",
   "siteTopics": [
     {
       "date": "2026-12-01",
@@ -96,14 +96,14 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "災害の発生に伴う確認検査等手数料の免除について（お知らせ）",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00312881/index.html",
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "date": "2026-12-01",
-      "time": "17:14",
+      "time": "21:51",
       "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261201-eac5157f",
-      "archiveUrl": "official-articles/yatsushiro-20261201-eac5157f.html"
+      "archiveId": "yatsushiro-20261201-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261201-bad1de7e.html"
     },
     {
       "title": "令和8年熊本地震関連情報",
@@ -154,16 +154,6 @@ window.HOME_TOPICS = {
       "municipality": "熊本市",
       "archiveId": "kumamoto-20261201-2d71cce8",
       "archiveUrl": "official-articles/kumamoto-20261201-2d71cce8.html"
-    },
-    {
-      "title": "震度速報 12月01日 6時1分",
-      "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
-      "date": "2026-12-01",
-      "time": "06:01",
-      "category": "避難・安全",
-      "municipality": "山鹿市",
-      "archiveId": "yamaga-20261201-ed5178f4",
-      "archiveUrl": "official-articles/yamaga-20261201-ed5178f4.html"
     },
     {
       "title": "【12月15日受付終了】令和8年熊本地震における「り災証明書」等の申請期限について",
@@ -234,6 +224,16 @@ window.HOME_TOPICS = {
       "municipality": "津奈木町",
       "archiveId": "tsunagi-20261201-9957a80e",
       "archiveUrl": "official-articles/tsunagi-20261201-9957a80e.html"
+    },
+    {
+      "title": "令和８年熊本地震における支援の状況について",
+      "url": "https://www.city.yamaga.kumamoto.jp/bousai/kiji0033160/index.html",
+      "date": "2026-11-30",
+      "time": "18:13",
+      "category": "支援・制度",
+      "municipality": "山鹿市",
+      "archiveId": "yamaga-20261130-d9b95a4a",
+      "archiveUrl": "official-articles/yamaga-20261130-d9b95a4a.html"
     },
     {
       "title": "水俣市水道事業指定給水装置工事事業者",
