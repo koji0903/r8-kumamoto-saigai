@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-01T00:33:30.720Z",
-  "officialCheckedAt": "12/1 09:33",
+  "retrievedAt": "2026-12-01T12:33:03.474Z",
+  "officialCheckedAt": "12/1 21:33",
   "siteTopics": [
     {
       "date": "2026-12-01",
@@ -96,44 +96,64 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "令和8年熊本地震に係る住宅の応急修理のご案内",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036771/index.html",
+      "title": "災害の発生に伴う確認検査等手数料の免除について（お知らせ）",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00312881/index.html",
       "date": "2026-12-01",
-      "time": "09:24",
-      "category": "住まい・証明",
-      "municipality": "氷川町",
-      "archiveId": "hikawa-20261201-a6c44feb",
-      "archiveUrl": "official-articles/hikawa-20261201-a6c44feb.html"
-    },
-    {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-01",
-      "time": "09:06",
+      "time": "17:14",
       "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261201-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261201-bad1de7e.html"
+      "archiveId": "yatsushiro-20261201-eac5157f",
+      "archiveUrl": "official-articles/yatsushiro-20261201-eac5157f.html"
     },
     {
-      "title": "令和8年熊本地震災害義援金の配分について",
-      "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035802/index.html",
+      "title": "令和8年熊本地震関連情報",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
       "date": "2026-12-01",
-      "time": "08:41",
-      "category": "支援・制度",
-      "municipality": "菊陽町",
-      "archiveId": "kikuyo-20261201-8c2e5a67",
-      "archiveUrl": "official-articles/kikuyo-20261201-8c2e5a67.html"
+      "time": "16:04",
+      "category": "その他",
+      "municipality": "氷川町",
+      "archiveId": "hikawa-20261201-edaedf97",
+      "archiveUrl": "official-articles/hikawa-20261201-edaedf97.html"
     },
     {
-      "title": "2026年12月1日 令和8年熊本地震 関連情報 （12月1日8時00分更新）",
+      "title": "「罹災証明書」「被災証明書」の発行について",
+      "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035059/index.html",
+      "date": "2026-12-01",
+      "time": "13:48",
+      "category": "住まい・証明",
+      "municipality": "菊陽町",
+      "archiveId": "kikuyo-20261201-82235f44",
+      "archiveUrl": "official-articles/kikuyo-20261201-82235f44.html"
+    },
+    {
+      "title": "2026年12月1日 令和8年熊本地震 関連情報 （12月1日13時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
       "date": "2026-12-01",
-      "time": "08:00",
+      "time": "13:00",
       "category": "その他",
       "municipality": "宇城市",
       "archiveId": "uki-20261201-7d9d4e13",
       "archiveUrl": "official-articles/uki-20261201-7d9d4e13.html"
+    },
+    {
+      "title": "ホテル等避難のご案内 ※受付は終了しました",
+      "url": "https://www.town.mifune.kumamoto.jp/page9393.html",
+      "date": "2026-12-01",
+      "time": "10:52",
+      "category": "避難・安全",
+      "municipality": "御船町",
+      "archiveId": "mifune-20261201-7db56076",
+      "archiveUrl": "official-articles/mifune-20261201-7db56076.html"
+    },
+    {
+      "title": "令和8年熊本地震の被災者への市営住宅の一時提供について",
+      "url": "https://www.city.kumamoto.jp/kiji00372210/index.html",
+      "date": "2026-12-01",
+      "time": "09:28",
+      "category": "住まい・証明",
+      "municipality": "熊本市",
+      "archiveId": "kumamoto-20261201-2d71cce8",
+      "archiveUrl": "official-articles/kumamoto-20261201-2d71cce8.html"
     },
     {
       "title": "震度速報 12月01日 6時1分",
@@ -156,14 +176,24 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/nishihara-20261201-fbd579b2.html"
     },
     {
-      "title": "熊本市災害ボランティアセンター閉所のお知らせ",
-      "url": "https://www.city.kumamoto.jp/kiji00373157/index.html",
+      "title": "宇土市指定給水装置工事事業者名簿一覧",
+      "url": "https://www.city.uto.lg.jp/article/view/1008/1295.html",
       "date": "2026-12-01",
       "time": null,
-      "category": "支援・制度",
-      "municipality": "熊本市",
-      "archiveId": "kumamoto-20261201-6d24c9ba",
-      "archiveUrl": "official-articles/kumamoto-20261201-6d24c9ba.html"
+      "category": "ライフライン",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261201-3d77d8b9",
+      "archiveUrl": "official-articles/uto-20261201-3d77d8b9.html"
+    },
+    {
+      "title": "【令和8年熊本地震】地震により被災した住宅の応急修理について",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23163.html",
+      "date": "2026-12-01",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "上天草市",
+      "archiveId": "kamiamakusa-20261201-ae68edcd",
+      "archiveUrl": "official-articles/kamiamakusa-20261201-ae68edcd.html"
     },
     {
       "title": "令和８年熊本地震に関する県民アンケートについて",
@@ -186,6 +216,16 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kashima-20261201-a4c74815.html"
     },
     {
+      "title": "介護保険料の減免【令和8年熊本地震】",
+      "url": "https://www.town.mashiki.lg.jp/kiji0038276/index.html",
+      "date": "2026-12-01",
+      "time": null,
+      "category": "その他",
+      "municipality": "益城町",
+      "archiveId": "mashiki-20261201-56da9553",
+      "archiveUrl": "official-articles/mashiki-20261201-56da9553.html"
+    },
+    {
       "title": "予約型乗合タクシー",
       "url": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=532",
       "date": "2026-12-01",
@@ -204,52 +244,12 @@ window.HOME_TOPICS = {
       "municipality": "水俣市",
       "archiveId": "minamata-20261130-c84d97c1",
       "archiveUrl": "official-articles/minamata-20261130-c84d97c1.html"
-    },
-    {
-      "title": "令和８年熊本地震に係る「罹災証明書」「罹災届出証明書」の発行について",
-      "url": "https://www.city.kikuchi.lg.jp/article/view/1341/19286.html",
-      "date": "2026-11-30",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "菊池市",
-      "archiveId": "kikuchi-20261130-8b2f2419",
-      "archiveUrl": "official-articles/kikuchi-20261130-8b2f2419.html"
-    },
-    {
-      "title": "令和８年熊本地震義援金の配分について",
-      "url": "https://www.city.uto.lg.jp/article/view/1307/17389.html",
-      "date": "2026-11-30",
-      "time": null,
-      "category": "支援・制度",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261130-fa77fd0d",
-      "archiveUrl": "official-articles/uto-20261130-fa77fd0d.html"
-    },
-    {
-      "title": "【令和8年熊本地震】被災家屋の解体等（公費解体）について",
-      "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/kankyou/2/3470.html",
-      "date": "2026-11-30",
-      "time": null,
-      "category": "その他",
-      "municipality": "美里町",
-      "archiveId": "misato-20261130-d8aad96c",
-      "archiveUrl": "official-articles/misato-20261130-d8aad96c.html"
-    },
-    {
-      "title": "【重要】7月28日に発生した地震に伴う御船町公共施設の利用について※一部施設再開（11月30日時点）",
-      "url": "https://www.town.mifune.kumamoto.jp/page9543.html",
-      "date": "2026-11-30",
-      "time": null,
-      "category": "施設・学校",
-      "municipality": "御船町",
-      "archiveId": "mifune-20261130-1b6f2f2c",
-      "archiveUrl": "official-articles/mifune-20261130-1b6f2f2c.html"
     }
   ],
   "prefectureUpdates": [
     {
       "title": "（参考）令和8年熊本地震による人的被害等の状況（10月6日14時00分時点）",
-      "url": "https://www.pref.kumamoto.jp/uploaded/life/285316_920190_misc.pdf",
+      "url": "https://www.pref.kumamoto.jp/uploaded/life/285654_922168_misc.pdf",
       "date": "2026-10-06",
       "time": "14:00",
       "kind": "県公式集計"
@@ -271,13 +271,6 @@ window.HOME_TOPICS = {
   ],
   "nationalUpdates": [
     {
-      "url": "https://www.maff.go.jp/j/press/kanbo/bunsyo/saigai/261113.html",
-      "title": "「令和8年熊本地震に関する農林水産省緊急自然災害対策本部」（第16回）の持ち回り開催について",
-      "date": "2026-11-13",
-      "time": null,
-      "kind": "農林水産省"
-    },
-    {
       "url": "https://www.bousai.go.jp/pdf/261105.pdf",
       "title": "令和８年11月３日 細野防災大臣の視察",
       "date": "2026-11-03",
@@ -290,6 +283,13 @@ window.HOME_TOPICS = {
       "date": "2026-10-05",
       "time": "12:00",
       "kind": "被害状況"
+    },
+    {
+      "url": "https://www.bousai.go.jp/pdf/260928_1930.pdf",
+      "title": "令和８年９月25日 細野内閣府特命担当大臣（防災）の視察",
+      "date": "2026-09-25",
+      "time": null,
+      "kind": "国の対応"
     }
   ]
 };

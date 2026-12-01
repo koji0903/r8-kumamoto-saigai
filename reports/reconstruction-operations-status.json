@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T00:34:05.762Z",
+  "generatedAt": "2026-12-01T12:33:47.945Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-01T00:09:33.904Z",
-    "inputCount": 838,
-    "classifiedPageCount": 710,
-    "displayCandidateCount": 606,
+    "generatedAt": "2026-12-01T12:09:14.484Z",
+    "inputCount": 841,
+    "classifiedPageCount": 712,
+    "displayCandidateCount": 608,
     "deltaFromPrevious": {
-      "inputCount": 1,
+      "inputCount": 3,
       "classifiedPageCount": 2,
       "unclassifiedCount": 0
     }
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 3,
+      "ageHours": 0,
       "limitHours": 336
     }
   },
@@ -36,7 +36,7 @@
         "fallback": true
       },
       "municipality_yatsushiro": {
-        "classified": 144,
+        "classified": 143,
         "displayCandidates": 118,
         "fallback": true
       },
@@ -51,8 +51,8 @@
         "fallback": true
       },
       "municipality_kikuchi": {
-        "classified": 10,
-        "displayCandidates": 7,
+        "classified": 11,
+        "displayCandidates": 8,
         "fallback": true
       },
       "municipality_uto": {
@@ -61,8 +61,8 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 33,
-        "displayCandidates": 30,
+        "classified": 32,
+        "displayCandidates": 29,
         "fallback": true
       },
       "municipality_uki": {
@@ -71,8 +71,8 @@
         "fallback": true
       },
       "municipality_amakusa": {
-        "classified": 22,
-        "displayCandidates": 20,
+        "classified": 21,
+        "displayCandidates": 19,
         "fallback": true
       },
       "municipality_koshi": {
@@ -91,8 +91,8 @@
         "fallback": true
       },
       "municipality_kikuyo": {
-        "classified": 22,
-        "displayCandidates": 18,
+        "classified": 23,
+        "displayCandidates": 19,
         "fallback": true
       },
       "municipality_nishihara": {
@@ -111,12 +111,12 @@
         "fallback": true
       },
       "municipality_mashiki": {
-        "classified": 50,
-        "displayCandidates": 46,
+        "classified": 52,
+        "displayCandidates": 48,
         "fallback": true
       },
       "municipality_kosa": {
-        "classified": 32,
+        "classified": 33,
         "displayCandidates": 27,
         "fallback": true
       },
@@ -138,16 +138,16 @@
     },
     "categoryReport": {
       "home": {
-        "total": 179,
+        "total": 180,
         "high": 68,
         "medium": 68,
-        "low": 43
+        "low": 44
       },
       "money": {
-        "total": 259,
-        "high": 56,
-        "medium": 71,
-        "low": 132
+        "total": 260,
+        "high": 55,
+        "medium": 74,
+        "low": 131
       },
       "documents": {
         "total": 163,
@@ -156,15 +156,15 @@
         "low": 92
       },
       "health_care": {
-        "total": 57,
+        "total": 58,
         "high": 19,
-        "medium": 38,
+        "medium": 39,
         "low": 0
       },
       "family_education": {
-        "total": 74,
+        "total": 73,
         "high": 12,
-        "medium": 29,
+        "medium": 28,
         "low": 33
       },
       "work_business": {
@@ -181,14 +181,14 @@
       },
       "daily_life": {
         "total": 208,
-        "high": 54,
-        "medium": 152,
+        "high": 55,
+        "medium": 151,
         "low": 2
       }
     },
     "confidence": {
       "high": 261,
-      "medium": 345,
+      "medium": 347,
       "low": 104
     },
     "unclassifiedCount": 25,
@@ -236,7 +236,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:a97795017e4cdb4a769a1f922f8e0abdc5fb562a5c5d6a18b17e7a3986eaf75a",
+        "currentHash": "sha256:4894022c96ea17437a085982fd6cee335d75413f70cb4b885b23f442bdee9e3b",
         "verificationStatus": "needs_review"
       }
     },
@@ -293,7 +293,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yatsushiro",
-      "count": 4
+      "count": 6
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -323,7 +323,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
-      "count": 3
+      "count": 4
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -333,7 +333,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kamiamakusa",
-      "count": 4
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -413,7 +413,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 6
+      "count": 3
     }
   ],
   "strictSources": {
@@ -449,7 +449,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:a97795017e4cdb4a769a1f922f8e0abdc5fb562a5c5d6a18b17e7a3986eaf75a",
+        "currentHash": "sha256:4894022c96ea17437a085982fd6cee335d75413f70cb4b885b23f442bdee9e3b",
         "verificationStatus": "needs_review"
       },
       {
