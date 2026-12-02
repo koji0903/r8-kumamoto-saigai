@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T21:53:39.142Z",
+  "generatedAt": "2026-12-02T06:04:41.324Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 839,
+  "inputCount": 837,
   "displayCandidateCount": 607,
-  "classifiedPageCount": 711,
+  "classifiedPageCount": 708,
   "categoryReport": {
     "home": {
       "total": 179,
@@ -13,16 +13,16 @@
       "low": 43
     },
     "money": {
-      "total": 259,
-      "high": 55,
+      "total": 261,
+      "high": 56,
       "medium": 74,
-      "low": 130
+      "low": 131
     },
     "documents": {
-      "total": 162,
+      "total": 161,
       "high": 41,
       "medium": 29,
-      "low": 92
+      "low": 91
     },
     "health_care": {
       "total": 58,
@@ -31,10 +31,10 @@
       "low": 0
     },
     "family_education": {
-      "total": 72,
+      "total": 70,
       "high": 12,
-      "medium": 27,
-      "low": 33
+      "medium": 28,
+      "low": 30
     },
     "work_business": {
       "total": 80,
@@ -43,15 +43,15 @@
       "low": 0
     },
     "agriculture_fishery": {
-      "total": 22,
+      "total": 21,
       "high": 6,
-      "medium": 16,
+      "medium": 15,
       "low": 0
     },
     "daily_life": {
       "total": 208,
-      "high": 55,
-      "medium": 151,
+      "high": 54,
+      "medium": 152,
       "low": 2
     }
   },
@@ -62,8 +62,8 @@
       "fallback": true
     },
     "municipality_yatsushiro": {
-      "classified": 144,
-      "displayCandidates": 119,
+      "classified": 145,
+      "displayCandidates": 120,
       "fallback": true
     },
     "municipality_minamata": {
@@ -82,18 +82,18 @@
       "fallback": true
     },
     "municipality_uto": {
-      "classified": 61,
-      "displayCandidates": 57,
+      "classified": 60,
+      "displayCandidates": 56,
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 31,
-      "displayCandidates": 28,
+      "classified": 32,
+      "displayCandidates": 29,
       "fallback": true
     },
     "municipality_uki": {
-      "classified": 101,
-      "displayCandidates": 86,
+      "classified": 99,
+      "displayCandidates": 84,
       "fallback": true
     },
     "municipality_amakusa": {
@@ -127,13 +127,13 @@
       "fallback": true
     },
     "municipality_mifune": {
-      "classified": 22,
+      "classified": 19,
       "displayCandidates": 12,
       "fallback": true
     },
     "municipality_kashima": {
-      "classified": 22,
-      "displayCandidates": 19,
+      "classified": 23,
+      "displayCandidates": 20,
       "fallback": true
     },
     "municipality_mashiki": {
@@ -165,9 +165,9 @@
   "confidence": {
     "high": 262,
     "medium": 345,
-    "low": 104
+    "low": 101
   },
-  "unclassifiedCount": 25,
+  "unclassifiedCount": 26,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -228,6 +228,11 @@
       "municipalityName": "宇土市",
       "title": "【お知らせとお願い】不審なメールやメッセージにご注意ください！",
       "url": "https://www.city.uto.lg.jp/article/view/1310/17200.html"
+    },
+    {
+      "municipalityName": "宇土市",
+      "title": "令和8年熊本地震 震災復興本部会議",
+      "url": "https://www.city.uto.lg.jp/article/view/1310/17418.html"
     },
     {
       "municipalityName": "宇土市",
@@ -364,6 +369,13 @@
     },
     {
       "municipalityName": "八代市",
+      "title": "令和８年度８月補正予算（８月２１日専決分）の概要について",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00326964/index.html",
+      "ruleId": "budget_notice",
+      "ruleLabel": "補正予算・財政情報"
+    },
+    {
+      "municipalityName": "八代市",
       "title": "防災行政情報配信サービスの登録をお願いします。",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00314856/index.html",
       "ruleId": "disaster_preparedness",
@@ -373,13 +385,6 @@
       "municipalityName": "八代市",
       "title": "令和８年度９月補正予算（９月４日専決分）の概要について",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327013/index.html",
-      "ruleId": "budget_notice",
-      "ruleLabel": "補正予算・財政情報"
-    },
-    {
-      "municipalityName": "八代市",
-      "title": "令和８年度８月補正予算（８月２１日専決分）の概要について",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00326964/index.html",
       "ruleId": "budget_notice",
       "ruleLabel": "補正予算・財政情報"
     },
@@ -595,7 +600,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月1日 令和8年熊本地震 関連情報 （12月1日13時00分更新）",
+      "title": "2026年12月2日 令和8年熊本地震 関連情報 （12月2日11時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -774,7 +779,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yatsushiro",
-      "count": 6
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -824,7 +829,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 8
+      "count": 4
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -898,5 +903,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 712
+  "previousClassifiedPageCount": 711
 }
