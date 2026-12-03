@@ -29,7 +29,7 @@ assert.match(organization,/org-footer-sitemap[\s\S]*href="reconstruction\.html"/
 assert.match(responsiveCss,/@media\(max-width:800px\)[\s\S]*reconstruction-bridge/,"モバイル導線の1列化がありません");
 for(const file of fs.readdirSync(".").filter(name=>/^reconstruction.*\.html$/.test(name)))assert.ok(!read(file).includes('href="contact.html"'),`${file}: よか隊ネットへの問い合わせを相談先にしてはいけません`);
 
-const expectedDescription="令和8年熊本地震で被災された方やご家族、支援者向けに、住まい・お金・手続き・健康・家族・仕事・農業漁業・暮らしの困りごとから自治体等の公式情報を探せる生活再建ナビです。";
+const expectedDescription="令和8年熊本地震で被災された方やご家族、支援者向けの「生活再建ナビ」トップページです。住まい、お金・支払い、証明・申請、健康・介護、子ども・家族、仕事・事業、農業・漁業、暮らし・移動の8つの困りごと分野から、熊本県や被災21市町村が公表している公式支援制度や相談窓口を迷わず探すことができます。";
 assert.ok(pages["reconstruction.html"].includes(`<meta name="description" content="${expectedDescription}">`),"SEO descriptionが本番導線の役割と一致しません");
 assert.ok(pages["reconstruction.html"].includes(`<meta property="og:description" content="${expectedDescription}">`),"OGP descriptionが本番導線の役割と一致しません");
 
