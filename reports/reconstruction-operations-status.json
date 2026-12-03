@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-02T06:24:44.329Z",
+  "generatedAt": "2026-12-03T02:40:21.879Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-02T06:04:41.324Z",
-    "inputCount": 837,
+    "generatedAt": "2026-12-03T02:15:49.602Z",
+    "inputCount": 836,
     "classifiedPageCount": 708,
-    "displayCandidateCount": 607,
+    "displayCandidateCount": 609,
     "deltaFromPrevious": {
-      "inputCount": -2,
-      "classifiedPageCount": -3,
-      "unclassifiedCount": 1
+      "inputCount": -1,
+      "classifiedPageCount": 0,
+      "unclassifiedCount": -1
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 20,
       "limitHours": 336
     }
   },
@@ -61,7 +61,7 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 32,
+        "classified": 31,
         "displayCandidates": 29,
         "fallback": true
       },
@@ -81,8 +81,8 @@
         "fallback": true
       },
       "municipality_misato": {
-        "classified": 24,
-        "displayCandidates": 20,
+        "classified": 26,
+        "displayCandidates": 22,
         "fallback": true
       },
       "municipality_ozu": {
@@ -116,7 +116,7 @@
         "fallback": true
       },
       "municipality_kosa": {
-        "classified": 33,
+        "classified": 32,
         "displayCandidates": 27,
         "fallback": true
       },
@@ -138,20 +138,20 @@
     },
     "categoryReport": {
       "home": {
-        "total": 179,
+        "total": 180,
         "high": 68,
         "medium": 68,
-        "low": 43
+        "low": 44
       },
       "money": {
-        "total": 261,
+        "total": 260,
         "high": 56,
-        "medium": 74,
-        "low": 131
+        "medium": 75,
+        "low": 129
       },
       "documents": {
-        "total": 161,
-        "high": 41,
+        "total": 162,
+        "high": 42,
         "medium": 29,
         "low": 91
       },
@@ -168,9 +168,9 @@
         "low": 30
       },
       "work_business": {
-        "total": 80,
+        "total": 82,
         "high": 21,
-        "medium": 59,
+        "medium": 61,
         "low": 0
       },
       "agriculture_fishery": {
@@ -187,11 +187,11 @@
       }
     },
     "confidence": {
-      "high": 262,
-      "medium": 345,
-      "low": 101
+      "high": 263,
+      "medium": 346,
+      "low": 99
     },
-    "unclassifiedCount": 26,
+    "unclassifiedCount": 25,
     "excludedCount": 41,
     "overrideCount": 2
   },
@@ -283,7 +283,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kumamoto",
-      "count": 1
+      "count": 3
     },
     {
       "code": "HTTP_404_CANDIDATE",

@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-02T06:04:41.324Z",
+  "generatedAt": "2026-12-03T02:15:49.602Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 837,
-  "displayCandidateCount": 607,
+  "inputCount": 836,
+  "displayCandidateCount": 609,
   "classifiedPageCount": 708,
   "categoryReport": {
     "home": {
-      "total": 179,
+      "total": 180,
       "high": 68,
       "medium": 68,
-      "low": 43
+      "low": 44
     },
     "money": {
-      "total": 261,
+      "total": 260,
       "high": 56,
-      "medium": 74,
-      "low": 131
+      "medium": 75,
+      "low": 129
     },
     "documents": {
-      "total": 161,
-      "high": 41,
+      "total": 162,
+      "high": 42,
       "medium": 29,
       "low": 91
     },
@@ -37,9 +37,9 @@
       "low": 30
     },
     "work_business": {
-      "total": 80,
+      "total": 82,
       "high": 21,
-      "medium": 59,
+      "medium": 61,
       "low": 0
     },
     "agriculture_fishery": {
@@ -87,7 +87,7 @@
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 32,
+      "classified": 31,
       "displayCandidates": 29,
       "fallback": true
     },
@@ -107,8 +107,8 @@
       "fallback": true
     },
     "municipality_misato": {
-      "classified": 24,
-      "displayCandidates": 20,
+      "classified": 26,
+      "displayCandidates": 22,
       "fallback": true
     },
     "municipality_ozu": {
@@ -142,7 +142,7 @@
       "fallback": true
     },
     "municipality_kosa": {
-      "classified": 33,
+      "classified": 32,
       "displayCandidates": 27,
       "fallback": true
     },
@@ -163,11 +163,11 @@
     }
   },
   "confidence": {
-    "high": 262,
-    "medium": 345,
-    "low": 101
+    "high": 263,
+    "medium": 346,
+    "low": 99
   },
-  "unclassifiedCount": 26,
+  "unclassifiedCount": 25,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -293,11 +293,6 @@
       "municipalityName": "氷川町",
       "title": "令和8年熊本地震による「水田」の被害について（稲刈り後の被害確認）",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
-    },
-    {
-      "municipalityName": "氷川町",
-      "title": "熊本県被災市町任期付職員合同採用試験（氷川町試験）案内について",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036908/index.html"
     }
   ],
   "outOfScopeCount": 62,
@@ -600,7 +595,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月2日 令和8年熊本地震 関連情報 （12月2日11時00分更新）",
+      "title": "2026年12月3日 令和8年熊本地震 関連情報 （12月3日10時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -656,7 +651,7 @@
     },
     {
       "municipalityName": "美里町",
-      "title": "令和8年熊本地震（7月28日発生）に関する情報（11月30日16時更新）",
+      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月1日16時更新）",
       "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -769,7 +764,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kumamoto",
-      "count": 1
+      "count": 3
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -903,5 +898,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 711
+  "previousClassifiedPageCount": 708
 }

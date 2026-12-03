@@ -5,8 +5,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-02T06:24:09.938Z",
-    "officialCheckedAt": "12/2 15:24"
+    "retrievedAt": "2026-12-03T02:39:47.847Z",
+    "officialCheckedAt": "12/3 11:39"
   },
   "alerts": [
     {
@@ -66,14 +66,14 @@ window.DEMOLITION_DATA = {
   ],
   "recentOfficialUpdates": [
     {
-      "municipality": "宇城市",
-      "date": "2026-12-01",
-      "time": null,
-      "title": "令和8年熊本地震による公費解体ごみの受入れについて",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/kankyo/gomi/2607719",
-      "category": "ごみ・生活",
-      "archiveId": "uki-20261102-77fb3760",
-      "archiveUrl": "official-articles/uki-20261102-77fb3760.html"
+      "municipality": "熊本市",
+      "date": "2026-12-02",
+      "time": "23:26",
+      "title": "令和8年熊本地震で被災した家屋等の解体・撤去について",
+      "url": "https://www.city.kumamoto.jp/kiji00372403/index.html",
+      "category": "その他",
+      "archiveId": null,
+      "archiveUrl": null
     },
     {
       "municipality": "美里町",
@@ -121,16 +121,6 @@ window.DEMOLITION_DATA = {
       "time": "16:23",
       "title": "令和8年熊本地震で被災した家屋等の解体・撤去について（申請期限を延長しました）",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html",
-      "category": "その他",
-      "archiveId": null,
-      "archiveUrl": null
-    },
-    {
-      "municipality": "宇城市",
-      "date": "2026-11-18",
-      "time": null,
-      "title": "2026年11月18日 令和8年熊本地震により被災した家屋等の解体・撤去について",
-      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2641256",
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null
@@ -198,7 +188,7 @@ window.DEMOLITION_DATA = {
     {
       "municipality": "熊本市",
       "date": "2026-10-09",
-      "time": "19:17",
+      "time": null,
       "title": "令和8年熊本地震被災家屋等の解体費標準単価について",
       "url": "https://www.city.kumamoto.jp/kiji00373278/index.html",
       "category": "その他",
@@ -221,6 +211,16 @@ window.DEMOLITION_DATA = {
       "time": null,
       "title": "自費解体・撤去に要する費用の償還について【令和８年熊本地震】",
       "url": "https://www.town.mashiki.lg.jp/kiji0038215/index.html",
+      "category": "その他",
+      "archiveId": null,
+      "archiveUrl": null
+    },
+    {
+      "municipality": "八代市",
+      "date": "2026-09-24",
+      "time": "15:43",
+      "title": "令和８年熊本地震で被災した家屋等の解体・撤去について（公費解体）",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327083/index.html",
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null

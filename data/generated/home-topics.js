@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-02T06:24:09.938Z",
-  "officialCheckedAt": "12/2 15:24",
+  "retrievedAt": "2026-12-03T02:39:47.847Z",
+  "officialCheckedAt": "12/3 11:39",
   "siteTopics": [
     {
       "date": "2026-12-01",
@@ -96,34 +96,44 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-02",
-      "time": "11:50",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261202-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261202-bad1de7e.html"
-    },
-    {
-      "title": "2026年12月2日 令和8年熊本地震 関連情報 （12月2日11時00分更新）",
+      "title": "2026年12月3日 令和8年熊本地震 関連情報 （12月3日10時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
-      "date": "2026-12-02",
-      "time": "11:00",
+      "date": "2026-12-03",
+      "time": "10:00",
       "category": "その他",
       "municipality": "宇城市",
-      "archiveId": "uki-20261202-7d9d4e13",
-      "archiveUrl": "official-articles/uki-20261202-7d9d4e13.html"
+      "archiveId": "uki-20261203-7d9d4e13",
+      "archiveUrl": "official-articles/uki-20261203-7d9d4e13.html"
     },
     {
-      "title": "【令和8年熊本地震】災害サポート・レンタカーの無料貸出について",
-      "url": "https://www.city.kumamoto.jp/kiji00372216/index.html",
-      "date": "2026-12-02",
-      "time": "10:58",
+      "title": "避難所開設状況",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00326798/index.html",
+      "date": "2026-12-03",
+      "time": "09:37",
+      "category": "避難・安全",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261203-c2d6b51f",
+      "archiveUrl": "official-articles/yatsushiro-20261203-c2d6b51f.html"
+    },
+    {
+      "title": "【令和8年熊本地震】被災者支援制度 （冊子）をご利用ください",
+      "url": "https://www.city.kumamoto.jp/kiji00372110/index.html",
+      "date": "2026-12-03",
+      "time": "09:26",
       "category": "支援・制度",
       "municipality": "熊本市",
-      "archiveId": "kumamoto-20261202-afad3cbc",
-      "archiveUrl": "official-articles/kumamoto-20261202-afad3cbc.html"
+      "archiveId": "kumamoto-20261203-ff682d7b",
+      "archiveUrl": "official-articles/kumamoto-20261203-ff682d7b.html"
+    },
+    {
+      "title": "【事業者向け】セーフティネット保証4号の認定について(令和8年熊本地震) - 企画情報課",
+      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/124/6187.html",
+      "date": "2026-12-02",
+      "time": null,
+      "category": "その他",
+      "municipality": "嘉島町",
+      "archiveId": "kashima-20261202-4505291e",
+      "archiveUrl": "official-articles/kashima-20261202-4505291e.html"
     },
     {
       "title": "避難所について（12/1 17:00時点）",
@@ -144,6 +154,16 @@ window.HOME_TOPICS = {
       "municipality": "氷川町",
       "archiveId": "hikawa-20261201-edaedf97",
       "archiveUrl": "official-articles/hikawa-20261201-edaedf97.html"
+    },
+    {
+      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月1日16時更新）",
+      "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
+      "date": "2026-12-01",
+      "time": "16:00",
+      "category": "その他",
+      "municipality": "美里町",
+      "archiveId": "misato-20261201-a8f621b2",
+      "archiveUrl": "official-articles/misato-20261201-a8f621b2.html"
     },
     {
       "title": "「罹災証明書」「被災証明書」の発行について",
@@ -196,16 +216,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/muni-20261201-a06d5626.html"
     },
     {
-      "title": "嘉島町指定給水工事装置事業者一覧(R8.12.1時点)(PDF 約156KB)",
-      "url": "https://www.town.kumamoto-kashima.lg.jp/dl?q=47508_filelib_872d92a79a06f5f4854aa7516417ded3.pdf",
-      "date": "2026-12-01",
-      "time": null,
-      "category": "ライフライン",
-      "municipality": "嘉島町",
-      "archiveId": "kashima-20261201-f866f8bc",
-      "archiveUrl": "official-articles/kashima-20261201-f866f8bc.html"
-    },
-    {
       "title": "介護保険料の減免【令和8年熊本地震】",
       "url": "https://www.town.mashiki.lg.jp/kiji0038276/index.html",
       "date": "2026-12-01",
@@ -234,16 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "山鹿市",
       "archiveId": "yamaga-20261130-d9b95a4a",
       "archiveUrl": "official-articles/yamaga-20261130-d9b95a4a.html"
-    },
-    {
-      "title": "水俣市水道事業指定給水装置工事事業者",
-      "url": "https://localcms.city.minamata.lg.jp/page4958.html?type=top",
-      "date": "2026-11-30",
-      "time": "17:07",
-      "category": "ライフライン",
-      "municipality": "水俣市",
-      "archiveId": "minamata-20261130-c84d97c1",
-      "archiveUrl": "official-articles/minamata-20261130-c84d97c1.html"
     }
   ],
   "prefectureUpdates": [
