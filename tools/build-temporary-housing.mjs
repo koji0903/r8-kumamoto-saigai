@@ -25,6 +25,7 @@ const MUNI_UPDATES_PATH = join(ROOT, "sources/official/municipalities/municipali
 const ARCHIVE_INDEX_PATH = join(ROOT, "sources/official/articles/archive-index.json");
 const OFFICIAL_TOPICS_PATH = join(ROOT, "sources/official/topics/latest-topics.json");
 const HTML_PATH = join(ROOT, "temporary-housing.html");
+const PROGRESS_PATH = join(ROOT, "sources/temporary-housing-progress.json");
 
 const checkOnly = process.argv.includes("--check");
 const OFFICIAL_URL_OVERRIDES = new Map([
@@ -48,12 +49,57 @@ const normalizeGeneratedText = value => String(value)
   .replace(/\r\n?/g, "\n")
   .replace(/[\t ]+$/gm, "");
 
+function renderProgress({ asOf, source, municipalities }) {
+  const number = value => value.toLocaleString("ja-JP");
+  const total = key => municipalities.reduce((sum, municipality) => sum + municipality[key], 0);
+  const units = total("units");
+  const completed = total("completedUnits");
+  const date = asOf.slice(0, 4) + "年" + formatDate(asOf);
+  const cards = municipalities.map(({ id, name, districts, units, completedUnits }) =>
+    `      <a href="#progress-${esc(id)}"><b>${esc(name)}</b><strong>${number(units)}戸</strong><span>${districts}団地（完成${completedUnits}戸）</span></a>`
+  ).join("\n");
+  const tables = municipalities.map(({ id, name, districts, units, sites }) => {
+    const rows = sites.map(([site, homes, start, entry, status]) =>
+      `          <tr><th scope="row">${esc(site)}</th><td>${homes}戸</td><td>${esc(start)}</td><td>${esc(entry)}</td><td>${esc(status)}</td></tr>`
+    ).join("\n");
+    return `    <article class="th-city" id="progress-${esc(id)}">
+      <header><div><p>${esc(name)}</p><h3>${districts}団地・${number(units)}戸</h3></div></header>
+      <div class="th-table-wrap" tabindex="0" role="region" aria-label="${esc(name)}の団地別進捗"><table>
+        <thead><tr><th scope="col">団地</th><th scope="col">戸数</th><th scope="col">着手</th><th scope="col">入居日・予定</th><th scope="col">施工状況</th></tr></thead>
+        <tbody>
+${rows}
+        </tbody>
+      </table></div>
+    </article>`;
+  }).join("\n");
+
+  return `<!-- HOUSING_PROGRESS_START -->
+  <section class="th-section" id="overview">
+    <header class="th-heading"><h2>建設型応急住宅の整備状況</h2><p>${date}の熊本県資料。3市3町の合計で、熊本市分は別集計です。</p></header>
+    <div class="th-metrics" aria-label="整備状況の概要">
+      <article><strong>${number(units)}<small>戸</small></strong><span>整備計画</span><small>${total("districts")}団地</small></article>
+      <article class="complete"><strong>${number(completed)}<small>戸</small></strong><span>完成</span><small>${total("completedDistricts")}団地</small></article>
+      <article><strong>${number(units - completed)}<small>戸</small></strong><span>未完成</span><small>着手予定を含む</small></article>
+    </div>
+    <div class="th-municipality-summary">
+${cards}
+    </div>
+  </section>
+
+  <section class="th-section th-districts" id="current-districts">
+    <header class="th-heading"><h2>最新の団地別一覧</h2><p>県資料の入居日・予定と施工状況です。入居予定は工事等により変わります。募集状況と入居日は各市町の案内をご確認ください。</p><p><a href="${esc(source)}" target="_blank" rel="noopener">熊本県の${date}付資料（PDF） ↗</a></p></header>
+${tables}
+  </section>
+  <!-- HOUSING_PROGRESS_END -->`;
+}
+
 async function main() {
-  const [muniUpdatesRaw, archiveIndexRaw, officialTopicsRaw, htmlContent] = await Promise.all([
+  const [muniUpdatesRaw, archiveIndexRaw, officialTopicsRaw, htmlContent, progressRaw] = await Promise.all([
     readFile(MUNI_UPDATES_PATH, "utf8").catch(() => '{"municipalities":[]}'),
     readFile(ARCHIVE_INDEX_PATH, "utf8").catch(() => "{}"),
     readFile(OFFICIAL_TOPICS_PATH, "utf8").catch(() => "{}"),
-    readFile(HTML_PATH, "utf8")
+    readFile(HTML_PATH, "utf8"),
+    readFile(PROGRESS_PATH, "utf8")
   ]);
 
   const muniUpdates = JSON.parse(muniUpdatesRaw);
@@ -75,7 +121,7 @@ async function main() {
   const rawUpdates = [];
   for (const muni of muniUpdates.municipalities || []) {
     for (const update of muni.updates || []) {
-      if (keywords.test(update.title)) {
+      if (keywords.test(update.title) && !/仮設施設|仮設店舗/.test(update.title)) {
         rawUpdates.push({
           municipality: muni.name,
           date: update.date,
@@ -143,6 +189,9 @@ ${cardsHtml}
 
   // 3. temporary-housing.html への置換
   let nextHtml = htmlContent;
+  const progressBlock = /<!-- HOUSING_PROGRESS_START -->[\s\S]*?<!-- HOUSING_PROGRESS_END -->/;
+  if (!progressBlock.test(nextHtml)) throw new Error("仮設住宅の進捗欄がありません。");
+  nextHtml = nextHtml.replace(progressBlock, () => renderProgress(JSON.parse(progressRaw)));
 
   // ナビゲーションリンクの追加確認
   if (!nextHtml.includes('href="#housing-official-updates"')) {

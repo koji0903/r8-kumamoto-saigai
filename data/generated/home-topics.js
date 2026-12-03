@@ -40,6 +40,15 @@ window.HOME_TOPICS = {
       "targetPage": "community-support.html"
     },
     {
+      "date": "2026-12-03",
+      "category": "住まい・仮設",
+      "badge": "43団地の進捗を更新",
+      "title": "建設型応急住宅の整備状況と入居予定を12月2日付県資料に更新",
+      "url": "temporary-housing.html",
+      "description": "熊本市を除く県の整備計画43団地・1,272戸、完成22団地・650戸と、団地別の施工状況・入居予定を掲載しました。八代市がめさん公園内の完成、宇城市の追加分、氷川町の12月4日必着の募集案内を反映しました。",
+      "targetPage": "temporary-housing.html"
+    },
+    {
       "date": "2026-12-01",
       "category": "義援金",
       "badge": "新規公開・県内まとめ",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "uki-support.html",
       "description": "宇城市が11月20日に更新した「被災者支援制度等一覧」「各種制度の概要」（令和8年11月23日時点・全48メニュー）を反映しました。被災者サポートダイヤル（0964-27-8002）の12月以降受付条件（平日・土曜のみ）や、車両無償貸出（令和9年3月31日まで延長）への公式導線も追加しています。",
       "targetPage": "uki-support.html"
-    },
-    {
-      "date": "2026-11-24",
-      "category": "八代市・井戸修理",
-      "badge": "28業者一覧・同意書を追加",
-      "title": "八代市「井戸の応急修理ガイド」に11月13日公式更新を反映",
-      "url": "yatsushiro-well-repair.html",
-      "description": "八代市公式ページの11月13日更新に合わせ、井戸の掘り直し工事が可能な業者一覧（11月12日現在・28業者PDF）、指定給水装置工事事業者一覧、申込チェックシート、県外事業者依頼時に必須の災害用井戸登録同意書、水道本管確認用デジタルマップ、井戸原因調査の11月30日締切を追記しました。",
-      "targetPage": "yatsushiro-well-repair.html"
     }
   ],
   "municipalityUpdates": [
