@@ -157,7 +157,7 @@ if($("#sectionLinks")){
     ["市町村の公式発信","7月28日以降の自治体発表を時系列で確認","municipalities.html?tab=updates","公"],
     ["自治体別に見る","被災市町村の情報を同じ基準で確認","municipalities.html","市"],
     ["議事録を読む","県の報告・災害VC・現地の声を回ごとに","meetings.html","録"],
-    ["災害ボランティアセンター","各地の設置場所と、社協からの募集・活動の発信","volunteer-centers.html","ボ"],
+    ["災害ボランティアセンター","市町別の閉所日・活動日と社協の相談先","volunteer-centers.html","ボ"],
     ["発信から読み解く","局面の移り変わり、水の復旧、5つの対応の流れ","official-timeline.html","解"]
   ];
   $("#sectionLinks").innerHTML=links.map(([h,p,u,m])=>`<a href="${u}"><span>${m}</span><div><h3>${h}</h3><p>${p}</p></div><b>→</b></a>`).join("");
@@ -167,7 +167,7 @@ if($("#sectionLinks")){
 const municipalitySummary=document.querySelector(".municipality-summary");
 if(municipalitySummary&&!municipalitySummary.querySelector('a[href^="municipalities.html?tab=updates"]'))municipalitySummary.querySelector(".municipality-caveat")?.insertAdjacentHTML("beforebegin",'<a class="button official-feed-button" href="municipalities.html?tab=updates">市町村公式発信の時系列を見る</a>');
 const supporterNeeds=document.querySelector(".supporter-needs");
-if(supporterNeeds&&!supporterNeeds.querySelector('a[href="volunteer-centers.html"]'))supporterNeeds.insertAdjacentHTML("afterbegin",'<a href="volunteer-centers.html"><span>VC</span><h3>災害ボランティアセンター</h3><p>自治体別に設置場所・活動状況・公式募集を確認</p><b>VC情報を見る →</b></a>');
+if(supporterNeeds&&!supporterNeeds.querySelector('a[href="volunteer-centers.html"]'))supporterNeeds.insertAdjacentHTML("afterbegin",'<a href="volunteer-centers.html"><span>VC</span><h3>災害ボランティアセンター</h3><p>閉所日・活動日と社協の公式案内を確認</p><b>VC情報を見る →</b></a>');
 const officialShortcut=document.querySelector(".official-shortcut");
 if(officialShortcut&&!officialShortcut.querySelector('a[href^="municipalities.html?tab=updates"]'))officialShortcut.insertAdjacentHTML("beforeend",'<a class="button ghost" href="municipalities.html?tab=updates">市町村の発信記録へ</a>');
 if($("#audienceUpdates")){

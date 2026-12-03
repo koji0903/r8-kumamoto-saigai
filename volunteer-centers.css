@@ -19,3 +19,10 @@
 /* 出所の名前が長いと、3列目が幅を食って表題が数文字ずつに折り返される。
    出所は表題の下（2列目）に置く。 */
 @media(min-width:801px){.vc-updates>a>.vc-update-from{grid-column:2}}
+
+.vc-status-directory { display: block; }
+.vc-status-directory p { font-size: 1rem; }
+#vcStatusList { padding: 0; list-style: none; }
+#vcStatusList li { padding: .7rem 0; border-bottom: 1px solid #d7e1e4; line-height: 1.7; }
+#vcStatusList strong { display: inline-block; min-width: 4em; }
+#vcStatusList b { color: #334155; }

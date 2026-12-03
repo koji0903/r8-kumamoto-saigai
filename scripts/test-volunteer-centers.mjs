@@ -84,3 +84,10 @@ for (const council of data.councils) {
 }
 
 console.log(`災害VC: ${data.councils.length}社協 / 発信${total}件 / 発信を取得できた社協${withUpdates.length}件 — OK`);
+
+// 議事録の掲載範囲が縮小しても閉所済みの市町を一覧に残す。
+const statusRows = [...html.matchAll(/<li data-name="([^"]+)"><strong>[^<]+<\/strong>　<b>([^<]+)<\/b>/g)];
+assert.equal(new Set(statusRows.map(row => row[1])).size, 11);
+assert.deepEqual(statusRows.filter(row => row[2] === "閉所").map(row => row[1]).sort(),
+  ["熊本市", "益城町", "甲佐町", "御船町", "美里町", "嘉島町", "芦北町"].sort());
+assert.doesNotMatch(code, /latest\.table\.rows\.map|google\.com\/maps\/search/);
