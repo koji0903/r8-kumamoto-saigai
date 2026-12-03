@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T02:40:21.879Z",
+  "generatedAt": "2026-12-03T03:21:10.902Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-03T02:15:49.602Z",
+    "generatedAt": "2026-12-03T03:00:39.079Z",
     "inputCount": 836,
     "classifiedPageCount": 708,
     "displayCandidateCount": 609,
     "deltaFromPrevious": {
-      "inputCount": -1,
+      "inputCount": 0,
       "classifiedPageCount": 0,
-      "unclassifiedCount": -1
+      "unclassifiedCount": 0
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 20,
+      "ageHours": 21,
       "limitHours": 336
     }
   },
@@ -283,7 +283,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kumamoto",
-      "count": 3
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -343,7 +343,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 4
+      "count": 5
     },
     {
       "code": "HTTP_404_CANDIDATE",

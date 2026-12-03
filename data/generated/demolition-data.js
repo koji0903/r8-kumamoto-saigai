@@ -5,8 +5,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-03T02:39:47.847Z",
-    "officialCheckedAt": "12/3 11:39"
+    "retrievedAt": "2026-12-03T03:20:46.161Z",
+    "officialCheckedAt": "12/3 12:20"
   },
   "alerts": [
     {
@@ -188,7 +188,7 @@ window.DEMOLITION_DATA = {
     {
       "municipality": "熊本市",
       "date": "2026-10-09",
-      "time": null,
+      "time": "19:17",
       "title": "令和8年熊本地震被災家屋等の解体費標準単価について",
       "url": "https://www.city.kumamoto.jp/kiji00373278/index.html",
       "category": "その他",
