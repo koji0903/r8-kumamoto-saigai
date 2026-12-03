@@ -28,4 +28,21 @@ const consultation=build({metadata:{},municipalities:[{name:master[0].name,updat
 const invalidMunicipality=structuredClone(result);invalidMunicipality.municipalities[0].municipalityId="municipality_unknown";assert.ok(validateNav(invalidMunicipality,master,{inputCount:1}).errors.some(e=>e.code==="UNKNOWN_MUNICIPALITY"));
 const invalidCategory=structuredClone(result);invalidCategory.municipalities[0].updates[0].categories=["unknown"];assert.ok(validateNav(invalidCategory,master,{inputCount:1}).errors.some(e=>e.code==="INVALID_CATEGORY"));
 const navHtml=fs.readFileSync("reconstruction-official.html","utf8"),navJs=fs.readFileSync("municipality-official-nav.js","utf8");assert.ok(categories.every(category=>navHtml.includes(`value="${category}"`)),"8カテゴリUI");assert.ok(navHtml.includes("<noscript>"),"JavaScript無効時fallback");assert.ok(navJs.includes("validCategories.includes(requestedCategory)"),"カテゴリparameter検証");assert.ok(navJs.includes("requestedRecord=municipalities.find"),"自治体parameter検証");assert.ok(navJs.includes("slice(0,5)"),"初期表示最大5件");assert.ok(navJs.includes('c.confidence!=="low"'),"low confidence非表示");
+const misato = master.find(m => m.name === "美里町");
+const httpsUrl = new URL("/soshiki/utsukushisatosose/3916.html?foo=bar#details", misato.officialUrl).href;
+const httpUrl = httpsUrl.replace(/^https:/, "http:");
+const misatoUpdate = { title: "令和8年熊本地震 セーフティネット保証4号", date: "2026-08-05", category: "支援・制度" };
+const mixed = build({ municipalities: [{ name: misato.name, updates: [
+  { ...misatoUpdate, url: httpUrl },
+  { ...misatoUpdate, url: httpsUrl },
+  { ...misatoUpdate, url: httpsUrl.replace(/^https:/, "ftp:") },
+  { ...misatoUpdate, url: "http://example.com/support" }
+] }] }, master);
+const links = mixed.municipalities.find(m => m.municipalityId === misato.id).updates;
+assert.equal(links.length, 1);
+assert.equal(links[0].url, httpsUrl, "公開URLはHTTPSとし、クエリとアンカーを保持");
+assert.equal(links[0].originalUrl, httpUrl, "収集時のURLを出典として保持");
+assert.equal(validateNav(mixed, master, { inputCount: 4 }).ok, true);
+links[0].url = httpUrl;
+assert.ok(validateNav(mixed, master, { inputCount: 4 }).errors.some(error => error.code === "NON_HTTPS_URL" && error.url === httpUrl));
 console.log("自治体公式情報ナビの分類・公式ドメイン・重複・取得失敗・fallbackを確認しました");
