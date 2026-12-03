@@ -81,6 +81,7 @@ const specialImages = new Map([
   ["reconstruction-search.html", "/ogp-reconstruction-search.png"],
   ["reconstruction-official.html", "/ogp-reconstruction-official.png"],
   ["disaster.html", "/ogp-disaster-portal.png"],
+  ["community-support.html", "/ogp-community-support.png"],
   ["affected.html", "/ogp-affected.png"],
   ["supporters.html", "/ogp-supporters.png"],
   ["official.html", "/ogp-official.png"],

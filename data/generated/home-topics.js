@@ -4,6 +4,15 @@ window.HOME_TOPICS = {
   "officialCheckedAt": "12/3 12:20",
   "siteTopics": [
     {
+      "date": "2026-12-03",
+      "category": "地域の支え合い",
+      "badge": "新規掲載",
+      "title": "避難所にいない方へ｜相談・地域の支え合いと防災学習",
+      "url": "community-support.html",
+      "description": "自宅・車・親戚宅で過ごす方の相談メモ、近所での声かけ、熊本市の避難先調査と地域で使える15分の防災ワークを掲載しています。",
+      "targetPage": "community-support.html"
+    },
+    {
       "date": "2026-12-01",
       "category": "義援金",
       "badge": "新規公開・県内まとめ",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "uki-support.html",
       "description": "宇城市が11月18日に公開した、令和8年11月16日時点の被災者支援制度資料2点と厳密に突合しました。旧36制度版から全48メニュー版へ更新し、義援金、農業・漁業・中小企業支援、井戸修理、水道・下水道減免、納税猶予、保育料減免、無料法律相談、県営住宅、電気・電話の特別措置等を追加。災害援護資金の申請期限や証明書受付場所も現行資料へ修正しました。",
       "targetPage": "uki-support.html"
-    },
-    {
-      "date": "2026-11-20",
-      "category": "更新監視",
-      "badge": "全公開ページを自動監視",
-      "title": "行政公式情報の更新監視を全公開ページへ拡張",
-      "url": "guide.html",
-      "description": "重要制度の本文変更を1日2回、5自治体の制度一覧・カテゴリ索引を毎日、全公開HTMLに掲載した行政公式リンクを毎週総点検する3層の監視体制へ拡張しました。新しい公開ページも自動的に監視対象へ入り、404・410、公式外への転送、連続取得不能を掲載ページ単位で通知します。",
-      "targetPage": "guide.html"
     }
   ],
   "municipalityUpdates": [
