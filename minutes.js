@@ -12,8 +12,8 @@ if(root && MINUTES){
   const sectionDef = key => sectionDefs.find(d => d.key === key);
   const themeDef = key => themes.find(t => t.key === key);
   const dateLabel = (iso, full = true) => new Intl.DateTimeFormat("ja-JP", full
-    ? { year:"numeric", month:"long", day:"numeric", weekday:"short" }
-    : { month:"numeric", day:"numeric" }).format(new Date(`${iso}T00:00:00+09:00`));
+    ? { timeZone:"Asia/Tokyo", year:"numeric", month:"long", day:"numeric", weekday:"short" }
+    : { timeZone:"Asia/Tokyo", month:"numeric", day:"numeric" }).format(new Date(`${iso}T00:00:00+09:00`));
   const pdfHref = (m, page) => encodeURI(page ? `${m.pdf}#page=${page}` : m.pdf);
   const ordered = [...meetings].sort((a, b) => b.date.localeCompare(a.date));
   const latest = ordered[0];
@@ -325,13 +325,13 @@ if(root && MINUTES){
     {
       id: "phase5",
       shortTitle: "Phase 5: 個別再建・地域移行",
-      dateRange: "9/8〜11/17",
+      dateRange: "9/8〜12/1",
       title: "Phase 5: 個別の生活再建・地域支え合い移行期",
-      period: "9月8日〜11月17日（第525回〜第542回・発災43〜113日目）",
+      period: "9月8日〜12月1日（第525回〜第544回・発災43〜127日目）",
       targetMeeting: 525,
       badge: "発災2〜4か月",
       situation: [
-        "避難所は18か所・避難者835人まで縮小する一方、住家被害は87,342棟を確認。",
+        "12月1日の議事録では避難所17か所・769人。11月30日時点の住家被害は96,842棟。",
         "建設型応急住宅は完成団地への入居が進み、集会所への生活備品搬入や支援が本格化。",
         "在宅避難者（一部地域の生活用水・仮置き場閉鎖による片付け等）や寒さ対策の課題が浮上。"
       ],
@@ -341,7 +341,7 @@ if(root && MINUTES){
         "在宅避難者や要配慮世帯へアウトリーチを継続し、冬の寒さ対策支援を実施する。"
       ],
       topics: [
-        "宇土市災害VCは残ニーズゼロ随時対応、八代市は12/19年内終了予定、宇城市は11/25閉所目標",
+        "12月1日会議時点で宇土市VCは休止、宇城市は毎日型を終え週末型の活動曜日を調整中",
         "救助法適用12市町で地域支え合いセンター設置、相談員養成研修を開催し個別訪問を本格化",
         "PBVが美里・甲佐・宇城・宇土・氷川・八代の仮設住宅集会所に生活家電・備品を搬入",
         "八代市松高地区の生活用水対策や、公費解体時の家財一時保管場所などの課題が共有"

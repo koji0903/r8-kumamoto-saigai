@@ -21,7 +21,7 @@ const municipalityNote=document.querySelector(".municipality-equality-note");
 if(municipalityNote){const officialFeedLink=document.createElement("a");officialFeedLink.className="button";officialFeedLink.href="municipalities.html?tab=updates";officialFeedLink.textContent="市町村の公式発信を時系列で見る →";municipalityNote.append(officialFeedLink)}
 const fmt=n=>n==null?"調査中":n.toLocaleString("ja-JP");
 const statDisplay=(day,key)=>key==="outages"&&day.stats.outageStatus?day.stats.outageStatus:key==="waterOutages"&&day.stats[key]==null?"資料記載なし":fmt(day.stats[key]);
-const dateLabel=(iso,full=true)=>new Intl.DateTimeFormat("ja-JP",full?{year:"numeric",month:"long",day:"numeric",weekday:"short"}:{month:"numeric",day:"numeric"}).format(new Date(`${iso}T00:00:00+09:00`));
+const dateLabel=(iso,full=true)=>new Intl.DateTimeFormat("ja-JP",full?{timeZone:"Asia/Tokyo",year:"numeric",month:"long",day:"numeric",weekday:"short"}:{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric"}).format(new Date(`${iso}T00:00:00+09:00`));
 const latest=days.at(-1);
 const SITE_NAME="よか隊ネット熊本　災害・支援状況レポート";
 

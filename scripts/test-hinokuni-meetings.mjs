@@ -67,3 +67,16 @@ assert.match(html, /第542回（11月17日）議事録PDF/, "JavaScript無効時
 assert.ok(topics.some(item => item.url === "meetings.html?meeting=542"), "第542回の更新情報がトップページ用データに必要です");
 
 console.log("火の国会議第538回・第539回・第541回・第542回・被災家屋対処説明会チラシ4件・氷川町電話番号訂正の検査 OK");
+
+new Function("window", read("data/report-data.js"))(window);
+for (const [number, date, total] of [[543, "2026-11-24", 39], [544, "2026-12-01", 35]]) {
+  const entry = window.MINUTES_DATA.meetings.find(item => item.meeting === number);
+  assert.equal(entry.date, date);
+  assert.equal(entry.pages, 21);
+  assert.equal(entry.attendance.total, total);
+  assert.ok(fs.existsSync(path.join(root, entry.pdf)));
+  assert.ok(html.includes(encodeURI(entry.pdf)));
+  assert.ok(topics.some(item => item.url === `meetings.html?meeting=${number}`));
+  assert.ok(Object.values(window.REPORT_DATA).some(items => Array.isArray(items)
+    && items.some(item => item.meeting === number && item.pdf === entry.pdf && item.date === date)));
+}
