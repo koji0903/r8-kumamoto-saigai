@@ -29,104 +29,118 @@
       font-size: 0.55em;
       margin-bottom: 0.35rem;
     }
-    .rm-filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin: 1rem 0 1.25rem;
-    }
-    .rm-filter-btn {
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
-      color: #0f172a;
-      padding: 0.45rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .rm-filter-btn.is-active {
-      background: #185f55;
-      color: #ffffff;
-      border-color: #185f55;
-    }
-    .rm-deadline-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 0.9rem;
-    }
-    .rm-deadline-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 10px;
-      padding: 1rem 1.1rem;
-      box-shadow: 0 2px 5px rgba(15, 23, 42, 0.04);
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-    }
-    .rm-deadline-card[hidden] {
-      display: none;
-    }
-    .rm-badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 0.18rem 0.55rem;
-      border-radius: 999px;
-      width: fit-content;
-    }
-    .rm-badge-urgent { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
-    .rm-badge-r9 { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
-    .rm-badge-long { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
-    .rm-badge-done { background: #e2e8f0; color: #475569; border: 1px solid #cbd5e1; }
-    .rm-date {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: #0f3d36;
+    .rm-section {
+      max-width: 1040px;
+      margin: 2rem auto;
+      padding: 0 1rem;
     }
     .rm-card {
       background: #ffffff;
       border: 1px solid #e2e8f0;
-      border-radius: 12px;
-      padding: 1.25rem 1.35rem;
-      margin-bottom: 1.25rem;
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
     }
-    .rm-card h3 {
+    .rm-card h2, .rm-card h3 {
       margin-top: 0;
       color: #0f3d36;
+    }
+    .rm-section-head {
       border-bottom: 2px solid #e2e8f0;
-      padding-bottom: 0.45rem;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
     }
-    .rm-timeline-row {
+    .rm-urgent-box {
+      background: #fff1f2;
+      border: 2px solid #fda4af;
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .rm-urgent-box h3 {
+      color: #9f1239;
+      margin: 0 0 0.75rem;
+    }
+    .rm-urgent-list {
       display: grid;
-      grid-template-columns: 200px 1fr;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 0.75rem;
-      padding: 0.65rem 0;
-      border-bottom: 1px solid #f1f5f9;
-      align-items: center;
     }
-    @media (max-width: 680px) {
-      .rm-timeline-row { grid-template-columns: 1fr; }
+    .rm-urgent-item {
+      background: #ffffff;
+      border: 1px solid #fecdd3;
+      border-radius: 8px;
+      padding: 0.85rem;
     }
-    .rm-bar-wrap {
+    .rm-urgent-item .rm-date {
+      color: #be123c;
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+    .rm-gantt-wrap {
+      overflow-x: auto;
+    }
+    .rm-gantt {
+      width: 100%;
+      min-width: 720px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    .rm-gantt th, .rm-gantt td {
+      border: 1px solid #e2e8f0;
+      padding: 0.6rem 0.65rem;
+      vertical-align: middle;
+    }
+    .rm-gantt th {
       background: #f1f5f9;
-      border-radius: 999px;
-      height: 1.35rem;
-      position: relative;
-      overflow: hidden;
-    }
-    .rm-bar {
-      background: linear-gradient(90deg, #185f55, #2b8a7d);
-      color: #ffffff;
-      font-size: 0.75rem;
+      color: #0f172a;
       font-weight: 700;
-      height: 100%;
-      display: flex;
-      align-items: center;
-      padding: 0 0.65rem;
-      border-radius: 999px;
-      white-space: nowrap;
+      text-align: center;
+    }
+    .rm-gantt td:first-child {
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      width: 240px;
+    }
+    .rm-pill {
+      display: inline-block;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      width: 100%;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .rm-pill-red { background: #fee2e2; color: #991b1b; }
+    .rm-pill-amber { background: #fef3c7; color: #92400e; }
+    .rm-pill-green { background: #dcfce7; color: #166534; }
+    .rm-pill-blue { background: #dbeafe; color: #1e40af; }
+    .rm-pill-gray { background: #e2e8f0; color: #475569; }
+    .rm-pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+    .rm-pillar {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-top: 4px solid #185f55;
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+    }
+    .rm-pillar h4 {
+      margin: 0 0 0.5rem;
+      color: #0f3d36;
+      font-size: 1.05rem;
+    }
+    .rm-pillar p {
+      margin: 0.35rem 0;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #334155;
     }
   </style>
   <link rel="canonical" href="https://www.yokatainet.jp/uto-roadmap.html">
@@ -152,25 +166,17 @@
 <body class="organization-site page-subpage">
   <a class="skip-link" href="#main">本文へ移動</a>
 
-  <header class="org-header" id="top">
-    <div class="org-header-inner">
-      <a class="org-brand" href="index.html">
-        <span class="org-brand-mark">よか</span>
-        <span class="org-brand-text">
-          <strong>一般社団法人よか隊ネット熊本</strong>
-          <small>令和8年熊本地震 被災者支援・生活再建情報</small>
-        </span>
-      </a>
-      <button class="org-nav-toggle" type="button" aria-expanded="false" aria-controls="org-global-nav">メニュー</button>
-      <nav class="org-nav" id="org-global-nav" aria-label="サイト内ナビゲーション">
-        <a href="index.html">トップ</a>
-        <a href="affected.html">被災された方</a>
-        <a href="reconstruction.html" id="org-nav-reconstruction">暮らしの再建</a>
-        <a href="uto-fukko-hq.html">震災復興本部</a>
-        <a href="uto-support.html">宇土市支援</a>
-        <a href="contact.html">お問い合わせ</a>
-      </nav>
-    </div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">よ</span><span>よか隊ネット熊本<br><b>災害・支援状況レポート</b></span></a>
+    <nav aria-label="メインメニュー">
+      <a href="disaster.html">支援情報トップ</a>
+      <a href="affected.html">被災された方</a>
+      <a href="supporters.html">支援する方</a>
+      <a href="municipalities.html">地域・避難所</a>
+      <a href="reconstruction.html">暮らしの再建</a>
+      <a href="timeline.html">日々の記録</a>
+      <a href="meetings.html">議事録</a>
+    </nav>
   </header>
 
   <main id="main">
@@ -178,168 +184,155 @@
       <div class="waste-hero-inner">
         <p class="waste-eyebrow">第2回宇土市震災復興本部会議（2026年11月25日）資料を視覚化</p>
         <h1>
-          <small>「いつ終わるのか」がすぐ分かる</small>
+          <small>「いつ終わるのか」「これからどう進むのか」がすぐ分かる</small>
           宇土市 復旧・復興ロードマップ＆期限ガイド
         </h1>
         <p class="waste-lead">
-          宇土市が公表した全39ページの「復旧・復興ロードマップ」から、被災者・支援者が特に確認しておきたい<strong>申請期限・完了時期</strong>と、<strong>6つの柱の3年間スケジュール（令和8〜10年度）</strong>を直感的に分かる形でまとめました。
+          宇土市が公表した全39ページの「復旧・復興ロードマップ」は、令和8年度から令和10年度までの3年間の計画です。このページでは、被災者・支援者が特に確認すべき<strong>「直近の申請期限」</strong>と<strong>「年度別の全体スケジュール」</strong>、そして<strong>「6つの柱のポイント」</strong>を直感的に分かる形でまとめました。
         </p>
       </div>
     </section>
 
-    <div class="waste-shell" style="max-width: 1000px; margin: 2rem auto; padding: 0 1rem;">
-      <section class="rm-card" aria-labelledby="sec-deadlines">
-        <h3 id="sec-deadlines">1. 自分が必要な支援は「いつ終わる？」期限一覧</h3>
-        <p>ボタンで分野や時期を絞り込めます。赤色の「令和8年度内の期限」は特にご注意ください。</p>
-
-        <div class="rm-filter-bar" role="group" aria-label="期限の絞り込み">
-          <button type="button" class="rm-filter-btn is-active" data-filter="all">すべて表示</button>
-          <button type="button" class="rm-filter-btn" data-filter="urgent">令和8年度内の期限</button>
-          <button type="button" class="rm-filter-btn" data-filter="home">すまい・解体・井戸</button>
-          <button type="button" class="rm-filter-btn" data-filter="money">お金・融資・教育</button>
-          <button type="button" class="rm-filter-btn" data-filter="work">農業・なりわい</button>
-        </div>
-
-        <div class="rm-deadline-grid" id="rm-deadline-grid">
-          <article class="rm-deadline-card" data-tags="home done">
-            <span class="rm-badge rm-badge-done">受付・実施完了</span>
-            <div class="rm-date">令和8年11月27日</div>
-            <strong>住家の緊急修理（被害拡大防止）</strong>
-            <p>雨水の侵入等を防ぐ緊急修理の完了期限（4か月間に延長して実施）。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="home done">
-            <span class="rm-badge rm-badge-done">契約締結期限</span>
-            <div class="rm-date">令和8年11月27日</div>
-            <strong>自費解体（業者との契約締結）</strong>
-            <p>所有者と解体業者間の契約締結期限。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="money urgent">
-            <span class="rm-badge rm-badge-urgent">令和8年度内・要申請</span>
-            <div class="rm-date">令和8年11月30日</div>
-            <strong>災害救助法に基づく学用品費等の支援</strong>
-            <p>申請期限（※R8年度限り、期限後の申請も柔軟対応予定）。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="home urgent">
-            <span class="rm-badge rm-badge-urgent">令和8年度内・重要</span>
-            <div class="rm-date">令和8年12月28日</div>
+    <div class="rm-section">
+      <section class="rm-urgent-box" aria-labelledby="sec-urgent">
+        <h3 id="sec-urgent">まず確認！令和8年度内（2027年3月末まで）に迫っている主な期限</h3>
+        <div class="rm-urgent-list">
+          <div class="rm-urgent-item">
+            <div class="rm-date">2026年12月28日（月）</div>
             <strong>自費解体の申請期限</strong>
-            <p>書類がすべて揃っていない場合でも申請可（最終書類提出はR9.2.26まで）。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="money urgent">
-            <span class="rm-badge rm-badge-urgent">令和8年度内・要申請</span>
-            <div class="rm-date">令和9年1月29日</div>
+            <p style="margin:0.25rem 0 0; font-size:0.85rem;">書類がすべて揃っていなくても申請可（最終書類提出は2027年2月26日まで）。</p>
+          </div>
+          <div class="rm-urgent-item">
+            <div class="rm-date">2027年1月29日（金）</div>
             <strong>災害援護資金の貸付（申請期限）</strong>
-            <p>6か月間に延長された申請期限。窓口：健康福祉部福祉課。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="home urgent">
-            <span class="rm-badge rm-badge-urgent">令和8年度内</span>
-            <div class="rm-date">令和9年2月26日</div>
-            <strong>自費解体の最終書類提出期限</strong>
-            <p>申請後に不足していた書類の最終提出期限。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="home urgent">
-            <span class="rm-badge rm-badge-urgent">令和8年度内・重要</span>
-            <div class="rm-date">令和9年3月31日</div>
+            <p style="margin:0.25rem 0 0; font-size:0.85rem;">6か月間に延長された申請期限。窓口：健康福祉部福祉課。</p>
+          </div>
+          <div class="rm-urgent-item">
+            <div class="rm-date">2027年3月31日（水）</div>
             <strong>公費解体の申請期限</strong>
-            <p>半壊以上の家屋等が対象。窓口：総務部復興支援室。</p>
-          </article>
+            <p style="margin:0.25rem 0 0; font-size:0.85rem;">半壊以上の家屋等が対象。窓口：総務部復興支援室。</p>
+          </div>
+          <div class="rm-urgent-item">
+            <div class="rm-date">2027年3月31日（水）</div>
+            <strong>営農再開（早期）・就学援助の期限</strong>
+            <p style="margin:0.25rem 0 0; font-size:0.85rem;">種子・種苗等支援、被災児童生徒への就学援助認定の申請期限。</p>
+          </div>
+        </div>
+      </section>
 
-          <article class="rm-deadline-card" data-tags="work urgent">
-            <span class="rm-badge rm-badge-urgent">令和8年度内</span>
-            <div class="rm-date">令和9年3月31日</div>
-            <strong>営農再開支援事業（早期営農再開）</strong>
-            <p>種子・種苗等の調達支援の申請受付〜実績報告期限。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="money urgent">
-            <span class="rm-badge rm-badge-urgent">令和8年度内</span>
-            <div class="rm-date">令和9年3月31日</div>
-            <strong>被災児童生徒への就学援助認定</strong>
-            <p>申請期限（現物支給・援助金支給の完了期限はR9.5.31まで）。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="money r9">
-            <span class="rm-badge rm-badge-r9">令和9年度</span>
-            <div class="rm-date">令和9年8月27日</div>
-            <strong>被災者生活再建支援金（基礎支援金）</strong>
-            <p>住家の被害程度に応じて支給される基礎支援金の申請期限。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="home r9">
-            <span class="rm-badge rm-badge-r9">令和9年度</span>
-            <div class="rm-date">令和9年9月30日</div>
-            <strong>公費解体工事の完了・片付けごみ受入終了</strong>
-            <p>公費解体工事および仮置場での公費解体片付け分の受入完了目標。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="home r9">
-            <span class="rm-badge rm-badge-r9">令和9年度</span>
-            <div class="rm-date">令和9年12月28日</div>
-            <strong>災害廃棄物処理完了（仮置場原状回復）</strong>
-            <p>公費解体に伴う災害廃棄物の処理および仮置場の原状回復完了。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="home r9">
-            <span class="rm-badge rm-badge-r9">令和9年度</span>
-            <div class="rm-date">令和10年1月27日</div>
-            <strong>住宅の応急修理（完了期限）</strong>
-            <p>応急修理制度の工事完了期限。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="work r9">
-            <span class="rm-badge rm-badge-r9">令和9年度</span>
-            <div class="rm-date">令和10年3月31日</div>
-            <strong>営農再開支援（農業用機械・施設等復旧）</strong>
-            <p>再取得・修繕等の申請受付〜実績報告期限。</p>
-          </article>
-
-          <article class="rm-deadline-card" data-tags="money long">
-            <span class="rm-badge rm-badge-long">中長期（令和11年度）</span>
-            <div class="rm-date">令和11年8月27日</div>
-            <strong>被災者生活再建支援金（加算支援金）</strong>
-            <p>建設・購入・補修・賃借の再建方法に応じた加算支援金の申請期限。</p>
-          </article>
+      <section class="rm-card" aria-labelledby="sec-gantt">
+        <h2 class="rm-section-head" id="sec-gantt">1. 支援制度の「いつ終わる？」年度別タイムライン</h2>
+        <p style="margin-bottom:1rem; font-size:0.92rem; color:#475569;">各支援制度の申請期限・完了予定時期を年度ごとに並べています。横方向に比較して、ご自身の予定と照らし合わせてください。</p>
+        <div class="rm-gantt-wrap">
+          <table class="rm-gantt">
+            <thead>
+              <tr>
+                <th>支援制度・項目</th>
+                <th>令和8年度<br><small>(〜2027年3月)</small></th>
+                <th>令和9年度<br><small>(2027年4月〜2028年3月)</small></th>
+                <th>令和10年度以降<br><small>(2028年4月〜)</small></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>住家の緊急修理（雨水侵入防止）</td>
+                <td><span class="rm-pill rm-pill-gray">R8.11.27 完了済</span></td>
+                <td>—</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>自費解体の費用償還</td>
+                <td><span class="rm-pill rm-pill-red">申請 R8.12.28 / 最終書類 R9.2.26</span></td>
+                <td>—</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>災害援護資金の貸付</td>
+                <td><span class="rm-pill rm-pill-red">申請期限 R9.1.29</span></td>
+                <td>—</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>公費解体・災害廃棄物処理</td>
+                <td><span class="rm-pill rm-pill-red">申請期限 R9.3.31</span></td>
+                <td><span class="rm-pill rm-pill-amber">解体工事 R9.9.30 / 廃棄物処理 R9.12.28</span></td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>住宅の応急修理制度</td>
+                <td><span class="rm-pill rm-pill-blue">周知・受付・修理実施中</span></td>
+                <td><span class="rm-pill rm-pill-amber">完了期限 R10.1.27</span></td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td>被災者生活再建支援金</td>
+                <td><span class="rm-pill rm-pill-blue">受付中（基礎・加算）</span></td>
+                <td><span class="rm-pill rm-pill-amber">基礎支援金 期限 R9.8.27</span></td>
+                <td><span class="rm-pill rm-pill-green">加算支援金 期限 R11.8.27</span></td>
+              </tr>
+              <tr>
+                <td>被災宅地の復旧支援</td>
+                <td><span class="rm-pill rm-pill-blue">調査・制度検討（〜R9.3）</span></td>
+                <td colspan="2"><span class="rm-pill rm-pill-green">R9.4〜 復旧支援実施（多重被害含む）</span></td>
+              </tr>
+              <tr>
+                <td>営農再開支援（早期・機械等）</td>
+                <td><span class="rm-pill rm-pill-red">早期営農 R9.3.31</span></td>
+                <td><span class="rm-pill rm-pill-amber">機械・施設復旧 R10.3.31</span></td>
+                <td><span class="rm-pill rm-pill-green">緊急支援資金利子補給 R12年度まで</span></td>
+              </tr>
+              <tr>
+                <td>学用品支援・就学援助</td>
+                <td><span class="rm-pill rm-pill-red">学用品 R8.11.30 / 就学援助 R9.3.31</span></td>
+                <td><span class="rm-pill rm-pill-amber">支給完了 R9.5.31</span></td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <section class="rm-card" aria-labelledby="sec-pillars">
-        <h3 id="sec-pillars">2. 宇土市 復旧・復興の3年間スケジュール（令和8〜10年度）</h3>
-        <div class="rm-timeline-row">
-          <div><strong>① すまいの再建</strong><br><small>応急修理・仮設・解体・宅地</small></div>
-          <div class="rm-bar-wrap"><div class="rm-bar" style="width:92%;">R8〜R10：解体R9.9完／応急修理R10.1完／宅地R9.4〜支援／加算支援金R11.8まで</div></div>
-        </div>
-        <div class="rm-timeline-row">
-          <div><strong>② なりわいの再建</strong><br><small>農業74件・商工業490社</small></div>
-          <div class="rm-bar-wrap"><div class="rm-bar" style="width:95%;">R8〜R10：農業機械復旧R10.3まで／緊急支援資金利子補給R12年度まで／商工・観光誘客</div></div>
-        </div>
-        <div class="rm-timeline-row">
-          <div><strong>③ インフラの整備</strong><br><small>庁舎・道路・水道・学校・文化</small></div>
-          <div class="rm-bar-wrap"><div class="rm-bar" style="width:98%;">R8〜R10：学校R9年度中／上下水・土木・体育・文化財R10年度末（R11.3）完了目標</div></div>
-        </div>
-        <div class="rm-timeline-row">
-          <div><strong>④ コミュニティ再建</strong><br><small>支え合い・仮設・お堂祠</small></div>
-          <div class="rm-bar-wrap"><div class="rm-bar" style="width:95%;">R8〜R10：地域支え合いセンター伴走・サロン・未指定文化財R11.3まで</div></div>
-        </div>
-        <div class="rm-timeline-row">
-          <div><strong>⑤ 地域の創造的復興</strong><br><small>食育・新交流拠点</small></div>
-          <div class="rm-bar-wrap"><div class="rm-bar" style="width:90%;">R8〜R10：うとんうまかデー継続／多目的市民交流施設（図書館）R9末完成・R10運営開始</div></div>
-        </div>
-        <div class="rm-timeline-row">
-          <div><strong>⑥ 検証と防災力強化</strong><br><small>避難所DX・耐震化・ケア</small></div>
-          <div class="rm-bar-wrap"><div class="rm-bar" style="width:98%;">R8〜R10：地域防災計画見直しR9年度／システム一元化R11年度／防災井戸R11年度まで</div></div>
+        <h2 class="rm-section-head" id="sec-pillars">2. 資料の全体像：宇土市が掲げる「6つの柱」と内容解説</h2>
+        <p style="margin-bottom:1rem; font-size:0.92rem; color:#475569;">第2回震災復興本部会議資料（全39ページ）では、今後の復旧・復興を以下の6つの柱に整理し、各課の現状・課題・3年後の目標を定めています。</p>
+        <div class="rm-pillar-grid">
+          <article class="rm-pillar">
+            <h4>① すまいの再建（P1〜7）</h4>
+            <p><strong>現状と課題：</strong>り災証明書の2次判定結果が届き始め、応急修理や公費解体の申請が増加中。仮設・みなし仮設入居者の見守りや、宅地被害（相談50件・過去地震との多重被害含む）への支援が課題です。</p>
+            <p><strong>3年後の目標：</strong>希望者すべての応急修理完了、公費・自費解体の未完了0件、地域支え合いセンターと連携した生活再建。</p>
+          </article>
+          <article class="rm-pillar">
+            <h4>② なりわいの再建（P8〜9）</h4>
+            <p><strong>現状と課題：</strong>農業被災は74件（11/17時点）、商工業は490事業所・被害想定額67億7,600万円。申請手続きの負担軽減や、過去災害・物価高からの多重被災、風評の払拭が課題です。</p>
+            <p><strong>3年後の目標：</strong>行政書士会委託による伴走支援での農業者復旧、利子補給・雇用維持・3市町連携消費応援ロゴ・広域周遊による地域経済の回復。</p>
+          </article>
+          <article class="rm-pillar">
+            <h4>③ インフラの整備（P10〜23）</h4>
+            <p><strong>現状と課題：</strong>市庁舎別館、老人福祉センター、保健センター、農地124件、漁港3・海苔乾燥18件、道路・河川325件（本復旧45件）、上水道98件（漏水による有収率低下）、下水道1.726km、学校全12校、体育・文化施設・文化財14件などが被災。</p>
+            <p><strong>3年後の目標：</strong>学校はR9年度中、上下水道・土木・体育施設・文化財等はR10年度末（R11.3）までの計画的復旧完了。</p>
+          </article>
+          <article class="rm-pillar">
+            <h4>④ コミュニティの再建（P24〜26）</h4>
+            <p><strong>現状と課題：</strong>10/1発足の宇土市社協「地域支え合いセンター」が仮設・在宅避難者の状況を把握中。仮設団地や在宅での孤立防止、地域のお堂・祠等の未指定文化財（公的補助がない施設）の復旧財源が課題です。</p>
+            <p><strong>3年後の目標：</strong>見守り・サロン交流・仮設団地への行政連絡員設置による孤立防止と、復興基金等を活用した未指定文化財の復旧。</p>
+          </article>
+          <article class="rm-pillar">
+            <h4>⑤ 地域の創造的復興（P27〜28）</h4>
+            <p><strong>現状と課題：</strong>家庭の食事環境変化への対応と地元食材の応援、築50年経過した図書館の老朽化が課題です。</p>
+            <p><strong>3年後の目標：</strong>学校給食「うとんうまかデー」の推進（水産物等へ拡大）と、R9年度末完成予定の多目的市民交流施設（新しい図書館）のR10年度運営開始。</p>
+          </article>
+          <article class="rm-pillar">
+            <h4>⑥ 支援検証と今後の防災力強化（P29〜37）</h4>
+            <p><strong>現状と課題：</strong>最大627世帯765名が避難した避難所運営（庁舎内避難による通常業務への支障、ペット防災、車中泊等避難者の把握）や、り災・被害認定システムのベンダー分断による非効率が課題です。</p>
+            <p><strong>3年後の目標：</strong>地域防災計画見直し（R9年度）、システム一元化（R11年度）、市外との福祉避難所協定、DPAT/JRAT/JDAT連携による心身のケア、木造住宅耐震化補助の拡充。</p>
+          </article>
         </div>
       </section>
 
       <section class="rm-card">
-        <h3>関連ページ・一次資料</h3>
+        <h3 class="rm-section-head">関連ページ・一次資料</h3>
         <ul>
-          <li><a href="uto-fukko-hq.html">宇土市 震災復興本部会議・会議資料分析ページ</a></li>
+          <li><a href="uto-fukko-hq.html">宇土市 震災復興本部会議・会議資料分析ページ（第1回・第2回の数値推移）</a></li>
           <li><a href="https://www.city.uto.lg.jp/d?q=154ec52b0232d0e4e263c795e49e8eef.pdf" target="_blank" rel="noopener noreferrer">第2回震災復興本部会議資料（宇土市復旧・復興ロードマップ）原文PDF（約2MB）</a></li>
           <li><a href="uto-support.html">宇土市 暮らしの支援・補助金総合ガイド</a></li>
           <li><a href="gienkin.html">災害義援金 総合ガイド（熊本県・県内自治体）</a></li>
@@ -348,35 +341,20 @@
     </div>
   </main>
 
-  <footer class="org-footer">
-    <div class="org-footer-inner">
-      <div class="org-footer-brand">
-        <strong>一般社団法人よか隊ネット熊本</strong>
-        <p>令和8年熊本地震の被災者支援・生活再建情報を一次資料に基づき整理・発信しています。</p>
-      </div>
-      <nav class="org-footer-nav" id="org-footer-sitemap" aria-label="フッターナビゲーション">
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>よか隊ネット熊本　災害・支援状況レポート</p>
+      <nav aria-label="フッターメニュー">
         <a href="index.html">トップ</a>
-        <a href="reconstruction.html">暮らしの再建</a>
+        <a href="disaster.html">支援情報</a>
+        <a href="affected.html">被災された方</a>
+        <a href="supporters.html">支援する方</a>
         <a href="uto-fukko-hq.html">震災復興本部</a>
-        <a href="sitemap.html">サイトマップ</a>
-        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="uto-support.html">宇土市支援</a>
       </nav>
     </div>
   </footer>
 
-  <script>
-    document.querySelectorAll('.rm-filter-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        document.querySelectorAll('.rm-filter-btn').forEach(function (b) { b.classList.remove('is-active'); });
-        btn.classList.add('is-active');
-        var filter = btn.getAttribute('data-filter');
-        document.querySelectorAll('.rm-deadline-card').forEach(function (card) {
-          var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
-          card.hidden = filter !== 'all' && tags.indexOf(filter) === -1;
-        });
-      });
-    });
-  </script>
   <script src="org-site.js?v=20260907-1"></script>
 </body>
 </html>
