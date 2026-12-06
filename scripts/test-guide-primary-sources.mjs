@@ -28,7 +28,6 @@ const removedSources = [
   'https://www.pref.kumamoto.jp/soshiki/27/275490.html',
   'https://www.pref.kumamoto.jp/uploaded/life/280503_892832_misc.pdf',
   'https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2111544',
-  'https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2124308',
   'https://www.town.hikawa.kumamoto.jp/kiji0036760/index.html',
   'https://www.town.hikawa.kumamoto.jp/kiji0036782/3_6782_8258_up_e0ciixhm.pdf'
 ];
