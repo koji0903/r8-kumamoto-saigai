@@ -4,6 +4,15 @@ window.HOME_TOPICS = {
   "officialCheckedAt": "12/7 03:25",
   "siteTopics": [
     {
+      "date": "2026-12-07",
+      "category": "宇土市",
+      "badge": "新規ガイド",
+      "title": "宇土市 ハザードマップ・河川ライブカメラ・冠水警戒ガイドを公開",
+      "url": "uto-hazard-map.html",
+      "targetPage": "uto-hazard-map.html",
+      "description": "国土地理院「重ねるハザードマップ」の浸水想定・土砂災害警戒区域を宇土市の地図上で切り替え確認でき、緑川・浜戸川などの河川ライブカメラ・水位観測情報や宇土市公式防災マップへすぐアクセスできるページを公開しました。"
+    },
+    {
       "date": "2026-12-04",
       "category": "宇土市",
       "badge": "視覚ガイド",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "community-support.html",
       "description": "自宅・車・親戚宅で過ごす方の相談メモ、近所での声かけ、熊本市の避難先調査と地域で使える15分の防災ワークを掲載しています。",
       "targetPage": "community-support.html"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "住まい・仮設",
-      "badge": "43団地の進捗を更新",
-      "title": "建設型応急住宅の整備状況と入居予定を12月2日付県資料に更新",
-      "url": "temporary-housing.html",
-      "description": "熊本市を除く県の整備計画43団地・1,272戸、完成22団地・650戸と、団地別の施工状況・入居予定を掲載しました。八代市がめさん公園内の完成、宇城市の追加分、氷川町の12月4日必着の募集案内を反映しました。",
-      "targetPage": "temporary-housing.html"
     }
   ],
   "municipalityUpdates": [

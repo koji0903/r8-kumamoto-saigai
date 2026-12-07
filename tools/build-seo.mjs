@@ -70,6 +70,7 @@ const specialImages = new Map([
   ["municipalities.html", "/ogp-municipalities.png"],
   ["municipality-support-compare.html", "/ogp-support-compare.png"],
   ["uto-roadmap.html", "/ogp-uto-roadmap.png"],
+  ["uto-hazard-map.html", "/ogp-uto-hazard-map.png"],
   ["uto-fukko-hq.html", "/ogp-uto-fukko-hq.png"],
   ["hq-uto.html", "/ogp-hq-uto.png"],
   ["shelters.html", "/ogp-shelters.png"],

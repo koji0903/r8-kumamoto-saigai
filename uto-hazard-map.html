@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>宇土市 ハザードマップ・河川ライブカメラ・冠水警戒ガイド｜よか隊ネット熊本</title>
+  <meta name="description" content="宇土市の洪水・土砂災害・高潮・津波ハザードマップを地図上で重ねて確認できるほか、緑川・浜戸川・網津川・潤川などの河川ライブカメラや水位観測情報、宇土市公式防災マップへのリンクをまとめています。大雨・冠水時の状況確認にご活用ください。">
+  <link rel="icon" href="favicon.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="org-site.css?v=20260918-1">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="uto-public-services.css?v=20260923-8">
+  <style>
+    .hazard-alert-bar {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+    }
+    .hazard-alert-bar h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: #92400e;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hazard-quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .hazard-quick-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #d97706;
+      color: #92400e;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+    .hazard-quick-btn:hover {
+      background: #fef3c7;
+    }
+    .hazard-layer-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .hazard-layer-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #1e293b;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .hazard-layer-btn.is-active {
+      background: #0f4c81;
+      color: #ffffff;
+      border-color: #0f4c81;
+    }
+    .hazard-area-jumps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+      align-items: center;
+    }
+    .hazard-area-jumps span {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #475569;
+      margin-right: 4px;
+    }
+    .hazard-jump-btn {
+      padding: 5px 11px;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .hazard-jump-btn:hover {
+      background: #e2e8f0;
+    }
+    #hazardMap {
+      width: 100%;
+      height: 520px;
+      border-radius: 12px;
+      border: 1px solid #cbd5e1;
+      z-index: 1;
+    }
+    .hazard-legend-note {
+      margin-top: 10px;
+      font-size: 0.84rem;
+      color: #475569;
+      line-height: 1.6;
+    }
+    .river-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .river-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .river-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .river-badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .river-badge.camera {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }
+    .river-badge.water {
+      background: #ecfeff;
+      color: #0e7490;
+      border: 1px solid #a5f3fc;
+    }
+    .river-card h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      color: #0f172a;
+    }
+    .river-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #475569;
+      line-height: 1.5;
+    }
+    .river-card-actions {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .river-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      background: #0f4c81;
+      color: #ffffff;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .river-link-btn:hover {
+      background: #0b3a63;
+    }
+    @media (max-width: 640px) {
+      #hazardMap {
+        height: 400px;
+      }
+    }
+  </style>
+  <link rel="canonical" href="https://www.yokatainet.jp/uto-hazard-map.html">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="よか隊ネット熊本　災害・支援状況レポート">
+  <meta property="og:title" content="宇土市 ハザードマップ・河川ライブカメラ・冠水警戒ガイド">
+  <meta property="og:description" content="宇土市の洪水・土砂災害・高潮・津波ハザードマップを地図上で重ねて確認できるほか、緑川・浜戸川・網津川・潤川などの河川ライブカメラや水位観測情報、宇土市公式防災マップへのリンクをまとめています。大雨・冠水時の状況確認にご活用ください。">
+  <meta property="og:url" content="https://www.yokatainet.jp/uto-hazard-map.html">
+  <meta property="og:image" content="https://www.yokatainet.jp/ogp-uto-hazard-map.png">
+  <meta property="og:image:secure_url" content="https://www.yokatainet.jp/ogp-uto-hazard-map.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="宇土市 ハザードマップ・河川ライブカメラ・冠水警戒ガイド｜よか隊ネット熊本　災害・支援状況レポート">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="宇土市 ハザードマップ・河川ライブカメラ・冠水警戒ガイド">
+  <meta name="twitter:description" content="宇土市の洪水・土砂災害・高潮・津波ハザードマップを地図上で重ねて確認できるほか、緑川・浜戸川・網津川・潤川などの河川ライブカメラや水位観測情報、宇土市公式防災マップへのリンクをまとめています。大雨・冠水時の状況確認にご活用ください。">
+  <meta name="twitter:image" content="https://www.yokatainet.jp/ogp-uto-hazard-map.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.yokatainet.jp/#organization","name":"一般社団法人よか隊ネット熊本","legalName":"一般社団法人よか隊ネット熊本","url":"https://www.yokatainet.jp/","logo":{"@type":"ImageObject","url":"https://www.yokatainet.jp/yokatai-logo.png","width":1538,"height":737},"address":{"@type":"PostalAddress","postalCode":"869-0404","addressRegion":"熊本県","addressLocality":"宇土市","streetAddress":"走潟町2235","addressCountry":"JP"}},{"@type":"WebSite","@id":"https://www.yokatainet.jp/#website","url":"https://www.yokatainet.jp/","name":"よか隊ネット熊本","alternateName":"よか隊ネット熊本 災害・支援状況レポート","publisher":{"@id":"https://www.yokatainet.jp/#organization"},"inLanguage":"ja"},{"@type":"WebPage","@id":"https://www.yokatainet.jp/uto-hazard-map.html#webpage","url":"https://www.yokatainet.jp/uto-hazard-map.html","name":"宇土市 ハザードマップ・河川ライブカメラ・冠水警戒ガイド","description":"宇土市の洪水・土砂災害・高潮・津波ハザードマップを地図上で重ねて確認できるほか、緑川・浜戸川・網津川・潤川などの河川ライブカメラや水位観測情報、宇土市公式防災マップへのリンクをまとめています。大雨・冠水時の状況確認にご活用ください。","isPartOf":{"@id":"https://www.yokatainet.jp/#website"},"author":{"@id":"https://www.yokatainet.jp/#organization"},"publisher":{"@id":"https://www.yokatainet.jp/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.yokatainet.jp/ogp-uto-hazard-map.png","width":1200,"height":630},"inLanguage":"ja","datePublished":"2026-12-07","dateModified":"2026-12-07","breadcrumb":{"@id":"https://www.yokatainet.jp/uto-hazard-map.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://www.yokatainet.jp/uto-hazard-map.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://www.yokatainet.jp/"},{"@type":"ListItem","position":2,"name":"宇土市の支援・情報","item":"https://www.yokatainet.jp/municipalities.html"},{"@type":"ListItem","position":3,"name":"宇土市 ハザードマップ・河川ライブカメラ・冠水警戒ガイド","item":"https://www.yokatainet.jp/uto-hazard-map.html"}]}]}</script>
+</head>
+<body class="organization-site uto-public-services-page">
+  <a class="skip" href="#mainContent">本文へ移動</a>
+  <header class="site-header"></header>
+
+  <main id="mainContent" class="uto-services-main">
+    <header class="uto-services-hero">
+      <div class="uto-services-hero-inner">
+        <nav class="breadcrumb-nav" aria-label="パンくずリスト">
+          <a href="index.html">ホーム</a>
+          <span>&gt;</span>
+          <a href="municipalities.html">自治体別の状況</a>
+          <span>&gt;</span>
+          <a href="municipalities.html?name=宇土市">宇土市</a>
+          <span>&gt;</span>
+          <span aria-current="page">ハザードマップ・河川ライブカメラ</span>
+        </nav>
+
+        <h1 class="hero-title">宇土市 ハザードマップ・河川ライブカメラ・冠水警戒ガイド</h1>
+        <p class="hero-lead">
+          国土地理院「重ねるハザードマップ」の浸水想定・土砂災害警戒区域を宇土市の地図上に重ねて確認できます。あわせて、緑川・浜戸川・網津川など市内主要河川のライブカメラや水位観測情報、宇土市公式の総合防災マップへの導線をまとめています。
+        </p>
+      </div>
+    </header>
+
+    <div class="uto-services-container">
+      <section class="hazard-alert-bar" aria-labelledby="sec-realtime">
+        <h2 id="sec-realtime">大雨・冠水時のリアルタイム公式情報</h2>
+        <p style="margin:0;font-size:0.92rem;color:#475569;line-height:1.6;">
+          河川の増水や道路の冠水は短時間で状況が変化します。ハザードマップで平時のリスクを把握したうえで、実際の気象警報・河川水位・ライブカメラは必ず下記の公的機関の最新情報でご確認ください。
+        </p>
+        <div class="hazard-quick-links">
+          <a class="hazard-quick-btn" href="https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4321100" target="_blank" rel="noopener">気象庁：宇土市の警報・注意報 ↗</a>
+          <a class="hazard-quick-btn" href="https://www.jma.go.jp/bosai/risk/#zoom:11/lat:32.688/lon:130.659/colordepth:normal/elements:inund" target="_blank" rel="noopener">気象庁：キキクル（浸水・洪水・土砂） ↗</a>
+          <a class="hazard-quick-btn" href="https://www.river.go.jp/" target="_blank" rel="noopener">国交省：川の防災情報 ↗</a>
+          <a class="hazard-quick-btn" href="https://www.city.uto.lg.jp/q/aview/168/22818.html" target="_blank" rel="noopener">宇土市公式：総合防災マップ ↗</a>
+        </div>
+      </section>
+
+      <section class="uto-services-section" aria-labelledby="sec-map">
+        <h2 id="sec-map" class="section-heading">宇土市 重ねるハザードマップ＆河川観測所マップ</h2>
+        <div class="hazard-layer-controls" role="group" aria-label="ハザードレイヤー切り替え">
+          <button type="button" class="hazard-layer-btn is-active" data-layer="flood">洪水浸水想定（想定最大）</button>
+          <button type="button" class="hazard-layer-btn" data-layer="landslide">土砂災害警戒区域</button>
+          <button type="button" class="hazard-layer-btn" data-layer="hightide">高潮浸水想定</button>
+          <button type="button" class="hazard-layer-btn" data-layer="tsunami">津波浸水想定</button>
+          <button type="button" class="hazard-layer-btn" data-layer="none">ハザード非表示</button>
+        </div>
+
+        <div class="hazard-area-jumps" aria-label="地区クイックジャンプ">
+          <span>地区へ移動：</span>
+          <button type="button" class="hazard-jump-btn" data-lat="32.6881" data-lng="130.6594" data-zoom="14">宇土中心部</button>
+          <button type="button" class="hazard-jump-btn" data-lat="32.7120" data-lng="130.6550" data-zoom="14">緑川・走潟</button>
+          <button type="button" class="hazard-jump-btn" data-lat="32.6790" data-lng="130.6420" data-zoom="14">浜戸川・新開</button>
+          <button type="button" class="hazard-jump-btn" data-lat="32.6710" data-lng="130.6860" data-zoom="14">花園・轟</button>
+          <button type="button" class="hazard-jump-btn" data-lat="32.6760" data-lng="130.6010" data-zoom="14">網津・住吉</button>
+          <button type="button" class="hazard-jump-btn" data-lat="32.6480" data-lng="130.5630" data-zoom="14">網田・赤瀬</button>
+        </div>
+
+        <div id="hazardMap" aria-label="宇土市ハザードマップ"></div>
+        <p class="hazard-legend-note">
+          出典：国土地理院「地理院タイル（淡色地図）」および「重ねるハザードマップ（洪水浸水想定区域・土砂災害警戒区域・高潮・津波）」。青〜紫〜赤の濃い色ほど想定浸水深が深くなります。地図上のマーカーをクリックすると、各河川のライブカメラ・水位情報の公式ページへ移動できます。
+        </p>
+      </section>
+
+      <section class="uto-services-section" aria-labelledby="sec-rivers">
+        <h2 id="sec-rivers" class="section-heading">宇土市周辺の河川ライブカメラ・水位観測所</h2>
+        <p style="font-size:0.92rem;color:#475569;margin-top:0;">
+          外部の公式カメラ映像はセキュリティ仕様によりサイト内埋め込みが制限されているため、各観測所・水系ごとの公式ライブカメラおよび水位ページへ直接リンクしています。
+        </p>
+        <div id="riverCardsGrid" class="river-cards-grid"></div>
+      </section>
+
+      <section class="uto-services-section" aria-labelledby="sec-official-maps">
+        <h2 id="sec-official-maps" class="section-heading">宇土市公式ハザードマップ・関連防災ページ</h2>
+        <div class="nav-links-grid">
+          <a href="https://www.city.uto.lg.jp/q/aview/168/22818.html" target="_blank" rel="noopener" class="nav-link-card">
+            <b>宇土市総合防災マップ（令和4年3月改訂版） ↗</b>
+            <span>洪水・土砂災害・高潮・津波・ため池の地区別PDFマップと避難行動ガイド。</span>
+          </a>
+          <a href="https://www.city.uto.lg.jp/q/aview/168/11833.html" target="_blank" rel="noopener" class="nav-link-card">
+            <b>宇土市 市内河川の浸水想定区域図 ↗</b>
+            <span>緑川・潤川・網津川などの河川別浸水想定区域図（想定最大規模・計画規模）。</span>
+          </a>
+          <a href="https://www.city.uto.lg.jp/category/168-2-1-0-0.html" target="_blank" rel="noopener" class="nav-link-card">
+            <b>宇土市 避難施設・ハザードマップ一覧 ↗</b>
+            <span>宇土市公式の指定避難所・指定緊急避難場所およびハザードマップ関連情報。</span>
+          </a>
+          <a href="shelters.html" class="nav-link-card">
+            <b>熊本県内の避難所開設状況マップ ↗</b>
+            <span>県内の開設中避難所や混雑・受け入れ状況を地図で確認できます。</span>
+          </a>
+        </div>
+      </section>
+
+      <nav class="related-nav" aria-label="宇土市の関連ページ">
+        <h2>宇土市の関連情報</h2>
+        <div class="nav-links-grid">
+          <a href="uto-public-services.html" class="nav-link-card">
+            <b>宇土市 公的施設・市民サービス マップ ↗</b>
+            <span>市役所・支所・公民館・体育館など全39拠点の場所と開館状況。</span>
+          </a>
+          <a href="uto-support.html" class="nav-link-card">
+            <b>宇土市 暮らしの支援・補助金 総合ガイド ↗</b>
+            <span>住宅支援・給付金・減免など宇土市の公式支援制度を網羅。</span>
+          </a>
+          <a href="uto-housing.html" class="nav-link-card">
+            <b>宇土市 すまいの相談窓口・住まい再建 ↗</b>
+            <span>被災住家の応急修理や生活再建支援金の窓口案内。</span>
+          </a>
+          <a href="uto-waste.html" class="nav-link-card">
+            <b>宇土市 片付けごみ・災害ごみ仮置場ナビ ↗</b>
+            <span>ごみ品目別の持込先施設・仮置場マップ。</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"></footer>
+
+  <script src="org-site.js?v=20260907-2"></script>
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="uto-hazard-map.js?v=20261207-1"></script>
+</body>
+</html>
