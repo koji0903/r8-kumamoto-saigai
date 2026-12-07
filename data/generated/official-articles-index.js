@@ -233,12 +233,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-20T14:39:30.526Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/51/13583.html": {
-    "id": "kosa-20261207-b8cd69a7",
-    "htmlPath": "official-articles/kosa-20261207-b8cd69a7.html",
+    "id": "kosa-20261208-b8cd69a7",
+    "htmlPath": "official-articles/kosa-20261208-b8cd69a7.html",
     "title": "令和8年熊本地震にかかる住家の被害に伴う住まい再建の意向調査",
     "municipality": "甲佐町",
-    "date": "2026-12-07",
-    "retrievedAt": "2026-12-06T18:26:02.955Z"
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-07T22:25:01.119Z"
   },
   "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314592/index.html": {
     "id": "amakusa-20261105-6f62fce2",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-07T14:30:26.220Z"
+    "retrievedAt": "2026-12-07T22:25:02.116Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1793,12 +1793,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-12-06T18:26:19.793Z"
   },
   "https://www.city.kumamoto.jp/kinkyu.html": {
-    "id": "kumamoto-20261207-a6f7ca20",
-    "htmlPath": "official-articles/kumamoto-20261207-a6f7ca20.html",
+    "id": "kumamoto-20261208-a6f7ca20",
+    "htmlPath": "official-articles/kumamoto-20261208-a6f7ca20.html",
     "title": "【避難所情報】情報を更新しました。",
     "municipality": "熊本市",
-    "date": "2026-12-07",
-    "retrievedAt": "2026-12-07T14:30:19.610Z"
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-07T22:24:57.405Z"
   },
   "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html": {
     "id": "yatsushiro-20261206-e7df9a62",
@@ -1871,5 +1871,21 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "上天草市",
     "date": "2026-12-07",
     "retrievedAt": "2026-12-07T14:30:23.541Z"
+  },
+  "https://www.city.uto.lg.jp/article/view/1321/16936.html": {
+    "id": "uto-20261208-285e040d",
+    "htmlPath": "official-articles/uto-20261208-285e040d.html",
+    "title": "【国補助事業】小規模事業者持続化補助金＜一般型 災害支援枠（令和8年熊本地震）＞",
+    "municipality": "宇土市",
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-07T22:24:58.368Z"
+  },
+  "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1022": {
+    "id": "mifune-20261208-099d79e3",
+    "htmlPath": "official-articles/mifune-20261208-099d79e3.html",
+    "title": "コミュニティバスについて",
+    "municipality": "御船町",
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-07T22:24:59.772Z"
   }
 };

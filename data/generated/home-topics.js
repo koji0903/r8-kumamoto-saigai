@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-07T14:30:11.788Z",
-  "officialCheckedAt": "12/7 23:30",
+  "retrievedAt": "2026-12-07T22:24:47.963Z",
+  "officialCheckedAt": "12/8 07:24",
   "siteTopics": [
     {
       "date": "2026-12-07",
@@ -96,6 +96,46 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "【避難所情報】情報を更新しました。",
+      "url": "https://www.city.kumamoto.jp/kinkyu.html",
+      "date": "2026-12-08",
+      "time": "04:52",
+      "category": "避難・安全",
+      "municipality": "熊本市",
+      "archiveId": "kumamoto-20261208-a6f7ca20",
+      "archiveUrl": "official-articles/kumamoto-20261208-a6f7ca20.html"
+    },
+    {
+      "title": "【国補助事業】小規模事業者持続化補助金＜一般型 災害支援枠（令和8年熊本地震）＞",
+      "url": "https://www.city.uto.lg.jp/article/view/1321/16936.html",
+      "date": "2026-12-08",
+      "time": null,
+      "category": "支援・制度",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261208-285e040d",
+      "archiveUrl": "official-articles/uto-20261208-285e040d.html"
+    },
+    {
+      "title": "コミュニティバスについて",
+      "url": "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1022",
+      "date": "2026-12-08",
+      "time": null,
+      "category": "交通",
+      "municipality": "御船町",
+      "archiveId": "mifune-20261208-099d79e3",
+      "archiveUrl": "official-articles/mifune-20261208-099d79e3.html"
+    },
+    {
+      "title": "令和8年熊本地震にかかる住家の被害に伴う住まい再建の意向調査",
+      "url": "https://www.town.kosa.lg.jp/q/aview/51/13583.html",
+      "date": "2026-12-08",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "甲佐町",
+      "archiveId": "kosa-20261208-b8cd69a7",
+      "archiveUrl": "official-articles/kosa-20261208-b8cd69a7.html"
+    },
+    {
       "title": "熊本県八代市",
       "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "date": "2026-12-07",
@@ -104,16 +144,6 @@ window.HOME_TOPICS = {
       "municipality": "八代市",
       "archiveId": "yatsushiro-20261207-bad1de7e",
       "archiveUrl": "official-articles/yatsushiro-20261207-bad1de7e.html"
-    },
-    {
-      "title": "【避難所情報】情報を更新しました。",
-      "url": "https://www.city.kumamoto.jp/kinkyu.html",
-      "date": "2026-12-07",
-      "time": "21:01",
-      "category": "避難・安全",
-      "municipality": "熊本市",
-      "archiveId": "kumamoto-20261207-a6f7ca20",
-      "archiveUrl": "official-articles/kumamoto-20261207-a6f7ca20.html"
     },
     {
       "title": "2026年12月07日 令和8年熊本地震 関連情報 （12月7日18時00分更新）",
@@ -156,26 +186,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kamiamakusa-20261207-060b68d8.html"
     },
     {
-      "title": "令和8年熊本地震にかかる住家の被害に伴う住まい再建の意向調査",
-      "url": "https://www.town.kosa.lg.jp/q/aview/51/13583.html",
-      "date": "2026-12-07",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "甲佐町",
-      "archiveId": "kosa-20261207-b8cd69a7",
-      "archiveUrl": "official-articles/kosa-20261207-b8cd69a7.html"
-    },
-    {
-      "title": "避難所について（12/6 17:00時点）",
-      "url": "https://www.city.uto.lg.jp/article/view/1302/17349.html",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "category": "避難・安全",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261206-1d92d642",
-      "archiveUrl": "official-articles/uto-20261206-1d92d642.html"
-    },
-    {
       "title": "令和8年熊本地震に係る賃貸型応急住宅（みなし仮設）について",
       "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035896/index.html",
       "date": "2026-12-04",
@@ -204,16 +214,6 @@ window.HOME_TOPICS = {
       "municipality": "大津町",
       "archiveId": "muni-20261204-a06d5626",
       "archiveUrl": "official-articles/muni-20261204-a06d5626.html"
-    },
-    {
-      "title": "【12月3日更新】令和8年熊本地震被災者支援制度Vol.2（臨時広報みふね）",
-      "url": "https://www.town.mifune.kumamoto.jp/page9523.html",
-      "date": "2026-12-03",
-      "time": null,
-      "category": "支援・制度",
-      "municipality": "御船町",
-      "archiveId": "mifune-20261203-6587fc54",
-      "archiveUrl": "official-articles/mifune-20261203-6587fc54.html"
     },
     {
       "title": "【事業者向け】セーフティネット保証4号の認定について(令和8年熊本地震) - 企画情報課",
