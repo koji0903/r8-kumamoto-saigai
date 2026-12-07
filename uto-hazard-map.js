@@ -177,18 +177,24 @@
   }
 
   function initPdfTabs() {
-    const frame = document.getElementById("officialPdfFrame");
+    const img = document.getElementById("officialMapImg");
+    const imgLink = document.getElementById("officialMapImgLink");
     const directLink = document.getElementById("officialPdfDirectLink");
-    if (!frame) return;
+    if (!img) return;
 
     document.querySelectorAll(".pdf-tab-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".pdf-tab-btn").forEach((b) => b.classList.remove("is-active"));
         btn.classList.add("is-active");
-        const url = btn.dataset.pdf;
-        if (url) {
-          frame.src = url;
-          if (directLink) directLink.href = url;
+        const imgUrl = btn.dataset.img;
+        const pdfUrl = btn.dataset.pdf;
+        if (imgUrl) {
+          img.src = imgUrl;
+          img.alt = `宇土市公式 ${btn.textContent.trim()}`;
+          if (imgLink) imgLink.href = imgUrl;
+        }
+        if (pdfUrl && directLink) {
+          directLink.href = pdfUrl;
         }
       });
     });

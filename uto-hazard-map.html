@@ -227,13 +227,14 @@
       border: 1px solid #cbd5e1;
       border-radius: 12px;
       overflow: hidden;
-      background: #f1f5f9;
+      background: #f8fafc;
+      text-align: center;
     }
-    .pdf-viewer-frame {
+    .pdf-viewer-img {
       width: 100%;
-      height: 620px;
-      border: 0;
+      height: auto;
       display: block;
+      cursor: zoom-in;
     }
     @media (max-width: 640px) {
       #hazardMap {
@@ -339,23 +340,21 @@
       <section class="uto-services-section" aria-labelledby="sec-official-maps">
         <h2 id="sec-official-maps" class="section-heading">宇土市公式 総合防災マップ（画面上で直接閲覧）</h2>
         <p style="font-size:0.92rem;color:#475569;margin-top:0;">
-          宇土市が公開している総合防災マップ（令和4年3月改訂版）のPDFを、ダウンロードせずにこの画面上でそのまま切り替え・拡大して閲覧できます。
+          宇土市が公開している総合防災マップ（令和4年3月改訂版）を、ダウンロードせずにこの画面上でそのまま切り替え・閲覧できます（画像をクリックすると別タブで拡大表示できます）。
         </p>
         <div class="pdf-viewer-tabs" role="tablist" aria-label="宇土市公式防災マップ切り替え">
-          <button type="button" class="pdf-tab-btn is-active" data-pdf="https://www.city.uto.lg.jp/d?q=57b2a8fd8ce458d1237f33e6a74ac53e.pdf">索引図（P1）</button>
-          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=f0946af41bdae30f8614d15b88dd05a4.pdf">洪水・土砂（No1〜5）</button>
-          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=b317f67420fd862f579df238dfcbd046.pdf">洪水・土砂（No6〜7）</button>
-          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=65cdd6b7bd88d199d10d67997519ba7b.pdf">高潮ハザードマップ</button>
-          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=2ffcd862b451f5e3ff47bcde04e5ec66.pdf">津波ハザードマップ</button>
-          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=195112ddf6901ffc90a00818425f9294.pdf">ため池ハザードマップ</button>
-          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=3f11c428c9c0f6a05d023595196c9d6a.pdf">洪水・土砂（A1全体版）</button>
+          <button type="button" class="pdf-tab-btn is-active" data-img="assets/uto-hazard-map/flood_a1.webp" data-pdf="https://www.city.uto.lg.jp/d?q=3f11c428c9c0f6a05d023595196c9d6a.pdf">洪水・土砂災害（A1全体版）</button>
+          <button type="button" class="pdf-tab-btn" data-img="assets/uto-hazard-map/hightide_a1.webp" data-pdf="https://www.city.uto.lg.jp/d?q=5bef790bf6ac83e43245b8b14cf597ef.pdf">高潮・津波（A1全体版）</button>
+          <button type="button" class="pdf-tab-btn" data-img="assets/uto-hazard-map/index.webp" data-pdf="https://www.city.uto.lg.jp/d?q=57b2a8fd8ce458d1237f33e6a74ac53e.pdf">使い方・索引図（P1）</button>
         </div>
         <div class="pdf-viewer-frame-wrap">
-          <iframe id="officialPdfFrame" class="pdf-viewer-frame" title="宇土市公式防災マップPDFビューア" src="https://www.city.uto.lg.jp/d?q=57b2a8fd8ce458d1237f33e6a74ac53e.pdf"></iframe>
+          <a id="officialMapImgLink" href="assets/uto-hazard-map/flood_a1.webp" target="_blank" rel="noopener">
+            <img id="officialMapImg" class="pdf-viewer-img" src="assets/uto-hazard-map/flood_a1.webp" alt="宇土市公式 洪水・土砂災害ハザードマップ（A1全体版）">
+          </a>
         </div>
         <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:0.86rem;color:#475569;">
           <span>出典：<a href="https://www.city.uto.lg.jp/article/view/1017/5569.html" target="_blank" rel="noopener">宇土市公式ホームページ「宇土市総合防災マップ（令和4年3月【改訂版】）」↗</a></span>
-          <a id="officialPdfDirectLink" href="https://www.city.uto.lg.jp/d?q=57b2a8fd8ce458d1237f33e6a74ac53e.pdf" target="_blank" rel="noopener" style="font-weight:700;">選択中のPDFを別タブで開く ↗</a>
+          <a id="officialPdfDirectLink" href="https://www.city.uto.lg.jp/d?q=3f11c428c9c0f6a05d023595196c9d6a.pdf" target="_blank" rel="noopener" style="font-weight:700;">元の公式PDFを開く ↗</a>
         </div>
       </section>
 
