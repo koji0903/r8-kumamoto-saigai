@@ -282,10 +282,21 @@
           <span aria-current="page">ハザードマップ・河川ライブカメラ</span>
         </nav>
 
-        <h1 class="hero-title">宇土市 ハザードマップ・河川ライブカメラ・冠水警戒ガイド</h1>
+        <h1 class="hero-title">宇土市・熊本県主要自治体 ハザードマップ・河川ライブカメラガイド</h1>
         <p class="hero-lead">
-          国土地理院「重ねるハザードマップ」の浸水想定・土砂災害警戒区域を宇土市の地図上に重ねて確認できます。あわせて、緑川・浜戸川・網津川など市内主要河川のライブカメラや水位観測情報、宇土市公式の総合防災マップへの導線をまとめています。
+          国土地理院「重ねるハザードマップ」の浸水想定・土砂災害警戒区域を地図上に重ねて確認できます。下の自治体ボタンから宇土市・宇城市・八代市・氷川町・熊本市を切り替えて、各地域の河川ライブカメラや水位観測情報、公式ハザードマップへアクセスできます。
         </p>
+
+        <div class="public-services-city-nav" aria-label="対象自治体切り替え" style="margin-top:16px;">
+          <span class="city-nav-label">対象自治体：</span>
+          <div class="city-nav-tabs" id="hazardCityTabs">
+            <button type="button" class="city-tab is-active" data-city="uto">宇土市</button>
+            <button type="button" class="city-tab" data-city="uki">宇城市</button>
+            <button type="button" class="city-tab" data-city="yatsushiro">八代市</button>
+            <button type="button" class="city-tab" data-city="hikawa">氷川町</button>
+            <button type="button" class="city-tab" data-city="kumamoto">熊本市</button>
+          </div>
+        </div>
       </div>
     </header>
 
@@ -295,12 +306,12 @@
         <p style="margin:0;font-size:0.92rem;color:#475569;line-height:1.6;">
           河川の増水や道路の冠水は短時間で状況が変化します。ハザードマップで平時のリスクを把握したうえで、実際の気象警報・河川水位・ライブカメラは必ず下記の公的機関の最新情報でご確認ください。
         </p>
-        <div class="hazard-quick-links">
-          <a class="hazard-quick-btn" href="https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4321100" target="_blank" rel="noopener">気象庁：宇土市の警報・注意報 ↗</a>
-          <a class="hazard-quick-btn" href="https://www.jma.go.jp/bosai/risk/#zoom:11/lat:32.688/lon:130.659/colordepth:normal/elements:inund" target="_blank" rel="noopener">気象庁：キキクル（浸水・洪水・土砂） ↗</a>
+        <div class="hazard-quick-links" id="hazardQuickLinks">
+          <a class="hazard-quick-btn" id="jmaWarningLink" href="https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4321100" target="_blank" rel="noopener">気象庁：宇土市の警報・注意報 ↗</a>
+          <a class="hazard-quick-btn" id="jmaKikikuruLink" href="https://www.jma.go.jp/bosai/risk/#zoom:11/lat:32.688/lon:130.659/colordepth:normal/elements:inund" target="_blank" rel="noopener">気象庁：キキクル（浸水・洪水・土砂） ↗</a>
           <a class="hazard-quick-btn" href="https://www.river.go.jp/" target="_blank" rel="noopener">国交省：川の防災情報 ↗</a>
-          <a class="hazard-quick-btn" href="https://www.city.uto.lg.jp/article/view/1016/1870.html" target="_blank" rel="noopener">宇土市公式：河川ライブカメラ ↗</a>
-          <a class="hazard-quick-btn" href="https://www.city.uto.lg.jp/article/view/1017/5569.html" target="_blank" rel="noopener">宇土市公式：総合防災マップ ↗</a>
+          <a class="hazard-quick-btn" id="cityCameraLink" href="https://www.city.uto.lg.jp/article/view/1016/1870.html" target="_blank" rel="noopener">宇土市公式：河川ライブカメラ ↗</a>
+          <a class="hazard-quick-btn" id="cityHazardLink" href="https://www.city.uto.lg.jp/article/view/1017/5569.html" target="_blank" rel="noopener">宇土市公式：総合防災マップ ↗</a>
         </div>
       </section>
 
@@ -314,15 +325,7 @@
           <button type="button" class="hazard-layer-btn" data-layer="none">ハザード非表示</button>
         </div>
 
-        <div class="hazard-area-jumps" aria-label="地区クイックジャンプ">
-          <span>地区へ移動：</span>
-          <button type="button" class="hazard-jump-btn" data-lat="32.6881" data-lng="130.6594" data-zoom="14">宇土中心部</button>
-          <button type="button" class="hazard-jump-btn" data-lat="32.7120" data-lng="130.6550" data-zoom="14">緑川・走潟</button>
-          <button type="button" class="hazard-jump-btn" data-lat="32.6790" data-lng="130.6420" data-zoom="14">浜戸川・新開</button>
-          <button type="button" class="hazard-jump-btn" data-lat="32.6710" data-lng="130.6860" data-zoom="14">花園・轟</button>
-          <button type="button" class="hazard-jump-btn" data-lat="32.6760" data-lng="130.6010" data-zoom="14">網津・住吉</button>
-          <button type="button" class="hazard-jump-btn" data-lat="32.6480" data-lng="130.5630" data-zoom="14">網田・赤瀬</button>
-        </div>
+        <div class="hazard-area-jumps" id="hazardAreaJumps" aria-label="地区クイックジャンプ"></div>
 
         <div id="hazardMap" aria-label="宇土市ハザードマップ"></div>
         <p class="hazard-legend-note">
@@ -401,6 +404,6 @@
 
   <script src="org-site.js?v=20260907-2"></script>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="uto-hazard-map.js?v=20261207-2"></script>
+  <script src="uto-hazard-map.js?v=20261207-3"></script>
 </body>
 </html>
