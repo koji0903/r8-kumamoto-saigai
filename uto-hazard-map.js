@@ -8,8 +8,8 @@
       river: "一級河川 緑川水系",
       type: "camera",
       typeLabel: "ライブカメラ・水位",
-      lat: 32.7165,
-      lng: 130.6585,
+      lat: 32.7075,
+      lng: 130.6515,
       description: "宇土市北部の走潟町・緑川河口付近を流れる緑川本川の状況を確認できます。",
       links: [
         { label: "国交省 川の防災情報 ↗", url: "https://www.river.go.jp/" },
@@ -21,8 +21,8 @@
       river: "緑川水系 浜戸川",
       type: "camera",
       typeLabel: "ライブカメラ・水位",
-      lat: 32.6818,
-      lng: 130.6352,
+      lat: 32.6950,
+      lng: 130.6400,
       description: "宇土市新開町・馬之瀬町付近を通る浜戸川の水位やライブカメラ映像を確認できます。",
       links: [
         { label: "国交省 川の防災情報 ↗", url: "https://www.river.go.jp/" }
@@ -33,8 +33,8 @@
       river: "宇土市内 二級河川・準用河川",
       type: "water",
       typeLabel: "市内河川カメラ・水位",
-      lat: 32.6780,
-      lng: 130.6050,
+      lat: 32.6905,
+      lng: 130.5920,
       description: "網津川、潤川、網田川、飯塚川、船場川など宇土市内の各河川の監視カメラ・水位情報への案内です。",
       links: [
         { label: "宇土市 浸水想定区域図 ↗", url: "https://www.city.uto.lg.jp/q/aview/168/11833.html" },
@@ -46,8 +46,8 @@
       river: "二級河川 網田川",
       type: "water",
       typeLabel: "水位・浸水警戒",
-      lat: 32.6485,
-      lng: 130.5635,
+      lat: 32.6600,
+      lng: 130.5570,
       description: "宇土市西部（網田地区）を流れる網田川周辺の洪水・土砂災害警戒情報です。",
       links: [
         { label: "気象庁 宇土市の警報・注意報 ↗", url: "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4321100" }
