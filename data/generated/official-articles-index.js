@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261202-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261202-bad1de7e.html",
+    "id": "yatsushiro-20261207-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261207-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-02",
-    "retrievedAt": "2026-12-02T06:24:16.577Z"
+    "date": "2026-12-07",
+    "retrievedAt": "2026-12-07T14:30:18.321Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -537,12 +537,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-30T04:50:18.438Z"
   },
   "https://www.town.mashiki.lg.jp/kinkyu.html": {
-    "id": "mashiki-20261119-d37a53b5",
-    "htmlPath": "official-articles/mashiki-20261119-d37a53b5.html",
-    "title": "緊急地震速報 推定震度4",
+    "id": "mashiki-20261207-d37a53b5",
+    "htmlPath": "official-articles/mashiki-20261207-d37a53b5.html",
+    "title": "レベル３高齢者等避難の発令",
     "municipality": "益城町",
-    "date": "2026-11-19",
-    "retrievedAt": "2026-11-18T21:00:14.970Z"
+    "date": "2026-12-07",
+    "retrievedAt": "2026-12-07T14:30:22.411Z"
   },
   "https://www.town.ashikita.lg.jp/article.php?id=2124308": {
     "id": "ashikita-20261023-ebc113ec",
@@ -889,12 +889,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-02T19:52:37.159Z"
   },
   "https://www.city.uto.lg.jp/article/view/1302/17349.html": {
-    "id": "uto-20261204-1d92d642",
-    "htmlPath": "official-articles/uto-20261204-1d92d642.html",
-    "title": "避難所について（12/4 17:00時点）",
+    "id": "uto-20261206-1d92d642",
+    "htmlPath": "official-articles/uto-20261206-1d92d642.html",
+    "title": "避難所について（12/6 17:00時点）",
     "municipality": "宇土市",
-    "date": "2026-12-04",
-    "retrievedAt": "2026-12-06T18:26:26.971Z"
+    "date": "2026-12-06",
+    "retrievedAt": "2026-12-07T14:30:24.842Z"
   },
   "https://www.vill.nishihara.kumamoto.jp/kiji0032045/index.html": {
     "id": "nishihara-20261105-16aeb359",
@@ -1353,12 +1353,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-19T19:55:42.372Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036915/index.html": {
-    "id": "hikawa-20261120-5e356447",
-    "htmlPath": "official-articles/hikawa-20261120-5e356447.html",
+    "id": "hikawa-20261207-5e356447",
+    "htmlPath": "official-articles/hikawa-20261207-5e356447.html",
     "title": "令和8年熊本地震における災害義援金の配分について",
     "municipality": "氷川町",
-    "date": "2026-11-20",
-    "retrievedAt": "2026-11-20T19:33:27.786Z"
+    "date": "2026-12-07",
+    "retrievedAt": "2026-12-07T14:30:20.920Z"
   },
   "https://localcms.city.minamata.lg.jp/page1924.html?type=top": {
     "id": "minamata-20261120-46f204ea",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-07T04:54:28.871Z"
+    "retrievedAt": "2026-12-07T14:30:26.220Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1793,12 +1793,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-12-06T18:26:19.793Z"
   },
   "https://www.city.kumamoto.jp/kinkyu.html": {
-    "id": "kumamoto-20261206-a6f7ca20",
-    "htmlPath": "official-articles/kumamoto-20261206-a6f7ca20.html",
-    "title": "【避難情報】情報を更新しました。",
+    "id": "kumamoto-20261207-a6f7ca20",
+    "htmlPath": "official-articles/kumamoto-20261207-a6f7ca20.html",
+    "title": "【避難所情報】情報を更新しました。",
     "municipality": "熊本市",
-    "date": "2026-12-06",
-    "retrievedAt": "2026-12-06T18:26:21.061Z"
+    "date": "2026-12-07",
+    "retrievedAt": "2026-12-07T14:30:19.610Z"
   },
   "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html": {
     "id": "yatsushiro-20261206-e7df9a62",
@@ -1863,5 +1863,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "益城町",
     "date": "2026-12-01",
     "retrievedAt": "2026-12-07T04:54:27.639Z"
+  },
+  "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/6348.html": {
+    "id": "kamiamakusa-20261207-060b68d8",
+    "htmlPath": "official-articles/kamiamakusa-20261207-060b68d8.html",
+    "title": "上天草市指定給水装置工事事業者一覧",
+    "municipality": "上天草市",
+    "date": "2026-12-07",
+    "retrievedAt": "2026-12-07T14:30:23.541Z"
   }
 };

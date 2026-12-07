@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-07T04:33:05.325Z",
+  "generatedAt": "2026-12-07T14:05:38.208Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 854,
-  "displayCandidateCount": 626,
-  "classifiedPageCount": 727,
+  "inputCount": 862,
+  "displayCandidateCount": 636,
+  "classifiedPageCount": 736,
   "categoryReport": {
     "home": {
-      "total": 185,
+      "total": 186,
       "high": 71,
-      "medium": 69,
+      "medium": 70,
       "low": 45
     },
     "money": {
       "total": 271,
       "high": 60,
-      "medium": 79,
-      "low": 132
+      "medium": 80,
+      "low": 131
     },
     "documents": {
-      "total": 169,
+      "total": 171,
       "high": 43,
-      "medium": 31,
-      "low": 95
+      "medium": 32,
+      "low": 96
     },
     "health_care": {
-      "total": 60,
+      "total": 61,
       "high": 19,
-      "medium": 41,
+      "medium": 42,
       "low": 0
     },
     "family_education": {
-      "total": 73,
+      "total": 74,
       "high": 12,
-      "medium": 30,
+      "medium": 31,
       "low": 31
     },
     "work_business": {
-      "total": 83,
+      "total": 86,
       "high": 23,
-      "medium": 60,
+      "medium": 63,
       "low": 0
     },
     "agriculture_fishery": {
@@ -49,16 +49,16 @@
       "low": 0
     },
     "daily_life": {
-      "total": 205,
-      "high": 55,
-      "medium": 148,
+      "total": 211,
+      "high": 56,
+      "medium": 153,
       "low": 2
     }
   },
   "municipalityReport": {
     "municipality_kumamoto": {
-      "classified": 71,
-      "displayCandidates": 62,
+      "classified": 72,
+      "displayCandidates": 63,
       "fallback": true
     },
     "municipality_yatsushiro": {
@@ -82,17 +82,17 @@
       "fallback": true
     },
     "municipality_uto": {
-      "classified": 59,
-      "displayCandidates": 56,
+      "classified": 60,
+      "displayCandidates": 57,
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 27,
-      "displayCandidates": 26,
+      "classified": 32,
+      "displayCandidates": 31,
       "fallback": true
     },
     "municipality_uki": {
-      "classified": 105,
+      "classified": 104,
       "displayCandidates": 89,
       "fallback": true
     },
@@ -137,8 +137,8 @@
       "fallback": true
     },
     "municipality_mashiki": {
-      "classified": 52,
-      "displayCandidates": 49,
+      "classified": 53,
+      "displayCandidates": 50,
       "fallback": true
     },
     "municipality_kosa": {
@@ -147,8 +147,8 @@
       "fallback": true
     },
     "municipality_hikawa": {
-      "classified": 56,
-      "displayCandidates": 47,
+      "classified": 58,
+      "displayCandidates": 49,
       "fallback": true
     },
     "municipality_ashikita": {
@@ -163,9 +163,9 @@
     }
   },
   "confidence": {
-    "high": 273,
-    "medium": 353,
-    "low": 101
+    "high": 274,
+    "medium": 362,
+    "low": 100
   },
   "unclassifiedCount": 24,
   "unclassifiedItems": [
@@ -290,7 +290,7 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 63,
+  "outOfScopeCount": 62,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 11,
@@ -300,7 +300,6 @@
     "overall_guide": 5,
     "hq_meeting_material": 3,
     "index_page": 14,
-    "event_notice": 1,
     "mutual_aid": 1,
     "weather_warning": 2,
     "mayor_message": 1,
@@ -416,13 +415,6 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
-      "ruleId": "event_notice",
-      "ruleLabel": "行事の開催・延期"
-    },
-    {
-      "municipalityName": "八代市",
       "title": "熊本県八代市",
       "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "ruleId": "index_page",
@@ -479,6 +471,13 @@
     },
     {
       "municipalityName": "宇土市",
+      "title": "キーワード「2026」の記事一覧",
+      "url": "https://www.city.uto.lg.jp/article/keyword/29211.html",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
+    },
+    {
+      "municipalityName": "宇土市",
       "title": "宇土市立図書館開館について",
       "url": "https://www.city.uto.lg.jp/article/view/1305/16828.html",
       "ruleId": "facility_notice",
@@ -497,13 +496,6 @@
       "url": "https://www.city.uto.lg.jp/article/view/1304/17076.html",
       "ruleId": "facility_notice",
       "ruleLabel": "公共施設の休止・再開・紹介"
-    },
-    {
-      "municipalityName": "宇土市",
-      "title": "キーワード「2026」の記事一覧",
-      "url": "https://www.city.uto.lg.jp/article/keyword/29211.html",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "宇土市",
@@ -598,7 +590,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月07日 令和8年熊本地震 関連情報 （12月7日8時00分更新）",
+      "title": "2026年12月07日 令和8年熊本地震 関連情報 （12月7日18時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -907,9 +899,9 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 4
+      "count": 3
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 726
+  "previousClassifiedPageCount": 727
 }
