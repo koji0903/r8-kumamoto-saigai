@@ -38,6 +38,7 @@
       lng: 130.5920,
       description: "網津川、潤川、網田川、飯塚川、船場川など宇土市内の各河川の監視カメラ・水位情報への案内です。",
       links: [
+        { label: "宇土市公式 河川ライブカメラ ↗", url: "https://www.city.uto.lg.jp/article/view/1016/1870.html" },
         { label: "宇土市 総合防災マップ ↗", url: "https://www.city.uto.lg.jp/article/view/1017/5569.html" },
         { label: "気象庁 キキクル（洪水・浸水） ↗", url: "https://www.jma.go.jp/bosai/risk/#zoom:12/lat:32.688/lon:130.659/colordepth:normal/elements:inund" }
       ]
@@ -51,6 +52,7 @@
       lng: 130.5570,
       description: "宇土市西部（網田地区）を流れる網田川周辺の洪水・土砂災害警戒情報です。",
       links: [
+        { label: "宇土市公式 河川ライブカメラ ↗", url: "https://www.city.uto.lg.jp/article/view/1016/1870.html" },
         { label: "気象庁 宇土市の警報・注意報 ↗", url: "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4321100" }
       ]
     }
