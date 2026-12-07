@@ -12,7 +12,8 @@
       lng: 130.6515,
       description: "宇土市北部の走潟町・緑川河口付近を流れる緑川本川の状況を確認できます。",
       links: [
-        { label: "国交省 川の防災情報 ↗", url: "https://www.river.go.jp/" }
+        { label: "熊本河川国道事務所（緑川ライブカメラ） ↗", url: "https://www.qsr.mlit.go.jp/kumamoto/" },
+        { label: "国交省 川の防災情報（水位・カメラ） ↗", url: "https://www.river.go.jp/" }
       ]
     },
     {
@@ -24,7 +25,8 @@
       lng: 130.6400,
       description: "宇土市新開町・馬之瀬町付近を通る浜戸川の水位やライブカメラ映像を確認できます。",
       links: [
-        { label: "国交省 川の防災情報 ↗", url: "https://www.river.go.jp/" }
+        { label: "熊本河川国道事務所（緑川ライブカメラ） ↗", url: "https://www.qsr.mlit.go.jp/kumamoto/" },
+        { label: "国交省 川の防災情報（水位・カメラ） ↗", url: "https://www.river.go.jp/" }
       ]
     },
     {
