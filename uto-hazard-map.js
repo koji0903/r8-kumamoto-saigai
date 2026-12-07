@@ -12,8 +12,7 @@
       lng: 130.6515,
       description: "宇土市北部の走潟町・緑川河口付近を流れる緑川本川の状況を確認できます。",
       links: [
-        { label: "国交省 川の防災情報 ↗", url: "https://www.river.go.jp/" },
-        { label: "熊本河川国道事務所（緑川） ↗", url: "https://www.qsr.mlit.go.jp/kumamoto/river/midorikawa/livecam/" }
+        { label: "国交省 川の防災情報 ↗", url: "https://www.river.go.jp/" }
       ]
     },
     {
@@ -37,7 +36,7 @@
       lng: 130.5920,
       description: "網津川、潤川、網田川、飯塚川、船場川など宇土市内の各河川の監視カメラ・水位情報への案内です。",
       links: [
-        { label: "宇土市 浸水想定区域図 ↗", url: "https://www.city.uto.lg.jp/q/aview/168/11833.html" },
+        { label: "宇土市 総合防災マップ ↗", url: "https://www.city.uto.lg.jp/article/view/1017/5569.html" },
         { label: "気象庁 キキクル（洪水・浸水） ↗", url: "https://www.jma.go.jp/bosai/risk/#zoom:12/lat:32.688/lon:130.659/colordepth:normal/elements:inund" }
       ]
     },
@@ -177,8 +176,27 @@
     }).join("");
   }
 
+  function initPdfTabs() {
+    const frame = document.getElementById("officialPdfFrame");
+    const directLink = document.getElementById("officialPdfDirectLink");
+    if (!frame) return;
+
+    document.querySelectorAll(".pdf-tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".pdf-tab-btn").forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        const url = btn.dataset.pdf;
+        if (url) {
+          frame.src = url;
+          if (directLink) directLink.href = url;
+        }
+      });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initMap();
     renderRiverCards();
+    initPdfTabs();
   });
 })();

@@ -197,9 +197,50 @@
     .river-link-btn:hover {
       background: #0b3a63;
     }
+    .nav-links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .pdf-viewer-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .pdf-tab-btn {
+      padding: 8px 13px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #1e293b;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .pdf-tab-btn.is-active {
+      background: #0f4c81;
+      color: #ffffff;
+      border-color: #0f4c81;
+    }
+    .pdf-viewer-frame-wrap {
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #f1f5f9;
+    }
+    .pdf-viewer-frame {
+      width: 100%;
+      height: 620px;
+      border: 0;
+      display: block;
+    }
     @media (max-width: 640px) {
       #hazardMap {
         height: 400px;
+      }
+      .pdf-viewer-frame {
+        height: 460px;
       }
     }
   </style>
@@ -257,7 +298,7 @@
           <a class="hazard-quick-btn" href="https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=4321100" target="_blank" rel="noopener">気象庁：宇土市の警報・注意報 ↗</a>
           <a class="hazard-quick-btn" href="https://www.jma.go.jp/bosai/risk/#zoom:11/lat:32.688/lon:130.659/colordepth:normal/elements:inund" target="_blank" rel="noopener">気象庁：キキクル（浸水・洪水・土砂） ↗</a>
           <a class="hazard-quick-btn" href="https://www.river.go.jp/" target="_blank" rel="noopener">国交省：川の防災情報 ↗</a>
-          <a class="hazard-quick-btn" href="https://www.city.uto.lg.jp/q/aview/168/22818.html" target="_blank" rel="noopener">宇土市公式：総合防災マップ ↗</a>
+          <a class="hazard-quick-btn" href="https://www.city.uto.lg.jp/article/view/1017/5569.html" target="_blank" rel="noopener">宇土市公式：総合防災マップ ↗</a>
         </div>
       </section>
 
@@ -296,19 +337,34 @@
       </section>
 
       <section class="uto-services-section" aria-labelledby="sec-official-maps">
-        <h2 id="sec-official-maps" class="section-heading">宇土市公式ハザードマップ・関連防災ページ</h2>
+        <h2 id="sec-official-maps" class="section-heading">宇土市公式 総合防災マップ（画面上で直接閲覧）</h2>
+        <p style="font-size:0.92rem;color:#475569;margin-top:0;">
+          宇土市が公開している総合防災マップ（令和4年3月改訂版）のPDFを、ダウンロードせずにこの画面上でそのまま切り替え・拡大して閲覧できます。
+        </p>
+        <div class="pdf-viewer-tabs" role="tablist" aria-label="宇土市公式防災マップ切り替え">
+          <button type="button" class="pdf-tab-btn is-active" data-pdf="https://www.city.uto.lg.jp/d?q=57b2a8fd8ce458d1237f33e6a74ac53e.pdf">索引図（P1）</button>
+          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=f0946af41bdae30f8614d15b88dd05a4.pdf">洪水・土砂（No1〜5）</button>
+          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=b317f67420fd862f579df238dfcbd046.pdf">洪水・土砂（No6〜7）</button>
+          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=65cdd6b7bd88d199d10d67997519ba7b.pdf">高潮ハザードマップ</button>
+          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=2ffcd862b451f5e3ff47bcde04e5ec66.pdf">津波ハザードマップ</button>
+          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=195112ddf6901ffc90a00818425f9294.pdf">ため池ハザードマップ</button>
+          <button type="button" class="pdf-tab-btn" data-pdf="https://www.city.uto.lg.jp/d?q=3f11c428c9c0f6a05d023595196c9d6a.pdf">洪水・土砂（A1全体版）</button>
+        </div>
+        <div class="pdf-viewer-frame-wrap">
+          <iframe id="officialPdfFrame" class="pdf-viewer-frame" title="宇土市公式防災マップPDFビューア" src="https://www.city.uto.lg.jp/d?q=57b2a8fd8ce458d1237f33e6a74ac53e.pdf"></iframe>
+        </div>
+        <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:0.86rem;color:#475569;">
+          <span>出典：<a href="https://www.city.uto.lg.jp/article/view/1017/5569.html" target="_blank" rel="noopener">宇土市公式ホームページ「宇土市総合防災マップ（令和4年3月【改訂版】）」↗</a></span>
+          <a id="officialPdfDirectLink" href="https://www.city.uto.lg.jp/d?q=57b2a8fd8ce458d1237f33e6a74ac53e.pdf" target="_blank" rel="noopener" style="font-weight:700;">選択中のPDFを別タブで開く ↗</a>
+        </div>
+      </section>
+
+      <section class="uto-services-section" aria-labelledby="sec-official-links">
+        <h2 id="sec-official-links" class="section-heading">関連防災ページ</h2>
         <div class="nav-links-grid">
-          <a href="https://www.city.uto.lg.jp/q/aview/168/22818.html" target="_blank" rel="noopener" class="nav-link-card">
-            <b>宇土市総合防災マップ（令和4年3月改訂版） ↗</b>
-            <span>洪水・土砂災害・高潮・津波・ため池の地区別PDFマップと避難行動ガイド。</span>
-          </a>
-          <a href="https://www.city.uto.lg.jp/q/aview/168/11833.html" target="_blank" rel="noopener" class="nav-link-card">
-            <b>宇土市 市内河川の浸水想定区域図 ↗</b>
-            <span>緑川・潤川・網津川などの河川別浸水想定区域図（想定最大規模・計画規模）。</span>
-          </a>
-          <a href="https://www.city.uto.lg.jp/category/168-2-1-0-0.html" target="_blank" rel="noopener" class="nav-link-card">
-            <b>宇土市 避難施設・ハザードマップ一覧 ↗</b>
-            <span>宇土市公式の指定避難所・指定緊急避難場所およびハザードマップ関連情報。</span>
+          <a href="https://www.city.uto.lg.jp/article/view/1017/5569.html" target="_blank" rel="noopener" class="nav-link-card">
+            <b>宇土市総合防災マップ（公式ページ） ↗</b>
+            <span>令和4年3月改訂版の全PDFファイル（英語版含む）が掲載されています。</span>
           </a>
           <a href="shelters.html" class="nav-link-card">
             <b>熊本県内の避難所開設状況マップ ↗</b>
