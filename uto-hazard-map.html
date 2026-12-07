@@ -277,7 +277,7 @@
           <span>&gt;</span>
           <a href="municipalities.html">自治体別の状況</a>
           <span>&gt;</span>
-          <a href="municipalities.html?name=宇土市">宇土市</a>
+          <a href="municipalities.html?name=宇土市" id="breadcrumbCityLink">宇土市</a>
           <span>&gt;</span>
           <span aria-current="page">ハザードマップ・河川ライブカメラ</span>
         </nav>
@@ -316,7 +316,7 @@
       </section>
 
       <section class="uto-services-section" aria-labelledby="sec-map">
-        <h2 id="sec-map" class="section-heading">宇土市 重ねるハザードマップ＆河川観測所マップ</h2>
+        <h2 id="sec-map" class="section-heading"><span id="mapCityName">宇土市</span> 重ねるハザードマップ＆河川観測所マップ</h2>
         <div class="hazard-layer-controls" role="group" aria-label="ハザードレイヤー切り替え">
           <button type="button" class="hazard-layer-btn is-active" data-layer="flood">洪水浸水想定（想定最大）</button>
           <button type="button" class="hazard-layer-btn" data-layer="landslide">土砂災害警戒区域</button>
@@ -334,14 +334,14 @@
       </section>
 
       <section class="uto-services-section" aria-labelledby="sec-rivers">
-        <h2 id="sec-rivers" class="section-heading">宇土市周辺の河川ライブカメラ・水位観測所</h2>
+        <h2 id="sec-rivers" class="section-heading"><span id="riversCityName">宇土市</span>周辺の河川ライブカメラ・水位観測所</h2>
         <p style="font-size:0.92rem;color:#475569;margin-top:0;">
           外部の公式カメラ映像はセキュリティ仕様によりサイト内埋め込みが制限されているため、各観測所・水系ごとの公式ライブカメラおよび水位ページへ直接リンクしています。
         </p>
         <div id="riverCardsGrid" class="river-cards-grid"></div>
       </section>
 
-      <section class="uto-services-section" aria-labelledby="sec-official-maps">
+      <section class="uto-services-section" id="utoOfficialMapSection" aria-labelledby="sec-official-maps">
         <h2 id="sec-official-maps" class="section-heading">宇土市公式 総合防災マップ（画面上で直接閲覧）</h2>
         <p style="font-size:0.92rem;color:#475569;margin-top:0;">
           宇土市が公開している総合防災マップ（令和4年3月改訂版）を、ダウンロードせずにこの画面上でそのまま切り替え・閲覧できます（画像をクリックすると別タブで拡大表示できます）。
@@ -364,7 +364,7 @@
 
       <section class="uto-services-section" aria-labelledby="sec-official-links">
         <h2 id="sec-official-links" class="section-heading">関連防災ページ</h2>
-        <div class="nav-links-grid">
+        <div class="nav-links-grid" id="officialLinksGrid">
           <a href="https://www.city.uto.lg.jp/article/view/1017/5569.html" target="_blank" rel="noopener" class="nav-link-card">
             <b>宇土市総合防災マップ（公式ページ） ↗</b>
             <span>令和4年3月改訂版の全PDFファイル（英語版含む）が掲載されています。</span>
@@ -376,9 +376,9 @@
         </div>
       </section>
 
-      <nav class="related-nav" aria-label="宇土市の関連ページ">
-        <h2>宇土市の関連情報</h2>
-        <div class="nav-links-grid">
+      <nav class="related-nav" aria-label="関連ページ">
+        <h2><span id="relatedCityName">宇土市</span>の関連情報</h2>
+        <div class="nav-links-grid" id="relatedNavGrid">
           <a href="uto-public-services.html" class="nav-link-card">
             <b>宇土市 公的施設・市民サービス マップ ↗</b>
             <span>市役所・支所・公民館・体育館など全39拠点の場所と開館状況。</span>
@@ -404,6 +404,6 @@
 
   <script src="org-site.js?v=20260907-2"></script>
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="uto-hazard-map.js?v=20261207-3"></script>
+  <script src="uto-hazard-map.js?v=20261207-4"></script>
 </body>
 </html>

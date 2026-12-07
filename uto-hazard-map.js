@@ -12,6 +12,12 @@
       cameraLabel: "宇土市公式：河川ライブカメラ ↗",
       hazardUrl: "https://www.city.uto.lg.jp/article/view/1017/5569.html",
       hazardLabel: "宇土市公式：総合防災マップ ↗",
+      relatedLinks: [
+        { href: "uto-public-services.html", title: "宇土市 公的施設・市民サービス マップ ↗", desc: "市役所・支所・公民館・体育館など全39拠点の場所と開館状況。" },
+        { href: "uto-support.html", title: "宇土市 暮らしの支援・補助金 総合ガイド ↗", desc: "住宅支援・給付金・減免など宇土市の公式支援制度を網羅。" },
+        { href: "uto-housing.html", title: "宇土市 すまいの相談窓口・住まい再建 ↗", desc: "被災住家の応急修理や生活再建支援金の窓口案内。" },
+        { href: "uto-waste.html", title: "宇土市 片付けごみ・災害ごみ仮置場ナビ ↗", desc: "ごみ品目別の持込先施設・仮置場マップ。" }
+      ],
       areas: [
         { label: "宇土中心部", lat: 32.6881, lng: 130.6594, zoom: 14 },
         { label: "緑川・走潟", lat: 32.7120, lng: 130.6550, zoom: 14 },
@@ -84,6 +90,11 @@
       cameraLabel: "国交省：川の防災情報 ↗",
       hazardUrl: "https://www.city.uki.kumamoto.jp/",
       hazardLabel: "宇城市公式ホームページ ↗",
+      relatedLinks: [
+        { href: "uki-public-services.html", title: "宇城市 公的施設・市民サービス マップ ↗", desc: "市役所・支所・公民館など公的施設の場所と開館状況。" },
+        { href: "uki-living-support.html", title: "宇城市 暮らしの支援・補助金 総合ガイド ↗", desc: "宇城市の暮らしの支援・補助金制度を網羅。" },
+        { href: "uki-support.html", title: "宇城市 被災者支援ガイド ↗", desc: "り災証明・住まい・生活再建の支援情報。" }
+      ],
       areas: [
         { label: "松橋中心部", lat: 32.6510, lng: 130.6860, zoom: 14 },
         { label: "小川地区", lat: 32.6070, lng: 130.7060, zoom: 14 },
@@ -128,6 +139,11 @@
       cameraLabel: "八代河川国道事務所（球磨川等） ↗",
       hazardUrl: "https://www.city.yatsushiro.lg.jp/",
       hazardLabel: "八代市公式ホームページ ↗",
+      relatedLinks: [
+        { href: "yatsushiro-public-services.html", title: "八代市 公的施設・市民サービス マップ ↗", desc: "市役所・支所・公民館など公的施設の場所と開館状況。" },
+        { href: "yatsushiro-living-support.html", title: "八代市 暮らしの支援・補助金 総合ガイド ↗", desc: "八代市の暮らしの支援・補助金制度を網羅。" },
+        { href: "yatsushiro-support.html", title: "八代市 被災者応援ガイド ↗", desc: "住まい・生活再建・貸付などの支援情報。" }
+      ],
       areas: [
         { label: "八代中心部", lat: 32.5076, lng: 130.6019, zoom: 14 },
         { label: "球磨川・萩原", lat: 32.4950, lng: 130.6100, zoom: 14 },
@@ -172,6 +188,11 @@
       cameraLabel: "国交省：川の防災情報 ↗",
       hazardUrl: "https://www.town.hikawa.kumamoto.jp/",
       hazardLabel: "氷川町公式ホームページ ↗",
+      relatedLinks: [
+        { href: "hikawa-public-services.html", title: "氷川町 公的施設・市民サービス マップ ↗", desc: "町役場・公民館など公的施設の場所と開館状況。" },
+        { href: "hikawa-living-support.html", title: "氷川町 暮らしの支援・補助金 総合ガイド ↗", desc: "氷川町の暮らしの支援・補助金制度を網羅。" },
+        { href: "hikawa-support.html", title: "氷川町 被災者支援ガイド ↗", desc: "減免・解体・生活再建の支援情報。" }
+      ],
       areas: [
         { label: "氷川町役場・宮原", lat: 32.5831, lng: 130.6714, zoom: 14 },
         { label: "竜北地区", lat: 32.5890, lng: 130.6520, zoom: 14 },
@@ -202,6 +223,11 @@
       cameraLabel: "熊本河川国道事務所（白川・緑川） ↗",
       hazardUrl: "https://www.city.kumamoto.jp/",
       hazardLabel: "熊本市公式ホームページ ↗",
+      relatedLinks: [
+        { href: "kumamoto-living-support.html", title: "熊本市 暮らしの支援・補助金 総合ガイド ↗", desc: "熊本市の暮らしの支援・補助金制度を網羅。" },
+        { href: "kumamoto-support.html", title: "熊本市 被災者支援制度ガイド ↗", desc: "り災証明・住まい・生活再建の支援情報。" },
+        { href: "kumamoto-demolition.html", title: "熊本市 公費解体ガイド ↗", desc: "熊本市の公費解体・自費解体手続き案内。" }
+      ],
       areas: [
         { label: "熊本市中心部（白川）", lat: 32.8031, lng: 130.7079, zoom: 13 },
         { label: "南区（緑川・加勢川）", lat: 32.7350, lng: 130.6850, zoom: 13 },
@@ -263,6 +289,48 @@
 
   function selectCity(cityKey) {
     const city = CITIES[cityKey] || CITIES.uto;
+
+    // 0. パンくず・見出し・宇土市専用PDFセクション更新
+    const bc = document.getElementById("breadcrumbCityLink");
+    if (bc) {
+      bc.href = `municipalities.html?name=${encodeURIComponent(city.name)}`;
+      bc.textContent = city.name;
+    }
+    const mapCityName = document.getElementById("mapCityName");
+    if (mapCityName) mapCityName.textContent = city.name;
+    const riversCityName = document.getElementById("riversCityName");
+    if (riversCityName) riversCityName.textContent = city.name;
+    const relatedCityName = document.getElementById("relatedCityName");
+    if (relatedCityName) relatedCityName.textContent = city.name;
+
+    const utoMapSec = document.getElementById("utoOfficialMapSection");
+    if (utoMapSec) {
+      utoMapSec.style.display = cityKey === "uto" ? "" : "none";
+    }
+
+    const officialLinksGrid = document.getElementById("officialLinksGrid");
+    if (officialLinksGrid) {
+      officialLinksGrid.innerHTML = `
+        <a href="${city.hazardUrl}" target="_blank" rel="noopener" class="nav-link-card">
+          <b>${city.hazardLabel}</b>
+          <span>${city.name}の公式防災・ハザードマップ関連情報ページへ移動します。</span>
+        </a>
+        <a href="shelters.html" class="nav-link-card">
+          <b>熊本県内の避難所開設状況マップ ↗</b>
+          <span>県内の開設中避難所や混雑・受け入れ状況を地図で確認できます。</span>
+        </a>
+      `;
+    }
+
+    const relatedNavGrid = document.getElementById("relatedNavGrid");
+    if (relatedNavGrid && city.relatedLinks) {
+      relatedNavGrid.innerHTML = city.relatedLinks.map((item) => `
+        <a href="${item.href}" class="nav-link-card">
+          <b>${item.title}</b>
+          <span>${item.desc}</span>
+        </a>
+      `).join("");
+    }
 
     // 1. クイックリンク更新
     const jmaWarning = document.getElementById("jmaWarningLink");
