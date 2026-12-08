@@ -9,12 +9,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-24T07:25:04.761Z"
   },
   "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699": {
-    "id": "uki-20261207-7d9d4e13",
-    "htmlPath": "official-articles/uki-20261207-7d9d4e13.html",
-    "title": "2026年12月07日 令和8年熊本地震 関連情報 （12月7日8時00分更新）",
+    "id": "uki-20261208-7d9d4e13",
+    "htmlPath": "official-articles/uki-20261208-7d9d4e13.html",
+    "title": "2026年12月08日 令和8年熊本地震 関連情報 （12月8日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-12-07",
-    "retrievedAt": "2026-12-07T04:54:24.019Z"
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-08T08:51:41.044Z"
   },
   "https://localcms.city.minamata.lg.jp/page4895.html?type=top": {
     "id": "minamata-20261019-81bdc420",
@@ -905,12 +905,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-04T20:11:53.752Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036773/index.html": {
-    "id": "hikawa-20261104-1aa24e96",
-    "htmlPath": "official-articles/hikawa-20261104-1aa24e96.html",
-    "title": "氷川中学校で入浴支援を実施中です",
+    "id": "hikawa-20261208-1aa24e96",
+    "htmlPath": "official-articles/hikawa-20261208-1aa24e96.html",
+    "title": "氷川中学校で入浴支援を実施中です【12/17で終了します】",
     "municipality": "氷川町",
-    "date": "2026-11-04",
-    "retrievedAt": "2026-11-04T01:47:44.932Z"
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-08T08:51:39.084Z"
   },
   "https://www.city.kumamoto.jp/kiji00373095/index.html": {
     "id": "kumamoto-20261207-9db62a5f",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-08T01:00:27.791Z"
+    "retrievedAt": "2026-12-08T08:51:47.080Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-08T01:00:23.538Z"
+    "retrievedAt": "2026-12-08T08:51:42.655Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
@@ -1895,5 +1895,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "甲佐町",
     "date": "2026-12-08",
     "retrievedAt": "2026-12-08T01:00:25.137Z"
+  },
+  "https://www.city.yamaga.kumamoto.jp/kiji0033347/index.html": {
+    "id": "yamaga-20261208-b9aeac52",
+    "htmlPath": "official-articles/yamaga-20261208-b9aeac52.html",
+    "title": "避難支援に互助のチカラを！（避難行動要支援者の支援）",
+    "municipality": "山鹿市",
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-08T08:51:38.080Z"
   }
 };

@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-08T00:35:44.361Z",
+  "generatedAt": "2026-12-08T08:32:17.189Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 863,
-  "displayCandidateCount": 637,
-  "classifiedPageCount": 736,
+  "inputCount": 853,
+  "displayCandidateCount": 628,
+  "classifiedPageCount": 726,
   "categoryReport": {
     "home": {
-      "total": 188,
-      "high": 71,
+      "total": 185,
+      "high": 69,
       "medium": 72,
-      "low": 45
+      "low": 44
     },
     "money": {
-      "total": 270,
-      "high": 60,
-      "medium": 80,
+      "total": 268,
+      "high": 59,
+      "medium": 79,
       "low": 130
     },
     "documents": {
-      "total": 172,
-      "high": 43,
-      "medium": 32,
-      "low": 97
+      "total": 167,
+      "high": 42,
+      "medium": 31,
+      "low": 94
     },
     "health_care": {
-      "total": 60,
+      "total": 61,
       "high": 19,
-      "medium": 41,
+      "medium": 42,
       "low": 0
     },
     "family_education": {
-      "total": 74,
+      "total": 73,
       "high": 12,
-      "medium": 31,
+      "medium": 30,
       "low": 31
     },
     "work_business": {
-      "total": 87,
+      "total": 85,
       "high": 23,
-      "medium": 64,
+      "medium": 62,
       "low": 0
     },
     "agriculture_fishery": {
-      "total": 22,
+      "total": 21,
       "high": 6,
-      "medium": 16,
+      "medium": 15,
       "low": 0
     },
     "daily_life": {
-      "total": 212,
-      "high": 56,
-      "medium": 154,
+      "total": 209,
+      "high": 55,
+      "medium": 152,
       "low": 2
     }
   },
   "municipalityReport": {
     "municipality_kumamoto": {
-      "classified": 71,
-      "displayCandidates": 62,
+      "classified": 70,
+      "displayCandidates": 61,
       "fallback": true
     },
     "municipality_yatsushiro": {
-      "classified": 147,
+      "classified": 146,
       "displayCandidates": 121,
       "fallback": true
     },
@@ -93,7 +93,7 @@
     },
     "municipality_uki": {
       "classified": 104,
-      "displayCandidates": 89,
+      "displayCandidates": 88,
       "fallback": true
     },
     "municipality_amakusa": {
@@ -102,8 +102,8 @@
       "fallback": true
     },
     "municipality_koshi": {
-      "classified": 10,
-      "displayCandidates": 9,
+      "classified": 1,
+      "displayCandidates": 1,
       "fallback": true
     },
     "municipality_misato": {
@@ -142,8 +142,8 @@
       "fallback": true
     },
     "municipality_kosa": {
-      "classified": 39,
-      "displayCandidates": 33,
+      "classified": 40,
+      "displayCandidates": 34,
       "fallback": true
     },
     "municipality_hikawa": {
@@ -163,9 +163,9 @@
     }
   },
   "confidence": {
-    "high": 274,
-    "medium": 363,
-    "low": 99
+    "high": 269,
+    "medium": 359,
+    "low": 98
   },
   "unclassifiedCount": 24,
   "unclassifiedItems": [
@@ -236,7 +236,7 @@
     },
     {
       "municipalityName": "宇土市",
-      "title": "3 令和８年熊本地震に関する県民アンケート 2026年11月20日",
+      "title": "令和８年熊本地震に関する県民アンケート 2026年11月20日",
       "url": "https://www.city.uto.lg.jp/article/view/1016/17536.html"
     },
     {
@@ -591,7 +591,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月04日 【報道機関の皆さまへ】令和8年熊本地震の取材・撮影について",
+      "title": "2026年12月08日 【報道機関の皆さまへ】令和8年熊本地震の取材・撮影について",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2608181",
       "ruleId": "press",
       "ruleLabel": "報道機関向け"
@@ -599,7 +599,7 @@
     {
       "municipalityName": "宇城市",
       "title": "2026年12月08日 令和8年熊本地震 関連情報 （12月8日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
@@ -757,7 +757,7 @@
     "non_official_url": 1,
     "past_disaster_excluded": 1
   },
-  "warningCount": 30,
+  "warningCount": 28,
   "warnings": [
     {
       "code": "HTTP_404_CANDIDATE",
@@ -837,16 +837,6 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_amakusa",
-      "count": 1
-    },
-    {
-      "code": "HTTP_404_CANDIDATE",
-      "municipalityId": "municipality_koshi",
-      "message": "継続回数を確認後に表示除外を判断してください"
-    },
-    {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_koshi",
       "count": 1
     },
     {
