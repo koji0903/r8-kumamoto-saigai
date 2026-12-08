@@ -233,12 +233,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-20T14:39:30.526Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/51/13583.html": {
-    "id": "kosa-20261208-b8cd69a7",
-    "htmlPath": "official-articles/kosa-20261208-b8cd69a7.html",
+    "id": "kosa-20261209-b8cd69a7",
+    "htmlPath": "official-articles/kosa-20261209-b8cd69a7.html",
     "title": "令和8年熊本地震にかかる住家の被害に伴う住まい再建の意向調査",
     "municipality": "甲佐町",
-    "date": "2026-12-08",
-    "retrievedAt": "2026-12-07T22:25:01.119Z"
+    "date": "2026-12-09",
+    "retrievedAt": "2026-12-08T21:07:50.927Z"
   },
   "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314592/index.html": {
     "id": "amakusa-20261105-6f62fce2",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-08T15:11:25.319Z"
+    "retrievedAt": "2026-12-08T21:07:53.679Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-08T15:11:22.669Z"
+    "retrievedAt": "2026-12-08T21:07:52.480Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
@@ -1903,5 +1903,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "山鹿市",
     "date": "2026-12-08",
     "retrievedAt": "2026-12-08T08:51:38.080Z"
+  },
+  "https://www.city.uto.lg.jp/article/view/1307/17571.html": {
+    "id": "uto-20261209-681c5020",
+    "htmlPath": "official-articles/uto-20261209-681c5020.html",
+    "title": "令和８年熊本地震義援金（重傷者）の申請受付について",
+    "municipality": "宇土市",
+    "date": "2026-12-09",
+    "retrievedAt": "2026-12-08T21:07:49.560Z"
   }
 };

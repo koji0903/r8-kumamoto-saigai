@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-08T15:11:15.415Z",
-  "officialCheckedAt": "12/9 00:11",
+  "retrievedAt": "2026-12-08T21:07:40.051Z",
+  "officialCheckedAt": "12/9 06:07",
   "siteTopics": [
     {
       "date": "2026-12-07",
@@ -96,6 +96,26 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "令和８年熊本地震義援金（重傷者）の申請受付について",
+      "url": "https://www.city.uto.lg.jp/article/view/1307/17571.html",
+      "date": "2026-12-09",
+      "time": null,
+      "category": "支援・制度",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261209-681c5020",
+      "archiveUrl": "official-articles/uto-20261209-681c5020.html"
+    },
+    {
+      "title": "令和8年熊本地震にかかる住家の被害に伴う住まい再建の意向調査",
+      "url": "https://www.town.kosa.lg.jp/q/aview/51/13583.html",
+      "date": "2026-12-09",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "甲佐町",
+      "archiveId": "kosa-20261209-b8cd69a7",
+      "archiveUrl": "official-articles/kosa-20261209-b8cd69a7.html"
+    },
+    {
       "title": "避難支援に互助のチカラを！（避難行動要支援者の支援）",
       "url": "https://www.city.yamaga.kumamoto.jp/kiji0033347/index.html",
       "date": "2026-12-08",
@@ -136,16 +156,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uki-20261208-7d9d4e13.html"
     },
     {
-      "title": "【国補助事業】小規模事業者持続化補助金＜一般型 災害支援枠（令和8年熊本地震）＞",
-      "url": "https://www.city.uto.lg.jp/article/view/1321/16936.html",
-      "date": "2026-12-08",
-      "time": null,
-      "category": "支援・制度",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261208-285e040d",
-      "archiveUrl": "official-articles/uto-20261208-285e040d.html"
-    },
-    {
       "title": "コミュニティバスについて",
       "url": "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1022",
       "date": "2026-12-08",
@@ -184,16 +194,6 @@ window.HOME_TOPICS = {
       "municipality": "大津町",
       "archiveId": "muni-20261207-a06d5626",
       "archiveUrl": "official-articles/muni-20261207-a06d5626.html"
-    },
-    {
-      "title": "令和8年熊本地震災害支援情報まとめ(12/7更新)",
-      "url": "https://www.town.kosa.lg.jp/q/aview/55/13531.html",
-      "date": "2026-12-07",
-      "time": null,
-      "category": "支援・制度",
-      "municipality": "甲佐町",
-      "archiveId": "kosa-20261207-32aecc34",
-      "archiveUrl": "official-articles/kosa-20261207-32aecc34.html"
     },
     {
       "title": "令和8年熊本地震に係る賃貸型応急住宅（みなし仮設）について",
