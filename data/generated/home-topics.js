@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-08T08:51:26.219Z",
-  "officialCheckedAt": "12/8 17:51",
+  "retrievedAt": "2026-12-08T15:11:15.415Z",
+  "officialCheckedAt": "12/9 00:11",
   "siteTopics": [
     {
       "date": "2026-12-07",
@@ -156,16 +156,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/mifune-20261208-099d79e3.html"
     },
     {
-      "title": "令和8年熊本地震にかかる住家の被害に伴う住まい再建の意向調査",
-      "url": "https://www.town.kosa.lg.jp/q/aview/51/13583.html",
-      "date": "2026-12-08",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "甲佐町",
-      "archiveId": "kosa-20261208-b8cd69a7",
-      "archiveUrl": "official-articles/kosa-20261208-b8cd69a7.html"
-    },
-    {
       "title": "令和8年熊本地震における災害義援金の配分について",
       "url": "https://www.city.kumamoto.jp/kiji00373095/index.html",
       "date": "2026-12-07",
@@ -194,6 +184,16 @@ window.HOME_TOPICS = {
       "municipality": "大津町",
       "archiveId": "muni-20261207-a06d5626",
       "archiveUrl": "official-articles/muni-20261207-a06d5626.html"
+    },
+    {
+      "title": "令和8年熊本地震災害支援情報まとめ(12/7更新)",
+      "url": "https://www.town.kosa.lg.jp/q/aview/55/13531.html",
+      "date": "2026-12-07",
+      "time": null,
+      "category": "支援・制度",
+      "municipality": "甲佐町",
+      "archiveId": "kosa-20261207-32aecc34",
+      "archiveUrl": "official-articles/kosa-20261207-32aecc34.html"
     },
     {
       "title": "令和8年熊本地震に係る賃貸型応急住宅（みなし仮設）について",

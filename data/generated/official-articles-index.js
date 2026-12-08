@@ -785,12 +785,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-31T19:41:43.945Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/55/13531.html": {
-    "id": "kosa-20261102-32aecc34",
-    "htmlPath": "official-articles/kosa-20261102-32aecc34.html",
-    "title": "令和8年熊本地震災害支援情報まとめ(11/2更新)",
+    "id": "kosa-20261207-32aecc34",
+    "htmlPath": "official-articles/kosa-20261207-32aecc34.html",
+    "title": "令和8年熊本地震災害支援情報まとめ(12/7更新)",
     "municipality": "甲佐町",
-    "date": "2026-11-02",
-    "retrievedAt": "2026-11-02T06:41:18.364Z"
+    "date": "2026-12-07",
+    "retrievedAt": "2026-12-08T15:11:24.152Z"
   },
   "https://www.city.kumamoto.jp/kiji00372368/index.html": {
     "id": "kumamoto-20261102-f3640958",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-08T08:51:47.080Z"
+    "retrievedAt": "2026-12-08T15:11:25.319Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-08T08:51:42.655Z"
+    "retrievedAt": "2026-12-08T15:11:22.669Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
