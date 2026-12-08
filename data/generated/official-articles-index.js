@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261207-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261207-bad1de7e.html",
+    "id": "yatsushiro-20261208-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261208-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-07",
-    "retrievedAt": "2026-12-07T14:30:18.321Z"
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-08T01:00:19.471Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -377,12 +377,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-22T17:36:11.066Z"
   },
   "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699": {
-    "id": "uki-20261112-7912efae",
-    "htmlPath": "official-articles/uki-20261112-7912efae.html",
-    "title": "2026年11月12日 令和8年熊本地震 関連情報 （11月12日13時00分更新）",
+    "id": "uki-20261208-7912efae",
+    "htmlPath": "official-articles/uki-20261208-7912efae.html",
+    "title": "2026年12月08日 令和8年熊本地震 関連情報 （12月8日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-11-12",
-    "retrievedAt": "2026-11-12T11:49:11.342Z"
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-08T01:00:21.681Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036849/index.html": {
     "id": "hikawa-20261023-2e7c12ab",
@@ -1449,12 +1449,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-24T07:25:11.631Z"
   },
   "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html": {
-    "id": "muni-20261204-a06d5626",
-    "htmlPath": "official-articles/muni-20261204-a06d5626.html",
+    "id": "muni-20261207-a06d5626",
+    "htmlPath": "official-articles/muni-20261207-a06d5626.html",
     "title": "令和８年熊本地震に関する県民アンケートについて",
     "municipality": "大津町",
-    "date": "2026-12-04",
-    "retrievedAt": "2026-12-07T04:54:25.048Z"
+    "date": "2026-12-07",
+    "retrievedAt": "2026-12-08T01:00:26.350Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/102/13787.html": {
     "id": "kosa-20261124-3115ae84",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-07T22:25:02.116Z"
+    "retrievedAt": "2026-12-08T01:00:27.791Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,6 +1886,14 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-07T22:24:59.772Z"
+    "retrievedAt": "2026-12-08T01:00:23.538Z"
+  },
+  "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
+    "id": "kosa-20261208-447fc8e8",
+    "htmlPath": "official-articles/kosa-20261208-447fc8e8.html",
+    "title": "令和8年熊本地震における住宅の応急修理の申し込みについて",
+    "municipality": "甲佐町",
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-08T01:00:25.137Z"
   }
 };
