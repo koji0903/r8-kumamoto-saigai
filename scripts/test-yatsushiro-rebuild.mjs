@@ -24,8 +24,8 @@ for (const url of officialUrls) {
 // 2. 重要な制度数値（上限額・期間・電話番号）の検査
 assert.ok(html.includes("300万円"), "最大支給額300万円の記載が必要です");
 assert.ok(html.includes("225万円"), "単数世帯最大支給額225万円の記載が必要です");
-assert.ok(html.includes("13か月"), "基礎支援金期限（13か月）の記載が必要です");
-assert.ok(html.includes("37か月"), "加算支援金期限（37か月）の記載が必要です");
+assert.ok(html.includes("2027年9月9日"), "基礎支援金期限（2027年9月9日）の記載が必要です");
+assert.ok(html.includes("2028年9月11日"), "加算支援金期限（2028年9月11日）の記載が必要です");
 assert.ok(html.includes("0965-33-8722"), "生活援護課直通電話番号が必要です");
 assert.ok(html.includes("tel:0965338722"), "生活援護課への発信リンクが必要です");
 
@@ -48,7 +48,7 @@ assert.ok(html.includes('href="yatsushiro-support.html"'), "yatsushiro-support.h
 assert.ok(html.includes('href="municipalities.html?name=八代市"'), "八代市ダッシュボードへの導線が必要です");
 
 const yatsushiroSupport = read("yatsushiro-support.html");
-assert.ok(yatsushiroSupport.includes("yatsushiro-rebuild.html"), "yatsushiro-support.html から本ガイドへのリンクが必要です");
+assert.ok(yatsushiroSupport.includes("https://www.city.yatsushiro.lg.jp/kiji00326937/"), "yatsushiro-support.html から八代市公式地震専用ページへのリンクが必要です");
 
 const siteTopics = JSON.parse(read("sources/site-topics.json"));
 assert.ok(siteTopics.some(t => t.url === "yatsushiro-rebuild.html"), "sources/site-topics.json に yatsushiro-rebuild.html が登録されている必要があります");
