@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-09T08:15:19.498Z",
+  "generatedAt": "2026-12-09T17:41:37.041Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-09T07:54:01.650Z",
-    "inputCount": 851,
-    "classifiedPageCount": 724,
-    "displayCandidateCount": 627,
+    "generatedAt": "2026-12-09T17:16:03.967Z",
+    "inputCount": 852,
+    "classifiedPageCount": 725,
+    "displayCandidateCount": 628,
     "deltaFromPrevious": {
       "inputCount": 1,
       "classifiedPageCount": 1,
-      "unclassifiedCount": 0
+      "unclassifiedCount": 1
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 9,
       "limitHours": 336
     }
   },
@@ -71,8 +71,8 @@
         "fallback": true
       },
       "municipality_amakusa": {
-        "classified": 21,
-        "displayCandidates": 19,
+        "classified": 22,
+        "displayCandidates": 20,
         "fallback": true
       },
       "municipality_koshi": {
@@ -138,10 +138,10 @@
     },
     "categoryReport": {
       "home": {
-        "total": 184,
+        "total": 185,
         "high": 67,
         "medium": 73,
-        "low": 44
+        "low": 45
       },
       "money": {
         "total": 267,
@@ -150,8 +150,8 @@
         "low": 129
       },
       "documents": {
-        "total": 165,
-        "high": 42,
+        "total": 166,
+        "high": 43,
         "medium": 31,
         "low": 92
       },
@@ -187,11 +187,11 @@
       }
     },
     "confidence": {
-      "high": 267,
+      "high": 268,
       "medium": 360,
       "low": 97
     },
-    "unclassifiedCount": 24,
+    "unclassifiedCount": 25,
     "excludedCount": 40,
     "overrideCount": 2
   },
@@ -333,7 +333,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kamiamakusa",
-      "count": 2
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -413,7 +413,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 4
+      "count": 3
     }
   ],
   "strictSources": {

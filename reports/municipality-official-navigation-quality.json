@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-09T07:54:01.650Z",
+  "generatedAt": "2026-12-09T17:16:03.967Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 851,
-  "displayCandidateCount": 627,
-  "classifiedPageCount": 724,
+  "inputCount": 852,
+  "displayCandidateCount": 628,
+  "classifiedPageCount": 725,
   "categoryReport": {
     "home": {
-      "total": 184,
+      "total": 185,
       "high": 67,
       "medium": 73,
-      "low": 44
+      "low": 45
     },
     "money": {
       "total": 267,
@@ -19,8 +19,8 @@
       "low": 129
     },
     "documents": {
-      "total": 165,
-      "high": 42,
+      "total": 166,
+      "high": 43,
       "medium": 31,
       "low": 92
     },
@@ -97,8 +97,8 @@
       "fallback": true
     },
     "municipality_amakusa": {
-      "classified": 21,
-      "displayCandidates": 19,
+      "classified": 22,
+      "displayCandidates": 20,
       "fallback": true
     },
     "municipality_koshi": {
@@ -163,11 +163,11 @@
     }
   },
   "confidence": {
-    "high": 267,
+    "high": 268,
     "medium": 360,
     "low": 97
   },
-  "unclassifiedCount": 24,
+  "unclassifiedCount": 25,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -251,8 +251,13 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年11月16日 【職員募集】被災市町任期付職員合同採用試験実施 宇城市（事務職）を募集します",
+      "title": "【職員募集】被災市町任期付職員合同採用試験実施 宇城市（事務職）を募集します",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2655703"
+    },
+    {
+      "municipalityName": "宇城市",
+      "title": "①熊本県被災市町任期付職員合同採用試験申込書（共通様式１） (Word 62KB)",
+      "url": "https://www.city.uki.kumamoto.jp/resource.php?e=5612d1560d7d0f536e80d1f235c57934bd22d1b32a2004ed3c154cf00c6ace9072880ca62ab1fb70e6e0563a1b66bb5b"
     },
     {
       "municipalityName": "美里町",
@@ -290,7 +295,7 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 63,
+  "outOfScopeCount": 62,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 11,
@@ -300,7 +305,6 @@
     "overall_guide": 5,
     "hq_meeting_material": 3,
     "index_page": 14,
-    "event_notice": 1,
     "mutual_aid": 1,
     "weather_warning": 2,
     "mayor_message": 1,
@@ -413,13 +417,6 @@
       "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
-    },
-    {
-      "municipalityName": "八代市",
-      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
-      "ruleId": "event_notice",
-      "ruleLabel": "行事の開催・延期"
     },
     {
       "municipalityName": "八代市",
@@ -817,7 +814,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kamiamakusa",
-      "count": 2
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -897,9 +894,9 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 4
+      "count": 3
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 723
+  "previousClassifiedPageCount": 724
 }

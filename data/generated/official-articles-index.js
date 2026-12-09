@@ -233,12 +233,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-20T14:39:30.526Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/51/13583.html": {
-    "id": "kosa-20261209-b8cd69a7",
-    "htmlPath": "official-articles/kosa-20261209-b8cd69a7.html",
+    "id": "kosa-20261210-b8cd69a7",
+    "htmlPath": "official-articles/kosa-20261210-b8cd69a7.html",
     "title": "令和8年熊本地震にかかる住家の被害に伴う住まい再建の意向調査",
     "municipality": "甲佐町",
-    "date": "2026-12-09",
-    "retrievedAt": "2026-12-08T21:07:50.927Z"
+    "date": "2026-12-10",
+    "retrievedAt": "2026-12-09T17:41:03.929Z"
   },
   "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314592/index.html": {
     "id": "amakusa-20261105-6f62fce2",
@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261208-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261208-bad1de7e.html",
+    "id": "yatsushiro-20261209-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261209-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-08",
-    "retrievedAt": "2026-12-08T01:00:19.471Z"
+    "date": "2026-12-09",
+    "retrievedAt": "2026-12-09T17:41:05.049Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-09T08:15:01.080Z"
+    "retrievedAt": "2026-12-09T17:41:12.984Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1865,12 +1865,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-12-07T04:54:27.639Z"
   },
   "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/6348.html": {
-    "id": "kamiamakusa-20261207-060b68d8",
-    "htmlPath": "official-articles/kamiamakusa-20261207-060b68d8.html",
+    "id": "kamiamakusa-20261204-060b68d8",
+    "htmlPath": "official-articles/kamiamakusa-20261204-060b68d8.html",
     "title": "上天草市指定給水装置工事事業者一覧",
     "municipality": "上天草市",
-    "date": "2026-12-07",
-    "retrievedAt": "2026-12-07T14:30:23.541Z"
+    "date": "2026-12-04",
+    "retrievedAt": "2026-12-09T17:41:11.388Z"
   },
   "https://www.city.uto.lg.jp/article/view/1321/16936.html": {
     "id": "uto-20261208-285e040d",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-09T08:14:59.645Z"
+    "retrievedAt": "2026-12-09T17:41:09.863Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
@@ -1927,5 +1927,21 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "山鹿市",
     "date": "2026-12-09",
     "retrievedAt": "2026-12-09T08:14:53.694Z"
+  },
+  "https://www.city.uki.kumamoto.jp/toppage/important/2655703": {
+    "id": "uki-20261210-949da687",
+    "htmlPath": "official-articles/uki-20261210-949da687.html",
+    "title": "【職員募集】被災市町任期付職員合同採用試験実施 宇城市（事務職）を募集します",
+    "municipality": "宇城市",
+    "date": "2026-12-10",
+    "retrievedAt": "2026-12-09T17:41:02.461Z"
+  },
+  "https://www.city.amakusa.kumamoto.jp/kiji00315008/index.html": {
+    "id": "amakusa-20261209-9d4028cf",
+    "htmlPath": "official-articles/amakusa-20261209-9d4028cf.html",
+    "title": "令和8年熊本地震における「り災証明書・被災証明書」の申請期限",
+    "municipality": "天草市",
+    "date": "2026-12-09",
+    "retrievedAt": "2026-12-09T17:41:06.569Z"
   }
 };
