@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-08T22:27:56.786Z",
+  "generatedAt": "2026-12-09T07:54:01.650Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 850,
-  "displayCandidateCount": 625,
-  "classifiedPageCount": 723,
+  "inputCount": 851,
+  "displayCandidateCount": 627,
+  "classifiedPageCount": 724,
   "categoryReport": {
     "home": {
-      "total": 183,
+      "total": 184,
       "high": 67,
-      "medium": 72,
+      "medium": 73,
       "low": 44
     },
     "money": {
-      "total": 268,
+      "total": 267,
       "high": 59,
       "medium": 79,
-      "low": 130
+      "low": 129
     },
     "documents": {
       "total": 165,
@@ -31,8 +31,8 @@
       "low": 0
     },
     "family_education": {
-      "total": 73,
-      "high": 12,
+      "total": 74,
+      "high": 13,
       "medium": 30,
       "low": 31
     },
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 208,
+      "total": 209,
       "high": 54,
-      "medium": 152,
+      "medium": 153,
       "low": 2
     }
   },
@@ -72,8 +72,8 @@
       "fallback": true
     },
     "municipality_yamaga": {
-      "classified": 12,
-      "displayCandidates": 11,
+      "classified": 13,
+      "displayCandidates": 12,
       "fallback": true
     },
     "municipality_kikuchi": {
@@ -93,7 +93,7 @@
     },
     "municipality_uki": {
       "classified": 104,
-      "displayCandidates": 88,
+      "displayCandidates": 89,
       "fallback": true
     },
     "municipality_amakusa": {
@@ -163,9 +163,9 @@
     }
   },
   "confidence": {
-    "high": 266,
-    "medium": 359,
-    "low": 98
+    "high": 267,
+    "medium": 360,
+    "low": 97
   },
   "unclassifiedCount": 24,
   "unclassifiedItems": [
@@ -598,7 +598,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月08日 令和8年熊本地震 関連情報 （12月8日8時00分更新）",
+      "title": "2026年12月09日 令和8年熊本地震 関連情報 （12月9日8時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -827,7 +827,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 5
+      "count": 4
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -897,7 +897,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 3
+      "count": 4
     }
   ],
   "errors": [],

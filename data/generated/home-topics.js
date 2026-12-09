@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-08T22:50:04.233Z",
-  "officialCheckedAt": "12/9 07:50",
+  "retrievedAt": "2026-12-09T08:14:45.416Z",
+  "officialCheckedAt": "12/9 17:14",
   "siteTopics": [
     {
       "date": "2026-12-07",
@@ -96,6 +96,46 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "指定給水装置工事事業者一覧",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji0032223/index.html",
+      "date": "2026-12-09",
+      "time": "16:24",
+      "category": "ライフライン",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261209-270d152f",
+      "archiveUrl": "official-articles/yatsushiro-20261209-270d152f.html"
+    },
+    {
+      "title": "令和８年熊本地震による被災家屋等の解体・撤去（公費解体・自費解体の費用償還）の申請受付",
+      "url": "https://www.city.yamaga.kumamoto.jp/kiji0033335/index.html",
+      "date": "2026-12-09",
+      "time": "14:36",
+      "category": "その他",
+      "municipality": "山鹿市",
+      "archiveId": "yamaga-20261209-97ec42e1",
+      "archiveUrl": "official-articles/yamaga-20261209-97ec42e1.html"
+    },
+    {
+      "title": "【令和8年熊本地震】被災した住宅用井戸の応急修理を支援します",
+      "url": "https://www.city.kumamoto.jp/kiji00373033/index.html",
+      "date": "2026-12-09",
+      "time": "13:16",
+      "category": "住まい・証明",
+      "municipality": "熊本市",
+      "archiveId": "kumamoto-20261209-9feaae2c",
+      "archiveUrl": "official-articles/kumamoto-20261209-9feaae2c.html"
+    },
+    {
+      "title": "2026年12月09日 令和8年熊本地震 関連情報 （12月9日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
+      "date": "2026-12-09",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261209-7d9d4e13",
+      "archiveUrl": "official-articles/uki-20261209-7d9d4e13.html"
+    },
+    {
       "title": "令和８年熊本地震義援金（重傷者）の申請受付について",
       "url": "https://www.city.uto.lg.jp/article/view/1307/17571.html",
       "date": "2026-12-09",
@@ -116,26 +156,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kosa-20261209-b8cd69a7.html"
     },
     {
-      "title": "避難支援に互助のチカラを！（避難行動要支援者の支援）",
-      "url": "https://www.city.yamaga.kumamoto.jp/kiji0033347/index.html",
-      "date": "2026-12-08",
-      "time": "17:21",
-      "category": "避難・安全",
-      "municipality": "山鹿市",
-      "archiveId": "yamaga-20261208-b9aeac52",
-      "archiveUrl": "official-articles/yamaga-20261208-b9aeac52.html"
-    },
-    {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-08",
-      "time": "17:10",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261208-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261208-bad1de7e.html"
-    },
-    {
       "title": "氷川中学校で入浴支援を実施中です【12/17で終了します】",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036773/index.html",
       "date": "2026-12-08",
@@ -146,14 +166,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/hikawa-20261208-1aa24e96.html"
     },
     {
-      "title": "2026年12月08日 令和8年熊本地震 関連情報 （12月8日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
+      "title": "令和８年熊本地震に関する県民アンケートについて",
+      "url": "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html",
       "date": "2026-12-08",
-      "time": "08:00",
+      "time": null,
       "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261208-7d9d4e13",
-      "archiveUrl": "official-articles/uki-20261208-7d9d4e13.html"
+      "municipality": "大津町",
+      "archiveId": "muni-20261208-a06d5626",
+      "archiveUrl": "official-articles/muni-20261208-a06d5626.html"
     },
     {
       "title": "コミュニティバスについて",
@@ -166,16 +186,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/mifune-20261208-099d79e3.html"
     },
     {
-      "title": "令和8年熊本地震における災害義援金の配分について",
-      "url": "https://www.city.kumamoto.jp/kiji00373095/index.html",
-      "date": "2026-12-07",
-      "time": "10:13",
-      "category": "支援・制度",
-      "municipality": "熊本市",
-      "archiveId": "kumamoto-20261207-9db62a5f",
-      "archiveUrl": "official-articles/kumamoto-20261207-9db62a5f.html"
-    },
-    {
       "title": "上天草市指定給水装置工事事業者一覧",
       "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/6348.html",
       "date": "2026-12-07",
@@ -184,16 +194,6 @@ window.HOME_TOPICS = {
       "municipality": "上天草市",
       "archiveId": "kamiamakusa-20261207-060b68d8",
       "archiveUrl": "official-articles/kamiamakusa-20261207-060b68d8.html"
-    },
-    {
-      "title": "令和８年熊本地震に関する県民アンケートについて",
-      "url": "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html",
-      "date": "2026-12-07",
-      "time": null,
-      "category": "その他",
-      "municipality": "大津町",
-      "archiveId": "muni-20261207-a06d5626",
-      "archiveUrl": "official-articles/muni-20261207-a06d5626.html"
     },
     {
       "title": "令和8年熊本地震に係る賃貸型応急住宅（みなし仮設）について",

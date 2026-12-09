@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T22:50:36.891Z",
+  "generatedAt": "2026-12-09T08:15:19.498Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-08T22:27:56.786Z",
-    "inputCount": 850,
-    "classifiedPageCount": 723,
-    "displayCandidateCount": 625,
+    "generatedAt": "2026-12-09T07:54:01.650Z",
+    "inputCount": 851,
+    "classifiedPageCount": 724,
+    "displayCandidateCount": 627,
     "deltaFromPrevious": {
       "inputCount": 1,
-      "classifiedPageCount": 0,
+      "classifiedPageCount": 1,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 8,
+      "ageHours": 0,
       "limitHours": 336
     }
   },
@@ -46,8 +46,8 @@
         "fallback": true
       },
       "municipality_yamaga": {
-        "classified": 12,
-        "displayCandidates": 11,
+        "classified": 13,
+        "displayCandidates": 12,
         "fallback": true
       },
       "municipality_kikuchi": {
@@ -67,7 +67,7 @@
       },
       "municipality_uki": {
         "classified": 104,
-        "displayCandidates": 88,
+        "displayCandidates": 89,
         "fallback": true
       },
       "municipality_amakusa": {
@@ -138,16 +138,16 @@
     },
     "categoryReport": {
       "home": {
-        "total": 183,
+        "total": 184,
         "high": 67,
-        "medium": 72,
+        "medium": 73,
         "low": 44
       },
       "money": {
-        "total": 268,
+        "total": 267,
         "high": 59,
         "medium": 79,
-        "low": 130
+        "low": 129
       },
       "documents": {
         "total": 165,
@@ -162,8 +162,8 @@
         "low": 0
       },
       "family_education": {
-        "total": 73,
-        "high": 12,
+        "total": 74,
+        "high": 13,
         "medium": 30,
         "low": 31
       },
@@ -180,16 +180,16 @@
         "low": 0
       },
       "daily_life": {
-        "total": 208,
+        "total": 209,
         "high": 54,
-        "medium": 152,
+        "medium": 153,
         "low": 2
       }
     },
     "confidence": {
-      "high": 266,
-      "medium": 359,
-      "low": 98
+      "high": 267,
+      "medium": 360,
+      "low": 97
     },
     "unclassifiedCount": 24,
     "excludedCount": 40,
@@ -236,7 +236,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:456cd1397c7f1019d5e18ff97ea3453833f2fc33a56649105eafefb1ae3b66a5",
+        "currentHash": "sha256:33abbf9e1bbef6cc1eb04b3d7bf95b30514bb1c06575484ec5e222fbd7233cf6",
         "verificationStatus": "needs_review"
       }
     },
@@ -343,7 +343,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 5
+      "count": 4
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -413,7 +413,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 3
+      "count": 4
     }
   ],
   "strictSources": {
@@ -449,7 +449,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:456cd1397c7f1019d5e18ff97ea3453833f2fc33a56649105eafefb1ae3b66a5",
+        "currentHash": "sha256:33abbf9e1bbef6cc1eb04b3d7bf95b30514bb1c06575484ec5e222fbd7233cf6",
         "verificationStatus": "needs_review"
       },
       {

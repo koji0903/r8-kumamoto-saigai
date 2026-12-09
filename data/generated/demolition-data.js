@@ -5,8 +5,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-08T22:50:04.233Z",
-    "officialCheckedAt": "12/9 07:50"
+    "retrievedAt": "2026-12-09T08:14:45.416Z",
+    "officialCheckedAt": "12/9 17:14"
   },
   "alerts": [
     {
@@ -65,6 +65,16 @@ window.DEMOLITION_DATA = {
     }
   ],
   "recentOfficialUpdates": [
+    {
+      "municipality": "山鹿市",
+      "date": "2026-12-09",
+      "time": "14:36",
+      "title": "令和８年熊本地震による被災家屋等の解体・撤去（公費解体・自費解体の費用償還）の申請受付",
+      "url": "https://www.city.yamaga.kumamoto.jp/kiji0033335/index.html",
+      "category": "その他",
+      "archiveId": "yamaga-20261209-97ec42e1",
+      "archiveUrl": "official-articles/yamaga-20261209-97ec42e1.html"
+    },
     {
       "municipality": "甲佐町",
       "date": "2026-12-07",
@@ -214,16 +224,6 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null
-    },
-    {
-      "municipality": "西原村",
-      "date": "2026-10-01",
-      "time": "00:00",
-      "title": "令和8年熊本地震で被災した家屋等の解体・撤去について（公費解体）",
-      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html",
-      "category": "その他",
-      "archiveId": "nishihara-20261030-820ba7e1",
-      "archiveUrl": "official-articles/nishihara-20261030-820ba7e1.html"
     }
   ],
   "municipalities": [
