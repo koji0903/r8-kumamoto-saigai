@@ -5,8 +5,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-10T01:57:38.661Z",
-    "officialCheckedAt": "12/10 10:57"
+    "retrievedAt": "2026-12-10T11:55:10.228Z",
+    "officialCheckedAt": "12/10 20:55"
   },
   "alerts": [
     {
@@ -67,13 +67,13 @@ window.DEMOLITION_DATA = {
   "recentOfficialUpdates": [
     {
       "municipality": "山鹿市",
-      "date": "2026-12-09",
-      "time": "14:36",
+      "date": "2026-12-10",
+      "time": "16:59",
       "title": "令和８年熊本地震による被災家屋等の解体・撤去（公費解体・自費解体の費用償還）の申請受付",
       "url": "https://www.city.yamaga.kumamoto.jp/kiji0033335/index.html",
       "category": "その他",
-      "archiveId": "yamaga-20261209-97ec42e1",
-      "archiveUrl": "official-articles/yamaga-20261209-97ec42e1.html"
+      "archiveId": "yamaga-20261210-97ec42e1",
+      "archiveUrl": "official-articles/yamaga-20261210-97ec42e1.html"
     },
     {
       "municipality": "甲佐町",

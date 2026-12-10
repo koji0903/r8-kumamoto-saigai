@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-10T01:35:11.898Z",
+  "generatedAt": "2026-12-10T11:32:46.228Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 855,
+  "inputCount": 854,
   "displayCandidateCount": 630,
-  "classifiedPageCount": 727,
+  "classifiedPageCount": 725,
   "categoryReport": {
     "home": {
-      "total": 186,
-      "high": 67,
-      "medium": 74,
+      "total": 184,
+      "high": 66,
+      "medium": 73,
       "low": 45
     },
     "money": {
-      "total": 268,
+      "total": 266,
       "high": 60,
       "medium": 79,
-      "low": 129
+      "low": 127
     },
     "documents": {
-      "total": 166,
-      "high": 43,
+      "total": 165,
+      "high": 44,
       "medium": 31,
-      "low": 92
+      "low": 90
     },
     "health_care": {
-      "total": 62,
+      "total": 63,
       "high": 19,
-      "medium": 43,
+      "medium": 44,
       "low": 0
     },
     "family_education": {
@@ -87,12 +87,12 @@
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 31,
-      "displayCandidates": 30,
+      "classified": 32,
+      "displayCandidates": 31,
       "fallback": true
     },
     "municipality_uki": {
-      "classified": 104,
+      "classified": 103,
       "displayCandidates": 89,
       "fallback": true
     },
@@ -132,8 +132,8 @@
       "fallback": true
     },
     "municipality_kashima": {
-      "classified": 23,
-      "displayCandidates": 20,
+      "classified": 21,
+      "displayCandidates": 18,
       "fallback": true
     },
     "municipality_mashiki": {
@@ -148,7 +148,7 @@
     },
     "municipality_hikawa": {
       "classified": 58,
-      "displayCandidates": 49,
+      "displayCandidates": 50,
       "fallback": true
     },
     "municipality_ashikita": {
@@ -165,7 +165,7 @@
   "confidence": {
     "high": 269,
     "medium": 361,
-    "low": 97
+    "low": 95
   },
   "unclassifiedCount": 25,
   "unclassifiedItems": [
@@ -304,8 +304,8 @@
     "budget_notice": 3,
     "hq_meeting_material": 3,
     "event_notice": 1,
-    "index_page": 14,
     "overall_guide": 5,
+    "index_page": 14,
     "mutual_aid": 1,
     "weather_warning": 2,
     "mayor_message": 1,
@@ -414,13 +414,6 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
-    },
-    {
-      "municipalityName": "八代市",
       "title": "令和８年熊本地震関連「被災者応援ガイドブック」について",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
       "ruleId": "overall_guide",
@@ -430,6 +423,13 @@
       "municipalityName": "八代市",
       "title": "令和8年熊本地震 関連情報",
       "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
+    },
+    {
+      "municipalityName": "八代市",
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
@@ -756,10 +756,10 @@
       "ruleLabel": "広報紙・その配布"
     }
   ],
-  "excludedCount": 40,
+  "excludedCount": 41,
   "excludedByType": {
     "duplicate_url": 38,
-    "non_official_url": 1,
+    "non_official_url": 2,
     "past_disaster_excluded": 1
   },
   "warningCount": 28,
@@ -906,5 +906,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 725
+  "previousClassifiedPageCount": 727
 }

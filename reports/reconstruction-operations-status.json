@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T01:58:07.445Z",
+  "generatedAt": "2026-12-10T11:56:03.775Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-10T01:35:11.898Z",
-    "inputCount": 855,
-    "classifiedPageCount": 727,
+    "generatedAt": "2026-12-10T11:32:46.228Z",
+    "inputCount": 854,
+    "classifiedPageCount": 725,
     "displayCandidateCount": 630,
     "deltaFromPrevious": {
-      "inputCount": 2,
-      "classifiedPageCount": 2,
+      "inputCount": -1,
+      "classifiedPageCount": -2,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 18,
+      "ageHours": 0,
       "limitHours": 336
     }
   },
@@ -61,12 +61,12 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 31,
-        "displayCandidates": 30,
+        "classified": 32,
+        "displayCandidates": 31,
         "fallback": true
       },
       "municipality_uki": {
-        "classified": 104,
+        "classified": 103,
         "displayCandidates": 89,
         "fallback": true
       },
@@ -106,8 +106,8 @@
         "fallback": true
       },
       "municipality_kashima": {
-        "classified": 23,
-        "displayCandidates": 20,
+        "classified": 21,
+        "displayCandidates": 18,
         "fallback": true
       },
       "municipality_mashiki": {
@@ -122,7 +122,7 @@
       },
       "municipality_hikawa": {
         "classified": 58,
-        "displayCandidates": 49,
+        "displayCandidates": 50,
         "fallback": true
       },
       "municipality_ashikita": {
@@ -138,27 +138,27 @@
     },
     "categoryReport": {
       "home": {
-        "total": 186,
-        "high": 67,
-        "medium": 74,
+        "total": 184,
+        "high": 66,
+        "medium": 73,
         "low": 45
       },
       "money": {
-        "total": 268,
+        "total": 266,
         "high": 60,
         "medium": 79,
-        "low": 129
+        "low": 127
       },
       "documents": {
-        "total": 166,
-        "high": 43,
+        "total": 165,
+        "high": 44,
         "medium": 31,
-        "low": 92
+        "low": 90
       },
       "health_care": {
-        "total": 62,
+        "total": 63,
         "high": 19,
-        "medium": 43,
+        "medium": 44,
         "low": 0
       },
       "family_education": {
@@ -189,10 +189,10 @@
     "confidence": {
       "high": 269,
       "medium": 361,
-      "low": 97
+      "low": 95
     },
     "unclassifiedCount": 25,
-    "excludedCount": 40,
+    "excludedCount": 41,
     "overrideCount": 2
   },
   "actions": [
@@ -236,7 +236,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:33abbf9e1bbef6cc1eb04b3d7bf95b30514bb1c06575484ec5e222fbd7233cf6",
+        "currentHash": "sha256:ea1b485bf45b5b93ac6366f99d368a6aa18ab65d9077f2c5e599b496980d752b",
         "verificationStatus": "needs_review"
       }
     },
@@ -449,7 +449,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:33abbf9e1bbef6cc1eb04b3d7bf95b30514bb1c06575484ec5e222fbd7233cf6",
+        "currentHash": "sha256:ea1b485bf45b5b93ac6366f99d368a6aa18ab65d9077f2c5e599b496980d752b",
         "verificationStatus": "needs_review"
       },
       {
