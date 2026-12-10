@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-10T11:55:10.228Z",
-  "officialCheckedAt": "12/10 20:55",
+  "retrievedAt": "2026-12-10T19:14:44.903Z",
+  "officialCheckedAt": "12/11 04:14",
   "siteTopics": [
     {
       "date": "2026-12-07",
@@ -96,10 +96,20 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "令和8年熊本地震にかかる寄附金の受付について",
+      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6103.html",
+      "date": "2026-12-11",
+      "time": null,
+      "category": "支援・制度",
+      "municipality": "嘉島町",
+      "archiveId": "kashima-20261211-28d62fb4",
+      "archiveUrl": "official-articles/kashima-20261211-28d62fb4.html"
+    },
+    {
       "title": "【令和8年熊本地震】被災者支援制度 （冊子）をご利用ください",
       "url": "https://www.city.kumamoto.jp/kiji00372110/index.html",
       "date": "2026-12-10",
-      "time": "19:03",
+      "time": "20:55",
       "category": "支援・制度",
       "municipality": "熊本市",
       "archiveId": "kumamoto-20261210-ff682d7b",
@@ -176,16 +186,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kamiamakusa-20261210-9e5d8945.html"
     },
     {
-      "title": "令和8年熊本地震にかかる住家の被害に伴う住まい再建の意向調査",
-      "url": "https://www.town.kosa.lg.jp/q/aview/51/13583.html",
-      "date": "2026-12-10",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "甲佐町",
-      "archiveId": "kosa-20261210-b8cd69a7",
-      "archiveUrl": "official-articles/kosa-20261210-b8cd69a7.html"
-    },
-    {
       "title": "令和８年熊本地震義援金（重傷者）の申請受付について",
       "url": "https://www.city.uto.lg.jp/article/view/1307/17571.html",
       "date": "2026-12-09",
@@ -226,14 +226,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/mifune-20261208-099d79e3.html"
     },
     {
-      "title": "【事業者向け】セーフティネット保証4号の認定について(令和8年熊本地震) - 企画情報課",
-      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/124/6187.html",
+      "title": "令和8年熊本地震災害支援情報まとめ(12/7更新)",
+      "url": "https://www.town.kosa.lg.jp/q/aview/55/13531.html",
       "date": "2026-12-07",
       "time": null,
-      "category": "その他",
-      "municipality": "嘉島町",
-      "archiveId": "kashima-20261207-4505291e",
-      "archiveUrl": "official-articles/kashima-20261207-4505291e.html"
+      "category": "支援・制度",
+      "municipality": "甲佐町",
+      "archiveId": "kosa-20261207-32aecc34",
+      "archiveUrl": "official-articles/kosa-20261207-32aecc34.html"
     },
     {
       "title": "令和8年熊本地震に係る賃貸型応急住宅（みなし仮設）について",

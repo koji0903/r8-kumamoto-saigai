@@ -1369,12 +1369,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-20T19:33:32.715Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6103.html": {
-    "id": "kashima-20261124-28d62fb4",
-    "htmlPath": "official-articles/kashima-20261124-28d62fb4.html",
+    "id": "kashima-20261211-28d62fb4",
+    "htmlPath": "official-articles/kashima-20261211-28d62fb4.html",
     "title": "令和8年熊本地震にかかる寄附金の受付について",
     "municipality": "嘉島町",
-    "date": "2026-11-24",
-    "retrievedAt": "2026-11-25T13:46:57.670Z"
+    "date": "2026-12-11",
+    "retrievedAt": "2026-12-10T19:14:54.079Z"
   },
   "https://www.town.mashiki.lg.jp/kiji0038153/index.html": {
     "id": "mashiki-20261117-0b7ea06a",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-10T11:55:39.083Z"
+    "retrievedAt": "2026-12-10T19:14:57.426Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-10T11:55:35.258Z"
+    "retrievedAt": "2026-12-10T19:14:55.975Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",

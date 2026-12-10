@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T11:56:03.775Z",
+  "generatedAt": "2026-12-10T19:15:19.989Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-10T11:32:46.228Z",
-    "inputCount": 854,
-    "classifiedPageCount": 725,
-    "displayCandidateCount": 630,
+    "generatedAt": "2026-12-10T18:49:51.016Z",
+    "inputCount": 847,
+    "classifiedPageCount": 719,
+    "displayCandidateCount": 624,
     "deltaFromPrevious": {
-      "inputCount": -1,
-      "classifiedPageCount": -2,
+      "inputCount": -7,
+      "classifiedPageCount": -6,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 7,
       "limitHours": 336
     }
   },
@@ -116,8 +116,8 @@
         "fallback": true
       },
       "municipality_kosa": {
-        "classified": 40,
-        "displayCandidates": 34,
+        "classified": 34,
+        "displayCandidates": 28,
         "fallback": true
       },
       "municipality_hikawa": {
@@ -138,27 +138,27 @@
     },
     "categoryReport": {
       "home": {
-        "total": 184,
+        "total": 182,
         "high": 66,
-        "medium": 73,
+        "medium": 71,
         "low": 45
       },
       "money": {
-        "total": 266,
-        "high": 60,
-        "medium": 79,
+        "total": 263,
+        "high": 59,
+        "medium": 77,
         "low": 127
       },
       "documents": {
-        "total": 165,
+        "total": 162,
         "high": 44,
-        "medium": 31,
-        "low": 90
+        "medium": 30,
+        "low": 88
       },
       "health_care": {
-        "total": 63,
+        "total": 62,
         "high": 19,
-        "medium": 44,
+        "medium": 43,
         "low": 0
       },
       "family_education": {
@@ -168,9 +168,9 @@
         "low": 31
       },
       "work_business": {
-        "total": 85,
-        "high": 23,
-        "medium": 62,
+        "total": 82,
+        "high": 22,
+        "medium": 60,
         "low": 0
       },
       "agriculture_fishery": {
@@ -187,8 +187,8 @@
       }
     },
     "confidence": {
-      "high": 269,
-      "medium": 361,
+      "high": 268,
+      "medium": 356,
       "low": 95
     },
     "unclassifiedCount": 25,
@@ -353,7 +353,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_amakusa",
-      "count": 1
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",

@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-10T11:32:46.228Z",
+  "generatedAt": "2026-12-10T18:49:51.016Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 854,
-  "displayCandidateCount": 630,
-  "classifiedPageCount": 725,
+  "inputCount": 847,
+  "displayCandidateCount": 624,
+  "classifiedPageCount": 719,
   "categoryReport": {
     "home": {
-      "total": 184,
+      "total": 182,
       "high": 66,
-      "medium": 73,
+      "medium": 71,
       "low": 45
     },
     "money": {
-      "total": 266,
-      "high": 60,
-      "medium": 79,
+      "total": 263,
+      "high": 59,
+      "medium": 77,
       "low": 127
     },
     "documents": {
-      "total": 165,
+      "total": 162,
       "high": 44,
-      "medium": 31,
-      "low": 90
+      "medium": 30,
+      "low": 88
     },
     "health_care": {
-      "total": 63,
+      "total": 62,
       "high": 19,
-      "medium": 44,
+      "medium": 43,
       "low": 0
     },
     "family_education": {
@@ -37,9 +37,9 @@
       "low": 31
     },
     "work_business": {
-      "total": 85,
-      "high": 23,
-      "medium": 62,
+      "total": 82,
+      "high": 22,
+      "medium": 60,
       "low": 0
     },
     "agriculture_fishery": {
@@ -142,8 +142,8 @@
       "fallback": true
     },
     "municipality_kosa": {
-      "classified": 40,
-      "displayCandidates": 34,
+      "classified": 34,
+      "displayCandidates": 28,
       "fallback": true
     },
     "municipality_hikawa": {
@@ -163,8 +163,8 @@
     }
   },
   "confidence": {
-    "high": 269,
-    "medium": 361,
+    "high": 268,
+    "medium": 356,
     "low": 95
   },
   "unclassifiedCount": 25,
@@ -295,7 +295,7 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 63,
+  "outOfScopeCount": 62,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 11,
@@ -303,7 +303,6 @@
     "assembly_petition": 1,
     "budget_notice": 3,
     "hq_meeting_material": 3,
-    "event_notice": 1,
     "overall_guide": 5,
     "index_page": 14,
     "mutual_aid": 1,
@@ -404,13 +403,6 @@
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327291/index.html",
       "ruleId": "hq_meeting_material",
       "ruleLabel": "災害対策本部会議の資料"
-    },
-    {
-      "municipalityName": "八代市",
-      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
-      "ruleId": "event_notice",
-      "ruleLabel": "行事の開催・延期"
     },
     {
       "municipalityName": "八代市",
@@ -842,7 +834,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_amakusa",
-      "count": 1
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -906,5 +898,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 727
+  "previousClassifiedPageCount": 725
 }
