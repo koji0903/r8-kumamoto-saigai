@@ -5,8 +5,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-10T00:03:02.832Z",
-    "officialCheckedAt": "12/10 09:03"
+    "retrievedAt": "2026-12-10T01:57:38.661Z",
+    "officialCheckedAt": "12/10 10:57"
   },
   "alerts": [
     {
@@ -96,6 +96,16 @@ window.DEMOLITION_DATA = {
       "archiveUrl": null
     },
     {
+      "municipality": "上天草市",
+      "date": "2026-12-03",
+      "time": null,
+      "title": "令和8年熊本地震による被災家屋等の解体・撤去(自費解体)の申請受付について",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23875.html",
+      "category": "その他",
+      "archiveId": null,
+      "archiveUrl": null
+    },
+    {
       "municipality": "熊本市",
       "date": "2026-12-02",
       "time": "23:26",
@@ -141,6 +151,16 @@ window.DEMOLITION_DATA = {
       "time": "16:23",
       "title": "令和8年熊本地震で被災した家屋等の解体・撤去について（申請期限を延長しました）",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html",
+      "category": "その他",
+      "archiveId": null,
+      "archiveUrl": null
+    },
+    {
+      "municipality": "益城町",
+      "date": "2026-11-16",
+      "time": null,
+      "title": "被災した家屋等の解体・撤去（公費解体）について【令和８年熊本地震】",
+      "url": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null
@@ -204,26 +224,6 @@ window.DEMOLITION_DATA = {
       "category": "ごみ・生活",
       "archiveId": "mashiki-20261023-d598eebb",
       "archiveUrl": "official-articles/mashiki-20261023-d598eebb.html"
-    },
-    {
-      "municipality": "甲佐町",
-      "date": "2026-10-11",
-      "time": null,
-      "title": "被災家屋等の公費解体について",
-      "url": "https://www.town.kosa.lg.jp/q/aview/182/13632.html",
-      "category": "その他",
-      "archiveId": "kosa-20261130-ec745517",
-      "archiveUrl": "official-articles/kosa-20261130-ec745517.html"
-    },
-    {
-      "municipality": "熊本市",
-      "date": "2026-10-09",
-      "time": "19:17",
-      "title": "令和8年熊本地震被災家屋等の解体費標準単価について",
-      "url": "https://www.city.kumamoto.jp/kiji00373278/index.html",
-      "category": "その他",
-      "archiveId": null,
-      "archiveUrl": null
     }
   ],
   "municipalities": [

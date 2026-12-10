@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-10T00:03:02.832Z",
-  "officialCheckedAt": "12/10 09:03",
+  "retrievedAt": "2026-12-10T01:57:38.661Z",
+  "officialCheckedAt": "12/10 10:57",
   "siteTopics": [
     {
       "date": "2026-12-07",
@@ -96,6 +96,16 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "令和8年熊本地震 関連情報",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "date": "2026-12-10",
+      "time": "10:21",
+      "category": "その他",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261210-ad77f47a",
+      "archiveUrl": "official-articles/yatsushiro-20261210-ad77f47a.html"
+    },
+    {
       "title": "2026年12月10日 令和8年熊本地震 関連情報 （12月10日8時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "date": "2026-12-10",
@@ -106,6 +116,16 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uki-20261210-7912efae.html"
     },
     {
+      "title": "【令和8年熊本地震】地震により被災した住宅の応急修理について",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23163.html",
+      "date": "2026-12-10",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "上天草市",
+      "archiveId": "kamiamakusa-20261210-1dfcb800",
+      "archiveUrl": "official-articles/kamiamakusa-20261210-1dfcb800.html"
+    },
+    {
       "title": "令和8年熊本地震にかかる住家の被害に伴う住まい再建の意向調査",
       "url": "https://www.town.kosa.lg.jp/q/aview/51/13583.html",
       "date": "2026-12-10",
@@ -114,16 +134,6 @@ window.HOME_TOPICS = {
       "municipality": "甲佐町",
       "archiveId": "kosa-20261210-b8cd69a7",
       "archiveUrl": "official-articles/kosa-20261210-b8cd69a7.html"
-    },
-    {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-09",
-      "time": "19:27",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261209-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261209-bad1de7e.html"
     },
     {
       "title": "令和８年熊本地震による被災家屋等の解体・撤去（公費解体・自費解体の費用償還）の申請受付",
@@ -194,16 +204,6 @@ window.HOME_TOPICS = {
       "municipality": "御船町",
       "archiveId": "mifune-20261208-099d79e3",
       "archiveUrl": "official-articles/mifune-20261208-099d79e3.html"
-    },
-    {
-      "title": "上天草市指定給水装置工事事業者一覧",
-      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/6348.html",
-      "date": "2026-12-07",
-      "time": null,
-      "category": "ライフライン",
-      "municipality": "上天草市",
-      "archiveId": "kamiamakusa-20261207-060b68d8",
-      "archiveUrl": "official-articles/kamiamakusa-20261207-060b68d8.html"
     },
     {
       "title": "令和8年熊本地震に係る賃貸型応急住宅（みなし仮設）について",

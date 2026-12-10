@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T00:03:32.372Z",
+  "generatedAt": "2026-12-10T01:58:07.445Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-09T23:41:41.228Z",
-    "inputCount": 853,
-    "classifiedPageCount": 725,
-    "displayCandidateCount": 628,
+    "generatedAt": "2026-12-10T01:35:11.898Z",
+    "inputCount": 855,
+    "classifiedPageCount": 727,
+    "displayCandidateCount": 630,
     "deltaFromPrevious": {
-      "inputCount": 1,
-      "classifiedPageCount": 0,
+      "inputCount": 2,
+      "classifiedPageCount": 2,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 16,
+      "ageHours": 18,
       "limitHours": 336
     }
   },
@@ -111,8 +111,8 @@
         "fallback": true
       },
       "municipality_mashiki": {
-        "classified": 52,
-        "displayCandidates": 49,
+        "classified": 54,
+        "displayCandidates": 51,
         "fallback": true
       },
       "municipality_kosa": {
@@ -138,14 +138,14 @@
     },
     "categoryReport": {
       "home": {
-        "total": 185,
+        "total": 186,
         "high": 67,
-        "medium": 73,
+        "medium": 74,
         "low": 45
       },
       "money": {
-        "total": 267,
-        "high": 59,
+        "total": 268,
+        "high": 60,
         "medium": 79,
         "low": 129
       },
@@ -156,9 +156,9 @@
         "low": 92
       },
       "health_care": {
-        "total": 61,
+        "total": 62,
         "high": 19,
-        "medium": 42,
+        "medium": 43,
         "low": 0
       },
       "family_education": {
@@ -187,8 +187,8 @@
       }
     },
     "confidence": {
-      "high": 268,
-      "medium": 360,
+      "high": 269,
+      "medium": 361,
       "low": 97
     },
     "unclassifiedCount": 25,
