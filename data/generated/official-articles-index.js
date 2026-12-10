@@ -377,12 +377,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-22T17:36:11.066Z"
   },
   "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699": {
-    "id": "uki-20261208-7912efae",
-    "htmlPath": "official-articles/uki-20261208-7912efae.html",
-    "title": "2026年12月08日 令和8年熊本地震 関連情報 （12月8日8時00分更新）",
+    "id": "uki-20261210-7912efae",
+    "htmlPath": "official-articles/uki-20261210-7912efae.html",
+    "title": "2026年12月10日 令和8年熊本地震 関連情報 （12月10日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-12-08",
-    "retrievedAt": "2026-12-08T01:00:21.681Z"
+    "date": "2026-12-10",
+    "retrievedAt": "2026-12-10T00:03:11.113Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036849/index.html": {
     "id": "hikawa-20261023-2e7c12ab",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-09T17:41:12.984Z"
+    "retrievedAt": "2026-12-10T00:03:13.885Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1865,12 +1865,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-12-07T04:54:27.639Z"
   },
   "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/6348.html": {
-    "id": "kamiamakusa-20261204-060b68d8",
-    "htmlPath": "official-articles/kamiamakusa-20261204-060b68d8.html",
+    "id": "kamiamakusa-20261207-060b68d8",
+    "htmlPath": "official-articles/kamiamakusa-20261207-060b68d8.html",
     "title": "上天草市指定給水装置工事事業者一覧",
     "municipality": "上天草市",
-    "date": "2026-12-04",
-    "retrievedAt": "2026-12-09T17:41:11.388Z"
+    "date": "2026-12-07",
+    "retrievedAt": "2026-12-07T14:30:23.541Z"
   },
   "https://www.city.uto.lg.jp/article/view/1321/16936.html": {
     "id": "uto-20261208-285e040d",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-09T17:41:09.863Z"
+    "retrievedAt": "2026-12-10T00:03:12.703Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",

@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-09T17:41:37.041Z",
+  "generatedAt": "2026-12-10T00:03:32.372Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-09T17:16:03.967Z",
-    "inputCount": 852,
+    "generatedAt": "2026-12-09T23:41:41.228Z",
+    "inputCount": 853,
     "classifiedPageCount": 725,
     "displayCandidateCount": 628,
     "deltaFromPrevious": {
       "inputCount": 1,
-      "classifiedPageCount": 1,
-      "unclassifiedCount": 1
+      "classifiedPageCount": 0,
+      "unclassifiedCount": 0
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 9,
+      "ageHours": 16,
       "limitHours": 336
     }
   },
@@ -333,7 +333,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kamiamakusa",
-      "count": 1
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",

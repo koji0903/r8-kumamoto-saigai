@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-09T17:40:49.162Z",
-  "officialCheckedAt": "12/10 02:40",
+  "retrievedAt": "2026-12-10T00:03:02.832Z",
+  "officialCheckedAt": "12/10 09:03",
   "siteTopics": [
     {
       "date": "2026-12-07",
@@ -96,14 +96,14 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "【職員募集】被災市町任期付職員合同採用試験実施 宇城市（事務職）を募集します",
-      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2655703",
+      "title": "2026年12月10日 令和8年熊本地震 関連情報 （12月10日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "date": "2026-12-10",
-      "time": null,
+      "time": "08:00",
       "category": "その他",
       "municipality": "宇城市",
-      "archiveId": "uki-20261210-949da687",
-      "archiveUrl": "official-articles/uki-20261210-949da687.html"
+      "archiveId": "uki-20261210-7912efae",
+      "archiveUrl": "official-articles/uki-20261210-7912efae.html"
     },
     {
       "title": "令和8年熊本地震にかかる住家の被害に伴う住まい再建の意向調査",
@@ -196,6 +196,16 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/mifune-20261208-099d79e3.html"
     },
     {
+      "title": "上天草市指定給水装置工事事業者一覧",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/6348.html",
+      "date": "2026-12-07",
+      "time": null,
+      "category": "ライフライン",
+      "municipality": "上天草市",
+      "archiveId": "kamiamakusa-20261207-060b68d8",
+      "archiveUrl": "official-articles/kamiamakusa-20261207-060b68d8.html"
+    },
+    {
       "title": "令和8年熊本地震に係る賃貸型応急住宅（みなし仮設）について",
       "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035896/index.html",
       "date": "2026-12-04",
@@ -204,16 +214,6 @@ window.HOME_TOPICS = {
       "municipality": "菊陽町",
       "archiveId": "kikuyo-20261204-2bb5ca28",
       "archiveUrl": "official-articles/kikuyo-20261204-2bb5ca28.html"
-    },
-    {
-      "title": "上天草市指定給水装置工事事業者一覧",
-      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/6348.html",
-      "date": "2026-12-04",
-      "time": null,
-      "category": "ライフライン",
-      "municipality": "上天草市",
-      "archiveId": "kamiamakusa-20261204-060b68d8",
-      "archiveUrl": "official-articles/kamiamakusa-20261204-060b68d8.html"
     },
     {
       "title": "【事業者向け】セーフティネット保証4号の認定について(令和8年熊本地震) - 企画情報課",
