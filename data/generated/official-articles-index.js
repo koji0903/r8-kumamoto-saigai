@@ -969,12 +969,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:30.682Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1088/18921.html": {
-    "id": "kikuchi-20261102-1f971cc0",
-    "htmlPath": "official-articles/kikuchi-20261102-1f971cc0.html",
-    "title": "「令和８年熊本地震」に対する義援金（募金箱の設置）について",
+    "id": "kikuchi-20261208-1f971cc0",
+    "htmlPath": "official-articles/kikuchi-20261208-1f971cc0.html",
+    "title": "2026年12月08日 「令和８年熊本地震」に対する義援金（募金箱の設置）について",
     "municipality": "菊池市",
-    "date": "2026-11-02",
-    "retrievedAt": "2026-11-05T11:29:33.731Z"
+    "date": "2026-12-08",
+    "retrievedAt": "2026-12-11T12:38:26.887Z"
   },
   "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1048": {
     "id": "mifune-20261105-e2bb87f9",
@@ -1449,12 +1449,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-24T07:25:11.631Z"
   },
   "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html": {
-    "id": "muni-20261209-a06d5626",
-    "htmlPath": "official-articles/muni-20261209-a06d5626.html",
+    "id": "muni-20261211-a06d5626",
+    "htmlPath": "official-articles/muni-20261211-a06d5626.html",
     "title": "令和８年熊本地震に関する県民アンケートについて",
     "municipality": "大津町",
-    "date": "2026-12-09",
-    "retrievedAt": "2026-12-10T11:55:31.853Z"
+    "date": "2026-12-11",
+    "retrievedAt": "2026-12-11T12:38:25.544Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/102/13787.html": {
     "id": "kosa-20261124-3115ae84",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-11T04:50:25.070Z"
+    "retrievedAt": "2026-12-11T12:38:30.122Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-11T04:50:23.904Z"
+    "retrievedAt": "2026-12-11T12:38:28.933Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
@@ -1967,5 +1967,21 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "上天草市",
     "date": "2026-12-10",
     "retrievedAt": "2026-12-10T11:55:30.545Z"
+  },
+  "https://www.city.yamaga.kumamoto.jp/kiji0033232/index.html": {
+    "id": "yamaga-20261211-0f68bd29",
+    "htmlPath": "official-articles/yamaga-20261211-0f68bd29.html",
+    "title": "「令和８年熊本地震」により住宅被害を受けた方へ（井戸等の応急修理制度）",
+    "municipality": "山鹿市",
+    "date": "2026-12-11",
+    "retrievedAt": "2026-12-11T12:38:23.105Z"
+  },
+  "https://www.city.kamiamakusa.kumamoto.jp/q/aview/81/23895.html": {
+    "id": "kamiamakusa-20261211-cb8e58b0",
+    "htmlPath": "official-articles/kamiamakusa-20261211-cb8e58b0.html",
+    "title": "妊婦のための支援給付金について",
+    "municipality": "上天草市",
+    "date": "2026-12-11",
+    "retrievedAt": "2026-12-11T12:38:24.485Z"
   }
 };

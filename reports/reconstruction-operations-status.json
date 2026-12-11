@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-11T04:50:44.542Z",
+  "generatedAt": "2026-12-11T12:38:51.712Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-11T04:29:57.822Z",
-    "inputCount": 847,
-    "classifiedPageCount": 718,
-    "displayCandidateCount": 620,
+    "generatedAt": "2026-12-11T12:18:34.275Z",
+    "inputCount": 850,
+    "classifiedPageCount": 720,
+    "displayCandidateCount": 621,
     "deltaFromPrevious": {
-      "inputCount": 4,
-      "classifiedPageCount": 4,
-      "unclassifiedCount": 0
+      "inputCount": 3,
+      "classifiedPageCount": 2,
+      "unclassifiedCount": 1
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 8,
       "limitHours": 336
     }
   },
@@ -36,7 +36,7 @@
         "fallback": true
       },
       "municipality_yatsushiro": {
-        "classified": 143,
+        "classified": 144,
         "displayCandidates": 118,
         "fallback": true
       },
@@ -51,8 +51,8 @@
         "fallback": true
       },
       "municipality_kikuchi": {
-        "classified": 12,
-        "displayCandidates": 9,
+        "classified": 13,
+        "displayCandidates": 10,
         "fallback": true
       },
       "municipality_uto": {
@@ -61,13 +61,13 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 35,
-        "displayCandidates": 32,
+        "classified": 36,
+        "displayCandidates": 33,
         "fallback": true
       },
       "municipality_uki": {
-        "classified": 103,
-        "displayCandidates": 89,
+        "classified": 102,
+        "displayCandidates": 88,
         "fallback": true
       },
       "municipality_amakusa": {
@@ -144,20 +144,20 @@
         "low": 44
       },
       "money": {
-        "total": 267,
+        "total": 270,
         "high": 60,
-        "medium": 78,
+        "medium": 81,
         "low": 129
       },
       "documents": {
-        "total": 161,
+        "total": 160,
         "high": 43,
-        "medium": 29,
+        "medium": 28,
         "low": 89
       },
       "health_care": {
-        "total": 61,
-        "high": 19,
+        "total": 62,
+        "high": 20,
         "medium": 42,
         "low": 0
       },
@@ -188,10 +188,10 @@
     },
     "confidence": {
       "high": 267,
-      "medium": 353,
-      "low": 98
+      "medium": 354,
+      "low": 99
     },
-    "unclassifiedCount": 25,
+    "unclassifiedCount": 26,
     "excludedCount": 41,
     "overrideCount": 2
   },
@@ -283,6 +283,16 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kumamoto",
+      "count": 1
+    },
+    {
+      "code": "HTTP_404_CANDIDATE",
+      "municipalityId": "municipality_yatsushiro",
+      "message": "継続回数を確認後に表示除外を判断してください"
+    },
+    {
+      "code": "RETRIEVAL_ISSUE",
+      "municipalityId": "municipality_yatsushiro",
       "count": 1
     },
     {
