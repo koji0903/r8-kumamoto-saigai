@@ -39,7 +39,7 @@ assert.ok(ukiDem && ukiDem.period.includes("R9.3.31"), "宇城市の公費解体
 // 個別解体ガイドとの一致検証
 const utoDemHtml = stripTags(read("uto-demolition.html"));
 assert.ok(utoDemHtml.includes("11月27日"), "uto-demolition.html に自費解体契約期限（11月27日）がありません");
-assert.ok(utoDemHtml.includes("土曜日のみ"), "uto-demolition.html に11月以降の土曜のみ開庁記載がありません");
+assert.ok(utoDemHtml.includes("平日のみ受付"), "uto-demolition.html に平日のみ受付記載がありません");
 const ukiDemHtml = stripTags(read("uki-demolition.html"));
 assert.ok(ukiDemHtml.includes("85番地"), "uki-demolition.html に宇城市役所番地85がありません");
 assert.ok(ukiDemHtml.includes("様式第10号") || ukiDemHtml.includes("様式10号"), "uki-demolition.html に様式第10号の記載がありません");
