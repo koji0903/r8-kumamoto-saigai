@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T02:14:38.288Z",
+  "generatedAt": "2026-12-11T04:50:44.542Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-11T01:54:45.223Z",
-    "inputCount": 843,
-    "classifiedPageCount": 714,
-    "displayCandidateCount": 618,
+    "generatedAt": "2026-12-11T04:29:57.822Z",
+    "inputCount": 847,
+    "classifiedPageCount": 718,
+    "displayCandidateCount": 620,
     "deltaFromPrevious": {
-      "inputCount": -4,
-      "classifiedPageCount": -5,
+      "inputCount": 4,
+      "classifiedPageCount": 4,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 14,
+      "ageHours": 0,
       "limitHours": 336
     }
   },
@@ -61,8 +61,8 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 32,
-        "displayCandidates": 31,
+        "classified": 35,
+        "displayCandidates": 32,
         "fallback": true
       },
       "municipality_uki": {
@@ -106,8 +106,8 @@
         "fallback": true
       },
       "municipality_kashima": {
-        "classified": 21,
-        "displayCandidates": 18,
+        "classified": 22,
+        "displayCandidates": 19,
         "fallback": true
       },
       "municipality_mashiki": {
@@ -138,22 +138,22 @@
     },
     "categoryReport": {
       "home": {
-        "total": 180,
-        "high": 66,
-        "medium": 70,
+        "total": 182,
+        "high": 67,
+        "medium": 71,
         "low": 44
       },
       "money": {
-        "total": 265,
+        "total": 267,
         "high": 60,
         "medium": 78,
-        "low": 127
+        "low": 129
       },
       "documents": {
-        "total": 160,
+        "total": 161,
         "high": 43,
         "medium": 29,
-        "low": 88
+        "low": 89
       },
       "health_care": {
         "total": 61,
@@ -187,9 +187,9 @@
       }
     },
     "confidence": {
-      "high": 266,
-      "medium": 352,
-      "low": 96
+      "high": 267,
+      "medium": 353,
+      "low": 98
     },
     "unclassifiedCount": 25,
     "excludedCount": 41,
@@ -203,7 +203,7 @@
         "title": "内閣府防災担当からの各都道府県等への通知等",
         "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/tsuuchi.html",
         "previousHash": "sha256:f0a3a40563c1901508dd1173a2d42577ffcbbbf711ab728034f5079ce665d113",
-        "currentHash": "sha256:b263e3a7896999a985ba63f0d84aecfe303a761ff4e7979f951619ac9bf0a8da",
+        "currentHash": "sha256:13d1acb4133414fe724fa1ae3be8882b7c708de7a2ed47f9a62d7ac630bc76fd",
         "verificationStatus": "needs_review"
       }
     },
@@ -323,7 +323,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kamiamakusa",
-      "count": 2
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -333,7 +333,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 5
+      "count": 4
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -415,7 +415,7 @@
         "title": "内閣府防災担当からの各都道府県等への通知等",
         "url": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/tsuuchi.html",
         "previousHash": "sha256:f0a3a40563c1901508dd1173a2d42577ffcbbbf711ab728034f5079ce665d113",
-        "currentHash": "sha256:b263e3a7896999a985ba63f0d84aecfe303a761ff4e7979f951619ac9bf0a8da",
+        "currentHash": "sha256:13d1acb4133414fe724fa1ae3be8882b7c708de7a2ed47f9a62d7ac630bc76fd",
         "verificationStatus": "needs_review"
       },
       {

@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-11T02:14:01.119Z",
-  "officialCheckedAt": "12/11 11:14",
+  "retrievedAt": "2026-12-11T04:50:16.220Z",
+  "officialCheckedAt": "12/11 13:50",
   "siteTopics": [
     {
       "date": "2026-12-07",
@@ -96,14 +96,14 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "令和8年熊本地震 関連情報",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "date": "2026-12-11",
-      "time": "10:27",
+      "time": "11:48",
       "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261211-ad77f47a",
-      "archiveUrl": "official-articles/yatsushiro-20261211-ad77f47a.html"
+      "archiveId": "yatsushiro-20261211-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261211-bad1de7e.html"
     },
     {
       "title": "【2次募集：下宮・南鹿野・鏡わかあゆ・立石・高野道北・高野道南・博物館ネットワークセンター】建設型応急住宅の入居者の募集について",

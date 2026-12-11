@@ -5,8 +5,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-11T02:14:01.119Z",
-    "officialCheckedAt": "12/11 11:14"
+    "retrievedAt": "2026-12-11T04:50:16.220Z",
+    "officialCheckedAt": "12/11 13:50"
   },
   "alerts": [
     {
@@ -156,16 +156,6 @@ window.DEMOLITION_DATA = {
       "archiveUrl": null
     },
     {
-      "municipality": "宇城市",
-      "date": "2026-11-18",
-      "time": null,
-      "title": "被災した家屋等の解体・撤去について（令和8年11月18日更新）",
-      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2641256",
-      "category": "その他",
-      "archiveId": null,
-      "archiveUrl": null
-    },
-    {
       "municipality": "益城町",
       "date": "2026-11-16",
       "time": null,
@@ -224,6 +214,16 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null
+    },
+    {
+      "municipality": "益城町",
+      "date": "2026-10-23",
+      "time": null,
+      "title": "【公費解体用仮置き場】災害ごみ仮置き場への搬入には搬入許可証が必要です",
+      "url": "https://www.town.mashiki.lg.jp/kiji0038194/index.html",
+      "category": "ごみ・生活",
+      "archiveId": "mashiki-20261023-d598eebb",
+      "archiveUrl": "official-articles/mashiki-20261023-d598eebb.html"
     }
   ],
   "municipalities": [

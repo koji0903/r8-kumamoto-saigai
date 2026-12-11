@@ -9579,5 +9579,40 @@
     "reviewedAt": null,
     "reviewedBy": null,
     "resolutionNotes": null
+  },
+  {
+    "id": "source_change_20261211135027_source_cabinet_notifications_r8_kumamoto_earthquake",
+    "fingerprint": "source_cabinet_notifications_r8_kumamoto_earthquake:content_changed:sha256:13d1acb4133414fe724fa1ae3be8882b7c708de7a2ed47f9a62d7ac630bc76fd",
+    "sourceId": "source_cabinet_notifications_r8_kumamoto_earthquake",
+    "sourceTitle": "内閣府防災担当からの各都道府県等への通知等",
+    "sourceUrl": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/tsuuchi.html",
+    "eventType": "content_changed",
+    "detectedAt": "2026-12-11T13:50:27+09:00",
+    "previousHash": "sha256:b263e3a7896999a985ba63f0d84aecfe303a761ff4e7979f951619ac9bf0a8da",
+    "currentHash": "sha256:13d1acb4133414fe724fa1ae3be8882b7c708de7a2ed47f9a62d7ac630bc76fd",
+    "previousUrl": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/tsuuchi.html",
+    "currentUrl": "https://www.bousai.go.jp/updates/r8kumamoto_jishin/tsuuchi.html",
+    "claimTypes": [
+      "other"
+    ],
+    "risk": "low",
+    "impactAssessment": "UNKNOWN",
+    "operationalStatus": "WARNING",
+    "relatedProgramIds": [],
+    "municipalityIds": [],
+    "relatedEntities": [
+      {
+        "entityType": "disaster",
+        "entityId": "disaster_2026_kumamoto_earthquake",
+        "sourceLinkId": "source_link_disaster_official_notifications_cabinet",
+        "claimType": "other",
+        "lastVerifiedAt": null
+      }
+    ],
+    "impactedEntities": [],
+    "resolved": false,
+    "reviewedAt": null,
+    "reviewedBy": null,
+    "resolutionNotes": null
   }
 ]

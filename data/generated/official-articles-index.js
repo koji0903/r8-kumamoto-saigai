@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261209-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261209-bad1de7e.html",
+    "id": "yatsushiro-20261211-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261211-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-09",
-    "retrievedAt": "2026-12-09T17:41:05.049Z"
+    "date": "2026-12-11",
+    "retrievedAt": "2026-12-11T04:50:22.305Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-11T02:14:16.855Z"
+    "retrievedAt": "2026-12-11T04:50:25.070Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-11T02:14:15.727Z"
+    "retrievedAt": "2026-12-11T04:50:23.904Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
