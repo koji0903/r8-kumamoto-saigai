@@ -8,7 +8,7 @@
   "alerts": [
     {
       "muni": "益城町",
-      "text": "公費解体の申請期限は<b>2027年3月31日</b>まで延長されました（平日に当日整理券で受付・事前予約不要）。自費解体の費用償還は11/27までに契約した方が対象で、申請期限は<b>2026年12月28日</b>までです。"
+      "text": "公費解体の申請期限は<b>2026年12月28日</b>まで、自費解体の費用償還の申請期限は<b>2026年12月18日</b>までです。"
     },
     {
       "muni": "美里町",
@@ -84,10 +84,10 @@
       "id": "uto",
       "name": "宇土市",
       "damageCriteria": "全壊〜半壊",
-      "period": "R8.9.14〜R8.12.28",
+      "period": "<b>R8.9.14〜R9.3.31</b><br><small>公費解体のみ延長</small>",
       "statusBadge": "accepting",
       "statusLabel": "整理券制",
-      "statusSub": "事前予約不要",
+      "statusSub": "事前予約不要・平日",
       "desk": "市役所1階 すまいの相談窓口",
       "phones": [
         { "display": "0964-27-6647", "tel": "0964276647" }
@@ -120,8 +120,8 @@
       "id": "kumamoto",
       "name": "熊本市",
       "damageCriteria": "全壊〜半壊",
-      "period": "<b>R8.9.10〜R8.12.10</b><br><small>期限間近</small>",
-      "statusBadge": "closing-soon",
+      "period": "<b>R8.9.10〜R9.3.31</b><br><small>延長済み</small>",
+      "statusBadge": "accepting",
       "statusLabel": "事前予約制",
       "statusSub": "窓口 / 電話",
       "desk": "城南まちづくりセンター<br>市役所本庁舎7階",
@@ -129,7 +129,7 @@
         { "display": "096-328-2430", "tel": "0963282430" }
       ],
       "phoneNote": null,
-      "selfDemolition": "R8.10.10までの契約<br><small>不足書類はR9.2.28まで</small>",
+      "selfDemolition": "申請は<b>R9.3.31まで</b><br><small>不足書類：公費5/31・自費3/31まで</small>",
       "detailUrl": "kumamoto-demolition.html",
       "detailLabel": "詳細ガイド",
       "isExternal": false
