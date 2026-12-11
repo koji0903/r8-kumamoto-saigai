@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T19:15:19.989Z",
+  "generatedAt": "2026-12-11T02:14:38.288Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-10T18:49:51.016Z",
-    "inputCount": 847,
-    "classifiedPageCount": 719,
-    "displayCandidateCount": 624,
+    "generatedAt": "2026-12-11T01:54:45.223Z",
+    "inputCount": 843,
+    "classifiedPageCount": 714,
+    "displayCandidateCount": 618,
     "deltaFromPrevious": {
-      "inputCount": -7,
-      "classifiedPageCount": -6,
+      "inputCount": -4,
+      "classifiedPageCount": -5,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 7,
+      "ageHours": 14,
       "limitHours": 336
     }
   },
@@ -36,8 +36,8 @@
         "fallback": true
       },
       "municipality_yatsushiro": {
-        "classified": 146,
-        "displayCandidates": 121,
+        "classified": 143,
+        "displayCandidates": 118,
         "fallback": true
       },
       "municipality_minamata": {
@@ -96,12 +96,12 @@
         "fallback": true
       },
       "municipality_nishihara": {
-        "classified": 11,
-        "displayCandidates": 11,
+        "classified": 10,
+        "displayCandidates": 10,
         "fallback": true
       },
       "municipality_mifune": {
-        "classified": 19,
+        "classified": 20,
         "displayCandidates": 12,
         "fallback": true
       },
@@ -116,8 +116,8 @@
         "fallback": true
       },
       "municipality_kosa": {
-        "classified": 34,
-        "displayCandidates": 28,
+        "classified": 32,
+        "displayCandidates": 26,
         "fallback": true
       },
       "municipality_hikawa": {
@@ -138,39 +138,39 @@
     },
     "categoryReport": {
       "home": {
-        "total": 182,
+        "total": 180,
         "high": 66,
-        "medium": 71,
-        "low": 45
+        "medium": 70,
+        "low": 44
       },
       "money": {
-        "total": 263,
-        "high": 59,
-        "medium": 77,
+        "total": 265,
+        "high": 60,
+        "medium": 78,
         "low": 127
       },
       "documents": {
-        "total": 162,
-        "high": 44,
-        "medium": 30,
+        "total": 160,
+        "high": 43,
+        "medium": 29,
         "low": 88
       },
       "health_care": {
-        "total": 62,
+        "total": 61,
         "high": 19,
-        "medium": 43,
+        "medium": 42,
         "low": 0
       },
       "family_education": {
-        "total": 74,
+        "total": 73,
         "high": 13,
-        "medium": 30,
+        "medium": 29,
         "low": 31
       },
       "work_business": {
-        "total": 82,
+        "total": 81,
         "high": 22,
-        "medium": 60,
+        "medium": 59,
         "low": 0
       },
       "agriculture_fishery": {
@@ -180,16 +180,16 @@
         "low": 0
       },
       "daily_life": {
-        "total": 209,
-        "high": 54,
-        "medium": 153,
+        "total": 205,
+        "high": 52,
+        "medium": 151,
         "low": 2
       }
     },
     "confidence": {
-      "high": 268,
-      "medium": 356,
-      "low": 95
+      "high": 266,
+      "medium": 352,
+      "low": 96
     },
     "unclassifiedCount": 25,
     "excludedCount": 41,
@@ -287,16 +287,6 @@
     },
     {
       "code": "HTTP_404_CANDIDATE",
-      "municipalityId": "municipality_yatsushiro",
-      "message": "継続回数を確認後に表示除外を判断してください"
-    },
-    {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_yatsushiro",
-      "count": 1
-    },
-    {
-      "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_minamata",
       "message": "継続回数を確認後に表示除外を判断してください"
     },
@@ -343,7 +333,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 4
+      "count": 5
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -403,7 +393,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kosa",
-      "count": 12
+      "count": 16
     },
     {
       "code": "HTTP_404_CANDIDATE",

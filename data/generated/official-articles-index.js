@@ -1,12 +1,12 @@
 // 生成物・直接編集しない。生成: node tools/archive-official-articles.mjs
 window.OFFICIAL_ARTICLES_INDEX = {
   "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html": {
-    "id": "yatsushiro-20261210-ad77f47a",
-    "htmlPath": "official-articles/yatsushiro-20261210-ad77f47a.html",
+    "id": "yatsushiro-20261211-ad77f47a",
+    "htmlPath": "official-articles/yatsushiro-20261211-ad77f47a.html",
     "title": "令和8年熊本地震 関連情報",
     "municipality": "八代市",
-    "date": "2026-12-10",
-    "retrievedAt": "2026-12-10T01:57:45.223Z"
+    "date": "2026-12-11",
+    "retrievedAt": "2026-12-11T02:14:08.450Z"
   },
   "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699": {
     "id": "uki-20261209-7d9d4e13",
@@ -121,12 +121,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-12-10T01:57:46.315Z"
   },
   "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html": {
-    "id": "misato-20261201-a8f621b2",
-    "htmlPath": "official-articles/misato-20261201-a8f621b2.html",
-    "title": "令和8年熊本地震（7月28日発生）に関する情報（12月1日16時更新）",
+    "id": "misato-20261210-a8f621b2",
+    "htmlPath": "official-articles/misato-20261210-a8f621b2.html",
+    "title": "令和8年熊本地震（7月28日発生）に関する情報（12月10日16時更新）",
     "municipality": "美里町",
-    "date": "2026-12-01",
-    "retrievedAt": "2026-12-03T02:39:59.851Z"
+    "date": "2026-12-10",
+    "retrievedAt": "2026-12-11T02:14:13.920Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6347.html": {
     "id": "kashima-20261009-42416a0a",
@@ -377,12 +377,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-22T17:36:11.066Z"
   },
   "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699": {
-    "id": "uki-20261210-7912efae",
-    "htmlPath": "official-articles/uki-20261210-7912efae.html",
-    "title": "2026年12月10日 令和8年熊本地震 関連情報 （12月10日8時00分更新）",
+    "id": "uki-20261211-7912efae",
+    "htmlPath": "official-articles/uki-20261211-7912efae.html",
+    "title": "2026年12月11日 令和8年熊本地震 関連情報 （12月11日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-12-10",
-    "retrievedAt": "2026-12-10T00:03:11.113Z"
+    "date": "2026-12-11",
+    "retrievedAt": "2026-12-11T02:14:11.564Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036849/index.html": {
     "id": "hikawa-20261023-2e7c12ab",
@@ -1081,12 +1081,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-10T07:46:53.974Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036904/index.html": {
-    "id": "hikawa-20261119-fe625f57",
-    "htmlPath": "official-articles/hikawa-20261119-fe625f57.html",
-    "title": "【追加募集：鏡わかあゆ・立石・高野道北・高野道南・博物館ネットワークセンター】建設型応急住宅の入居者の募集について",
+    "id": "hikawa-20261211-fe625f57",
+    "htmlPath": "official-articles/hikawa-20261211-fe625f57.html",
+    "title": "【2次募集：下宮・南鹿野・鏡わかあゆ・立石・高野道北・高野道南・博物館ネットワークセンター】建設型応急住宅の入居者の募集について",
     "municipality": "氷川町",
-    "date": "2026-11-19",
-    "retrievedAt": "2026-11-19T03:05:35.555Z"
+    "date": "2026-12-11",
+    "retrievedAt": "2026-12-11T02:14:09.491Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/124/6050.html": {
     "id": "kashima-20261105-40d2e7db",
@@ -1185,12 +1185,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-13T11:33:28.367Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/1/6103.html": {
-    "id": "kashima-20261113-5c1ddd9e",
-    "htmlPath": "official-articles/kashima-20261113-5c1ddd9e.html",
+    "id": "kashima-20261211-5c1ddd9e",
+    "htmlPath": "official-articles/kashima-20261211-5c1ddd9e.html",
     "title": "令和8年熊本地震にかかる寄附金の受付について",
     "municipality": "嘉島町",
-    "date": "2026-11-13",
-    "retrievedAt": "2026-11-13T11:33:29.499Z"
+    "date": "2026-12-11",
+    "retrievedAt": "2026-12-11T02:14:12.870Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/125/3532.html": {
     "id": "kashima-20261116-7b797b96",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-10T19:14:57.426Z"
+    "retrievedAt": "2026-12-11T02:14:16.855Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-10T19:14:55.975Z"
+    "retrievedAt": "2026-12-11T02:14:15.727Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
