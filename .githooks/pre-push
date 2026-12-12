@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+set -eu
+
+echo "[pre-push] サイト整合性チェック (npm run check) を実行しています..."
+npm run check
