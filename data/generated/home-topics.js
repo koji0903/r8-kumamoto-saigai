@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-11T20:21:26.025Z",
-  "officialCheckedAt": "12/12 05:21",
+  "retrievedAt": "2026-12-12T02:11:52.571Z",
+  "officialCheckedAt": "12/12 11:11",
   "siteTopics": [
     {
       "date": "2026-12-07",
@@ -116,16 +116,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/yamaga-20261211-0f68bd29.html"
     },
     {
-      "title": "2026年12月11日 令和8年熊本地震 関連情報 （12月11日16時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-11",
-      "time": "16:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261211-7912efae",
-      "archiveUrl": "official-articles/uki-20261211-7912efae.html"
-    },
-    {
       "title": "【2次募集：下宮・南鹿野・鏡わかあゆ・立石・高野道北・高野道南・博物館ネットワークセンター】建設型応急住宅の入居者の募集について",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036904/index.html",
       "date": "2026-12-11",
@@ -144,6 +134,16 @@ window.HOME_TOPICS = {
       "municipality": "上天草市",
       "archiveId": "kamiamakusa-20261211-cb8e58b0",
       "archiveUrl": "official-articles/kamiamakusa-20261211-cb8e58b0.html"
+    },
+    {
+      "title": "2026年12月11日 令和8年熊本地震 関連情報 （12月12日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-11",
+      "time": null,
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261211-7912efae",
+      "archiveUrl": "official-articles/uki-20261211-7912efae.html"
     },
     {
       "title": "令和８年熊本地震に関する県民アンケートについて",

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T20:01:23.435Z",
+  "generatedAt": "2026-12-12T01:51:22.463Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 849,
+  "inputCount": 850,
   "displayCandidateCount": 621,
   "classifiedPageCount": 720,
   "categoryReport": {
@@ -300,13 +300,14 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 62,
+  "outOfScopeCount": 63,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 11,
     "facility_notice": 8,
     "assembly_petition": 1,
     "budget_notice": 3,
+    "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
     "index_page": 14,
@@ -394,6 +395,13 @@
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327251/index.html",
       "ruleId": "budget_notice",
       "ruleLabel": "補正予算・財政情報"
+    },
+    {
+      "municipalityName": "八代市",
+      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
+      "ruleId": "event_notice",
+      "ruleLabel": "行事の開催・延期"
     },
     {
       "municipalityName": "八代市",
@@ -593,17 +601,17 @@
     },
     {
       "municipalityName": "宇城市",
+      "title": "2026年12月11日 令和8年熊本地震 関連情報 （12月12日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
+    },
+    {
+      "municipalityName": "宇城市",
       "title": "2026年12月11日 【報道機関の皆さまへ】令和8年熊本地震の取材・撮影について",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2608181",
       "ruleId": "press",
       "ruleLabel": "報道機関向け"
-    },
-    {
-      "municipalityName": "宇城市",
-      "title": "2026年12月11日 令和8年熊本地震 関連情報 （12月11日16時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "天草市",
