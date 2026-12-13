@@ -1,25 +1,31 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-12T19:29:40+09:00",
+  "generatedAt": "2026-12-13T17:34:07+09:00",
   "municipalities": [
     {
       "id": "uto",
       "name": "宇土市",
       "page": "uto-support.html",
       "cardCount": 72,
-      "candidateCount": 75,
-      "listedCount": 40,
+      "candidateCount": 0,
+      "listedCount": 0,
       "siblingCount": 0,
-      "knownCount": 34,
-      "indexErrors": [],
-      "unlisted": [
-        {
-          "title": "令和８年熊本地震により被災された方の後期高齢者医療保険料の減免について",
-          "url": "https://www.city.uto.lg.jp/article/view/1018/16830.html",
-          "coverage": "unlisted",
-          "reason": ""
-        }
+      "knownCount": 0,
+      "indexErrors": [
+        "https://www.city.uto.lg.jp/article/list/1206.html",
+        "https://www.city.uto.lg.jp/article/list/1114.html",
+        "https://www.city.uto.lg.jp/article/list/1193.html",
+        "https://www.city.uto.lg.jp/article/list/1056.html",
+        "https://www.city.uto.lg.jp/article/list/1018.html",
+        "https://www.city.uto.lg.jp/article/list/1048.html",
+        "https://www.city.uto.lg.jp/article/list/1235.html",
+        "https://www.city.uto.lg.jp/article/list/1212.html",
+        "https://www.city.uto.lg.jp/category/list/1083.html",
+        "https://www.city.uto.lg.jp/article/view/1309/16342.html",
+        "https://www.city.uto.lg.jp/article/view/1207/8235.html",
+        "https://www.city.uto.lg.jp/article/keyword/144.html"
       ],
+      "unlisted": [],
       "staleCandidates": []
     },
     {
@@ -152,14 +158,430 @@
       "error": ""
     }
   ],
-  "blockedLinks": [],
-  "indexErrorDetails": [],
+  "blockedLinks": [
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1006/247.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1007/12355.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1018/16668.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1032/16137.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1048/13132.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1048/2199.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1051/12172.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1056/1078.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1056/11861.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1056/9210.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1058/1042.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1058/2121.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1066/3465.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1068/11514.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1068/189.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1072/7328.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1072/911.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1074/14659.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1081/958.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1084/1925.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1085/1895.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1085/1927.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1086/1898.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1086/1920.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1086/4133.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1087/1906.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1087/1923.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1087/1929.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1088/1928.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1089/16751.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1089/17182.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1111/1250.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1145/16359.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1153/11859.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1153/2191.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1153/5248.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1153/6286.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1191/14796.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1201/8764.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1202/1032.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1202/1034.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1202/1035.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1206/1857.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1207/3403.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1207/8769.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1207/8835.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1212/16562.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1213/10297.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1235/1111.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1235/1142.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1235/15447.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1243/12407.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1243/15249.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1290/12157.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1309/16342.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1321/17233.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1609/8235.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "page": "uto-support.html",
+      "url": "https://www.city.uto.lg.jp/article/view/1609/8791.html",
+      "status": 403,
+      "error": ""
+    }
+  ],
+  "indexErrorDetails": [
+    {
+      "url": "https://www.city.uto.lg.jp/article/keyword/144.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/article/list/1018.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/article/list/1048.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/article/list/1056.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/article/list/1114.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/article/list/1193.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/article/list/1206.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/article/list/1212.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/article/list/1235.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/article/view/1207/8235.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/article/view/1309/16342.html",
+      "status": 403,
+      "error": ""
+    },
+    {
+      "url": "https://www.city.uto.lg.jp/category/list/1083.html",
+      "status": 403,
+      "error": ""
+    }
+  ],
   "summary": {
     "cardCount": 328,
-    "unlistedCount": 9,
+    "unlistedCount": 8,
     "deadLinkCount": 4,
-    "blockedLinkCount": 0,
-    "indexErrorCount": 0,
+    "blockedLinkCount": 59,
+    "indexErrorCount": 12,
     "staleCandidateCount": 0
   }
 }
