@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-12T04:40:22.194Z",
-  "officialCheckedAt": "12/12 13:40",
+  "retrievedAt": "2026-12-13T01:40:42.721Z",
+  "officialCheckedAt": "12/13 10:40",
   "siteTopics": [
     {
       "date": "2026-12-07",
@@ -96,14 +96,24 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-11",
-      "time": "17:25",
+      "title": "「防災ミニBOOK（令和8年3月改訂版）」の発行について",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00325854/index.html",
+      "date": "2026-12-13",
+      "time": null,
       "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261211-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261211-bad1de7e.html"
+      "archiveId": "yatsushiro-20261213-decb4cba",
+      "archiveUrl": "official-articles/yatsushiro-20261213-decb4cba.html"
+    },
+    {
+      "title": "令和8年熊本地震関連情報",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
+      "date": "2026-12-12",
+      "time": "15:04",
+      "category": "その他",
+      "municipality": "氷川町",
+      "archiveId": "hikawa-20261212-edaedf97",
+      "archiveUrl": "official-articles/hikawa-20261212-edaedf97.html"
     },
     {
       "title": "「令和８年熊本地震」により住宅被害を受けた方へ（井戸等の応急修理制度）",
@@ -114,16 +124,6 @@ window.HOME_TOPICS = {
       "municipality": "山鹿市",
       "archiveId": "yamaga-20261211-0f68bd29",
       "archiveUrl": "official-articles/yamaga-20261211-0f68bd29.html"
-    },
-    {
-      "title": "【2次募集：下宮・南鹿野・鏡わかあゆ・立石・高野道北・高野道南・博物館ネットワークセンター】建設型応急住宅の入居者の募集について",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036904/index.html",
-      "date": "2026-12-11",
-      "time": "09:22",
-      "category": "住まい・証明",
-      "municipality": "氷川町",
-      "archiveId": "hikawa-20261211-fe625f57",
-      "archiveUrl": "official-articles/hikawa-20261211-fe625f57.html"
     },
     {
       "title": "妊婦のための支援給付金について",

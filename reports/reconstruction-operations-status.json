@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-12T04:40:58.109Z",
+  "generatedAt": "2026-12-13T01:41:22.017Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-12T04:19:25.440Z",
-    "inputCount": 849,
-    "classifiedPageCount": 720,
+    "generatedAt": "2026-12-13T01:18:01.548Z",
+    "inputCount": 854,
+    "classifiedPageCount": 723,
     "displayCandidateCount": 621,
     "deltaFromPrevious": {
-      "inputCount": -1,
-      "classifiedPageCount": 0,
-      "unclassifiedCount": 0
+      "inputCount": 5,
+      "classifiedPageCount": 3,
+      "unclassifiedCount": 1
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 24,
+      "ageHours": 45,
       "limitHours": 336
     }
   },
@@ -91,7 +91,7 @@
         "fallback": true
       },
       "municipality_kikuyo": {
-        "classified": 25,
+        "classified": 26,
         "displayCandidates": 21,
         "fallback": true
       },
@@ -121,7 +121,7 @@
         "fallback": true
       },
       "municipality_hikawa": {
-        "classified": 58,
+        "classified": 60,
         "displayCandidates": 50,
         "fallback": true
       },
@@ -144,10 +144,10 @@
         "low": 44
       },
       "money": {
-        "total": 270,
+        "total": 272,
         "high": 60,
         "medium": 81,
-        "low": 129
+        "low": 131
       },
       "documents": {
         "total": 160,
@@ -162,10 +162,10 @@
         "low": 0
       },
       "family_education": {
-        "total": 73,
+        "total": 74,
         "high": 13,
         "medium": 29,
-        "low": 31
+        "low": 32
       },
       "work_business": {
         "total": 81,
@@ -189,9 +189,9 @@
     "confidence": {
       "high": 267,
       "medium": 354,
-      "low": 99
+      "low": 102
     },
-    "unclassifiedCount": 26,
+    "unclassifiedCount": 27,
     "excludedCount": 41,
     "overrideCount": 2
   },

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T04:19:25.440Z",
+  "generatedAt": "2026-12-13T01:18:01.548Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 849,
+  "inputCount": 854,
   "displayCandidateCount": 621,
-  "classifiedPageCount": 720,
+  "classifiedPageCount": 723,
   "categoryReport": {
     "home": {
       "total": 182,
@@ -13,10 +13,10 @@
       "low": 44
     },
     "money": {
-      "total": 270,
+      "total": 272,
       "high": 60,
       "medium": 81,
-      "low": 129
+      "low": 131
     },
     "documents": {
       "total": 160,
@@ -31,10 +31,10 @@
       "low": 0
     },
     "family_education": {
-      "total": 73,
+      "total": 74,
       "high": 13,
       "medium": 29,
-      "low": 31
+      "low": 32
     },
     "work_business": {
       "total": 81,
@@ -117,7 +117,7 @@
       "fallback": true
     },
     "municipality_kikuyo": {
-      "classified": 25,
+      "classified": 26,
       "displayCandidates": 21,
       "fallback": true
     },
@@ -147,7 +147,7 @@
       "fallback": true
     },
     "municipality_hikawa": {
-      "classified": 58,
+      "classified": 60,
       "displayCandidates": 50,
       "fallback": true
     },
@@ -165,9 +165,9 @@
   "confidence": {
     "high": 267,
     "medium": 354,
-    "low": 99
+    "low": 102
   },
-  "unclassifiedCount": 26,
+  "unclassifiedCount": 27,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -213,6 +213,11 @@
       "municipalityName": "八代市",
       "title": "国民保護法で規定された避難施設について",
       "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326422/index.html"
+    },
+    {
+      "municipalityName": "八代市",
+      "title": "「防災ミニBOOK（令和8年3月改訂版）」の発行について",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00325854/index.html"
     },
     {
       "municipalityName": "宇土市",
@@ -300,13 +305,14 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 62,
+  "outOfScopeCount": 63,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 11,
     "facility_notice": 8,
     "assembly_petition": 1,
     "budget_notice": 3,
+    "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
     "index_page": 14,
@@ -394,6 +400,13 @@
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327251/index.html",
       "ruleId": "budget_notice",
       "ruleLabel": "補正予算・財政情報"
+    },
+    {
+      "municipalityName": "八代市",
+      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
+      "ruleId": "event_notice",
+      "ruleLabel": "行事の開催・延期"
     },
     {
       "municipalityName": "八代市",

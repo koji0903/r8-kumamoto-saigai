@@ -57,12 +57,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-19T21:51:30.294Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html": {
-    "id": "hikawa-20261201-edaedf97",
-    "htmlPath": "official-articles/hikawa-20261201-edaedf97.html",
+    "id": "hikawa-20261212-edaedf97",
+    "htmlPath": "official-articles/hikawa-20261212-edaedf97.html",
     "title": "令和8年熊本地震関連情報",
     "municipality": "氷川町",
-    "date": "2026-12-01",
-    "retrievedAt": "2026-12-01T12:33:12.322Z"
+    "date": "2026-12-12",
+    "retrievedAt": "2026-12-13T01:40:53.126Z"
   },
   "https://www.city.kumamoto.jp/kiji00373157/index.html": {
     "id": "kumamoto-20261201-6d24c9ba",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-12T04:40:35.151Z"
+    "retrievedAt": "2026-12-13T01:40:56.718Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-12T04:40:33.475Z"
+    "retrievedAt": "2026-12-13T01:40:55.006Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
@@ -1983,5 +1983,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "上天草市",
     "date": "2026-12-11",
     "retrievedAt": "2026-12-11T12:38:24.485Z"
+  },
+  "https://www.city.yatsushiro.lg.jp/bousai/kiji00325854/index.html": {
+    "id": "yatsushiro-20261213-decb4cba",
+    "htmlPath": "official-articles/yatsushiro-20261213-decb4cba.html",
+    "title": "「防災ミニBOOK（令和8年3月改訂版）」の発行について",
+    "municipality": "八代市",
+    "date": "2026-12-13",
+    "retrievedAt": "2026-12-13T01:40:51.204Z"
   }
 };
