@@ -4,6 +4,15 @@ window.HOME_TOPICS = {
   "officialCheckedAt": "12/13 10:40",
   "siteTopics": [
     {
+      "date": "2026-12-13",
+      "category": "住まい・解体",
+      "badge": "公費解体",
+      "title": "美里町・甲佐町の公費解体は12月25日（金）まで",
+      "url": "demolition.html",
+      "description": "美里町の申請は電話で事前予約が必要です。甲佐町の相談・申込窓口は水道管理センター（有安701）です。1月以降も受付できる条件と事前連絡先を掲載しました。",
+      "targetPage": "demolition.html"
+    },
+    {
       "date": "2026-12-07",
       "category": "宇土市",
       "badge": "新規ガイド",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "volunteer-centers.html",
       "description": "県と各社協の公式発表をもとに、7市町の閉所日と、そのほかの市町の参加条件・活動日を掲載しました。",
       "targetPage": "volunteer-centers.html"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "地域の支え合い",
-      "badge": "新規掲載",
-      "title": "避難所にいない方へ｜相談・地域の支え合いと防災学習",
-      "url": "community-support.html",
-      "description": "自宅・車・親戚宅で過ごす方の相談メモ、近所での声かけ、熊本市の避難先調査と地域で使える15分の防災ワークを掲載しています。",
-      "targetPage": "community-support.html"
     }
   ],
   "municipalityUpdates": [

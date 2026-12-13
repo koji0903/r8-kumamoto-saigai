@@ -1,6 +1,7 @@
 {
   "metadata": {
-    "lastConfirmed": "2026-11-20",
+    "lastConfirmed": "2026-12-13",
+    "confirmedScope": "美里町・甲佐町の公費解体",
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。"
@@ -12,7 +13,11 @@
     },
     {
       "muni": "美里町",
-      "text": "公費解体の申請期限は<b>2026年11月30日</b>まで（期限が迫っています）。"
+      "text": "公費解体の申請は<b>2026年12月25日（金）まで</b>。申請書類の作成・提出日は電話で事前予約してください（<a href='tel:0964462116'>0964-46-2116</a>）。"
+    },
+    {
+      "muni": "甲佐町",
+      "text": "公費解体の相談・申込は<b>2026年12月25日（金）まで</b>。窓口は甲佐町水道管理センター（有安701）。比較表の特例に該当する方は、1月以降の受付について町環境衛生課へ事前にご連絡ください（<a href='tel:0962341169'>096-234-1169</a>）。"
     },
     {
       "muni": "宇城市",
@@ -55,9 +60,9 @@
       "accent": false
     },
     {
-      "header": "直近の迫る申請期限",
-      "number": "益城町・美里町 11/30",
-      "sub": "美里町の解体申請、益城町の被災証明書発行受付が11月末で終了します。",
+      "header": "公費解体の申請期限",
+      "number": "12/25（金）",
+      "sub": "美里町の公費解体申請と甲佐町の公費解体の相談・申込が対象です。自費解体の費用償還は別途ご確認ください。",
       "accent": false
     }
   ],
@@ -175,17 +180,17 @@
       "id": "misato",
       "name": "美里町",
       "damageCriteria": "全壊〜半壊",
-      "period": "<b>R8.11.30まで</b><br><small>期限間近</small>",
+      "period": "公費解体の申請<br><b>2026年12月25日（金）まで</b>",
       "statusBadge": "closing-soon",
-      "statusLabel": "事前予約制",
-      "statusSub": null,
+      "statusLabel": "電話で事前予約",
+      "statusSub": "予約受付は平日8:30〜17:15",
       "desk": "中央庁舎1階 住民生活課",
       "phones": [
         { "display": "0964-46-2116", "tel": "0964462116" }
       ],
       "phoneNote": null,
       "selfDemolition": "契約・工事着手前に要相談",
-      "detailUrl": "https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/kankyou/2/3470.html",
+      "detailUrl": "https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html",
       "detailLabel": "美里町公式 ↗",
       "isExternal": true
     },
@@ -265,17 +270,17 @@
       "id": "kosa",
       "name": "甲佐町",
       "damageCriteria": "全壊〜半壊",
-      "period": "受付中<br><small>終了日は公式窓口へ確認</small>",
-      "statusBadge": "accepting",
+      "period": "公費解体の相談・申込<br><b>2026年12月25日（金）まで</b><br><small>次の方は1月以降も受付。環境衛生課へ事前にご連絡ください。<br>① り災証明書の2次申請以降で判定待ちの方<br>② 相続人や抵当権設定者の同意が必要で、12月中の申込が難しい方</small>",
+      "statusBadge": "closing-soon",
       "statusLabel": "窓口受付",
-      "statusSub": null,
-      "desk": "生涯学習センター 研修室",
+      "statusSub": "平日9:00〜11:30、13:00〜16:30",
+      "desk": "甲佐町水道管理センター（環境衛生係）<br>甲佐町有安701番地",
       "phones": [
         { "display": "096-234-1169", "tel": "0962341169" }
       ],
       "phoneNote": null,
       "selfDemolition": "公式窓口へ確認",
-      "detailUrl": "https://www.town.kosa.lg.jp/q/aview/182/13632.html",
+      "detailUrl": "https://www.town.kosa.lg.jp/q/aview/51/13994.html",
       "detailLabel": "甲佐町公式 ↗",
       "isExternal": true
     },

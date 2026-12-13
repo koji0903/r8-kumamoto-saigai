@@ -155,7 +155,7 @@ async function main() {
   // A. 直近アラート
   const alertsHtml = `<!-- DEMOLITION_ALERT_START -->
     <aside class="demolition-current-alert" aria-label="${lastConfirmedFormatted}の重要更新">
-      <strong>直近の重要更新・期限注意（${lastConfirmedFormatted}確認）</strong>
+      <strong>重要なお知らせ（${esc(demolitionData.metadata.confirmedScope)}を${lastConfirmedFormatted}に確認）</strong>
       <ul>
 ${demolitionData.alerts.map(alert => `        <li><b>${esc(alert.muni)}：</b>${alert.text}</li>`).join("\n")}
       </ul>
@@ -257,7 +257,7 @@ ${tableRowsHtml}
 
   // E. 最終確認日表示
   const dateNoteHtml = `<!-- DEMOLITION_DATE_START -->
-      <p class="source-checked-note"><b>公式情報の確認日：${lastConfirmedFormatted}</b><br>受付終了日が公式ページに明記されていない自治体は「公式窓口へ確認」と表示しています。制度は変更されることがあるため、申請・契約・着工の前に各自治体のリンク先で最新情報をご確認ください。</p>
+      <p class="source-checked-note"><b>${esc(demolitionData.metadata.confirmedScope)}の確認日：${lastConfirmedFormatted}</b><br>受付終了日が公式ページに明記されていない自治体は「公式窓口へ確認」と表示しています。制度は変更されることがあるため、申請・契約・着工の前に各自治体のリンク先で最新情報をご確認ください。</p>
       <!-- DEMOLITION_DATE_END -->`;
 
   // --- 4. demolition.html への置換・反映 ---

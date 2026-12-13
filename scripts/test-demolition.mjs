@@ -83,3 +83,16 @@ assert.ok(latestTopic.description.includes('菊陽町'), '最新トピックに�
 assert.ok(latestTopic.description.includes('益城町'), '最新トピックに益城町の期限がありません');
 
 console.log('公費解体・自費解体 総合ガイドテスト OK（13自治体・期限変更・公式リンク・旧表現除去）');
+
+const comparisonRows = html.match(/<tr\b[^>]*>[\s\S]*?<\/tr>/g);
+for (const [town, phone, source, desk] of [
+  ['美里町', '0964462116', '/juminsekatsu/3471.html', '電話で事前予約'],
+  ['甲佐町', '0962341169', '/51/13994.html', '甲佐町水道管理センター']
+]) {
+  const row = comparisonRows.find(item => item.includes(`<b>${town}</b>`));
+  for (const value of ['公費解体', '2026年12月25日（金）まで', desk, source, `tel:${phone}`]) {
+    assert.ok(row?.includes(value), `${town}の比較表に${value}がありません`);
+  }
+  assert.doesNotMatch(row, /11\.30|終了日は公式窓口へ確認|生涯学習センター/);
+}
+assert.doesNotMatch(html, /益城町・美里町 11\/30|美里町の解体申請、益城町/);
