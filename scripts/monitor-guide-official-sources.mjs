@@ -78,6 +78,17 @@ const fetchTarget = async (target) => {
     }
     const html = await res.text();
     const signals = extractSignals(html);
+    if (target.review) {
+      // 受付場所などが見出しの次の行に分かれる自治体にも対応する。
+      const lines = decodeEntities(html.replace(/<(script|style|nav|footer)\b[^>]*>[\s\S]*?<\/\1>/gi, '')
+        .replace(/<[^>]+>/g, '\n')).split(/\n/).map(line => line.trim()).filter(Boolean);
+      signals.keyLines = lines.flatMap((line, i) => {
+        if (!IMPORTANT_LINE_RE.test(line)) return [];
+        const context = /受付場所|申請場所|受付窓口|予約方法|受付期間|申請期間|受付期限|申込期限|契約期限|申請期限/.test(line)
+          ? lines.slice(i, i + 3).join(' ') : line;
+        return [context.slice(0, 500)];
+      });
+    }
     if (signals.keyLines.length === 0) {
       return { ok: false, status: res.status, reason: "本文の重要行を抽出できませんでした" };
     }
@@ -102,6 +113,17 @@ const runPool = async (items, worker, limit) => {
   return results;
 };
 
+if (process.argv.includes('--demolition-review')) {
+  const { reviewDemolition } = await import('./review-demolition.mjs');
+  const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'sources/demolition-data.json'), 'utf8'));
+  const urls = [...new Set(data.municipalities.flatMap(m =>
+    Object.values(m.procedures).map(p => p.url || m.officialUrl)))];
+  const results = await runPool(urls.map(url => ({url, review:true})), fetchTarget, CONCURRENCY);
+  const review = reviewDemolition(data, new Map(urls.map((url, i) => [url, results[i]])));
+  fs.writeFileSync(1, JSON.stringify(review, null, 2) + '\n');
+
+  process.exit(0);
+}
 const config = JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8"));
 const prevReport = fs.existsSync(REPORT_PATH)
   ? JSON.parse(fs.readFileSync(REPORT_PATH, "utf8"))

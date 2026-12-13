@@ -1028,3 +1028,29 @@
     grid-template-columns: 1fr;
   }
 }
+
+#deadlines, #demolition-table-section { scroll-margin-top: 90px; }
+#due-now { margin: 24px auto; }
+.due-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,300px),1fr)); gap: 14px; }
+.due-entry { border: 1px solid var(--r-line); background: white; border-radius: 14px; padding: 18px; }
+.due-entry h3 { margin: 0; }
+.due-info, .due-desk { margin: .6rem 0; line-height: 1.65; font-size: .95rem; overflow-wrap: anywhere; }
+.due-info small, .due-exception, .due-status:not(:empty) { display:block; font-size: .87rem; }
+.due-info a, .due-desk a { color: #075f69; text-decoration: underline; }
+.due-status, .due-exception { color: #922d12; font-weight: 700; font-style: normal; }
+.demolition-current-alert summary, .muni-guide-card summary { cursor:pointer; padding: .65rem 0; font-weight:700; }
+.demolition-table td { vertical-align: top; }
+.demolition-table .due-info { min-width: 215px; }
+@media (max-width: 760px) {
+  .demolition-table, .demolition-table tbody, .demolition-table tr, .demolition-table td {
+    display: block; width: 100%; min-width: 0; white-space: normal;
+  }
+  .demolition-table thead { position: absolute; clip-path: inset(100%); }
+  .demolition-table td:first-child { background: var(--r-teal-light); font-size: 1.25rem; }
+  .demolition-table td:nth-child(2)::before { content: "対象判定　"; }
+  .demolition-table td:nth-child(5)::before { content: "受付窓口　"; }
+  .demolition-table td:nth-child(6)::before { content: "電話　"; }
+  .demolition-table td { font-size: 1rem; }
+}
+#due-now { max-width: 1180px; width: calc(100% - 32px); }
+.due-info a { display:inline-block; padding: 6px 0; }

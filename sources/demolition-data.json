@@ -1,44 +1,19 @@
 {
   "metadata": {
-    "lastConfirmed": "2026-12-13",
-    "confirmedScope": "美里町・甲佐町の公費解体",
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。"
   },
   "alerts": [
-    {
-      "muni": "益城町",
-      "text": "公費解体の申請期限は<b>2026年12月28日</b>まで、自費解体の費用償還の申請期限は<b>2026年12月18日</b>までです。"
-    },
-    {
-      "muni": "美里町",
-      "text": "公費解体の申請は<b>2026年12月25日（金）まで</b>。申請書類の作成・提出日は電話で事前予約してください（<a href='tel:0964462116'>0964-46-2116</a>）。"
-    },
-    {
-      "muni": "甲佐町",
-      "text": "公費解体の相談・申込は<b>2026年12月25日（金）まで</b>。窓口は甲佐町水道管理センター（有安701）。比較表の特例に該当する方は、1月以降の受付について町環境衛生課へ事前にご連絡ください（<a href='tel:0962341169'>096-234-1169</a>）。"
-    },
-    {
-      "muni": "宇城市",
-      "text": "2026年11月13日より被災建物の<b>公費解体工事（着工）が開始</b>されました。申請期限は2027年3月31日まで延長されています。"
-    },
-    {
-      "muni": "菊陽町",
-      "text": "2026年11月6日に公費解体・自費解体の申請受付が公式発表されました（環境防災課窓口にて受付）。"
-    },
-    {
-      "muni": "熊本市",
-      "text": "公費解体・自費解体の費用償還ともに申請期限が<b>2027年3月31日</b>まで延長されました（事前予約制）。不足書類は公費解体が5月31日まで、自費解体は3月31日までにそろえる必要があります。"
-    },
-    {
-      "muni": "氷川町",
-      "text": "公費解体・自費解体とも申請期限を<b>2027年3月31日</b>へ延長済み。自費解体の契約期限を撤廃しました。"
-    },
-    {
-      "muni": "八代市",
-      "text": "11月2日付で公式案内を更新。解体着工前の家財搬出や思い出の品（写真・アルバム等）の取り出しルール徹底が呼びかけられています。"
-    }
+    "kashima",
+    "misato",
+    "kosa",
+    "mashiki",
+    "uki",
+    "kikuyo",
+    "kumamoto",
+    "hikawa",
+    "yatsushiro"
   ],
   "metrics": [
     {
@@ -50,19 +25,13 @@
     {
       "header": "公式ページで確認できた受付状況",
       "number": "13自治体で受付開始",
-      "sub": "菊陽町も11月6日に制度受付を開始し、確認済み13自治体すべてで受付が行われています。",
+      "sub": "各自治体の受付期間と手続きは比較表をご覧ください。",
       "accent": true
     },
     {
       "header": "宇土市の申請実績（10/21時点）",
       "number": "223件 / 265棟",
       "sub": "宇土市第43回災害対策本部会議資料による公費解体の申請件数です。",
-      "accent": false
-    },
-    {
-      "header": "公費解体の申請期限",
-      "number": "12/25（金）",
-      "sub": "美里町の公費解体申請と甲佐町の公費解体の相談・申込が対象です。自費解体の費用償還は別途ご確認ください。",
       "accent": false
     }
   ],
@@ -71,236 +40,449 @@
       "id": "yatsushiro",
       "name": "八代市",
       "damageCriteria": "全壊〜半壊",
-      "period": "R8.9.28〜R9.3.31",
-      "statusBadge": "accepting",
       "statusLabel": "事前予約制",
       "statusSub": "Web / 電話",
       "desk": "エコエイトやつしろ 2階",
       "phones": [
-        { "display": "0965-37-7550", "tel": "0965377550" }
+        {
+          "display": "0965-37-7550",
+          "tel": "0965377550"
+        }
       ],
       "phoneNote": null,
-      "selfDemolition": "R9.2.28までの契約<br><small>申請は3/31まで</small>",
-      "detailUrl": "yatsushiro-demolition.html",
-      "detailLabel": "詳細ガイド",
-      "isExternal": false
+      "officialUrl": "https://www.city.yatsushiro.lg.jp/kiji00327083/index.html",
+      "checked": "2026-11-19",
+      "guide": "yatsushiro-demolition.html",
+      "procedures": {
+        "public": {
+          "deadline": "2027-03-31",
+          "start": "2026-09-28"
+        },
+        "contract": {
+          "deadline": "2027-02-28"
+        },
+        "refund": {
+          "deadline": "2027-03-31"
+        }
+      },
+      "notice": "着工前に家財や写真などを取り出してください。"
     },
     {
       "id": "uto",
       "name": "宇土市",
       "damageCriteria": "全壊〜半壊",
-      "period": "<b>R8.9.14〜R9.3.31</b><br><small>公費解体のみ延長</small>",
-      "statusBadge": "accepting",
       "statusLabel": "整理券制",
       "statusSub": "事前予約不要・平日",
       "desk": "市役所1階 すまいの相談窓口",
       "phones": [
-        { "display": "0964-27-6647", "tel": "0964276647" }
+        {
+          "display": "0964-27-6647",
+          "tel": "0964276647"
+        }
       ],
       "phoneNote": null,
-      "selfDemolition": "<b>R8.11.27までの契約</b><br><small>申請12/28・不足書類2/26まで</small>",
-      "detailUrl": "uto-demolition.html",
-      "detailLabel": "詳細ガイド",
-      "isExternal": false
+      "officialUrl": "https://www.city.uto.lg.jp/article/view/1307/16892.html",
+      "checked": "2026-11-19",
+      "guide": "uto-demolition.html",
+      "procedures": {
+        "public": {
+          "deadline": "2027-03-31",
+          "start": "2026-09-14"
+        },
+        "contract": {
+          "deadline": "2026-11-27"
+        },
+        "refund": {
+          "deadline": "2026-12-28"
+        },
+        "refundDocs": {
+          "deadline": "2027-02-26"
+        }
+      }
     },
     {
       "id": "uki",
       "name": "宇城市",
       "damageCriteria": "全壊〜半壊",
-      "period": "R8.9.24〜R9.3.31",
-      "statusBadge": "accepting",
       "statusLabel": "事前予約制",
       "statusSub": "電話 / Web・月〜土",
       "desk": "市役所新館1階 第2会議室",
       "phones": [
-        { "display": "0964-27-7533", "tel": "0964277533" }
+        {
+          "display": "0964-27-7533",
+          "tel": "0964277533"
+        }
       ],
       "phoneNote": "平日9:00〜12:00・13:00〜16:00",
-      "selfDemolition": "申請はR9.3.31まで<br><small>契約・着工前に事前相談</small>",
-      "detailUrl": "https://www.city.uki.kumamoto.jp/toppage/important/2641256",
-      "detailLabel": "宇城市公式 ↗",
-      "isExternal": true
+      "officialUrl": "https://www.city.uki.kumamoto.jp/toppage/important/2641256",
+      "checked": "2026-11-19",
+      "guide": "uki-demolition.html",
+      "procedures": {
+        "public": {
+          "deadline": "2027-03-31",
+          "start": "2026-09-24"
+        },
+        "contract": {
+          "deadline": null,
+          "note": "契約・着工前に自治体へ相談"
+        },
+        "refund": {
+          "deadline": "2027-03-31"
+        }
+      },
+      "notice": "2026年11月13日に公費解体工事が始まりました。"
     },
     {
       "id": "kumamoto",
       "name": "熊本市",
       "damageCriteria": "全壊〜半壊",
-      "period": "<b>R8.9.10〜R9.3.31</b><br><small>延長済み</small>",
-      "statusBadge": "accepting",
       "statusLabel": "事前予約制",
       "statusSub": "窓口 / 電話",
       "desk": "城南まちづくりセンター<br>市役所本庁舎7階",
       "phones": [
-        { "display": "096-328-2430", "tel": "0963282430" }
+        {
+          "display": "096-328-2430",
+          "tel": "0963282430"
+        }
       ],
       "phoneNote": null,
-      "selfDemolition": "申請は<b>R9.3.31まで</b><br><small>不足書類：公費5/31・自費3/31まで</small>",
-      "detailUrl": "kumamoto-demolition.html",
-      "detailLabel": "詳細ガイド",
-      "isExternal": false
+      "officialUrl": "https://www.city.kumamoto.jp/kiji00372403/index.html",
+      "checked": "2026-11-19",
+      "guide": "kumamoto-demolition.html",
+      "procedures": {
+        "public": {
+          "deadline": "2027-03-31",
+          "start": "2026-09-10"
+        },
+        "contract": {
+          "deadline": null
+        },
+        "refund": {
+          "deadline": "2027-03-31"
+        },
+        "publicDocs": {
+          "deadline": "2027-05-31"
+        },
+        "refundDocs": {
+          "deadline": "2027-03-31"
+        }
+      }
     },
     {
       "id": "hikawa",
       "name": "氷川町",
       "damageCriteria": "全壊〜半壊",
-      "period": "<b>R8.9.15〜R9.3.31</b>",
-      "statusBadge": "accepting",
       "statusLabel": "電話予約制",
-      "statusSub": "11月以降は月〜土",
-      "desk": "竜北体育センター 2階",
+      "statusSub": "月〜土曜（祝日除く）9:00〜12:00、13:00〜16:00",
+      "desk": "氷川町役場2階 大会議室",
       "phones": [
-        { "display": "050-6887-2407", "tel": "05068872407" },
-        { "display": "050-6887-3391", "tel": "05068873391" }
+        {
+          "display": "050-6887-2407",
+          "tel": "05068872407"
+        },
+        {
+          "display": "050-6887-3391",
+          "tel": "05068873391"
+        }
       ],
-      "phoneNote": null,
-      "selfDemolition": "<b>契約期限を撤廃</b><br><small>申請はR9.3.31まで</small>",
-      "detailUrl": "hikawa-demolition.html",
-      "detailLabel": "詳細ガイド",
-      "isExternal": false
+      "phoneNote": "予約専用。問い合わせは050-6877-4469",
+      "officialUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html",
+      "checked": "2026-11-19",
+      "guide": "hikawa-demolition.html",
+      "procedures": {
+        "public": {
+          "deadline": "2027-03-31",
+          "start": "2026-09-15",
+          "checked": "2026-12-13",
+          "time": "16:00",
+          "note": "再提出は予約不要。午前は11時、午後は15時までに来場。"
+        },
+        "contract": {
+          "deadline": null,
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html",
+          "abolished": true,
+          "checked": "2026-12-13"
+        },
+        "refund": {
+          "deadline": "2027-03-31",
+          "url": "https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html",
+          "checked": "2026-12-13",
+          "time": "16:00",
+          "note": "再提出は予約不要。午前は11時、午後は15時までに来場。"
+        }
+      }
     },
     {
       "id": "mashiki",
       "name": "益城町",
       "damageCriteria": "全壊〜半壊",
-      "period": "<b>R8.9.10〜R8.12.28</b><br><small>り災証明(2次調査)・被災証明(公費解体用)は11/30まで</small>",
-      "statusBadge": "accepting",
       "statusLabel": "窓口受付",
-      "statusSub": null,
-      "desk": "益城町役場 住民課環境衛生係",
+      "statusSub": "平日9:00〜16:00",
+      "desk": "益城町役場庁舎1階ロビー",
       "phones": [
-        { "display": "096-286-3111", "tel": "0962863111" }
+        {
+          "display": "096-286-3111",
+          "tel": "0962863111"
+        }
       ],
       "phoneNote": "（代表）",
-      "selfDemolition": "自費解体：R8.9.30までの契約<br><small>申請はR8.12.18まで</small>",
-      "detailUrl": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
-      "detailLabel": "益城町公式 ↗",
-      "isExternal": true
+      "officialUrl": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
+      "checked": "2026-11-19",
+      "procedures": {
+        "public": {
+          "deadline": "2026-12-28",
+          "start": "2026-09-10",
+          "checked": "2026-12-13",
+          "time": "16:00"
+        },
+        "contract": {
+          "deadline": "2026-09-30",
+          "url": "https://www.town.mashiki.lg.jp/kiji0038215/index.html",
+          "checked": "2026-12-13"
+        },
+        "refund": {
+          "deadline": "2026-12-18",
+          "url": "https://www.town.mashiki.lg.jp/kiji0038215/index.html",
+          "checked": "2026-12-13"
+        },
+        "damage": {
+          "deadline": "2026-11-30",
+          "relativeRule": "1次調査結果の発行日から30日後",
+          "checked": "2026-12-13"
+        },
+        "loss": {
+          "deadline": "2026-11-30",
+          "checked": "2026-12-13"
+        }
+      }
     },
     {
       "id": "misato",
       "name": "美里町",
       "damageCriteria": "全壊〜半壊",
-      "period": "公費解体の申請<br><b>2026年12月25日（金）まで</b>",
-      "statusBadge": "closing-soon",
       "statusLabel": "電話で事前予約",
       "statusSub": "予約受付は平日8:30〜17:15",
       "desk": "中央庁舎1階 住民生活課",
       "phones": [
-        { "display": "0964-46-2116", "tel": "0964462116" }
+        {
+          "display": "0964-46-2116",
+          "tel": "0964462116"
+        }
       ],
       "phoneNote": null,
-      "selfDemolition": "契約・工事着手前に要相談",
-      "detailUrl": "https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html",
-      "detailLabel": "美里町公式 ↗",
-      "isExternal": true
+      "officialUrl": "https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html",
+      "checked": "2026-11-19",
+      "procedures": {
+        "public": {
+          "deadline": "2026-12-25",
+          "checked": "2026-12-13"
+        },
+        "contract": {
+          "deadline": null,
+          "note": "契約・着工前に自治体へ相談"
+        },
+        "refund": {
+          "deadline": null
+        }
+      }
     },
     {
       "id": "nishihara",
       "name": "西原村",
       "damageCriteria": "全壊〜半壊",
-      "period": "R8.10.5〜R8.12.28",
-      "statusBadge": "accepting",
       "statusLabel": "窓口受付",
       "statusSub": null,
       "desk": "西原村役場 保健衛生課",
       "phones": [
-        { "display": "096-279-3111", "tel": "0962793111" }
+        {
+          "display": "096-279-3111",
+          "tel": "0962793111"
+        }
       ],
       "phoneNote": "（代表）",
-      "selfDemolition": "自費解体はR9.2.26まで<br><small>契約前に必ず事前相談</small>",
-      "detailUrl": "https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html",
-      "detailLabel": "西原村公式 ↗",
-      "isExternal": true
+      "officialUrl": "https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html",
+      "checked": "2026-11-19",
+      "procedures": {
+        "public": {
+          "deadline": "2026-12-28",
+          "start": "2026-10-05"
+        },
+        "contract": {
+          "deadline": null,
+          "note": "契約・着工前に自治体へ相談"
+        },
+        "refund": {
+          "deadline": "2027-02-26"
+        }
+      }
     },
     {
       "id": "kikuchi",
       "name": "菊池市",
       "damageCriteria": "全壊〜半壊",
-      "period": "R8.9.14〜<br><small>終了日は公式窓口へ確認</small>",
-      "statusBadge": "accepting",
       "statusLabel": "窓口受付",
       "statusSub": null,
       "desk": "菊池市役所 環境課",
       "phones": [
-        { "display": "0968-25-1116", "tel": "0968251116" }
+        {
+          "display": "0968-25-1116",
+          "tel": "0968251116"
+        }
       ],
       "phoneNote": null,
-      "selfDemolition": "公式窓口へ確認",
-      "detailUrl": "https://www.city.kikuchi.lg.jp/article/view/1350/19246.html",
-      "detailLabel": "菊池市公式 ↗",
-      "isExternal": true
+      "officialUrl": "https://www.city.kikuchi.lg.jp/article/view/1350/19246.html",
+      "checked": "2026-11-19",
+      "procedures": {
+        "public": {
+          "deadline": null,
+          "start": "2026-09-14"
+        },
+        "contract": {
+          "deadline": null
+        },
+        "refund": {
+          "deadline": null
+        }
+      }
     },
     {
       "id": "mifune",
       "name": "御船町",
       "damageCriteria": "全壊〜半壊",
-      "period": "R8.9.1〜<br><small>終了日は公式窓口へ確認</small>",
-      "statusBadge": "accepting",
       "statusLabel": "窓口受付",
       "statusSub": null,
       "desk": "御船町役場 第2分庁舎",
       "phones": [
-        { "display": "096-282-1111", "tel": "0962821111" }
+        {
+          "display": "096-282-1111",
+          "tel": "0962821111"
+        }
       ],
       "phoneNote": "（代表）",
-      "selfDemolition": "自費解体は工事前に町へ相談",
-      "detailUrl": "https://www.town.mifune.kumamoto.jp/page9426.html",
-      "detailLabel": "御船町公式 ↗",
-      "isExternal": true
+      "officialUrl": "https://www.town.mifune.kumamoto.jp/page9426.html",
+      "checked": "2026-11-19",
+      "procedures": {
+        "public": {
+          "deadline": null,
+          "start": "2026-09-01"
+        },
+        "contract": {
+          "deadline": null,
+          "note": "契約・着工前に自治体へ相談"
+        },
+        "refund": {
+          "deadline": null
+        }
+      }
     },
     {
       "id": "kashima",
       "name": "嘉島町",
       "damageCriteria": "全壊〜半壊",
-      "period": "R8.9.10〜<br><small>終了日は公式窓口へ確認</small>",
-      "statusBadge": "accepting",
-      "statusLabel": "事前予約制",
-      "statusSub": null,
+      "statusLabel": "水環境課の窓口または電話で事前予約",
+      "statusSub": "予約受付は平日9:00〜17:00",
       "desk": "嘉島町役場 水環境課",
       "phones": [
-        { "display": "096-237-2652", "tel": "0962372652" }
+        {
+          "display": "096-237-2652",
+          "tel": "0962372652"
+        }
       ],
       "phoneNote": null,
-      "selfDemolition": "公式窓口へ確認",
-      "detailUrl": "https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html",
-      "detailLabel": "嘉島町公式 ↗",
-      "isExternal": true
+      "officialUrl": "https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html",
+      "checked": "2026-11-19",
+      "procedures": {
+        "public": {
+          "deadline": "2026-12-25",
+          "start": "2026-09-10",
+          "label": "公費解体の申請相談（予約済みの方）",
+          "time": "17:00",
+          "checked": "2026-12-13",
+          "note": "平日9〜12時、13〜17時のうち予約した1時間枠で相談。"
+        },
+        "reservation": {
+          "start": "2026-09-01",
+          "deadline": "2026-12-24",
+          "time": "17:00",
+          "checked": "2026-12-13"
+        },
+        "contract": {
+          "deadline": null
+        },
+        "refund": {
+          "deadline": null
+        }
+      }
     },
     {
       "id": "kosa",
       "name": "甲佐町",
       "damageCriteria": "全壊〜半壊",
-      "period": "公費解体の相談・申込<br><b>2026年12月25日（金）まで</b><br><small>次の方は1月以降も受付。環境衛生課へ事前にご連絡ください。<br>① り災証明書の2次申請以降で判定待ちの方<br>② 相続人や抵当権設定者の同意が必要で、12月中の申込が難しい方</small>",
-      "statusBadge": "closing-soon",
       "statusLabel": "窓口受付",
       "statusSub": "平日9:00〜11:30、13:00〜16:30",
       "desk": "甲佐町水道管理センター（環境衛生係）<br>甲佐町有安701番地",
       "phones": [
-        { "display": "096-234-1169", "tel": "0962341169" }
+        {
+          "display": "096-234-1169",
+          "tel": "0962341169"
+        }
       ],
       "phoneNote": null,
-      "selfDemolition": "公式窓口へ確認",
-      "detailUrl": "https://www.town.kosa.lg.jp/q/aview/51/13994.html",
-      "detailLabel": "甲佐町公式 ↗",
-      "isExternal": true
+      "officialUrl": "https://www.town.kosa.lg.jp/q/aview/51/13994.html",
+      "checked": "2026-11-19",
+      "procedures": {
+        "public": {
+          "deadline": "2026-12-25",
+          "checked": "2026-12-13",
+          "exception": "次の方は1月以降も受付。環境衛生課へ事前にご連絡ください。\n① り災証明書の2次申請以降で判定待ちの方\n② 相続人や抵当権設定者の同意が必要で、12月中の申込が難しい方",
+          "label": "公費解体の相談・申込",
+          "time": "16:30"
+        },
+        "contract": {
+          "deadline": null
+        },
+        "refund": {
+          "deadline": null
+        }
+      }
     },
     {
       "id": "kikuyo",
       "name": "菊陽町",
       "damageCriteria": "全壊〜半壊",
-      "period": "R8.11.6〜<br><small>終了日は町へ確認</small>",
-      "statusBadge": "accepting",
       "statusLabel": "窓口受付",
-      "statusSub": null,
-      "desk": "菊陽町役場 2階 環境防災課",
+      "statusSub": "平日8:30〜16:30",
+      "desk": "菊陽町役場 本庁舎1階 環境生活課",
       "phones": [
-        { "display": "096-232-2111", "tel": "0962322111" }
+        {
+          "display": "096-232-2114",
+          "tel": "0962322114"
+        }
       ],
-      "phoneNote": "（代表）",
-      "selfDemolition": "自費解体は工事前に町へ要相談",
-      "detailUrl": "https://www.town.kikuyo.lg.jp/kiji0035711/index.html",
-      "detailLabel": "菊陽町公式 ↗",
-      "isExternal": true
+      "phoneNote": null,
+      "officialUrl": "https://www.town.kikuyo.lg.jp/kiji0035711/index.html",
+      "checked": "2026-11-19",
+      "procedures": {
+        "public": {
+          "deadline": "2026-12-28",
+          "start": "2026-11-06",
+          "checked": "2026-12-13",
+          "time": "16:30",
+          "note": "必要書類が揃う前でも申請できます。まず環境生活課にご相談ください。"
+        },
+        "contract": {
+          "deadline": null,
+          "note": "契約・着工前に自治体へ相談"
+        },
+        "refund": {
+          "deadline": null
+        },
+        "publicDocs": {
+          "deadline": "2027-02-26",
+          "checked": "2026-12-13",
+          "note": "同意書などの必要書類を不備なく提出してください。"
+        }
+      }
     }
   ]
 }

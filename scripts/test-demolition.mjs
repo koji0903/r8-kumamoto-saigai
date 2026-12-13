@@ -8,7 +8,7 @@ const ukiHtml = fs.readFileSync('uki-demolition.html', 'utf8');
 const css = fs.readFileSync('demolition.css', 'utf8');
 const topics = JSON.parse(fs.readFileSync('sources/site-topics.json', 'utf8'));
 
-assert.ok(html.includes('2026年11月19日'), '公式情報の確認日が最新ではありません');
+assert.match(html, /公式案内を確認：\d{4}\/\d{2}\/\d{2}/);
 assert.ok(html.includes('確認済み13自治体'), '確認済み自治体数が表示されていません');
 assert.ok(html.includes('13自治体で受付開始'), '受付中自治体数が表示されていません');
 
@@ -20,20 +20,20 @@ for (const municipality of municipalities) {
   assert.ok(html.includes(`<td><b>${municipality}</b></td>`), `${municipality}が比較表にありません`);
 }
 
-assert.ok(html.includes('R8.9.15〜R9.3.31'), '氷川町の延長後の申請期間がありません');
+assert.ok(html.includes('受付開始 2026年9月15日'), '氷川町の延長後の申請期間がありません');
 assert.ok(html.includes('契約期限を撤廃'), '氷川町の自費解体契約期限撤廃がありません');
 assert.ok(html.includes('050-6887-2407'), '氷川町の予約電話1がありません');
 assert.ok(html.includes('050-6887-3391'), '氷川町の予約電話2がありません');
-assert.ok(html.includes('R8.9.10〜R8.12.28'), '益城町の最新申請期限（12月28日）がありません');
+assert.ok(html.includes('2026年12月28日（月）まで'), '益城町の最新申請期限（12月28日）がありません');
 assert.ok(!html.includes('本日が原則期限'), '日付経過後に誤解を招く相対日付が残っています');
-assert.ok(html.includes('11/30まで'), '益城町のり災証明(2次調査)・被災証明の期限案内がありません');
+assert.ok(html.includes('2026年11月30日（月）まで'), '益城町のり災証明(2次調査)・被災証明の期限案内がありません');
 assert.ok(html.includes('https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html'), '西原村の公式URLがありません');
 assert.ok(html.includes('223件'), '宇土市の最新申請件数がありません');
 assert.ok(html.includes('265棟'), '宇土市の最新申請棟数がありません');
 assert.ok(html.includes('電話 / Web・月〜土'), '宇城市の現在の受付方式がありません');
-assert.ok(html.includes('R8.9.24〜R9.3.31'), '宇城市の延長後の申請期間がありません');
+assert.ok(html.includes('受付開始 2026年9月24日'), '宇城市の延長後の申請期間がありません');
 assert.ok(html.includes('https://www.town.kikuyo.lg.jp/kiji0035711/index.html'), '菊陽町の公式URLがありません');
-assert.ok(html.includes('R8.11.6〜'), '菊陽町の受付期間がありません');
+assert.ok(html.includes('受付開始 2026年11月6日'), '菊陽町の受付期間がありません');
 
 assert.ok(!html.includes('電話予約（1日40枠・地区別日程）'), '宇城市の旧受付説明が残っています');
 assert.ok(!html.includes('電話予約制（1日40枠・地区別）'), '宇城市の旧予約方式が残っています');
@@ -90,9 +90,104 @@ for (const [town, phone, source, desk] of [
   ['甲佐町', '0962341169', '/51/13994.html', '甲佐町水道管理センター']
 ]) {
   const row = comparisonRows.find(item => item.includes(`<b>${town}</b>`));
-  for (const value of ['公費解体', '2026年12月25日（金）まで', desk, source, `tel:${phone}`]) {
+  for (const value of ['公費解体', 'data-due=', desk, source, `tel:${phone}`]) {
     assert.ok(row?.includes(value), `${town}の比較表に${value}がありません`);
   }
   assert.doesNotMatch(row, /11\.30|終了日は公式窓口へ確認|生涯学習センター/);
 }
 assert.doesNotMatch(html, /益城町・美里町 11\/30|美里町の解体申請、益城町/);
+
+import { deadlineState } from '../demolition-deadlines.mjs';
+import { renderProcedures } from '../tools/demolition-procedures.mjs';
+import { reviewDemolition } from './review-demolition.mjs';
+
+const master = JSON.parse(fs.readFileSync('sources/demolition-data.json', 'utf8'));
+const render = data => renderProcedures(data, String);
+const fixture = structuredClone(master);
+const misato = fixture.municipalities.find(m => m.id === 'misato');
+misato.procedures.public.deadline = '2027-01-08';
+const original = render(fixture);
+const oldDate = misato.procedures.public.deadline;
+misato.procedures.public.deadline = '2027-01-15';
+const changed = render(fixture);
+for (const key of ['alerts','upcoming','rows']) {
+  assert.ok(changed[key].includes('2027年1月15日'));
+  assert.equal(changed[key].split(oldDate).length, original[key].split(oldDate).length - 1);
+}
+const kosaRow = comparisonRows.find(row => row.includes('<b>甲佐町</b>'));
+for (const term of ['有安701','1月以降','2次申請','抵当権設定者','事前に']) assert.ok(kosaRow.includes(term));
+const mashiki = fixture.municipalities.find(m => m.id === 'mashiki');
+const before = render(fixture).rows.split('<b>益城町</b>')[1].split('</tr>')[0];
+mashiki.procedures.public.deadline = '2027-02-10';
+const after = render(fixture).rows.split('<b>益城町</b>')[1].split('</tr>')[0];
+assert.equal(before.split('</td>').at(-3), after.split('</td>').at(-3));
+assert.match(after, /2026年12月18日/);
+assert.match(after, /2026年11月30日/);
+const day = '2026-12-25';
+assert.equal(deadlineState(day,null,new Date('2026-12-24T15:00Z')), 'today');
+assert.equal(deadlineState(day,null,new Date('2026-12-25T14:59Z')), 'today');
+assert.equal(deadlineState(day,null,new Date('2026-12-25T15:00Z')), 'past');
+assert.equal(deadlineState(day,'16:30',new Date('2026-12-25T07:29Z')), 'today');
+assert.equal(deadlineState(day,'16:30',new Date('2026-12-25T07:30Z')), 'past');
+assert.equal(deadlineState(null), 'unknown');
+const snapshot = structuredClone(master);
+assert.ok(reviewDemolition(master,new Map()).every(item => item.field === '取得失敗'));
+const candidates = reviewDemolition(fixture,new Map([[misato.officialUrl,{
+  ok:true,keyLines:['公費解体の申請期限は令和9年1月22日まで','受付場所：町役場新庁舎']
+}]]));
+assert.ok(candidates.some(item => item.before === '2027-01-15' && item.after === '2027-01-22'));
+assert.ok(candidates.some(item => item.after.includes('新庁舎')));
+assert.deepEqual(master,snapshot);
+assert.deepEqual(render(master),render(snapshot));
+const mixed = reviewDemolition(master,new Map([[utoUrl(), {ok:true,keyLines:[
+  '受付期間：令和8年9月14日～令和8年12月28日 ※マニフェストE票',
+  '公費解体の申請期間：令和8年9月14日～令和9年3月31日',
+  '自費解体の契約期限は令和8年11月27日まで'
+]}]]));
+function utoUrl() {
+  return master.municipalities.find(m => m.id === 'uto').officialUrl;
+}
+assert.ok(!mixed.some(item => item.municipality === '宇土市' && item.field === '期限' && item.after !== '判別不能'));
+assert.doesNotMatch(html.split('<!-- 関連リンク')[1], /\d+月\d+日まで|\d+階.*受付/);
+
+// 一時コピーで実際のビルドを2回実行し、手書き箇所への旧期限の残存も調べる。
+import os from 'node:os';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'demolition-check-'));
+try {
+  for (const file of ['tools/build-demolition.mjs', 'tools/demolition-procedures.mjs',
+    'sources/official/topics/latest-topics.json', 'demolition.html']) {
+    const target = path.join(temp, file);
+    fs.mkdirSync(path.dirname(target), {recursive:true});
+    fs.copyFileSync(file, target);
+  }
+  fs.mkdirSync(path.join(temp,'data/generated'),{recursive:true});
+  fs.writeFileSync(path.join(temp,'sources/demolition-data.json'),JSON.stringify(fixture));
+  const build = () => {
+    execFileSync(process.execPath,['tools/build-demolition.mjs'],{cwd:temp});
+    return fs.readFileSync(path.join(temp,'demolition.html'),'utf8');
+  };
+  misato.procedures.public.deadline = oldDate;
+  const save = () => fs.writeFileSync(path.join(temp,'sources/demolition-data.json'),JSON.stringify(fixture));
+  save();
+  assert.ok(build().includes('2027年1月8日'));
+  misato.procedures.public.deadline = '2027-01-15';
+  save();
+  const rebuilt = build();
+  assert.equal(build(), rebuilt);
+  assert.equal(rebuilt.split('2027年1月15日').length - 1, 3);
+  assert.doesNotMatch(rebuilt, /2027年1月8日/);
+  assert.ok(rebuilt.includes('甲佐町水道管理センター'));
+} finally {
+  fs.rmSync(temp,{recursive:true,force:true});
+}
+
+const townRow = name => comparisonRows.find(row => row.includes(`<b>${name}</b>`));
+assert.match(townRow('嘉島町'), /事前予約.*2026年12月24日.*申請相談.*2026年12月25日/s);
+assert.match(townRow('氷川町'), /氷川町役場2階 大会議室/);
+assert.doesNotMatch(html, /竜北体育センター|菊陽町役場 2階 環境防災課/);
+assert.match(townRow('菊陽町'), /2026年12月28日.*環境生活課.*096-232-2114.*不足書類提出.*2027年2月26日/s);
+assert.match(townRow('益城町'), /1次調査結果の発行日から30日後のいずれか遅い日まで/);
+assert.equal(townRow('益城町').split('data-due="2026-11-30"').length, 2);
+assert.match(kosaRow, /2026年12月25日（金） 16:30まで/);

@@ -14,7 +14,8 @@
   <link rel="stylesheet" href="org-site.css?v=20260907-2">
   <link rel="stylesheet" href="uto-bulletin.css?v=20260817-12">
   <link rel="stylesheet" href="uto-repair.css?v=20260913-1">
-  <link rel="stylesheet" href="demolition.css?v=20261010-1">
+  <link rel="stylesheet" href="demolition.css?v=20261213-1">
+<script type="module" src="demolition-deadlines.mjs"></script>
   <link rel="canonical" href="https://www.yokatainet.jp/demolition.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
@@ -42,6 +43,7 @@
     <nav aria-label="メインメニュー"><a href="disaster.html">支援情報トップ</a><a href="affected.html">被災された方</a><a href="supporters.html">支援する方</a><a href="municipalities.html">地域・避難所</a><a href="reconstruction.html">暮らしの再建</a><a href="timeline.html">日々の記録</a><a href="meetings.html">議事録</a></nav>
   </header>
 
+  <nav class="site-breadcrumb" aria-label="パンくずリスト"><ol><li><a href="index.html">ホーム</a></li><li><a href="reconstruction.html">暮らしの再建</a></li><li><span aria-current="page">公費解体</span></li></ol></nav>
   <main id="main">
     <section class="waste-hero repair-hero">
       <div class="waste-hero-inner">
@@ -49,6 +51,7 @@
         <h1><small>被災家屋の撤去・生活再建</small><span class="inline-block">公費解体</span> <span class="inline-block">総合ダッシュボード</span> <span>＆ 制度・条項ガイド</span></h1>
         <p class="waste-lead"><b>「公費解体（市町村が所有者に代わって行う家屋等の解体・撤去）」</b>および<b>「自費解体の費用償還」</b>について、各自治体の公式情報を比較しました。申請期限・予約方法・対象要件は自治体ごとに異なるため、契約や着工の前に必ず公式窓口へ確認してください。</p>
         <div class="hero-actions">
+          <a class="waste-button primary" href="#deadlines">直近の締切・窓口を見る</a>
           <a class="waste-button primary" href="#demolition-table-section">自治体別の受付一覧を見る</a>
           <a class="waste-button secondary" href="#demolition-official-updates">公式最新タイムライン</a>
           <a class="waste-button secondary" href="#demolition-clauses">重要条項・必須ルール</a>
@@ -59,23 +62,53 @@
           <div class="keyfact-highlight"><dt>公式ページ確認</dt><dd><span class="inline-block">確認済み13自治体</span><small class="keyfact-sub">（13自治体で受付開始）</small></dd></div>
           <div><dt>自費解体の注意点</dt><dd><span class="inline-block">契約・着工前に</span><span class="inline-block">自治体へ確認</span></dd></div>
         </dl>
-        <small class="keyfacts-note">2026年11月19日確認。菊陽町を含め確認済み13自治体すべてで受付が始まっています。原則として半壊以上が対象です。対象建物、必要書類、費用償還の上限・期限は各自治体の要綱で異なります。</small>
+        <small class="keyfacts-note">確認日は各手続きに表示しています。原則として半壊以上が対象です。対象建物、必要書類、費用償還の上限・期限は各自治体の要綱で異なります。</small>
       </div>
     </section>
 
+    <div id="deadlines"><noscript>各手続きの期限は<a href="#demolition-table-section">自治体別の比較表</a>で確認できます。</noscript></div>
     <!-- DEMOLITION_ALERT_START -->
-    <aside class="demolition-current-alert" aria-label="2026年12月13日の重要更新">
-      <strong>重要なお知らせ（美里町・甲佐町の公費解体を2026年12月13日に確認）</strong>
-      <ul>
-        <li><b>益城町：</b>公費解体の申請期限は<b>2026年12月28日</b>まで、自費解体の費用償還の申請期限は<b>2026年12月18日</b>までです。</li>
-        <li><b>美里町：</b>公費解体の申請は<b>2026年12月25日（金）まで</b>。申請書類の作成・提出日は電話で事前予約してください（<a href='tel:0964462116'>0964-46-2116</a>）。</li>
-        <li><b>甲佐町：</b>公費解体の相談・申込は<b>2026年12月25日（金）まで</b>。窓口は甲佐町水道管理センター（有安701）。比較表の特例に該当する方は、1月以降の受付について町環境衛生課へ事前にご連絡ください（<a href='tel:0962341169'>096-234-1169</a>）。</li>
-        <li><b>宇城市：</b>2026年11月13日より被災建物の<b>公費解体工事（着工）が開始</b>されました。申請期限は2027年3月31日まで延長されています。</li>
-        <li><b>菊陽町：</b>2026年11月6日に公費解体・自費解体の申請受付が公式発表されました（環境防災課窓口にて受付）。</li>
-        <li><b>熊本市：</b>公費解体・自費解体の費用償還ともに申請期限が<b>2027年3月31日</b>まで延長されました（事前予約制）。不足書類は公費解体が5月31日まで、自費解体は3月31日までにそろえる必要があります。</li>
-        <li><b>氷川町：</b>公費解体・自費解体とも申請期限を<b>2027年3月31日</b>へ延長済み。自費解体の契約期限を撤廃しました。</li>
-        <li><b>八代市：</b>11月2日付で公式案内を更新。解体着工前の家財搬出や思い出の品（写真・アルバム等）の取り出しルール徹底が呼びかけられています。</li>
-      </ul>
+    <section id="due-now" hidden>
+      <h2>直近の締切</h2><p>本日以降の近い順に最大3日分を掲載します。時刻は日本時間です。</p>
+      <p id="due-empty" hidden>次の締切は各自治体の公式窓口へ確認してください。</p>
+      <div class="due-list"><article class="due-entry" hidden><h3>益城町</h3><div class="due-info">自費解体の契約<br><span data-due="2026-09-30" data-time=""><b>2026年9月30日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038215/index.html">公式案内 ↗</a></small></div><div class="due-desk">益城町役場庁舎1階ロビー · 窓口受付・平日9:00〜16:00<br><a href="tel:0962863111">096-286-3111</a> （代表）</div></article>
+<article class="due-entry" hidden><h3>宇土市</h3><div class="due-info">自費解体の契約<br><span data-due="2026-11-27" data-time=""><b>2026年11月27日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small></div><div class="due-desk">市役所1階 すまいの相談窓口 · 整理券制・事前予約不要・平日<br><a href="tel:0964276647">0964-27-6647</a> </div></article>
+<article class="due-entry" hidden><h3>益城町</h3><div class="due-info">被災証明（公費解体用）<br><span data-due="2026-11-30" data-time=""><b>2026年11月30日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038121/index.html">公式案内 ↗</a></small></div><div class="due-desk">益城町役場庁舎1階ロビー · 窓口受付・平日9:00〜16:00<br><a href="tel:0962863111">096-286-3111</a> （代表）</div></article>
+<article class="due-entry" hidden><h3>益城町</h3><div class="due-info">自費解体の費用償還申請<br><span data-due="2026-12-18" data-time=""><b>2026年12月18日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038215/index.html">公式案内 ↗</a></small></div><div class="due-desk">益城町役場庁舎1階ロビー · 窓口受付・平日9:00〜16:00<br><a href="tel:0962863111">096-286-3111</a> （代表）</div></article>
+<article class="due-entry" hidden><h3>嘉島町</h3><div class="due-info">公費解体の申請相談の事前予約<br><span data-due="2026-12-24" data-time="17:00"><b>2026年12月24日（木） 17:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">公式案内 ↗</a></small><small>受付開始 2026年9月1日（火）</small></div><div class="due-desk">嘉島町役場 水環境課 · 水環境課の窓口または電話で事前予約・予約受付は平日9:00〜17:00<br><a href="tel:0962372652">096-237-2652</a> </div></article>
+<article class="due-entry" hidden><h3>美里町</h3><div class="due-info">公費解体の申請<br><span data-due="2026-12-25" data-time=""><b>2026年12月25日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html">公式案内 ↗</a></small></div><div class="due-desk">中央庁舎1階 住民生活課 · 電話で事前予約・予約受付は平日8:30〜17:15<br><a href="tel:0964462116">0964-46-2116</a> </div></article>
+<article class="due-entry" hidden><h3>嘉島町</h3><div class="due-info">公費解体の申請相談（予約済みの方）<br><span data-due="2026-12-25" data-time="17:00"><b>2026年12月25日（金） 17:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">公式案内 ↗</a></small><small>受付開始 2026年9月10日（木）</small><small>平日9〜12時、13〜17時のうち予約した1時間枠で相談。</small></div><div class="due-desk">嘉島町役場 水環境課 · 水環境課の窓口または電話で事前予約・予約受付は平日9:00〜17:00<br><a href="tel:0962372652">096-237-2652</a> </div></article>
+<article class="due-entry" hidden><h3>甲佐町</h3><div class="due-info">公費解体の相談・申込<br><span data-due="2026-12-25" data-time="16:30"><b>2026年12月25日（金） 16:30まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kosa.lg.jp/q/aview/51/13994.html">公式案内 ↗</a></small><strong class="due-exception">例外受付</strong>次の方は1月以降も受付。環境衛生課へ事前にご連絡ください。<br>① り災証明書の2次申請以降で判定待ちの方<br>② 相続人や抵当権設定者の同意が必要で、12月中の申込が難しい方</div><div class="due-desk">甲佐町水道管理センター（環境衛生係）<br>甲佐町有安701番地 · 窓口受付・平日9:00〜11:30、13:00〜16:30<br><a href="tel:0962341169">096-234-1169</a> </div></article>
+<article class="due-entry" hidden><h3>宇土市</h3><div class="due-info">自費解体の費用償還申請<br><span data-due="2026-12-28" data-time=""><b>2026年12月28日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small></div><div class="due-desk">市役所1階 すまいの相談窓口 · 整理券制・事前予約不要・平日<br><a href="tel:0964276647">0964-27-6647</a> </div></article>
+<article class="due-entry" hidden><h3>益城町</h3><div class="due-info">公費解体の申請<br><span data-due="2026-12-28" data-time="16:00"><b>2026年12月28日（月） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038121/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月10日（木）</small></div><div class="due-desk">益城町役場庁舎1階ロビー · 窓口受付・平日9:00〜16:00<br><a href="tel:0962863111">096-286-3111</a> （代表）</div></article>
+<article class="due-entry" hidden><h3>西原村</h3><div class="due-info">公費解体の申請<br><span data-due="2026-12-28" data-time=""><b>2026年12月28日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html">公式案内 ↗</a></small><small>受付開始 2026年10月5日（月）</small></div><div class="due-desk">西原村役場 保健衛生課 · 窓口受付<br><a href="tel:0962793111">096-279-3111</a> （代表）</div></article>
+<article class="due-entry" hidden><h3>菊陽町</h3><div class="due-info">公費解体の申請<br><span data-due="2026-12-28" data-time="16:30"><b>2026年12月28日（月） 16:30まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">公式案内 ↗</a></small><small>受付開始 2026年11月6日（金）</small><small>必要書類が揃う前でも申請できます。まず環境生活課にご相談ください。</small></div><div class="due-desk">菊陽町役場 本庁舎1階 環境生活課 · 窓口受付・平日8:30〜16:30<br><a href="tel:0962322114">096-232-2114</a> </div></article>
+<article class="due-entry" hidden><h3>宇土市</h3><div class="due-info">費用償還の不足書類提出<br><span data-due="2027-02-26" data-time=""><b>2027年2月26日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small></div><div class="due-desk">市役所1階 すまいの相談窓口 · 整理券制・事前予約不要・平日<br><a href="tel:0964276647">0964-27-6647</a> </div></article>
+<article class="due-entry" hidden><h3>西原村</h3><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-02-26" data-time=""><b>2027年2月26日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html">公式案内 ↗</a></small></div><div class="due-desk">西原村役場 保健衛生課 · 窓口受付<br><a href="tel:0962793111">096-279-3111</a> （代表）</div></article>
+<article class="due-entry" hidden><h3>菊陽町</h3><div class="due-info">公費解体の不足書類提出<br><span data-due="2027-02-26" data-time=""><b>2027年2月26日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">公式案内 ↗</a></small><small>同意書などの必要書類を不備なく提出してください。</small></div><div class="due-desk">菊陽町役場 本庁舎1階 環境生活課 · 窓口受付・平日8:30〜16:30<br><a href="tel:0962322114">096-232-2114</a> </div></article>
+<article class="due-entry" hidden><h3>八代市</h3><div class="due-info">自費解体の契約<br><span data-due="2027-02-28" data-time=""><b>2027年2月28日（日）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small></div><div class="due-desk">エコエイトやつしろ 2階 · 事前予約制・Web / 電話<br><a href="tel:0965377550">0965-37-7550</a> </div></article>
+<article class="due-entry" hidden><h3>八代市</h3><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月28日（月）</small></div><div class="due-desk">エコエイトやつしろ 2階 · 事前予約制・Web / 電話<br><a href="tel:0965377550">0965-37-7550</a> </div></article>
+<article class="due-entry" hidden><h3>八代市</h3><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small></div><div class="due-desk">エコエイトやつしろ 2階 · 事前予約制・Web / 電話<br><a href="tel:0965377550">0965-37-7550</a> </div></article>
+<article class="due-entry" hidden><h3>宇土市</h3><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small><small>受付開始 2026年9月14日（月）</small></div><div class="due-desk">市役所1階 すまいの相談窓口 · 整理券制・事前予約不要・平日<br><a href="tel:0964276647">0964-27-6647</a> </div></article>
+<article class="due-entry" hidden><h3>宇城市</h3><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small><small>受付開始 2026年9月24日（木）</small></div><div class="due-desk">市役所新館1階 第2会議室 · 事前予約制・電話 / Web・月〜土<br><a href="tel:0964277533">0964-27-7533</a> 平日9:00〜12:00・13:00〜16:00</div></article>
+<article class="due-entry" hidden><h3>宇城市</h3><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small></div><div class="due-desk">市役所新館1階 第2会議室 · 事前予約制・電話 / Web・月〜土<br><a href="tel:0964277533">0964-27-7533</a> 平日9:00〜12:00・13:00〜16:00</div></article>
+<article class="due-entry" hidden><h3>熊本市</h3><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月10日（木）</small></div><div class="due-desk">城南まちづくりセンター<br>市役所本庁舎7階 · 事前予約制・窓口 / 電話<br><a href="tel:0963282430">096-328-2430</a> </div></article>
+<article class="due-entry" hidden><h3>熊本市</h3><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-desk">城南まちづくりセンター<br>市役所本庁舎7階 · 事前予約制・窓口 / 電話<br><a href="tel:0963282430">096-328-2430</a> </div></article>
+<article class="due-entry" hidden><h3>熊本市</h3><div class="due-info">費用償還の不足書類提出<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-desk">城南まちづくりセンター<br>市役所本庁舎7階 · 事前予約制・窓口 / 電話<br><a href="tel:0963282430">096-328-2430</a> </div></article>
+<article class="due-entry" hidden><h3>氷川町</h3><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time="16:00"><b>2027年3月31日（水） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月15日（火）</small><small>再提出は予約不要。午前は11時、午後は15時までに来場。</small></div><div class="due-desk">氷川町役場2階 大会議室 · 電話予約制・月〜土曜（祝日除く）9:00〜12:00、13:00〜16:00<br><a href="tel:05068872407">050-6887-2407</a> / <a href="tel:05068873391">050-6887-3391</a> 予約専用。問い合わせは050-6877-4469</div></article>
+<article class="due-entry" hidden><h3>氷川町</h3><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time="16:00"><b>2027年3月31日（水） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html">公式案内 ↗</a></small><small>再提出は予約不要。午前は11時、午後は15時までに来場。</small></div><div class="due-desk">氷川町役場2階 大会議室 · 電話予約制・月〜土曜（祝日除く）9:00〜12:00、13:00〜16:00<br><a href="tel:05068872407">050-6887-2407</a> / <a href="tel:05068873391">050-6887-3391</a> 予約専用。問い合わせは050-6877-4469</div></article>
+<article class="due-entry" hidden><h3>熊本市</h3><div class="due-info">公費解体の不足書類提出<br><span data-due="2027-05-31" data-time=""><b>2027年5月31日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-desk">城南まちづくりセンター<br>市役所本庁舎7階 · 事前予約制・窓口 / 電話<br><a href="tel:0963282430">096-328-2430</a> </div></article></div>
+    </section>
+    <aside class="demolition-current-alert"><strong>重要なお知らせ</strong>
+      <details><summary>嘉島町の受付・期限</summary><div class="due-info">公費解体の申請相談の事前予約<br><span data-due="2026-12-24" data-time="17:00"><b>2026年12月24日（木） 17:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">公式案内 ↗</a></small><small>受付開始 2026年9月1日（火）</small></div><div class="due-info">公費解体の申請相談（予約済みの方）<br><span data-due="2026-12-25" data-time="17:00"><b>2026年12月25日（金） 17:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">公式案内 ↗</a></small><small>受付開始 2026年9月10日（木）</small><small>平日9〜12時、13〜17時のうち予約した1時間枠で相談。</small></div><div class="due-desk">嘉島町役場 水環境課 · 水環境課の窓口または電話で事前予約・予約受付は平日9:00〜17:00<br><a href="tel:0962372652">096-237-2652</a> </div><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">公式案内 ↗</a></small></div></details>
+<details><summary>美里町の受付・期限</summary><div class="due-info">公費解体の申請<br><span data-due="2026-12-25" data-time=""><b>2026年12月25日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html">公式案内 ↗</a></small></div><div class="due-desk">中央庁舎1階 住民生活課 · 電話で事前予約・予約受付は平日8:30〜17:15<br><a href="tel:0964462116">0964-46-2116</a> </div><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html">公式案内 ↗</a></small><small>契約・着工前に自治体へ相談</small></div><div class="due-info">自費解体の費用償還申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html">公式案内 ↗</a></small></div></details>
+<details><summary>甲佐町の受付・期限</summary><div class="due-info">公費解体の相談・申込<br><span data-due="2026-12-25" data-time="16:30"><b>2026年12月25日（金） 16:30まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kosa.lg.jp/q/aview/51/13994.html">公式案内 ↗</a></small><strong class="due-exception">例外受付</strong>次の方は1月以降も受付。環境衛生課へ事前にご連絡ください。<br>① り災証明書の2次申請以降で判定待ちの方<br>② 相続人や抵当権設定者の同意が必要で、12月中の申込が難しい方</div><div class="due-desk">甲佐町水道管理センター（環境衛生係）<br>甲佐町有安701番地 · 窓口受付・平日9:00〜11:30、13:00〜16:30<br><a href="tel:0962341169">096-234-1169</a> </div><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kosa.lg.jp/q/aview/51/13994.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kosa.lg.jp/q/aview/51/13994.html">公式案内 ↗</a></small></div></details>
+<details><summary>益城町の受付・期限</summary><div class="due-info">公費解体の申請<br><span data-due="2026-12-28" data-time="16:00"><b>2026年12月28日（月） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038121/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月10日（木）</small></div><div class="due-desk">益城町役場庁舎1階ロビー · 窓口受付・平日9:00〜16:00<br><a href="tel:0962863111">096-286-3111</a> （代表）</div><div class="due-info">自費解体の契約<br><span data-due="2026-09-30" data-time=""><b>2026年9月30日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038215/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2026-12-18" data-time=""><b>2026年12月18日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038215/index.html">公式案内 ↗</a></small></div><div class="due-info">り災証明（2次調査）<br><b>2026年11月30日（月）と1次調査結果の発行日から30日後のいずれか遅い日まで</b><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038121/index.html">公式案内 ↗</a></small></div><div class="due-info">被災証明（公費解体用）<br><span data-due="2026-11-30" data-time=""><b>2026年11月30日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038121/index.html">公式案内 ↗</a></small></div></details>
+<details><summary>宇城市の受付・期限</summary><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small><small>受付開始 2026年9月24日（木）</small></div><div class="due-desk">市役所新館1階 第2会議室 · 事前予約制・電話 / Web・月〜土<br><a href="tel:0964277533">0964-27-7533</a> 平日9:00〜12:00・13:00〜16:00</div><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small><small>契約・着工前に自治体へ相談</small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small></div>2026年11月13日に公費解体工事が始まりました。</details>
+<details><summary>菊陽町の受付・期限</summary><div class="due-info">公費解体の申請<br><span data-due="2026-12-28" data-time="16:30"><b>2026年12月28日（月） 16:30まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">公式案内 ↗</a></small><small>受付開始 2026年11月6日（金）</small><small>必要書類が揃う前でも申請できます。まず環境生活課にご相談ください。</small></div><div class="due-desk">菊陽町役場 本庁舎1階 環境生活課 · 窓口受付・平日8:30〜16:30<br><a href="tel:0962322114">096-232-2114</a> </div><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">公式案内 ↗</a></small><small>契約・着工前に自治体へ相談</small></div><div class="due-info">自費解体の費用償還申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">公式案内 ↗</a></small></div><div class="due-info">公費解体の不足書類提出<br><span data-due="2027-02-26" data-time=""><b>2027年2月26日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">公式案内 ↗</a></small><small>同意書などの必要書類を不備なく提出してください。</small></div></details>
+<details><summary>熊本市の受付・期限</summary><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月10日（木）</small></div><div class="due-desk">城南まちづくりセンター<br>市役所本庁舎7階 · 事前予約制・窓口 / 電話<br><a href="tel:0963282430">096-328-2430</a> </div><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-info">公費解体の不足書類提出<br><span data-due="2027-05-31" data-time=""><b>2027年5月31日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-info">費用償還の不足書類提出<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div></details>
+<details><summary>氷川町の受付・期限</summary><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time="16:00"><b>2027年3月31日（水） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月15日（火）</small><small>再提出は予約不要。午前は11時、午後は15時までに来場。</small></div><div class="due-desk">氷川町役場2階 大会議室 · 電話予約制・月〜土曜（祝日除く）9:00〜12:00、13:00〜16:00<br><a href="tel:05068872407">050-6887-2407</a> / <a href="tel:05068873391">050-6887-3391</a> 予約専用。問い合わせは050-6877-4469</div><div class="due-info">自費解体の契約<br>契約期限を撤廃<small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time="16:00"><b>2027年3月31日（水） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html">公式案内 ↗</a></small><small>再提出は予約不要。午前は11時、午後は15時までに来場。</small></div></details>
+<details><summary>八代市の受付・期限</summary><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月28日（月）</small></div><div class="due-desk">エコエイトやつしろ 2階 · 事前予約制・Web / 電話<br><a href="tel:0965377550">0965-37-7550</a> </div><div class="due-info">自費解体の契約<br><span data-due="2027-02-28" data-time=""><b>2027年2月28日（日）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small></div>着工前に家財や写真などを取り出してください。</details>
     </aside>
     <!-- DEMOLITION_ALERT_END -->
 
@@ -97,17 +130,12 @@
         <div class="metric-card accent">
           <div class="metric-header">公式ページで確認できた受付状況</div>
           <div class="metric-number">13自治体で受付開始</div>
-          <div class="metric-sub">菊陽町も11月6日に制度受付を開始し、確認済み13自治体すべてで受付が行われています。</div>
+          <div class="metric-sub">各自治体の受付期間と手続きは比較表をご覧ください。</div>
         </div>
         <div class="metric-card">
           <div class="metric-header">宇土市の申請実績（10/21時点）</div>
           <div class="metric-number">223件 / 265棟</div>
           <div class="metric-sub">宇土市第43回災害対策本部会議資料による公費解体の申請件数です。</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-header">公費解体の申請期限</div>
-          <div class="metric-number">12/25（金）</div>
-          <div class="metric-sub">美里町の公費解体申請と甲佐町の公費解体の相談・申込が対象です。自費解体の費用償還は別途ご確認ください。</div>
         </div>
       </div>
       <!-- DEMOLITION_METRICS_END -->
@@ -143,65 +171,28 @@
       </header>
 
       <div class="municipality-grid">
-        <article class="muni-guide-card">
-          <h3>八代市</h3>
-          <div class="muni-meta">エコエイトやつしろ 2階</div>
-          <ul class="muni-details">
-            <li><b>受付期間：</b>R8.9.28 〜 R9.3.31</li>
-            <li><b>受付方式：</b>事前予約制（Web / 電話）</li>
-            <li><b>予約専用：</b>0965-37-7550</li>
-            <li><b>自費解体：</b>R9.2.28契約まで対象</li>
-          </ul>
-          <a class="muni-btn" href="yatsushiro-demolition.html">八代市 解体ガイドを見る →</a>
-        </article>
-
-        <article class="muni-guide-card">
-          <h3>宇土市</h3>
-          <div class="muni-meta">市役所本庁舎1階 すまいの相談窓口</div>
-          <ul class="muni-details">
-            <li><b>受付期間：</b>公費：R8.9.14 〜 R9.3.31／自費：〜R8.12.28</li>
-            <li><b>受付方式：</b>当日整理券制（予約不要・平日）</li>
-            <li><b>専用ダイヤル：</b>0964-27-6647</li>
-            <li><b>自費解体：</b>R8.12.28まで申請（事前相談推奨）</li>
-          </ul>
-          <a class="muni-btn" href="uto-demolition.html">宇土市 解体ガイドを見る →</a>
-        </article>
-
-        <article class="muni-guide-card">
-          <h3>宇城市</h3>
-          <div class="muni-meta">市役所新館1階 第2会議室</div>
-          <ul class="muni-details">
-            <li><b>受付期間：</b>R8.9.24 〜 R9.3.31</li>
-            <li><b>受付方式：</b>電話・Webによる事前予約制（12/1以降）</li>
-            <li><b>予約専用：</b>0964-27-7533</li>
-            <li><b>自費解体：</b>契約・着工前の事前相談を推奨</li>
-          </ul>
-          <a class="muni-btn" href="uki-demolition.html">宇城市 解体ガイドを見る →</a>
-        </article>
-
-        <article class="muni-guide-card">
-          <h3>熊本市</h3>
-          <div class="muni-meta">城南まちづくりセンター / 市役所7階</div>
-          <ul class="muni-details">
-            <li><b>受付期間：</b>R8.9.10 〜 R9.3.31（延長済み）</li>
-            <li><b>受付方式：</b>事前電話予約制</li>
-            <li><b>予約専用：</b>096-328-2430</li>
-            <li><b>自費解体：</b>R9.3.31まで申請（事前予約制）</li>
-          </ul>
-          <a class="muni-btn" href="kumamoto-demolition.html">熊本市 解体ガイドを見る →</a>
-        </article>
-
-        <article class="muni-guide-card">
-          <h3>氷川町</h3>
-          <div class="muni-meta">竜北体育センター（竜翔センター2階）</div>
-          <ul class="muni-details">
-            <li><b>受付期間：</b>R8.9.15 〜 R9.3.31</li>
-            <li><b>受付方式：</b>完全電話予約制</li>
-            <li><b>予約専用：</b>050-6887-2407 / 050-6887-3391</li>
-            <li><b>自費解体：</b>契約期限撤廃・申請はR9.3.31まで</li>
-          </ul>
-          <a class="muni-btn" href="hikawa-demolition.html">氷川町 解体ガイドを見る →</a>
-        </article>
+        <!-- DEMOLITION_CARDS_START -->
+<article class="muni-guide-card">
+    <h3>八代市</h3><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月28日（月）</small></div><div class="due-desk">エコエイトやつしろ 2階 · 事前予約制・Web / 電話<br><a href="tel:0965377550">0965-37-7550</a> </div>
+    <details><summary>自費解体・その他の期限</summary><div class="due-info">自費解体の契約<br><span data-due="2027-02-28" data-time=""><b>2027年2月28日（日）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small></div></details>
+    <a class="muni-btn" href="yatsushiro-demolition.html">八代市 解体ガイドを見る →</a></article>
+<article class="muni-guide-card">
+    <h3>宇土市</h3><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small><small>受付開始 2026年9月14日（月）</small></div><div class="due-desk">市役所1階 すまいの相談窓口 · 整理券制・事前予約不要・平日<br><a href="tel:0964276647">0964-27-6647</a> </div>
+    <details><summary>自費解体・その他の期限</summary><div class="due-info">自費解体の契約<br><span data-due="2026-11-27" data-time=""><b>2026年11月27日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2026-12-28" data-time=""><b>2026年12月28日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small></div><div class="due-info">費用償還の不足書類提出<br><span data-due="2027-02-26" data-time=""><b>2027年2月26日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small></div></details>
+    <a class="muni-btn" href="uto-demolition.html">宇土市 解体ガイドを見る →</a></article>
+<article class="muni-guide-card">
+    <h3>宇城市</h3><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small><small>受付開始 2026年9月24日（木）</small></div><div class="due-desk">市役所新館1階 第2会議室 · 事前予約制・電話 / Web・月〜土<br><a href="tel:0964277533">0964-27-7533</a> 平日9:00〜12:00・13:00〜16:00</div>
+    <details><summary>自費解体・その他の期限</summary><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small><small>契約・着工前に自治体へ相談</small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small></div></details>
+    <a class="muni-btn" href="uki-demolition.html">宇城市 解体ガイドを見る →</a></article>
+<article class="muni-guide-card">
+    <h3>熊本市</h3><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月10日（木）</small></div><div class="due-desk">城南まちづくりセンター<br>市役所本庁舎7階 · 事前予約制・窓口 / 電話<br><a href="tel:0963282430">096-328-2430</a> </div>
+    <details><summary>自費解体・その他の期限</summary><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-info">公費解体の不足書類提出<br><span data-due="2027-05-31" data-time=""><b>2027年5月31日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-info">費用償還の不足書類提出<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div></details>
+    <a class="muni-btn" href="kumamoto-demolition.html">熊本市 解体ガイドを見る →</a></article>
+<article class="muni-guide-card">
+    <h3>氷川町</h3><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time="16:00"><b>2027年3月31日（水） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月15日（火）</small><small>再提出は予約不要。午前は11時、午後は15時までに来場。</small></div><div class="due-desk">氷川町役場2階 大会議室 · 電話予約制・月〜土曜（祝日除く）9:00〜12:00、13:00〜16:00<br><a href="tel:05068872407">050-6887-2407</a> / <a href="tel:05068873391">050-6887-3391</a> 予約専用。問い合わせは050-6877-4469</div>
+    <details><summary>自費解体・その他の期限</summary><div class="due-info">自費解体の契約<br>契約期限を撤廃<small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time="16:00"><b>2027年3月31日（水） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html">公式案内 ↗</a></small><small>再提出は予約不要。午前は11時、午後は15時までに来場。</small></div></details>
+    <a class="muni-btn" href="hikawa-demolition.html">氷川町 解体ガイドを見る →</a></article>
+<!-- DEMOLITION_CARDS_END -->
       </div>
     </section>
 
@@ -438,7 +429,7 @@
       </header>
 
       <div class="table-scroll-note" style="margin-bottom:10px;font-size:13px;color:var(--r-muted);font-weight:700;">
-        ※スマートフォン等では表を横にスワイプしてご確認いただけます。
+        スマートフォンでは市町村ごとに縦に表示します。
       </div>
 
       <div class="table-responsive">
@@ -448,145 +439,54 @@
             <tr>
               <th scope="col">自治体名</th>
               <th scope="col">対象判定</th>
-              <th scope="col">申請受付期間</th>
+              <th scope="col">公費解体の申請期限</th>
               <th scope="col">受付方式</th>
               <th scope="col">受付窓口</th>
               <th scope="col">専用問い合わせ・予約電話</th>
-              <th scope="col">自費解体の契約・申請期限</th>
+              <th scope="col">自費解体・証明書・不足書類の期限</th>
               <th scope="col">個別詳細</th>
             </tr>
           </thead>
           <tbody>
-            <tr>
-              <td><b>八代市</b></td>
-              <td>全壊〜半壊</td>
-              <td>R8.9.28〜R9.3.31</td>
-              <td><span class="status-badge accepting">事前予約制</span><br><small>Web / 電話</small></td>
-              <td>エコエイトやつしろ 2階</td>
-              <td><a href="tel:0965377550">0965-37-7550</a></td>
-              <td>R9.2.28までの契約<br><small>申請は3/31まで</small></td>
-              <td><a class="doc-link" href="yatsushiro-demolition.html">詳細ガイド</a></td>
-            </tr>
-            <tr>
-              <td><b>宇土市</b></td>
-              <td>全壊〜半壊</td>
-              <td><b>R8.9.14〜R9.3.31</b><br><small>公費解体のみ延長</small></td>
-              <td><span class="status-badge accepting">整理券制</span><br><small>事前予約不要・平日</small></td>
-              <td>市役所1階 すまいの相談窓口</td>
-              <td><a href="tel:0964276647">0964-27-6647</a></td>
-              <td><b>R8.11.27までの契約</b><br><small>申請12/28・不足書類2/26まで</small></td>
-              <td><a class="doc-link" href="uto-demolition.html">詳細ガイド</a></td>
-            </tr>
-            <tr>
-              <td><b>宇城市</b></td>
-              <td>全壊〜半壊</td>
-              <td>R8.9.24〜R9.3.31</td>
-              <td><span class="status-badge accepting">事前予約制</span><br><small>電話 / Web・月〜土</small></td>
-              <td>市役所新館1階 第2会議室</td>
-              <td><a href="tel:0964277533">0964-27-7533</a><br><small>平日9:00〜12:00・13:00〜16:00</small></td>
-              <td>申請はR9.3.31まで<br><small>契約・着工前に事前相談</small></td>
-              <td><a class="doc-link" href="https://www.city.uki.kumamoto.jp/toppage/important/2641256" target="_blank" rel="noopener">宇城市公式 ↗</a></td>
-            </tr>
-            <tr>
-              <td><b>熊本市</b></td>
-              <td>全壊〜半壊</td>
-              <td><b>R8.9.10〜R9.3.31</b><br><small>延長済み</small></td>
-              <td><span class="status-badge accepting">事前予約制</span><br><small>窓口 / 電話</small></td>
-              <td>城南まちづくりセンター<br>市役所本庁舎7階</td>
-              <td><a href="tel:0963282430">096-328-2430</a></td>
-              <td>申請は<b>R9.3.31まで</b><br><small>不足書類：公費5/31・自費3/31まで</small></td>
-              <td><a class="doc-link" href="kumamoto-demolition.html">詳細ガイド</a></td>
-            </tr>
-            <tr>
-              <td><b>氷川町</b></td>
-              <td>全壊〜半壊</td>
-              <td><b>R8.9.15〜R9.3.31</b></td>
-              <td><span class="status-badge accepting">電話予約制</span><br><small>11月以降は月〜土</small></td>
-              <td>竜北体育センター 2階</td>
-              <td><a href="tel:05068872407">050-6887-2407</a><br><a href="tel:05068873391">050-6887-3391</a></td>
-              <td><b>契約期限を撤廃</b><br><small>申請はR9.3.31まで</small></td>
-              <td><a class="doc-link" href="hikawa-demolition.html">詳細ガイド</a></td>
-            </tr>
-            <tr>
-              <td><b>益城町</b></td>
-              <td>全壊〜半壊</td>
-              <td><b>R8.9.10〜R8.12.28</b><br><small>り災証明(2次調査)・被災証明(公費解体用)は11/30まで</small></td>
-              <td><span class="status-badge accepting">窓口受付</span></td>
-              <td>益城町役場 住民課環境衛生係</td>
-              <td><a href="tel:0962863111">096-286-3111</a><br><small>（代表）</small></td>
-              <td>自費解体：R8.9.30までの契約<br><small>申請はR8.12.18まで</small></td>
-              <td><a class="doc-link" href="https://www.town.mashiki.lg.jp/kiji0038121/index.html" target="_blank" rel="noopener">益城町公式 ↗</a></td>
-            </tr>
-            <tr>
-              <td><b>美里町</b></td>
-              <td>全壊〜半壊</td>
-              <td>公費解体の申請<br><b>2026年12月25日（金）まで</b></td>
-              <td><span class="status-badge closing-soon">電話で事前予約</span><br><small>予約受付は平日8:30〜17:15</small></td>
-              <td>中央庁舎1階 住民生活課</td>
-              <td><a href="tel:0964462116">0964-46-2116</a></td>
-              <td>契約・工事着手前に要相談</td>
-              <td><a class="doc-link" href="https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html" target="_blank" rel="noopener">美里町公式 ↗</a></td>
-            </tr>
-            <tr>
-              <td><b>西原村</b></td>
-              <td>全壊〜半壊</td>
-              <td>R8.10.5〜R8.12.28</td>
-              <td><span class="status-badge accepting">窓口受付</span></td>
-              <td>西原村役場 保健衛生課</td>
-              <td><a href="tel:0962793111">096-279-3111</a><br><small>（代表）</small></td>
-              <td>自費解体はR9.2.26まで<br><small>契約前に必ず事前相談</small></td>
-              <td><a class="doc-link" href="https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html" target="_blank" rel="noopener">西原村公式 ↗</a></td>
-            </tr>
-            <tr>
-              <td><b>菊池市</b></td>
-              <td>全壊〜半壊</td>
-              <td>R8.9.14〜<br><small>終了日は公式窓口へ確認</small></td>
-              <td><span class="status-badge accepting">窓口受付</span></td>
-              <td>菊池市役所 環境課</td>
-              <td><a href="tel:0968251116">0968-25-1116</a></td>
-              <td>公式窓口へ確認</td>
-              <td><a class="doc-link" href="https://www.city.kikuchi.lg.jp/article/view/1350/19246.html" target="_blank" rel="noopener">菊池市公式 ↗</a></td>
-            </tr>
-            <tr>
-              <td><b>御船町</b></td>
-              <td>全壊〜半壊</td>
-              <td>R8.9.1〜<br><small>終了日は公式窓口へ確認</small></td>
-              <td><span class="status-badge accepting">窓口受付</span></td>
-              <td>御船町役場 第2分庁舎</td>
-              <td><a href="tel:0962821111">096-282-1111</a><br><small>（代表）</small></td>
-              <td>自費解体は工事前に町へ相談</td>
-              <td><a class="doc-link" href="https://www.town.mifune.kumamoto.jp/page9426.html" target="_blank" rel="noopener">御船町公式 ↗</a></td>
-            </tr>
-            <tr>
-              <td><b>嘉島町</b></td>
-              <td>全壊〜半壊</td>
-              <td>R8.9.10〜<br><small>終了日は公式窓口へ確認</small></td>
-              <td><span class="status-badge accepting">事前予約制</span></td>
-              <td>嘉島町役場 水環境課</td>
-              <td><a href="tel:0962372652">096-237-2652</a></td>
-              <td>公式窓口へ確認</td>
-              <td><a class="doc-link" href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html" target="_blank" rel="noopener">嘉島町公式 ↗</a></td>
-            </tr>
-            <tr>
-              <td><b>甲佐町</b></td>
-              <td>全壊〜半壊</td>
-              <td>公費解体の相談・申込<br><b>2026年12月25日（金）まで</b><br><small>次の方は1月以降も受付。環境衛生課へ事前にご連絡ください。<br>① り災証明書の2次申請以降で判定待ちの方<br>② 相続人や抵当権設定者の同意が必要で、12月中の申込が難しい方</small></td>
-              <td><span class="status-badge closing-soon">窓口受付</span><br><small>平日9:00〜11:30、13:00〜16:30</small></td>
-              <td>甲佐町水道管理センター（環境衛生係）<br>甲佐町有安701番地</td>
-              <td><a href="tel:0962341169">096-234-1169</a></td>
-              <td>公式窓口へ確認</td>
-              <td><a class="doc-link" href="https://www.town.kosa.lg.jp/q/aview/51/13994.html" target="_blank" rel="noopener">甲佐町公式 ↗</a></td>
-            </tr>
-            <tr>
-              <td><b>菊陽町</b></td>
-              <td>全壊〜半壊</td>
-              <td>R8.11.6〜<br><small>終了日は町へ確認</small></td>
-              <td><span class="status-badge accepting">窓口受付</span></td>
-              <td>菊陽町役場 2階 環境防災課</td>
-              <td><a href="tel:0962322111">096-232-2111</a><br><small>（代表）</small></td>
-              <td>自費解体は工事前に町へ要相談</td>
-              <td><a class="doc-link" href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html" target="_blank" rel="noopener">菊陽町公式 ↗</a></td>
-            </tr>
+<tr><td><b>八代市</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月28日（月）</small></div></td>
+      <td>事前予約制・Web / 電話</td><td>エコエイトやつしろ 2階</td><td><a href="tel:0965377550">0965-37-7550</a> </td>
+      <td><div class="due-info">自費解体の契約<br><span data-due="2027-02-28" data-time=""><b>2027年2月28日（日）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="yatsushiro-demolition.html">八代市ガイド</a></td></tr>
+<tr><td><b>宇土市</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small><small>受付開始 2026年9月14日（月）</small></div></td>
+      <td>整理券制・事前予約不要・平日</td><td>市役所1階 すまいの相談窓口</td><td><a href="tel:0964276647">0964-27-6647</a> </td>
+      <td><div class="due-info">自費解体の契約<br><span data-due="2026-11-27" data-time=""><b>2026年11月27日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2026-12-28" data-time=""><b>2026年12月28日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small></div><div class="due-info">費用償還の不足書類提出<br><span data-due="2027-02-26" data-time=""><b>2027年2月26日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uto.lg.jp/article/view/1307/16892.html">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="uto-demolition.html">宇土市ガイド</a></td></tr>
+<tr><td><b>宇城市</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small><small>受付開始 2026年9月24日（木）</small></div></td>
+      <td>事前予約制・電話 / Web・月〜土</td><td>市役所新館1階 第2会議室</td><td><a href="tel:0964277533">0964-27-7533</a> 平日9:00〜12:00・13:00〜16:00</td>
+      <td><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small><small>契約・着工前に自治体へ相談</small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.uki.kumamoto.jp/toppage/important/2641256">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="uki-demolition.html">宇城市ガイド</a></td></tr>
+<tr><td><b>熊本市</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月10日（木）</small></div></td>
+      <td>事前予約制・窓口 / 電話</td><td>城南まちづくりセンター<br>市役所本庁舎7階</td><td><a href="tel:0963282430">096-328-2430</a> </td>
+      <td><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-info">公費解体の不足書類提出<br><span data-due="2027-05-31" data-time=""><b>2027年5月31日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div><div class="due-info">費用償還の不足書類提出<br><span data-due="2027-03-31" data-time=""><b>2027年3月31日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kumamoto.jp/kiji00372403/index.html">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="kumamoto-demolition.html">熊本市ガイド</a></td></tr>
+<tr><td><b>氷川町</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br><span data-due="2027-03-31" data-time="16:00"><b>2027年3月31日（水） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月15日（火）</small><small>再提出は予約不要。午前は11時、午後は15時までに来場。</small></div></td>
+      <td>電話予約制・月〜土曜（祝日除く）9:00〜12:00、13:00〜16:00</td><td>氷川町役場2階 大会議室</td><td><a href="tel:05068872407">050-6887-2407</a> / <a href="tel:05068873391">050-6887-3391</a> 予約専用。問い合わせは050-6877-4469</td>
+      <td><div class="due-info">自費解体の契約<br>契約期限を撤廃<small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-03-31" data-time="16:00"><b>2027年3月31日（水） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html">公式案内 ↗</a></small><small>再提出は予約不要。午前は11時、午後は15時までに来場。</small></div></td><td><a class="doc-link" href="hikawa-demolition.html">氷川町ガイド</a></td></tr>
+<tr><td><b>益城町</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br><span data-due="2026-12-28" data-time="16:00"><b>2026年12月28日（月） 16:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038121/index.html">公式案内 ↗</a></small><small>受付開始 2026年9月10日（木）</small></div></td>
+      <td>窓口受付・平日9:00〜16:00</td><td>益城町役場庁舎1階ロビー</td><td><a href="tel:0962863111">096-286-3111</a> （代表）</td>
+      <td><div class="due-info">自費解体の契約<br><span data-due="2026-09-30" data-time=""><b>2026年9月30日（水）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038215/index.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2026-12-18" data-time=""><b>2026年12月18日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038215/index.html">公式案内 ↗</a></small></div><div class="due-info">り災証明（2次調査）<br><b>2026年11月30日（月）と1次調査結果の発行日から30日後のいずれか遅い日まで</b><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038121/index.html">公式案内 ↗</a></small></div><div class="due-info">被災証明（公費解体用）<br><span data-due="2026-11-30" data-time=""><b>2026年11月30日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.mashiki.lg.jp/kiji0038121/index.html">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="https://www.town.mashiki.lg.jp/kiji0038121/index.html">益城町公式 ↗</a></td></tr>
+<tr><td><b>美里町</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br><span data-due="2026-12-25" data-time=""><b>2026年12月25日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html">公式案内 ↗</a></small></div></td>
+      <td>電話で事前予約・予約受付は平日8:30〜17:15</td><td>中央庁舎1階 住民生活課</td><td><a href="tel:0964462116">0964-46-2116</a> </td>
+      <td><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html">公式案内 ↗</a></small><small>契約・着工前に自治体へ相談</small></div><div class="due-info">自費解体の費用償還申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html">美里町公式 ↗</a></td></tr>
+<tr><td><b>西原村</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br><span data-due="2026-12-28" data-time=""><b>2026年12月28日（月）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html">公式案内 ↗</a></small><small>受付開始 2026年10月5日（月）</small></div></td>
+      <td>窓口受付</td><td>西原村役場 保健衛生課</td><td><a href="tel:0962793111">096-279-3111</a> （代表）</td>
+      <td><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html">公式案内 ↗</a></small><small>契約・着工前に自治体へ相談</small></div><div class="due-info">自費解体の費用償還申請<br><span data-due="2027-02-26" data-time=""><b>2027年2月26日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html">西原村公式 ↗</a></td></tr>
+<tr><td><b>菊池市</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kikuchi.lg.jp/article/view/1350/19246.html">公式案内 ↗</a></small><small>受付開始 2026年9月14日（月）</small></div></td>
+      <td>窓口受付</td><td>菊池市役所 環境課</td><td><a href="tel:0968251116">0968-25-1116</a> </td>
+      <td><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kikuchi.lg.jp/article/view/1350/19246.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.city.kikuchi.lg.jp/article/view/1350/19246.html">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="https://www.city.kikuchi.lg.jp/article/view/1350/19246.html">菊池市公式 ↗</a></td></tr>
+<tr><td><b>御船町</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.mifune.kumamoto.jp/page9426.html">公式案内 ↗</a></small><small>受付開始 2026年9月1日（火）</small></div></td>
+      <td>窓口受付</td><td>御船町役場 第2分庁舎</td><td><a href="tel:0962821111">096-282-1111</a> （代表）</td>
+      <td><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.mifune.kumamoto.jp/page9426.html">公式案内 ↗</a></small><small>契約・着工前に自治体へ相談</small></div><div class="due-info">自費解体の費用償還申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.mifune.kumamoto.jp/page9426.html">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="https://www.town.mifune.kumamoto.jp/page9426.html">御船町公式 ↗</a></td></tr>
+<tr><td><b>嘉島町</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請相談の事前予約<br><span data-due="2026-12-24" data-time="17:00"><b>2026年12月24日（木） 17:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">公式案内 ↗</a></small><small>受付開始 2026年9月1日（火）</small></div><div class="due-info">公費解体の申請相談（予約済みの方）<br><span data-due="2026-12-25" data-time="17:00"><b>2026年12月25日（金） 17:00まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">公式案内 ↗</a></small><small>受付開始 2026年9月10日（木）</small><small>平日9〜12時、13〜17時のうち予約した1時間枠で相談。</small></div></td>
+      <td>水環境課の窓口または電話で事前予約・予約受付は平日9:00〜17:00</td><td>嘉島町役場 水環境課</td><td><a href="tel:0962372652">096-237-2652</a> </td>
+      <td><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html">嘉島町公式 ↗</a></td></tr>
+<tr><td><b>甲佐町</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の相談・申込<br><span data-due="2026-12-25" data-time="16:30"><b>2026年12月25日（金） 16:30まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kosa.lg.jp/q/aview/51/13994.html">公式案内 ↗</a></small><strong class="due-exception">例外受付</strong>次の方は1月以降も受付。環境衛生課へ事前にご連絡ください。<br>① り災証明書の2次申請以降で判定待ちの方<br>② 相続人や抵当権設定者の同意が必要で、12月中の申込が難しい方</div></td>
+      <td>窓口受付・平日9:00〜11:30、13:00〜16:30</td><td>甲佐町水道管理センター（環境衛生係）<br>甲佐町有安701番地</td><td><a href="tel:0962341169">096-234-1169</a> </td>
+      <td><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kosa.lg.jp/q/aview/51/13994.html">公式案内 ↗</a></small></div><div class="due-info">自費解体の費用償還申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kosa.lg.jp/q/aview/51/13994.html">公式案内 ↗</a></small></div></td><td><a class="doc-link" href="https://www.town.kosa.lg.jp/q/aview/51/13994.html">甲佐町公式 ↗</a></td></tr>
+<tr><td><b>菊陽町</b></td><td>全壊〜半壊</td><td><div class="due-info">公費解体の申請<br><span data-due="2026-12-28" data-time="16:30"><b>2026年12月28日（月） 16:30まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">公式案内 ↗</a></small><small>受付開始 2026年11月6日（金）</small><small>必要書類が揃う前でも申請できます。まず環境生活課にご相談ください。</small></div></td>
+      <td>窓口受付・平日8:30〜16:30</td><td>菊陽町役場 本庁舎1階 環境生活課</td><td><a href="tel:0962322114">096-232-2114</a> </td>
+      <td><div class="due-info">自費解体の契約<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">公式案内 ↗</a></small><small>契約・着工前に自治体へ相談</small></div><div class="due-info">自費解体の費用償還申請<br>公式窓口へ確認<small>公式案内を確認：2026/11/19（旧一覧の一括確認日） · <a href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">公式案内 ↗</a></small></div><div class="due-info">公費解体の不足書類提出<br><span data-due="2027-02-26" data-time=""><b>2027年2月26日（金）まで</b> <em class="due-status"></em></span><small>公式案内を確認：2026/12/13 · <a href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">公式案内 ↗</a></small><small>同意書などの必要書類を不備なく提出してください。</small></div></td><td><a class="doc-link" href="https://www.town.kikuyo.lg.jp/kiji0035711/index.html">菊陽町公式 ↗</a></td></tr>
           </tbody>
         </table>
         <!-- DEMOLITION_TABLE_END -->
@@ -714,7 +614,7 @@
               <span class="resource-badge">熊本市公式</span>
               <h4>被災家屋等の解体・撤去（公費解体）について ↗</h4>
             </div>
-            <p>公費解体申請書・委任状・同意書様式（Word/PDF）、自費解体費用償還要綱、予約受付手順が掲載されています。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">熊本市 公式一次情報を見る ↗</span>
           </a>
 
@@ -723,7 +623,7 @@
               <span class="resource-badge">八代市公式</span>
               <h4>被災家屋等の解体・撤去（公費解体）について ↗</h4>
             </div>
-            <p>エコエイトやつしろでの申請予約（Web/電話）、自費解体（費用償還）の要件・期限、必要書類一覧が掲載されています。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">八代市 公式一次情報を見る ↗</span>
           </a>
 
@@ -741,7 +641,7 @@
               <span class="resource-badge">宇土市公式</span>
               <h4>被災家屋等の解体・撤去について ↗</h4>
             </div>
-            <p>宇土市役所1階「すまいの相談窓口」での当日整理券受付、申請要領、必要書類チェックリストが掲載されています。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">宇土市 公式一次情報を見る ↗</span>
           </a>
 
@@ -750,7 +650,7 @@
               <span class="resource-badge">宇城市公式</span>
               <h4>被災家屋等の解体・撤去（公費解体）について ↗</h4>
             </div>
-            <p>市役所新館1階第2会議室での電話・Web予約による受付、2027年3月31日までの申請期間、提出書類一覧、自費解体前の相談案内が掲載されています。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">宇城市 公式一次情報を見る ↗</span>
           </a>
 
@@ -759,7 +659,7 @@
               <span class="resource-badge">氷川町公式</span>
               <h4>被災家屋等の解体・撤去について ↗</h4>
             </div>
-            <p>申請期限を2027年3月31日まで延長した公費解体の受付案内、予約電話、申請様式・記入例が掲載されています。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">氷川町 公式一次情報を見る ↗</span>
           </a>
 
@@ -768,7 +668,7 @@
               <span class="resource-badge">氷川町公式</span>
               <h4>自費解体・撤去費用の償還について ↗</h4>
             </div>
-            <p>2027年3月31日まで延長された申請期限と、2026年10月28日に撤廃された工事契約期限を確認できます。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">氷川町 自費解体の公式情報を見る ↗</span>
           </a>
 
@@ -777,7 +677,7 @@
               <span class="resource-badge">益城町公式</span>
               <h4>被災家屋等の公費解体・撤去について ↗</h4>
             </div>
-            <p>公費解体の申請期限は2026年12月28日まで（9月10日〜受付）。り災証明書（2次調査）および被災証明書（公費解体用）は11月30日まで受付です。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">益城町 公式一次情報を見る ↗</span>
           </a>
 
@@ -786,7 +686,7 @@
               <span class="resource-badge">西原村公式</span>
               <h4>被災家屋等の解体・撤去について ↗</h4>
             </div>
-            <p>公費解体は2026年12月28日まで、自費解体の費用償還は2027年2月26日まで。契約前の事前相談について確認できます。</p>
+            <p>公費解体と自費解体の手続き、契約前の相談について確認できます。</p>
             <span class="resource-card-action">西原村 公式一次情報を見る ↗</span>
           </a>
         </div>
@@ -852,7 +752,7 @@
               <span class="resource-badge">市町別ガイド</span>
               <h4>八代市 公費解体・自費解体費用償還ガイド →</h4>
             </div>
-            <p>全8様式の記入例、Web・電話予約手順、自費解体の契約期限（2/28）・必要書類を完全整理した解説ページです。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">八代市ガイドを開く →</span>
           </a>
 
@@ -861,7 +761,7 @@
               <span class="resource-badge">市町別ガイド</span>
               <h4>宇土市 公費解体・自費解体費用償還ガイド →</h4>
             </div>
-            <p>市役所1階窓口での当日整理券受付手順、申請書類チェックリスト、対象家屋判定を整理した解説ページです。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">宇土市ガイドを開く →</span>
           </a>
 
@@ -870,7 +770,7 @@
               <span class="resource-badge">市町別ガイド</span>
               <h4>宇城市 公費解体・自費解体費用償還ガイド →</h4>
             </div>
-            <p>市役所新館1階第2会議室での電話・Web予約による受付、2027年3月31日までの申請期間、提出書類、自費解体前の相談ポイントを整理した解説ページです。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">宇城市ガイドを開く →</span>
           </a>
 
@@ -879,7 +779,7 @@
               <span class="resource-badge">市町別ガイド</span>
               <h4>熊本市 公費解体・自費解体費用償還ガイド →</h4>
             </div>
-            <p>電話予約窓口（城南まちづくりセンター・市役所7階）、公費・自費解体ともに2027年3月31日までの申請手続きを解説しています。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">熊本市ガイドを開く →</span>
           </a>
 
@@ -888,7 +788,7 @@
               <span class="resource-badge">市町別ガイド</span>
               <h4>氷川町 公費解体・自費解体費用償還ガイド →</h4>
             </div>
-            <p>2027年3月31日まで延長された申請期限、電話予約制受付、自費解体の契約期限撤廃、申請様式を解説しています。</p>
+            <p>申請方法や必要書類を確認できます。期限と窓口は上の比較表をご覧ください。</p>
             <span class="resource-card-action">氷川町ガイドを開く →</span>
           </a>
 
@@ -913,7 +813,7 @@
       </div>
 
       <!-- DEMOLITION_DATE_START -->
-      <p class="source-checked-note"><b>美里町・甲佐町の公費解体の確認日：2026年12月13日</b><br>受付終了日が公式ページに明記されていない自治体は「公式窓口へ確認」と表示しています。制度は変更されることがあるため、申請・契約・着工の前に各自治体のリンク先で最新情報をご確認ください。</p>
+      <p class="source-checked-note"><b>各手続きの確認日は、担当者が公式案内を確認した日です。</b><br>受付終了日が公式ページに明記されていない自治体は「公式窓口へ確認」と表示しています。制度は変更されることがあるため、申請・契約・着工の前に各自治体のリンク先で最新情報をご確認ください。</p>
       <!-- DEMOLITION_DATE_END -->
     </section>
   </main>

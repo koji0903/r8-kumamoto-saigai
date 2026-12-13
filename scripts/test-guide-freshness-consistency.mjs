@@ -29,12 +29,12 @@ const nishihara = demolitionJson.municipalities.find((m) => m.id === "nishihara"
 const mashiki = demolitionJson.municipalities.find((m) => m.id === "mashiki");
 const utoDem = demolitionJson.municipalities.find((m) => m.id === "uto");
 const ukiDem = demolitionJson.municipalities.find((m) => m.id === "uki");
-assert.ok(nishihara && nishihara.selfDemolition.includes("R9.2.26"), "西原村の自費解体期限がR9.2.26に更新されていません");
+assert.ok(nishihara && nishihara.procedures.refund.deadline === "2027-02-26", "西原村の自費解体期限がR9.2.26に更新されていません");
 assert.ok(!demolitionHtml.includes("R9.1.29") && !demolitionHtml.includes("2027年1月29日"), "demolition.html に西原村の旧期限が残っています");
-assert.ok(mashiki && mashiki.period.includes("R8.12.28"), "益城町の公費解体期限がR8.12.28に更新されていません");
+assert.ok(mashiki && mashiki.procedures.public.deadline === "2026-12-28", "益城町の公費解体期限がR8.12.28に更新されていません");
 assert.ok(!demolitionHtml.includes("原則申請期限は2026年10月30日"), "demolition.html に益城町の旧期限表記が残っています");
-assert.ok(utoDem && utoDem.selfDemolition.includes("11.27"), "宇土市の自費解体契約期限（11/27）が比較表にありません");
-assert.ok(ukiDem && ukiDem.period.includes("R9.3.31"), "宇城市の公費解体期限（R9.3.31）が比較表にありません");
+assert.ok(utoDem && utoDem.procedures.contract.deadline === "2026-11-27", "宇土市の自費解体契約期限（11/27）が比較表にありません");
+assert.ok(ukiDem && ukiDem.procedures.public.deadline === "2027-03-31", "宇城市の公費解体期限（R9.3.31）が比較表にありません");
 
 // 個別解体ガイドとの一致検証
 const utoDemHtml = stripTags(read("uto-demolition.html"));

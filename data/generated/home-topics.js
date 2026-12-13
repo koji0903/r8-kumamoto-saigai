@@ -6,6 +6,15 @@ window.HOME_TOPICS = {
     {
       "date": "2026-12-13",
       "category": "住まい・解体",
+      "badge": "期限・窓口",
+      "title": "公費解体の受付情報を更新しました。嘉島町の事前予約は12月24日まで",
+      "url": "demolition.html#deadlines",
+      "targetPage": "demolition.html",
+      "description": "嘉島町の申請相談と甲佐町の通常受付は12月25日まで。氷川町の窓口移転、菊陽町の申請と不足書類の期限、益城町のり災証明書の2次調査期限も掲載しています。"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "住まい・解体",
       "badge": "公費解体",
       "title": "美里町・甲佐町の公費解体は12月25日（金）まで",
       "url": "demolition.html",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "meetings.html?meeting=543",
       "targetPage": "meetings.html",
       "description": "宇城市は11月25日で毎日型の活動を終え、26～30日は休止する予定。再開後の活動曜日は調整中。八代市は残る依頼294件のうち技術系62件と報告。整備を終えた仮設住宅の集会所は16か所。備品の搬入と鍵の管理について調整。"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "災害ボランティア",
-      "badge": "閉所・活動日",
-      "title": "11市町の災害ボランティアセンターの閉所日と活動日を確認",
-      "url": "volunteer-centers.html",
-      "description": "県と各社協の公式発表をもとに、7市町の閉所日と、そのほかの市町の参加条件・活動日を掲載しました。",
-      "targetPage": "volunteer-centers.html"
     }
   ],
   "municipalityUpdates": [

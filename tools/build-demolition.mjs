@@ -18,6 +18,7 @@
  *   node tools/build-demolition.mjs --check  # 差分検査
  */
 
+import { renderProcedures } from "./demolition-procedures.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -84,10 +85,7 @@ async function main() {
       }).format(new Date(officialTopics.metadata.retrievedAt))
     : "";
 
-  const lastConfirmedFormatted = demolitionData.metadata.lastConfirmed.replace(
-    /(\d{4})-(\d{2})-(\d{2})/,
-    (_, y, m, d) => `${y}年${Number(m)}月${Number(d)}日`
-  );
+  const view = renderProcedures(demolitionData, esc);
 
   // --- 1. 自治体公式の公費解体関連新着を自動抽出 ---
   const demolitionKeywords = /(解体|被災家屋|倒壊家屋|家屋撤去|自費解体|公費解体|被災建物)/u;
@@ -154,11 +152,13 @@ async function main() {
 
   // A. 直近アラート
   const alertsHtml = `<!-- DEMOLITION_ALERT_START -->
-    <aside class="demolition-current-alert" aria-label="${lastConfirmedFormatted}の重要更新">
-      <strong>重要なお知らせ（${esc(demolitionData.metadata.confirmedScope)}を${lastConfirmedFormatted}に確認）</strong>
-      <ul>
-${demolitionData.alerts.map(alert => `        <li><b>${esc(alert.muni)}：</b>${alert.text}</li>`).join("\n")}
-      </ul>
+    <section id="due-now" hidden>
+      <h2>直近の締切</h2><p>本日以降の近い順に最大3日分を掲載します。時刻は日本時間です。</p>
+      <p id="due-empty" hidden>次の締切は各自治体の公式窓口へ確認してください。</p>
+      <div class="due-list">${view.upcoming}</div>
+    </section>
+    <aside class="demolition-current-alert"><strong>重要なお知らせ</strong>
+      ${view.alerts}
     </aside>
     <!-- DEMOLITION_ALERT_END -->`;
 
@@ -215,53 +215,36 @@ ${updatesCardsHtml}
     <!-- DEMOLITION_UPDATES_END -->`;
 
   // D. 自治体別制度比較一覧表（テーブル）
-  const tableRowsHtml = demolitionData.municipalities.map(muni => {
-    const phoneDisplay = muni.phones.map(p => `<a href="tel:${esc(p.tel)}">${esc(p.display)}</a>`).join("<br>");
-    const phoneFull = muni.phoneNote ? `${phoneDisplay}<br><small>${esc(muni.phoneNote)}</small>` : phoneDisplay;
-    const detailLink = muni.isExternal
-      ? `<a class="doc-link" href="${esc(muni.detailUrl)}" target="_blank" rel="noopener">${esc(muni.detailLabel)}</a>`
-      : `<a class="doc-link" href="${esc(muni.detailUrl)}">${esc(muni.detailLabel)}</a>`;
-    const statusSubHtml = muni.statusSub ? `<br><small>${esc(muni.statusSub)}</small>` : "";
-
-    return `            <tr>
-              <td><b>${esc(muni.name)}</b></td>
-              <td>${esc(muni.damageCriteria)}</td>
-              <td>${muni.period}</td>
-              <td><span class="status-badge ${esc(muni.statusBadge)}">${esc(muni.statusLabel)}</span>${statusSubHtml}</td>
-              <td>${muni.desk}</td>
-              <td>${phoneFull}</td>
-              <td>${muni.selfDemolition}</td>
-              <td>${detailLink}</td>
-            </tr>`;
-  }).join("\n");
-
   const tableSectionHtml = `<!-- DEMOLITION_TABLE_START -->
         <table class="demolition-table" aria-label="自治体別公費解体受付状況一覧">
           <thead>
             <tr>
               <th scope="col">自治体名</th>
               <th scope="col">対象判定</th>
-              <th scope="col">申請受付期間</th>
+              <th scope="col">公費解体の申請期限</th>
               <th scope="col">受付方式</th>
               <th scope="col">受付窓口</th>
               <th scope="col">専用問い合わせ・予約電話</th>
-              <th scope="col">自費解体の契約・申請期限</th>
+              <th scope="col">自費解体・証明書・不足書類の期限</th>
               <th scope="col">個別詳細</th>
             </tr>
           </thead>
           <tbody>
-${tableRowsHtml}
+${view.rows}
           </tbody>
         </table>
         <!-- DEMOLITION_TABLE_END -->`;
 
   // E. 最終確認日表示
   const dateNoteHtml = `<!-- DEMOLITION_DATE_START -->
-      <p class="source-checked-note"><b>${esc(demolitionData.metadata.confirmedScope)}の確認日：${lastConfirmedFormatted}</b><br>受付終了日が公式ページに明記されていない自治体は「公式窓口へ確認」と表示しています。制度は変更されることがあるため、申請・契約・着工の前に各自治体のリンク先で最新情報をご確認ください。</p>
+      <p class="source-checked-note"><b>各手続きの確認日は、担当者が公式案内を確認した日です。</b><br>受付終了日が公式ページに明記されていない自治体は「公式窓口へ確認」と表示しています。制度は変更されることがあるため、申請・契約・着工の前に各自治体のリンク先で最新情報をご確認ください。</p>
       <!-- DEMOLITION_DATE_END -->`;
 
   // --- 4. demolition.html への置換・反映 ---
-  let nextHtml = demolitionHtml;
+  let nextHtml = demolitionHtml.replace(
+    /<!-- DEMOLITION_CARDS_START -->[\s\S]*?<!-- DEMOLITION_CARDS_END -->/,
+    () => `<!-- DEMOLITION_CARDS_START -->\n${view.cards}\n<!-- DEMOLITION_CARDS_END -->`
+  );
 
   // アラートの置換
   if (nextHtml.includes("<!-- DEMOLITION_ALERT_START -->")) {
