@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-14T11:23:01.168Z",
-  "officialCheckedAt": "12/14 20:23",
+  "retrievedAt": "2026-12-14T20:19:26.898Z",
+  "officialCheckedAt": "12/15 05:19",
   "siteTopics": [
     {
       "date": "2026-12-13",
@@ -96,14 +96,44 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "避難所について（12/14 17:00時点）",
-      "url": "https://www.city.uto.lg.jp/article/view/1302/17349.html",
-      "date": "2026-12-14",
-      "time": "17:00",
-      "category": "避難・安全",
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "date": "2026-12-15",
+      "time": "00:00",
+      "category": "その他",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261215-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261215-bad1de7e.html"
+    },
+    {
+      "title": "令和８年熊本地震に関する県民アンケート",
+      "url": "https://www.city.uto.lg.jp/article/view/1310/17536.html",
+      "date": "2026-12-15",
+      "time": null,
+      "category": "その他",
       "municipality": "宇土市",
-      "archiveId": "uto-20261214-1d92d642",
-      "archiveUrl": "official-articles/uto-20261214-1d92d642.html"
+      "archiveId": "uto-20261215-d32550be",
+      "archiveUrl": "official-articles/uto-20261215-d32550be.html"
+    },
+    {
+      "title": "自己判定（写真判定）方式による罹災証明書の交付について",
+      "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/somu/4048.html",
+      "date": "2026-12-15",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "美里町",
+      "archiveId": "misato-20261215-eea4d152",
+      "archiveUrl": "official-articles/misato-20261215-eea4d152.html"
+    },
+    {
+      "title": "令和8年熊本地震における罹災証明書の申請期限について",
+      "url": "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2124308",
+      "date": "2026-12-15",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "芦北町",
+      "archiveId": "ashikita-20261215-8fc107ab",
+      "archiveUrl": "official-articles/ashikita-20261215-8fc107ab.html"
     },
     {
       "title": "令和８年熊本地震に伴う固定資産の代替資産特例および減免のご案内",
@@ -114,16 +144,6 @@ window.HOME_TOPICS = {
       "municipality": "水俣市",
       "archiveId": "minamata-20261214-d6113fe0",
       "archiveUrl": "official-articles/minamata-20261214-d6113fe0.html"
-    },
-    {
-      "title": "令和8年熊本地震 関連情報",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
-      "date": "2026-12-14",
-      "time": "10:57",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261214-ad77f47a",
-      "archiveUrl": "official-articles/yatsushiro-20261214-ad77f47a.html"
     },
     {
       "title": "2026年12月14日 令和8年熊本地震 関連情報 （12月14日8時00分更新）",
@@ -206,16 +226,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kumamoto-20261210-ff682d7b.html"
     },
     {
-      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月10日16時更新）",
-      "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
-      "date": "2026-12-10",
-      "time": "16:00",
-      "category": "その他",
-      "municipality": "美里町",
-      "archiveId": "misato-20261210-a8f621b2",
-      "archiveUrl": "official-articles/misato-20261210-a8f621b2.html"
-    },
-    {
       "title": "【事業者向け】西原村燃料等高騰対策中小企業緊急支援金のお知らせ",
       "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032066/index.html",
       "date": "2026-12-10",
@@ -234,16 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "天草市",
       "archiveId": "amakusa-20261209-9d4028cf",
       "archiveUrl": "official-articles/amakusa-20261209-9d4028cf.html"
-    },
-    {
-      "title": "2026年12月08日 「令和８年熊本地震」に対する義援金（募金箱の設置）について",
-      "url": "https://www.city.kikuchi.lg.jp/article/view/1088/18921.html",
-      "date": "2026-12-08",
-      "time": null,
-      "category": "支援・制度",
-      "municipality": "菊池市",
-      "archiveId": "kikuchi-20261208-1f971cc0",
-      "archiveUrl": "official-articles/kikuchi-20261208-1f971cc0.html"
     }
   ],
   "prefectureUpdates": [

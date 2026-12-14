@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-14T11:23:36.470Z",
+  "generatedAt": "2026-12-14T20:19:58.558Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-14T10:59:03.833Z",
-    "inputCount": 861,
-    "classifiedPageCount": 730,
-    "displayCandidateCount": 627,
+    "generatedAt": "2026-12-14T19:57:57.313Z",
+    "inputCount": 866,
+    "classifiedPageCount": 734,
+    "displayCandidateCount": 631,
     "deltaFromPrevious": {
-      "inputCount": -1,
-      "classifiedPageCount": -1,
+      "inputCount": 5,
+      "classifiedPageCount": 4,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 79,
+      "ageHours": 87,
       "limitHours": 336
     }
   },
@@ -36,8 +36,8 @@
         "fallback": true
       },
       "municipality_yatsushiro": {
-        "classified": 145,
-        "displayCandidates": 119,
+        "classified": 146,
+        "displayCandidates": 120,
         "fallback": true
       },
       "municipality_minamata": {
@@ -66,8 +66,8 @@
         "fallback": true
       },
       "municipality_uki": {
-        "classified": 102,
-        "displayCandidates": 88,
+        "classified": 103,
+        "displayCandidates": 89,
         "fallback": true
       },
       "municipality_amakusa": {
@@ -81,8 +81,8 @@
         "fallback": true
       },
       "municipality_misato": {
-        "classified": 26,
-        "displayCandidates": 22,
+        "classified": 28,
+        "displayCandidates": 24,
         "fallback": true
       },
       "municipality_ozu": {
@@ -138,10 +138,10 @@
     },
     "categoryReport": {
       "home": {
-        "total": 187,
+        "total": 189,
         "high": 68,
         "medium": 73,
-        "low": 46
+        "low": 48
       },
       "money": {
         "total": 275,
@@ -150,8 +150,8 @@
         "low": 132
       },
       "documents": {
-        "total": 165,
-        "high": 45,
+        "total": 167,
+        "high": 47,
         "medium": 28,
         "low": 92
       },
@@ -162,8 +162,8 @@
         "low": 0
       },
       "family_education": {
-        "total": 73,
-        "high": 13,
+        "total": 74,
+        "high": 14,
         "medium": 28,
         "low": 32
       },
@@ -180,15 +180,15 @@
         "low": 0
       },
       "daily_life": {
-        "total": 203,
+        "total": 204,
         "high": 52,
-        "medium": 149,
+        "medium": 150,
         "low": 2
       }
     },
     "confidence": {
-      "high": 272,
-      "medium": 355,
+      "high": 275,
+      "medium": 356,
       "low": 103
     },
     "unclassifiedCount": 27,

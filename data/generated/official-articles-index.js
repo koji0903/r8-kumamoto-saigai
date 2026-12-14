@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261211-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261211-bad1de7e.html",
+    "id": "yatsushiro-20261215-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261215-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-11",
-    "retrievedAt": "2026-12-11T04:50:22.305Z"
+    "date": "2026-12-15",
+    "retrievedAt": "2026-12-14T20:19:34.577Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -577,12 +577,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-26T13:34:14.238Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2124308": {
-    "id": "ashikita-20261201-8fc107ab",
-    "htmlPath": "official-articles/ashikita-20261201-8fc107ab.html",
-    "title": "2026年12月1日 令和8年熊本地震における罹災証明書の申請期限について",
+    "id": "ashikita-20261215-8fc107ab",
+    "htmlPath": "official-articles/ashikita-20261215-8fc107ab.html",
+    "title": "令和8年熊本地震における罹災証明書の申請期限について",
     "municipality": "芦北町",
-    "date": "2026-12-01",
-    "retrievedAt": "2026-12-06T18:26:34.680Z"
+    "date": "2026-12-15",
+    "retrievedAt": "2026-12-14T20:19:37.658Z"
   },
   "https://www.city.yatsushiro.lg.jp/bousai/kiji00326422/index.html": {
     "id": "yatsushiro-20261115-0efcd828",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-14T11:23:15.216Z"
+    "retrievedAt": "2026-12-14T20:19:40.038Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-14T11:23:13.826Z"
+    "retrievedAt": "2026-12-14T20:19:39.043Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
@@ -2015,5 +2015,21 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "水俣市",
     "date": "2026-12-14",
     "retrievedAt": "2026-12-14T11:23:09.840Z"
+  },
+  "https://www.city.uto.lg.jp/article/view/1310/17536.html": {
+    "id": "uto-20261215-d32550be",
+    "htmlPath": "official-articles/uto-20261215-d32550be.html",
+    "title": "令和８年熊本地震に関する県民アンケート",
+    "municipality": "宇土市",
+    "date": "2026-12-15",
+    "retrievedAt": "2026-12-14T20:19:35.381Z"
+  },
+  "https://www.town.kumamoto-misato.lg.jp/soshiki/somu/4048.html": {
+    "id": "misato-20261215-eea4d152",
+    "htmlPath": "official-articles/misato-20261215-eea4d152.html",
+    "title": "自己判定（写真判定）方式による罹災証明書の交付について",
+    "municipality": "美里町",
+    "date": "2026-12-15",
+    "retrievedAt": "2026-12-14T20:19:36.572Z"
   }
 };

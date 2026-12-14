@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T10:59:03.833Z",
+  "generatedAt": "2026-12-14T19:57:57.313Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 861,
-  "displayCandidateCount": 627,
-  "classifiedPageCount": 730,
+  "inputCount": 866,
+  "displayCandidateCount": 631,
+  "classifiedPageCount": 734,
   "categoryReport": {
     "home": {
-      "total": 187,
+      "total": 189,
       "high": 68,
       "medium": 73,
-      "low": 46
+      "low": 48
     },
     "money": {
       "total": 275,
@@ -19,8 +19,8 @@
       "low": 132
     },
     "documents": {
-      "total": 165,
-      "high": 45,
+      "total": 167,
+      "high": 47,
       "medium": 28,
       "low": 92
     },
@@ -31,8 +31,8 @@
       "low": 0
     },
     "family_education": {
-      "total": 73,
-      "high": 13,
+      "total": 74,
+      "high": 14,
       "medium": 28,
       "low": 32
     },
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 203,
+      "total": 204,
       "high": 52,
-      "medium": 149,
+      "medium": 150,
       "low": 2
     }
   },
@@ -62,8 +62,8 @@
       "fallback": true
     },
     "municipality_yatsushiro": {
-      "classified": 145,
-      "displayCandidates": 119,
+      "classified": 146,
+      "displayCandidates": 120,
       "fallback": true
     },
     "municipality_minamata": {
@@ -92,8 +92,8 @@
       "fallback": true
     },
     "municipality_uki": {
-      "classified": 102,
-      "displayCandidates": 88,
+      "classified": 103,
+      "displayCandidates": 89,
       "fallback": true
     },
     "municipality_amakusa": {
@@ -107,8 +107,8 @@
       "fallback": true
     },
     "municipality_misato": {
-      "classified": 26,
-      "displayCandidates": 22,
+      "classified": 28,
+      "displayCandidates": 24,
       "fallback": true
     },
     "municipality_ozu": {
@@ -163,8 +163,8 @@
     }
   },
   "confidence": {
-    "high": 272,
-    "medium": 355,
+    "high": 275,
+    "medium": 356,
     "low": 103
   },
   "unclassifiedCount": 27,
@@ -241,8 +241,8 @@
     },
     {
       "municipalityName": "宇土市",
-      "title": "令和８年熊本地震に関する県民アンケート 2026年11月20日",
-      "url": "https://www.city.uto.lg.jp/article/view/1016/17536.html"
+      "title": "令和８年熊本地震に関する県民アンケート",
+      "url": "https://www.city.uto.lg.jp/article/view/1310/17536.html"
     },
     {
       "municipalityName": "宇城市",
@@ -305,13 +305,14 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 62,
+  "outOfScopeCount": 63,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 11,
     "facility_notice": 8,
     "assembly_petition": 1,
     "budget_notice": 3,
+    "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
     "index_page": 14,
@@ -402,6 +403,13 @@
     },
     {
       "municipalityName": "八代市",
+      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
+      "ruleId": "event_notice",
+      "ruleLabel": "行事の開催・延期"
+    },
+    {
+      "municipalityName": "八代市",
       "title": "令和８年熊本地震関連「被災者応援ガイドブック」について",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
       "ruleId": "overall_guide",
@@ -423,15 +431,15 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "title": "令和8年熊本地震 関連情報",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "八代市",
-      "title": "令和8年熊本地震 関連情報",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
@@ -918,5 +926,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 731
+  "previousClassifiedPageCount": 730
 }
