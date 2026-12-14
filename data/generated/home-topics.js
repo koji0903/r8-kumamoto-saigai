@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-13T01:40:42.721Z",
-  "officialCheckedAt": "12/13 10:40",
+  "retrievedAt": "2026-12-14T01:30:32.897Z",
+  "officialCheckedAt": "12/14 10:30",
   "siteTopics": [
     {
       "date": "2026-12-13",
@@ -96,14 +96,34 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "「防災ミニBOOK（令和8年3月改訂版）」の発行について",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00325854/index.html",
-      "date": "2026-12-13",
-      "time": null,
-      "category": "その他",
+      "title": "【被災者の方向け】令和８年熊本地震で被災した井戸の応急修理について",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327047/index.html",
+      "date": "2026-12-14",
+      "time": "09:31",
+      "category": "住まい・証明",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261213-decb4cba",
-      "archiveUrl": "official-articles/yatsushiro-20261213-decb4cba.html"
+      "archiveId": "yatsushiro-20261214-d3ac64d5",
+      "archiveUrl": "official-articles/yatsushiro-20261214-d3ac64d5.html"
+    },
+    {
+      "title": "2026年12月14日 令和8年熊本地震 関連情報 （12月14日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-14",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261214-7912efae",
+      "archiveUrl": "official-articles/uki-20261214-7912efae.html"
+    },
+    {
+      "title": "合志土地改良区域内竜門ダム用水の断水について（12月14日（月）～12月16日（水）まで）",
+      "url": "https://www.city.koshi.lg.jp/kiji00326071/index.html",
+      "date": "2026-12-14",
+      "time": null,
+      "category": "ライフライン",
+      "municipality": "合志市",
+      "archiveId": "koshi-20261214-ea2b44ae",
+      "archiveUrl": "official-articles/koshi-20261214-ea2b44ae.html"
     },
     {
       "title": "令和8年熊本地震関連情報",
@@ -134,16 +154,6 @@ window.HOME_TOPICS = {
       "municipality": "上天草市",
       "archiveId": "kamiamakusa-20261211-cb8e58b0",
       "archiveUrl": "official-articles/kamiamakusa-20261211-cb8e58b0.html"
-    },
-    {
-      "title": "2026年12月11日 令和8年熊本地震 関連情報 （12月12日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-11",
-      "time": null,
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261211-7912efae",
-      "archiveUrl": "official-articles/uki-20261211-7912efae.html"
     },
     {
       "title": "令和８年熊本地震に関する県民アンケートについて",
@@ -234,16 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "菊池市",
       "archiveId": "kikuchi-20261208-1f971cc0",
       "archiveUrl": "official-articles/kikuchi-20261208-1f971cc0.html"
-    },
-    {
-      "title": "コミュニティバスについて",
-      "url": "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1022",
-      "date": "2026-12-08",
-      "time": null,
-      "category": "交通",
-      "municipality": "御船町",
-      "archiveId": "mifune-20261208-099d79e3",
-      "archiveUrl": "official-articles/mifune-20261208-099d79e3.html"
     }
   ],
   "prefectureUpdates": [

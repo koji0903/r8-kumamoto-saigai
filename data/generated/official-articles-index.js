@@ -377,12 +377,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-22T17:36:11.066Z"
   },
   "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699": {
-    "id": "uki-20261211-7912efae",
-    "htmlPath": "official-articles/uki-20261211-7912efae.html",
-    "title": "2026年12月11日 令和8年熊本地震 関連情報 （12月11日8時00分更新）",
+    "id": "uki-20261214-7912efae",
+    "htmlPath": "official-articles/uki-20261214-7912efae.html",
+    "title": "2026年12月14日 令和8年熊本地震 関連情報 （12月14日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-12-11",
-    "retrievedAt": "2026-12-11T02:14:11.564Z"
+    "date": "2026-12-14",
+    "retrievedAt": "2026-12-14T01:30:40.931Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036849/index.html": {
     "id": "hikawa-20261023-2e7c12ab",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-13T01:40:56.718Z"
+    "retrievedAt": "2026-12-14T01:30:45.663Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-13T01:40:55.006Z"
+    "retrievedAt": "2026-12-14T01:30:44.259Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
@@ -1991,5 +1991,21 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "八代市",
     "date": "2026-12-13",
     "retrievedAt": "2026-12-13T01:40:51.204Z"
+  },
+  "https://www.city.yatsushiro.lg.jp/kiji00327047/index.html": {
+    "id": "yatsushiro-20261214-d3ac64d5",
+    "htmlPath": "official-articles/yatsushiro-20261214-d3ac64d5.html",
+    "title": "【被災者の方向け】令和８年熊本地震で被災した井戸の応急修理について",
+    "municipality": "八代市",
+    "date": "2026-12-14",
+    "retrievedAt": "2026-12-14T01:30:38.832Z"
+  },
+  "https://www.city.koshi.lg.jp/kiji00326071/index.html": {
+    "id": "koshi-20261214-ea2b44ae",
+    "htmlPath": "official-articles/koshi-20261214-ea2b44ae.html",
+    "title": "合志土地改良区域内竜門ダム用水の断水について（12月14日（月）～12月16日（水）まで）",
+    "municipality": "合志市",
+    "date": "2026-12-14",
+    "retrievedAt": "2026-12-14T01:30:42.405Z"
   }
 };

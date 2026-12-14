@@ -1,12 +1,12 @@
 # 暮らしの再建 運用ステータス
 
 - 状態: **ACTION_REQUIRED**
-- 生成: 2026-12-13T01:41:22.017Z
+- 生成: 2026-12-14T01:31:06.299Z
 - sitePhase: **emergency**
-- 収集: 854件 / 分類 723件 / 表示候補 621件
+- 収集: 862件 / 分類 731件 / 表示候補 630件
 - fallback: 21/21
 - 未分類: 27件
-- low confidence: 102件
+- low confidence: 101件
 - manual override: 2件
 - 鮮度（公式ナビ）: fresh
 - 鮮度（厳密制度）: fresh
