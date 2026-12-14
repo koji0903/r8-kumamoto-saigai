@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-14T01:31:06.299Z",
+  "generatedAt": "2026-12-14T11:23:36.470Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-14T01:06:24.884Z",
-    "inputCount": 862,
-    "classifiedPageCount": 731,
-    "displayCandidateCount": 630,
+    "generatedAt": "2026-12-14T10:59:03.833Z",
+    "inputCount": 861,
+    "classifiedPageCount": 730,
+    "displayCandidateCount": 627,
     "deltaFromPrevious": {
-      "inputCount": 8,
-      "classifiedPageCount": 8,
+      "inputCount": -1,
+      "classifiedPageCount": -1,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 69,
+      "ageHours": 79,
       "limitHours": 336
     }
   },
@@ -51,8 +51,8 @@
         "fallback": true
       },
       "municipality_kikuchi": {
-        "classified": 13,
-        "displayCandidates": 10,
+        "classified": 12,
+        "displayCandidates": 9,
         "fallback": true
       },
       "municipality_uto": {
@@ -61,12 +61,12 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 35,
-        "displayCandidates": 32,
+        "classified": 32,
+        "displayCandidates": 29,
         "fallback": true
       },
       "municipality_uki": {
-        "classified": 100,
+        "classified": 102,
         "displayCandidates": 88,
         "fallback": true
       },
@@ -91,8 +91,8 @@
         "fallback": true
       },
       "municipality_kikuyo": {
-        "classified": 26,
-        "displayCandidates": 21,
+        "classified": 28,
+        "displayCandidates": 23,
         "fallback": true
       },
       "municipality_nishihara": {
@@ -106,8 +106,8 @@
         "fallback": true
       },
       "municipality_kashima": {
-        "classified": 22,
-        "displayCandidates": 19,
+        "classified": 21,
+        "displayCandidates": 18,
         "fallback": true
       },
       "municipality_mashiki": {
@@ -139,26 +139,26 @@
     "categoryReport": {
       "home": {
         "total": 187,
-        "high": 69,
+        "high": 68,
         "medium": 73,
-        "low": 45
+        "low": 46
       },
       "money": {
-        "total": 273,
+        "total": 275,
         "high": 61,
         "medium": 82,
-        "low": 130
+        "low": 132
       },
       "documents": {
         "total": 165,
-        "high": 44,
+        "high": 45,
         "medium": 28,
-        "low": 93
+        "low": 92
       },
       "health_care": {
-        "total": 62,
-        "high": 20,
-        "medium": 42,
+        "total": 64,
+        "high": 21,
+        "medium": 43,
         "low": 0
       },
       "family_education": {
@@ -168,9 +168,9 @@
         "low": 32
       },
       "work_business": {
-        "total": 82,
+        "total": 83,
         "high": 22,
-        "medium": 60,
+        "medium": 61,
         "low": 0
       },
       "agriculture_fishery": {
@@ -180,19 +180,19 @@
         "low": 0
       },
       "daily_life": {
-        "total": 208,
-        "high": 53,
-        "medium": 153,
+        "total": 203,
+        "high": 52,
+        "medium": 149,
         "low": 2
       }
     },
     "confidence": {
       "high": 272,
-      "medium": 358,
-      "low": 101
+      "medium": 355,
+      "low": 103
     },
     "unclassifiedCount": 27,
-    "excludedCount": 41,
+    "excludedCount": 42,
     "overrideCount": 2
   },
   "actions": [
@@ -323,7 +323,17 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
-      "count": 4
+      "count": 2
+    },
+    {
+      "code": "HTTP_404_CANDIDATE",
+      "municipalityId": "municipality_kamiamakusa",
+      "message": "継続回数を確認後に表示除外を判断してください"
+    },
+    {
+      "code": "RETRIEVAL_ISSUE",
+      "municipalityId": "municipality_kamiamakusa",
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -333,7 +343,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 5
+      "count": 4
     },
     {
       "code": "HTTP_404_CANDIDATE",

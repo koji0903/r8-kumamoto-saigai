@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-14T01:30:32.897Z",
-  "officialCheckedAt": "12/14 10:30",
+  "retrievedAt": "2026-12-14T11:23:01.168Z",
+  "officialCheckedAt": "12/14 20:23",
   "siteTopics": [
     {
       "date": "2026-12-13",
@@ -96,14 +96,34 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "【被災者の方向け】令和８年熊本地震で被災した井戸の応急修理について",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327047/index.html",
+      "title": "避難所について（12/14 17:00時点）",
+      "url": "https://www.city.uto.lg.jp/article/view/1302/17349.html",
       "date": "2026-12-14",
-      "time": "09:31",
-      "category": "住まい・証明",
+      "time": "17:00",
+      "category": "避難・安全",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261214-1d92d642",
+      "archiveUrl": "official-articles/uto-20261214-1d92d642.html"
+    },
+    {
+      "title": "令和８年熊本地震に伴う固定資産の代替資産特例および減免のご案内",
+      "url": "https://localcms.city.minamata.lg.jp/page4988.html?type=top",
+      "date": "2026-12-14",
+      "time": "11:21",
+      "category": "その他",
+      "municipality": "水俣市",
+      "archiveId": "minamata-20261214-d6113fe0",
+      "archiveUrl": "official-articles/minamata-20261214-d6113fe0.html"
+    },
+    {
+      "title": "令和8年熊本地震 関連情報",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "date": "2026-12-14",
+      "time": "10:57",
+      "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261214-d3ac64d5",
-      "archiveUrl": "official-articles/yatsushiro-20261214-d3ac64d5.html"
+      "archiveId": "yatsushiro-20261214-ad77f47a",
+      "archiveUrl": "official-articles/yatsushiro-20261214-ad77f47a.html"
     },
     {
       "title": "2026年12月14日 令和8年熊本地震 関連情報 （12月14日8時00分更新）",
@@ -124,6 +144,16 @@ window.HOME_TOPICS = {
       "municipality": "合志市",
       "archiveId": "koshi-20261214-ea2b44ae",
       "archiveUrl": "official-articles/koshi-20261214-ea2b44ae.html"
+    },
+    {
+      "title": "令和８年熊本地震に関する県民アンケートについて",
+      "url": "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html",
+      "date": "2026-12-14",
+      "time": null,
+      "category": "その他",
+      "municipality": "大津町",
+      "archiveId": "muni-20261214-a06d5626",
+      "archiveUrl": "official-articles/muni-20261214-a06d5626.html"
     },
     {
       "title": "令和8年熊本地震関連情報",
@@ -156,16 +186,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kamiamakusa-20261211-cb8e58b0.html"
     },
     {
-      "title": "令和８年熊本地震に関する県民アンケートについて",
-      "url": "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html",
-      "date": "2026-12-11",
-      "time": null,
-      "category": "その他",
-      "municipality": "大津町",
-      "archiveId": "muni-20261211-a06d5626",
-      "archiveUrl": "official-articles/muni-20261211-a06d5626.html"
-    },
-    {
       "title": "令和8年熊本地震にかかる寄附金の受付について",
       "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/1/6103.html",
       "date": "2026-12-11",
@@ -196,16 +216,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/misato-20261210-a8f621b2.html"
     },
     {
-      "title": "令和８年熊本地震に関する支援等",
-      "url": "https://localcms.city.minamata.lg.jp/page4805.html?type=top",
-      "date": "2026-12-10",
-      "time": "14:11",
-      "category": "支援・制度",
-      "municipality": "水俣市",
-      "archiveId": "minamata-20261210-9f50f0d5",
-      "archiveUrl": "official-articles/minamata-20261210-9f50f0d5.html"
-    },
-    {
       "title": "【事業者向け】西原村燃料等高騰対策中小企業緊急支援金のお知らせ",
       "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032066/index.html",
       "date": "2026-12-10",
@@ -214,16 +224,6 @@ window.HOME_TOPICS = {
       "municipality": "西原村",
       "archiveId": "nishihara-20261210-77b80bf3",
       "archiveUrl": "official-articles/nishihara-20261210-77b80bf3.html"
-    },
-    {
-      "title": "令和８年熊本地震義援金（重傷者）の申請受付について",
-      "url": "https://www.city.uto.lg.jp/article/view/1307/17571.html",
-      "date": "2026-12-09",
-      "time": null,
-      "category": "支援・制度",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261209-681c5020",
-      "archiveUrl": "official-articles/uto-20261209-681c5020.html"
     },
     {
       "title": "令和8年熊本地震における「り災証明書・被災証明書」の申請期限",
