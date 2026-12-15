@@ -63,6 +63,14 @@ assert.ok(utoHandbookHtml.includes("土曜日のみ開庁"), "uto-handbook.html 
 assert.ok(utoHandbookHtml.includes("11月27日まで"), "uto-handbook.html に自費解体契約期限（11月27日）注記がありません");
 assert.ok(utoHandbookHtml.includes("環境再生センターKIREKA") && utoHandbookHtml.includes("10月20日で閉鎖"), "uto-handbook.html に災害ごみ仮置場閉鎖・KIREKA一本化の注記がありません");
 assert.ok(utoHandbookHtml.includes("修理完了・完了報告書等の提出 令和8年11月27日"), "uto-handbook.html に住家の緊急修理の延長期限（11月27日）がありません");
+// 原本の掲載先が「令和8年熊本地震」の総合記事からハンドブック専用記事へ移った（PDFのURLも差し替え）
+assert.ok(utoHandbookHtml.includes("令和8年9月24日現在"), "uto-handbook.html に原本の基準日（令和8年9月24日現在）がありません");
+assert.ok(read("uto-handbook.html").includes("https://www.city.uto.lg.jp/article/view/1307/17021.html"),
+  "uto-handbook.html が現行の公式掲載ページ（1307/17021）を指していません");
+assert.ok(!read("uto-handbook.html").includes("article/view/1309/16342.html"),
+  "uto-handbook.html に記載が消えた旧掲載ページ（1309/16342）が残っています");
+assert.ok(utoHandbookHtml.includes("令和8年11月2日（月）"), "uto-handbook.html に災害援護資金の申請期限（令和8年11月2日）がありません");
+assert.ok(utoHandbookHtml.includes("国保年金係"), "uto-handbook.html に市民保険課 国保年金係の表記がありません");
 assert.ok(!utoHandbookHtml.includes("修理期間 令和8年10月27日"), "uto-handbook.html に住家の緊急修理の旧期限（10月27日）が残っています");
 
 const utoInterestHtml = stripTags(read("uto-interest-subsidy.html"));

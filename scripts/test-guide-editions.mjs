@@ -39,6 +39,13 @@ for (const target of config.targets) {
   if (target.sourceClaim === null) {
     assert.ok(target.note, `${where}: sourceClaim を null にする場合は理由を note に書いてください`);
   }
+
+  // 既定はリンク文字列との突き合わせ。本文注記で基準日を示す自治体だけ body にする。
+  if (target.sourceClaimScope !== undefined) {
+    assert.ok(["link", "body"].includes(target.sourceClaimScope),
+      `${where}: sourceClaimScope は "link" か "body" にしてください`);
+    assert.ok(target.sourceClaim, `${where}: sourceClaimScope を指定する場合は sourceClaim も必要です`);
+  }
 }
 
 // 版を追うべき主要ガイドが設定から漏れていないこと
@@ -52,6 +59,7 @@ for (const kind of ["edition-bumped", "document-gone", "document-replaced", "pag
   assert.ok(monitor.includes(kind), `監視スクリプトに ${kind} の判定がありません`);
 }
 assert.ok(monitor.includes("--check"), "監視スクリプトに --check がありません");
+assert.ok(monitor.includes("sourceClaimScope"), "監視スクリプトが sourceClaimScope（本文との突き合わせ）に対応していません");
 for (const forbidden of ["--force", "push --force"]) {
   assert.ok(!monitor.includes(forbidden), `監視スクリプトに ${forbidden} を入れないでください`);
 }

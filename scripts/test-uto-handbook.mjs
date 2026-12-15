@@ -27,10 +27,29 @@ assert.match(html, /<title>[^<]*被災者支援制度ハンドブック[^<]*<\/t
 assert.match(html, /<meta\s+name=["']description["']\s+content=["'][^"']+["']/, "descriptionメタタグが設定されていません");
 
 // ---- 出典 -------------------------------------------------------------------
-const officialPage = "https://www.city.uto.lg.jp/article/view/1309/16342.html";
-const removedPdf = "https://www.city.uto.lg.jp/d?q=64a2f70ed8565cbae8ab6cc0030be8e7.pdf";
+// 掲載は「令和8年熊本地震」の総合記事（1309/16342）からハンドブック専用記事へ移り、
+// PDFのURLも差し替わった。旧URLに戻らないよう、新旧の両方を固定する。
+const officialPage = "https://www.city.uto.lg.jp/article/view/1307/17021.html";
+const officialPdf = "https://www.city.uto.lg.jp/d?q=adf7492b453e91d293d24054de6633d4.pdf";
 assert.ok(html.includes(officialPage), "ハンドブックの現在有効な公式掲載ページへのリンクが必要です");
-assert.ok(!html.includes(removedPdf), "公開終了した旧PDF直リンクを掲載しないでください");
+assert.ok(html.includes(officialPdf), "ハンドブック原本PDFへのリンクが必要です");
+for (const retired of [
+  "https://www.city.uto.lg.jp/article/view/1309/16342.html",
+  "https://www.city.uto.lg.jp/d?q=64a2f70ed8565cbae8ab6cc0030be8e7.pdf"
+]) {
+  assert.ok(!html.includes(retired), `掲載が終わった ${retired} を参照しないでください`);
+}
+
+// 全69カードが原本PDFの該当ページを指していること。
+// 版が上がるとページ番号がずれるため、ファイル名の差し替えだけで済ませない歯止め。
+const sourcePageLinks = [...html.matchAll(/<a class="uh-source-page" href="([^"]+)#page=(\d+)"/g)];
+assert.equal(sourcePageLinks.length, 69, `原本の該当ページへのリンクは69件必要です（現在 ${sourcePageLinks.length} 件）`);
+assert.ok(sourcePageLinks.every(m => m[1] === officialPdf), "原本リンクは現行のハンドブックPDFを指す必要があります");
+const pdfPages = sourcePageLinks.map(m => Number(m[2]));
+assert.deepEqual(pdfPages, [...pdfPages].sort((a, b) => a - b), "原本の該当ページは掲載順に並んでいる必要があります");
+assert.equal(pdfPages[0], 6, "最初の制度（り災証明書）は原本p.4＝PDF 6枚目です");
+assert.equal(pdfPages.at(-1), 75, "最後の制度（日本司法書士会連合会）は原本p.73＝PDF 75枚目です");
+assert.ok(pdfPages.every(p => p >= 6 && p <= 75), "原本の該当ページは本文（PDF 6〜75枚目）の範囲である必要があります");
 assert.match(text, /令和8年9月24日現在/, "ハンドブックの基準日（令和8年9月24日現在）の明記が必要です");
 assert.match(text, /75ページ/, "原本のページ数の明記が必要です");
 assert.equal((sourceText.match(/制度の名称/g) || []).length, 69, "原本抽出テキストに69制度が必要です");
@@ -108,7 +127,8 @@ for (const tel of [
   "0964-27-3332", // 都市整備課 建築住宅係
   "0964-23-3756", // 社協・災害ボランティアセンター
   "0964-22-5555", // 宇土市商工会
-  "0964-27-3325"  // 農林政策課 農林振興係
+  "0964-27-3325", // 農林政策課 農林振興係
+  "0964-27-3312"  // 市民保険課 国保年金係（市の記事で確認した直通番号）
 ]) {
   assert.ok(text.includes(tel), `電話番号 ${tel} の記載が必要です`);
   assert.ok(html.includes(`tel:${tel.replace(/-/g, "")}`), `${tel} は tel: リンクにする必要があります`);
@@ -118,6 +138,12 @@ for (const tel of [
 assert.match(text, /農林施策課/, "ハンドブックの表記（農林施策課）との差異の注記が必要です");
 assert.match(text, /農林政策課/, "市の一覧の表記（農林政策課）を採用している旨が必要です");
 assert.match(text, /0964-27-6602/, "被害認定調査室の直通番号の記載が必要です");
+assert.match(text, /国保年金係/, "市の記事の表記（国保年金係）を採用している旨が必要です");
+assert.ok(!html.includes('<li><span>市民保険課 国民年金係</span><a href="tel:0964273311">'),
+  "国民年金・医療の窓口にハンドブック掲載ページの旧番号（0964-27-3311）を使わないでください");
+
+// 10月7日の再発行で原本に追記された申請期限
+assert.match(text, /令和8年11月2日（月）/, "災害援護資金の申請期限（令和8年11月2日）の記載が必要です");
 
 // ---- 被災者目線の導線 -------------------------------------------------------
 for (const phrase of ["写真", "り災証明書", "被災証明書", "自己判定方式", "土日祝"]) {
@@ -134,8 +160,11 @@ assert.equal((html.match(/class="uh-quick"/g) || []).length, 8, "困りごと別
 for (const phrase of ["支援者・ご家族の方へ", "本人と一緒に確認する4項目", "本人の同意", "保存・送信されません"]) {
   assert.ok(text.includes(phrase), `支援者向け案内に「${phrase}」が必要です`);
 }
-assert.ok(js.includes("uh-source-page"), "各制度から原本掲載ページを開く導線が必要です");
-assert.ok(js.includes("64～65"), "原本で2ページにまたがる制度のページ表記が必要です");
+// 原本の該当ページへのリンクはHTMLに直接書く（リンク切れ監視とテストの対象にするため）。
+// JSは読み上げ用のラベルを足すだけにして、リンク先をJS内に隠さない。
+assert.ok(js.includes("uh-source-page"), "各制度から原本の該当ページを開く導線が必要です");
+assert.ok(!js.includes("city.uto.lg.jp"), "原本のURLをJSに書かないでください（HTMLに書いて監視対象にする）");
+assert.ok(html.includes("ハンドブック p.64〜65"), "原本で2ページにまたがる制度のページ表記が必要です");
 assert.ok(js.includes("quickButtons"), "困りごと別入口の絞り込み処理が必要です");
 assert.ok(!html.includes('href="uki-einou-saikai.html"'), "宇土市の制度カードから宇城市専用ガイドへ誘導しないでください");
 

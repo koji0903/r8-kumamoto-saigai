@@ -6,6 +6,8 @@
 //      リンク切れ監視では「404が1件」としか出ず、版が上がったことに気づけない。
 //   2. 宇城市：URLは変わらないまま中身と公式ページのラベルだけが差し替わる。
 //      リンク切れにならないので、どの監視にも引っかからない。
+//   3. 宇土市：資料が別の記事へ引っ越し、旧ページは中身だけ消えて200を返し続ける。
+//      ここでは引用先のPDFが404になることで気づける。
 // そこで、ガイドページが名乗っている版・基準日（pageClaim）と、
 // 公式ページのリンク文字列に出ている版・基準日（sourceClaim）の両方を見る。
 //
@@ -85,6 +87,32 @@ const linkLabels = html => {
     .filter(Boolean);
 };
 
+// 公式ページの本文テキスト。宇土市のように、版・基準日をリンク名ではなく
+// 本文の注記（「掲載内容は令和8年9月24日現在の情報です」）で示す自治体のために使う。
+const bodyText = html => decodeEntities(
+  html
+    .replace(/<script[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+).replace(/\s+/g, " ").trim();
+
+// 版・基準日らしき表記を拾って、ずれたときの手がかりに出す。
+const EDITION_HINT = /(?:第[0-9０-９]+版|令和[0-9０-９]+年[0-9０-９]+月[0-9０-９]+日(?:現在|時点)|R[0-9]+\.[0-9]+\.[0-9]+(?:時点|現在))/g;
+
+// sourceClaim をどこと突き合わせるか。既定はリンク文字列。
+const claimHaystack = (target, html) => {
+  if (target.sourceClaimScope === "body") {
+    const text = bodyText(html);
+    return { found: text.includes(target.sourceClaim), hints: [...new Set(text.match(EDITION_HINT) || [])].slice(0, 4) };
+  }
+  const labels = linkLabels(html);
+  return {
+    found: labels.some(label => label.includes(target.sourceClaim)),
+    hints: labels.filter(label => /版|時点|現在/.test(label)).slice(0, 4),
+    labels
+  };
+};
+
 const config = JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8"));
 const previous = fs.existsSync(REPORT_PATH) ? JSON.parse(fs.readFileSync(REPORT_PATH, "utf8")) : { targets: {} };
 
@@ -119,12 +147,13 @@ for (const target of config.targets) {
     if (!src.ok) {
       findings.push({ kind: "source-unavailable", detail: `[${src.status}] ${target.sourceUrl}` });
     } else {
-      labels = linkLabels(src.body);
-      if (!labels.some(label => label.includes(target.sourceClaim))) {
-        const hint = labels.filter(label => /版|時点|現在/.test(label)).slice(0, 4);
+      const claim = claimHaystack(target, src.body);
+      labels = claim.labels ?? [];
+      if (!claim.found) {
+        const where = target.sourceClaimScope === "body" ? "公式ページの本文" : "公式ページのリンク名";
         findings.push({
           kind: "edition-bumped",
-          detail: `公式ページに「${target.sourceClaim}」が見当たりません。公式の現在のラベル: ${hint.join(" / ") || "（該当なし）"}`
+          detail: `${where}に「${target.sourceClaim}」が見当たりません。公式に出ている版・基準日: ${claim.hints.join(" / ") || "（該当なし）"}`
         });
       }
     }

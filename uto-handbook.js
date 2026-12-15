@@ -43,19 +43,13 @@
   const fResultBox = document.querySelector(".uh-finder-result");
   const quickButtons = [...document.querySelectorAll(".uh-quick")];
 
-  // PDFの直リンクは差し替えで失効するため、常に最新版を案内する市公式掲載ページへ誘導する。
-  const officialSourcePage = "https://www.city.uto.lg.jp/article/view/1309/16342.html";
-  cards.forEach((card, index) => {
-    const printedPage = index <= 60 ? index + 4 : index + 5;
-    const printedLabel = index === 60 ? "64～65" : String(printedPage);
-    const link = document.createElement("a");
-    link.className = "uh-source-page";
-    link.href = officialSourcePage;
-    link.target = "_blank";
-    link.rel = "noopener";
-    link.textContent = `原本 p.${printedLabel}（宇土市公式の最新版）↗`;
-    link.setAttribute("aria-label", `${card.querySelector("h3")?.textContent?.trim() || "制度"}の原本掲載ページを開く`);
-    card.insertBefore(link, card.querySelector(".uh-card-tags"));
+  // 原本の該当ページへのリンクは、JSで組み立てずHTMLに直接書く。
+  // 以前はここで市の掲載ページへ一律に誘導していたが、その掲載ページから
+  // ハンドブックの記載が消えても誰も気づけなかった。HTMLに書いておけば
+  // リンク切れ監視とテストの対象になり、差し替えに気づける。
+  cards.forEach(card => {
+    const link = card.querySelector(".uh-source-page");
+    if (link) link.setAttribute("aria-label", `${card.querySelector("h3")?.textContent?.trim() || "制度"}の原本該当ページを開く`);
   });
 
   // 「制度の要点」と「申請前の確認事項」を上下に分け、
