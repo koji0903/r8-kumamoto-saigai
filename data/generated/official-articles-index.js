@@ -377,12 +377,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-22T17:36:11.066Z"
   },
   "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699": {
-    "id": "uki-20261214-7912efae",
-    "htmlPath": "official-articles/uki-20261214-7912efae.html",
-    "title": "2026年12月14日 令和8年熊本地震 関連情報 （12月14日8時00分更新）",
+    "id": "uki-20261215-7912efae",
+    "htmlPath": "official-articles/uki-20261215-7912efae.html",
+    "title": "2026年12月15日 令和8年熊本地震 関連情報 （12月15日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-12-14",
-    "retrievedAt": "2026-12-14T01:30:40.931Z"
+    "date": "2026-12-15",
+    "retrievedAt": "2026-12-15T05:59:12.786Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036849/index.html": {
     "id": "hikawa-20261023-2e7c12ab",
@@ -1686,7 +1686,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "予約型乗合タクシー",
     "municipality": "津奈木町",
     "date": "2026-12-01",
-    "retrievedAt": "2026-12-14T20:19:40.038Z"
+    "retrievedAt": "2026-12-15T05:59:17.717Z"
   },
   "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2125619": {
     "id": "ashikita-20261105-adb2940f",
@@ -1886,7 +1886,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "コミュニティバスについて",
     "municipality": "御船町",
     "date": "2026-12-08",
-    "retrievedAt": "2026-12-14T20:19:39.043Z"
+    "retrievedAt": "2026-12-15T05:59:16.144Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/179/13564.html": {
     "id": "kosa-20261208-447fc8e8",
@@ -2031,5 +2031,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "美里町",
     "date": "2026-12-15",
     "retrievedAt": "2026-12-14T20:19:36.572Z"
+  },
+  "https://www.city.kamiamakusa.kumamoto.jp/q/aview/98/23891.html": {
+    "id": "kamiamakusa-20261215-71ee0d49",
+    "htmlPath": "official-articles/kamiamakusa-20261215-71ee0d49.html",
+    "title": "第26回小・中学校書き初め席書大会の開催について",
+    "municipality": "上天草市",
+    "date": "2026-12-15",
+    "retrievedAt": "2026-12-15T05:59:14.248Z"
   }
 };

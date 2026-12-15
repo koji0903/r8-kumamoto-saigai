@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-14T20:19:26.898Z",
-  "officialCheckedAt": "12/15 05:19",
+  "retrievedAt": "2026-12-15T05:59:03.880Z",
+  "officialCheckedAt": "12/15 14:59",
   "siteTopics": [
     {
       "date": "2026-12-15",
@@ -99,11 +99,21 @@ window.HOME_TOPICS = {
       "title": "熊本県八代市",
       "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "date": "2026-12-15",
-      "time": "00:00",
+      "time": "14:15",
       "category": "その他",
       "municipality": "八代市",
       "archiveId": "yatsushiro-20261215-bad1de7e",
       "archiveUrl": "official-articles/yatsushiro-20261215-bad1de7e.html"
+    },
+    {
+      "title": "2026年12月15日 令和8年熊本地震 関連情報 （12月15日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-15",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261215-7912efae",
+      "archiveUrl": "official-articles/uki-20261215-7912efae.html"
     },
     {
       "title": "令和８年熊本地震に関する県民アンケート",
@@ -114,6 +124,16 @@ window.HOME_TOPICS = {
       "municipality": "宇土市",
       "archiveId": "uto-20261215-d32550be",
       "archiveUrl": "official-articles/uto-20261215-d32550be.html"
+    },
+    {
+      "title": "第26回小・中学校書き初め席書大会の開催について",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/98/23891.html",
+      "date": "2026-12-15",
+      "time": null,
+      "category": "施設・学校",
+      "municipality": "上天草市",
+      "archiveId": "kamiamakusa-20261215-71ee0d49",
+      "archiveUrl": "official-articles/kamiamakusa-20261215-71ee0d49.html"
     },
     {
       "title": "自己判定（写真判定）方式による罹災証明書の交付について",
@@ -144,16 +164,6 @@ window.HOME_TOPICS = {
       "municipality": "水俣市",
       "archiveId": "minamata-20261214-d6113fe0",
       "archiveUrl": "official-articles/minamata-20261214-d6113fe0.html"
-    },
-    {
-      "title": "2026年12月14日 令和8年熊本地震 関連情報 （12月14日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-14",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261214-7912efae",
-      "archiveUrl": "official-articles/uki-20261214-7912efae.html"
     },
     {
       "title": "合志土地改良区域内竜門ダム用水の断水について（12月14日（月）～12月16日（水）まで）",
@@ -194,16 +204,6 @@ window.HOME_TOPICS = {
       "municipality": "山鹿市",
       "archiveId": "yamaga-20261211-0f68bd29",
       "archiveUrl": "official-articles/yamaga-20261211-0f68bd29.html"
-    },
-    {
-      "title": "妊婦のための支援給付金について",
-      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/81/23895.html",
-      "date": "2026-12-11",
-      "time": null,
-      "category": "支援・制度",
-      "municipality": "上天草市",
-      "archiveId": "kamiamakusa-20261211-cb8e58b0",
-      "archiveUrl": "official-articles/kamiamakusa-20261211-cb8e58b0.html"
     },
     {
       "title": "令和8年熊本地震にかかる寄附金の受付について",
