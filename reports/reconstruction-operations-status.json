@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-15T05:59:39.411Z",
+  "generatedAt": "2026-12-15T17:21:47.904Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-15T05:34:46.535Z",
-    "inputCount": 868,
-    "classifiedPageCount": 736,
-    "displayCandidateCount": 633,
+    "generatedAt": "2026-12-15T17:00:49.621Z",
+    "inputCount": 870,
+    "classifiedPageCount": 738,
+    "displayCandidateCount": 636,
     "deltaFromPrevious": {
       "inputCount": 2,
       "classifiedPageCount": 2,
-      "unclassifiedCount": 1
+      "unclassifiedCount": -1
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 11,
       "limitHours": 336
     }
   },
@@ -56,18 +56,18 @@
         "fallback": true
       },
       "municipality_uto": {
-        "classified": 58,
-        "displayCandidates": 55,
+        "classified": 59,
+        "displayCandidates": 56,
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 34,
-        "displayCandidates": 31,
+        "classified": 35,
+        "displayCandidates": 32,
         "fallback": true
       },
       "municipality_uki": {
-        "classified": 103,
-        "displayCandidates": 89,
+        "classified": 104,
+        "displayCandidates": 90,
         "fallback": true
       },
       "municipality_amakusa": {
@@ -76,8 +76,8 @@
         "fallback": true
       },
       "municipality_koshi": {
-        "classified": 11,
-        "displayCandidates": 10,
+        "classified": 12,
+        "displayCandidates": 11,
         "fallback": true
       },
       "municipality_misato": {
@@ -111,12 +111,12 @@
         "fallback": true
       },
       "municipality_mashiki": {
-        "classified": 54,
-        "displayCandidates": 51,
+        "classified": 53,
+        "displayCandidates": 50,
         "fallback": true
       },
       "municipality_kosa": {
-        "classified": 32,
+        "classified": 31,
         "displayCandidates": 26,
         "fallback": true
       },
@@ -146,31 +146,31 @@
       "money": {
         "total": 276,
         "high": 61,
-        "medium": 83,
-        "low": 132
+        "medium": 84,
+        "low": 131
       },
       "documents": {
-        "total": 169,
+        "total": 168,
         "high": 47,
-        "medium": 29,
+        "medium": 28,
         "low": 93
       },
       "health_care": {
-        "total": 64,
+        "total": 65,
         "high": 21,
-        "medium": 43,
+        "medium": 44,
         "low": 0
       },
       "family_education": {
-        "total": 74,
+        "total": 75,
         "high": 14,
-        "medium": 28,
+        "medium": 29,
         "low": 32
       },
       "work_business": {
-        "total": 83,
+        "total": 82,
         "high": 22,
-        "medium": 61,
+        "medium": 60,
         "low": 0
       },
       "agriculture_fishery": {
@@ -180,18 +180,18 @@
         "low": 0
       },
       "daily_life": {
-        "total": 204,
-        "high": 52,
-        "medium": 150,
+        "total": 207,
+        "high": 53,
+        "medium": 152,
         "low": 2
       }
     },
     "confidence": {
-      "high": 275,
-      "medium": 358,
-      "low": 103
+      "high": 276,
+      "medium": 360,
+      "low": 102
     },
-    "unclassifiedCount": 28,
+    "unclassifiedCount": 27,
     "excludedCount": 42,
     "overrideCount": 2
   },
@@ -343,7 +343,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 4
+      "count": 5
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -383,6 +383,16 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuyo",
+      "count": 1
+    },
+    {
+      "code": "HTTP_404_CANDIDATE",
+      "municipalityId": "municipality_nishihara",
+      "message": "継続回数を確認後に表示除外を判断してください"
+    },
+    {
+      "code": "RETRIEVAL_ISSUE",
+      "municipalityId": "municipality_nishihara",
       "count": 1
     },
     {

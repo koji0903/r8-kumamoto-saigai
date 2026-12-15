@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-15T05:59:03.880Z",
-  "officialCheckedAt": "12/15 14:59",
+  "retrievedAt": "2026-12-15T17:21:11.518Z",
+  "officialCheckedAt": "12/16 02:21",
   "siteTopics": [
     {
       "date": "2026-12-15",
@@ -96,14 +96,34 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "title": "宇土市の指定緊急避難場所・指定避難所",
+      "url": "https://www.city.uto.lg.jp/article/view/1016/354.html",
+      "date": "2026-12-16",
+      "time": null,
+      "category": "避難・安全",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261216-1c0c2c5b",
+      "archiveUrl": "official-articles/uto-20261216-1c0c2c5b.html"
+    },
+    {
+      "title": "断水チラシ（PDF：503.9キロバイト）",
+      "url": "https://www.city.koshi.lg.jp/kiji00326071/3_26071_49242_up_qrqk50ii.pdf",
+      "date": "2026-12-16",
+      "time": null,
+      "category": "ライフライン",
+      "municipality": "合志市",
+      "archiveId": "koshi-20261216-414f415e",
+      "archiveUrl": "official-articles/koshi-20261216-414f415e.html"
+    },
+    {
+      "title": "指定給水装置工事事業者一覧",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji0032223/index.html",
       "date": "2026-12-15",
-      "time": "14:15",
-      "category": "その他",
+      "time": "19:18",
+      "category": "ライフライン",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261215-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261215-bad1de7e.html"
+      "archiveId": "yatsushiro-20261215-270d152f",
+      "archiveUrl": "official-articles/yatsushiro-20261215-270d152f.html"
     },
     {
       "title": "2026年12月15日 令和8年熊本地震 関連情報 （12月15日8時00分更新）",
@@ -116,24 +136,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uki-20261215-7912efae.html"
     },
     {
-      "title": "令和８年熊本地震に関する県民アンケート",
-      "url": "https://www.city.uto.lg.jp/article/view/1310/17536.html",
+      "title": "【訂正】年末年始のごみ・し尿収集の日程について",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23927.html",
       "date": "2026-12-15",
       "time": null,
-      "category": "その他",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261215-d32550be",
-      "archiveUrl": "official-articles/uto-20261215-d32550be.html"
-    },
-    {
-      "title": "第26回小・中学校書き初め席書大会の開催について",
-      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/98/23891.html",
-      "date": "2026-12-15",
-      "time": null,
-      "category": "施設・学校",
+      "category": "ごみ・生活",
       "municipality": "上天草市",
-      "archiveId": "kamiamakusa-20261215-71ee0d49",
-      "archiveUrl": "official-articles/kamiamakusa-20261215-71ee0d49.html"
+      "archiveId": "kamiamakusa-20261215-a5f2d308",
+      "archiveUrl": "official-articles/kamiamakusa-20261215-a5f2d308.html"
     },
     {
       "title": "自己判定（写真判定）方式による罹災証明書の交付について",
@@ -146,16 +156,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/misato-20261215-eea4d152.html"
     },
     {
-      "title": "令和8年熊本地震における罹災証明書の申請期限について",
-      "url": "https://www.town.ashikita.lg.jp/bosai_site/oshirase_bosai/2124308",
-      "date": "2026-12-15",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "芦北町",
-      "archiveId": "ashikita-20261215-8fc107ab",
-      "archiveUrl": "official-articles/ashikita-20261215-8fc107ab.html"
-    },
-    {
       "title": "令和８年熊本地震に伴う固定資産の代替資産特例および減免のご案内",
       "url": "https://localcms.city.minamata.lg.jp/page4988.html?type=top",
       "date": "2026-12-14",
@@ -164,26 +164,6 @@ window.HOME_TOPICS = {
       "municipality": "水俣市",
       "archiveId": "minamata-20261214-d6113fe0",
       "archiveUrl": "official-articles/minamata-20261214-d6113fe0.html"
-    },
-    {
-      "title": "合志土地改良区域内竜門ダム用水の断水について（12月14日（月）～12月16日（水）まで）",
-      "url": "https://www.city.koshi.lg.jp/kiji00326071/index.html",
-      "date": "2026-12-14",
-      "time": null,
-      "category": "ライフライン",
-      "municipality": "合志市",
-      "archiveId": "koshi-20261214-ea2b44ae",
-      "archiveUrl": "official-articles/koshi-20261214-ea2b44ae.html"
-    },
-    {
-      "title": "令和８年熊本地震に関する県民アンケートについて",
-      "url": "https://www.town.ozu.kumamoto.jp/site/bousai/28302.html",
-      "date": "2026-12-14",
-      "time": null,
-      "category": "その他",
-      "municipality": "大津町",
-      "archiveId": "muni-20261214-a06d5626",
-      "archiveUrl": "official-articles/muni-20261214-a06d5626.html"
     },
     {
       "title": "令和8年熊本地震関連情報",
@@ -244,6 +224,26 @@ window.HOME_TOPICS = {
       "municipality": "天草市",
       "archiveId": "amakusa-20261209-9d4028cf",
       "archiveUrl": "official-articles/amakusa-20261209-9d4028cf.html"
+    },
+    {
+      "title": "2026年12月08日 「令和８年熊本地震」に対する義援金（募金箱の設置）について",
+      "url": "https://www.city.kikuchi.lg.jp/article/view/1088/18921.html",
+      "date": "2026-12-08",
+      "time": null,
+      "category": "支援・制度",
+      "municipality": "菊池市",
+      "archiveId": "kikuchi-20261208-1f971cc0",
+      "archiveUrl": "official-articles/kikuchi-20261208-1f971cc0.html"
+    },
+    {
+      "title": "コミュニティバスについて",
+      "url": "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1022",
+      "date": "2026-12-08",
+      "time": null,
+      "category": "交通",
+      "municipality": "御船町",
+      "archiveId": "mifune-20261208-099d79e3",
+      "archiveUrl": "official-articles/mifune-20261208-099d79e3.html"
     }
   ],
   "prefectureUpdates": [
