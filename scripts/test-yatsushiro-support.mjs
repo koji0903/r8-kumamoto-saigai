@@ -14,12 +14,16 @@ assert.equal(detailCards, 15, '条件の多い主要制度を15カードで詳�
 
 const currentOfficialUrl = 'https://www.city.yatsushiro.lg.jp/kiji00326858/';
 const sourcePageLinks = [...html.matchAll(/<li><b><a href="https:\/\/www\.city\.yatsushiro\.lg\.jp\/kiji00326858\/"/g)];
-const currentPdfUrl = 'https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_162529_up_cabdrsb4.pdf';
-const pdfLinks = [...html.matchAll(/<li><b><a href="https:\/\/www\.city\.yatsushiro\.lg\.jp\/kiji00326858\/3_26858_162529_up_cabdrsb4\.pdf#page=/g)];
-assert.equal(pdfLinks.length, 59, '全59制度から公式第10版PDFの該当ページへリンクしてください');
-assert.ok(!html.includes('161072_up_eh14ogek.pdf'), '公開終了した第8版PDF直リンクを掲載しないでください');
+// 第10版PDFは八代市が第11版（2026年12月10日）に差し替えたため404になった。
+// 第11版はページ構成が変わる（74→72ページ）ので #page= は引き継げない。
+// 第8版と同じ扱いで直リンクを禁止し、常に最新版を案内している公式記事ページへ集約する。
+const officialArticleLinks = [...html.matchAll(/<li><b><a href="https:\/\/www\.city\.yatsushiro\.lg\.jp\/kiji00326858\/index\.html"/g)];
+assert.equal(officialArticleLinks.length, 59, '全59制度から八代市公式の掲載ページへリンクしてください');
+for (const retired of ['161072_up_eh14ogek.pdf', '3_26858_162529_up_cabdrsb4.pdf']) {
+  assert.ok(!html.includes(retired), `公開終了したPDF（${retired}）への直リンクを掲載しないでください`);
+}
 assert.ok(html.includes(currentOfficialUrl), '八代市の現在有効な公式掲載ページが必要です');
-assert.ok(html.includes(currentPdfUrl), '八代市公式第10版PDFが必要です');
+assert.ok(html.includes('第11版'), '第11版が公開済みである旨の注記が必要です');
 assert.ok(html.includes('第10版・全59制度'), '本ページが第10版全59制度である旨が必要です');
 
 for (const value of [

@@ -36,11 +36,17 @@ const normalizeUrl = value => {
   }
 };
 
+// 地図タイルのURLテンプレート（{z}/{x}/{y} など）は、そのままでは存在しないアドレスなので
+// 監視対象から外す。含めると毎回404として報告され、本当のリンク切れが埋もれる。
+const isUrlTemplate = value => /%7B[a-z]%7D|\{[a-z]\}/i.test(value);
+
 export const extractOfficialUrls = html => {
   const urls = new Set();
   for (const match of html.matchAll(/https?:\/\/[^\s"'<>]+/gi)) {
-    const normalized = normalizeUrl(match[0].replace(/[),.;。、，）】]+$/u, ""));
-    if (normalized && isOfficialUrl(normalized)) urls.add(normalized);
+    const raw = match[0].replace(/[),.;。、，）】]+$/u, "");
+    if (isUrlTemplate(raw)) continue;
+    const normalized = normalizeUrl(raw);
+    if (normalized && !isUrlTemplate(normalized) && isOfficialUrl(normalized)) urls.add(normalized);
   }
   return [...urls].sort((a, b) => a.localeCompare(b));
 };
