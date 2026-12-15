@@ -78,6 +78,14 @@ assert.ok(!ukiSupportHtml.includes("稲川グラウンド（小川町）：11月
 assert.ok(ukiSupportHtml.includes("令和8年11月30日（月）をもって終了") && ukiSupportHtml.includes("ムービングハウス"), "uki-support.html に建設型応急住宅の受付終了（11/30）の案内がありません");
 assert.ok(ukiSupportHtml.includes("賃貸型応急住宅"), "uki-support.html に建設型終了後の代替（賃貸型応急住宅）の案内がありません");
 assert.ok(ukiSupportHtml.includes("10月31日（土）をもって終了"), "uki-support.html に災害ボランティア受付終了の記載がありません");
+// 12月9日時点の市公式資料で確認した期限
+assert.ok(ukiSupportHtml.includes("令和8年12月9日時点"), "uki-support.html の情報源の基準日（令和8年12月9日時点）がありません");
+assert.ok(ukiSupportHtml.includes("令和8年12月26日（土）まで"), "uki-support.html に緊急修理の完了報告期限（12/26）がありません");
+assert.ok(ukiSupportHtml.includes("申請期限は令和9年8月31日（火）"), "uki-support.html に保育料の減免の申請期限がありません");
+assert.ok(!ukiSupportHtml.includes("令和8年11月23日時点"), "uki-support.html に旧版（11月23日時点）の基準日が残っています");
+
+const ukiLivingHtml = stripTags(read("uki-living-support.html"));
+assert.ok(ukiLivingHtml.includes("受付期限は令和9年1月29日（金）"), "uki-living-support.html に中小企業等利子補給補助金の受付期限がありません");
 
 const ukiConsultHtml = stripTags(read("uki-consultation.html"));
 assert.ok(ukiConsultHtml.includes("11月23日"), "uki-consultation.html に11月23日祝日の休止注記がありません");
