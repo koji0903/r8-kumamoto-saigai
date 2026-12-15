@@ -104,7 +104,7 @@
     'uki-einou-saikai.html':'宇城市公式（2026年11月20日更新・3回目12/25締切延長反映）',
     'uki-consultation.html':'宇城市公式（2026年11月確認・祝日休止反映）',
     'uki-public-services.html':'宇城市公式施設情報（全20施設・自動検証済）',
-    'yatsushiro-support.html':'八代市公式「被災者応援ガイドブック」第10版（2026年11月18日現在）',
+    'yatsushiro-support.html':'八代市公式「被災者応援ガイドブック」第11版（2026年12月10日現在）',
     'yatsushiro-living-support.html':'八代市公式制度一覧（毎日自動掲載監視中）',
     'yatsushiro-well-repair.html':'八代市公式（2026年11月13日更新・28業者一覧等反映）',
     'yatsushiro-loan.html':'八代市公式（災害援護資金貸付・ガイドブック現行版準拠）',

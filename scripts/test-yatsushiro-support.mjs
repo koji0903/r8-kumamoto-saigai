@@ -9,26 +9,35 @@ const items = [...html.matchAll(/<li><b>/g)].length;
 const detailCards = [...html.matchAll(/<details(?: open)?>/g)].length;
 
 assert.equal(cards, 7, '7分野で整理してください');
-assert.equal(items, 59, '第10版の全59制度を掲載してください');
+assert.equal(items, 59, '第11版の全59制度を掲載してください');
 assert.equal(detailCards, 15, '条件の多い主要制度を15カードで詳しく説明してください');
 
 const currentOfficialUrl = 'https://www.city.yatsushiro.lg.jp/kiji00326858/';
 const sourcePageLinks = [...html.matchAll(/<li><b><a href="https:\/\/www\.city\.yatsushiro\.lg\.jp\/kiji00326858\/"/g)];
-// 第10版PDFは八代市が第11版（2026年12月10日）に差し替えたため404になった。
-// 第11版はページ構成が変わる（74→72ページ）ので #page= は引き継げない。
-// 第8版と同じ扱いで直リンクを禁止し、常に最新版を案内している公式記事ページへ集約する。
-const officialArticleLinks = [...html.matchAll(/<li><b><a href="https:\/\/www\.city\.yatsushiro\.lg\.jp\/kiji00326858\/index\.html"/g)];
-assert.equal(officialArticleLinks.length, 59, '全59制度から八代市公式の掲載ページへリンクしてください');
+const currentPdfUrl = 'https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_163341_up_oheqbe0a.pdf';
+const pdfLinks = [...html.matchAll(/<li><b><a href="https:\/\/www\.city\.yatsushiro\.lg\.jp\/kiji00326858\/3_26858_163341_up_oheqbe0a\.pdf#page=/g)];
+assert.equal(pdfLinks.length, 59, '全59制度から公式第11版PDFの該当ページへリンクしてください');
+// 版が上がったPDFは八代市が削除するため、古い直リンクを残さない
 for (const retired of ['161072_up_eh14ogek.pdf', '3_26858_162529_up_cabdrsb4.pdf']) {
   assert.ok(!html.includes(retired), `公開終了したPDF（${retired}）への直リンクを掲載しないでください`);
 }
 assert.ok(html.includes(currentOfficialUrl), '八代市の現在有効な公式掲載ページが必要です');
-assert.ok(html.includes('第11版'), '第11版が公開済みである旨の注記が必要です');
-assert.ok(html.includes('第10版・全59制度'), '本ページが第10版全59制度である旨が必要です');
+assert.ok(html.includes(currentPdfUrl), '八代市公式第11版PDFが必要です');
+assert.ok(html.includes('第11版・全59制度'), '本ページが第11版全59制度である旨が必要です');
+// 第11版で新たに掲載された制度・掲載を追加した制度
+for (const added of ['くらしとお金の無料相談会', '旅券(パスポート)の交付手数料の免除', '災害義援金の配分(第2次配分)']) {
+  assert.ok(html.includes(added), `第11版の制度「${added}」の掲載が必要です`);
+}
+// 第11版で掲載がなくなった制度を制度一覧に残さない（変更点での経緯説明は残してよい）
+const catalogNames = [...html.matchAll(/<li><b><a href="https:\/\/www\.city\.yatsushiro\.lg\.jp\/kiji00326858\/[^"]*"[^>]*>([^<]*)/g)].map(match => match[1]);
+for (const removed of ['自宅敷地内への建設型応急住宅', '商店街にぎわい創出事業(被災商店街等再建支援事業)']) {
+  assert.ok(!catalogNames.some(name => name.includes(removed)), `第11版に掲載のない「${removed}」を制度一覧に残さないでください`);
+}
+assert.ok(html.includes('第11版で掲載がなくなった制度'), '第11版で掲載がなくなった制度の経緯説明が必要です');
 
 for (const value of [
-  '2026年11月18日現在',
-  '第10版',
+  '2026年12月10日現在',
+  '第11版',
   '12月15日',
   '11月30日',
   '12月27日',
