@@ -60,6 +60,11 @@
     }
   }
   if(path!=='index.html'&&!document.querySelector('.breadcrumb, .breadcrumb-nav, .site-breadcrumb')){
+    // 災害関連ページ（パンくずに「令和8年熊本地震」を挟む対象）。
+    // 以前は同じ内容を手書きの配列で持っていたが、メニュー構成の見直しで定義だけが消え、
+    // ここが未定義参照になって全ページのパンくずが出なくなっていた。
+    // 既存のグループから導いて、ページが増えても追従するようにする。
+    const supportPages=[...new Set([...reconstructionPages,...municipalityPages,...supporterPages])];
     const supportParent=supportPages.includes(path);
     const reconstructionParent=reconstructionPages.includes(path);
     const detailParent=['kumamoto-support.html','uto-waste.html','uto-housing.html','uto-repair.html','uto-support.html','uto-bulletin.html','uto-public-services.html','hikawa-support.html','hikawa-demolition.html','uki-support.html'].includes(path);

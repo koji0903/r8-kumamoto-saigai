@@ -84,6 +84,23 @@ for (const page of [...READING_SET, "volunteer-centers.html", "reconstruction.ht
   assert.ok(inbound(page) >= 3, `${page}: 他ページからのリンクが${inbound(page)}件しかありません`);
 }
 
+// ---- org-site.js の未定義参照 ------------------------------------------------
+// supportPages の定義だけが消えて参照が残り、index.html 以外の全ページで
+// パンくずが出なくなったことがある。同じ壊れ方を繰り返さないよう、
+// 使っている *Pages 変数がすべて定義されていることを確かめる。
+{
+  const defined = new Set([...orgSite.matchAll(/const\s+([A-Za-z$_][\w$]*Pages)\s*=/g)].map(match => match[1]));
+  const used = new Set([...orgSite.matchAll(/\b([A-Za-z$_][\w$]*Pages)\b/g)].map(match => match[1]));
+  for (const name of used) {
+    assert.ok(defined.has(name), `org-site.js: ${name} が定義されずに参照されています`);
+  }
+  assert.ok(defined.size >= 5, `org-site.js: ページ群の定義が${defined.size}件しかありません`);
+  // パンくずの組み立てに必要な変数（消えると全ページのパンくずが落ちる）
+  for (const name of ["supportPages", "reconstructionPages", "organizationPages"]) {
+    assert.ok(defined.has(name), `org-site.js: ${name} の定義がありません`);
+  }
+}
+
 // ---- 変更した資産のキャッシュバスター ----------------------------------------
 // 上げ忘れると、利用者には古いCSS/JSが出たままになる。
 for (const page of pages) {
