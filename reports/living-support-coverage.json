@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-14T17:58:18+09:00",
+  "generatedAt": "2026-12-15T23:57:57+09:00",
   "municipalities": [
     {
       "id": "uto",
@@ -28,11 +28,17 @@
       "page": "uki-living-support.html",
       "cardCount": 55,
       "candidateCount": 47,
-      "listedCount": 32,
+      "listedCount": 31,
       "siblingCount": 0,
       "knownCount": 11,
       "indexErrors": [],
       "unlisted": [
+        {
+          "title": "こども医療等の公費をお持ちの方へ（R8熊本地震に伴う医療費免除について）",
+          "url": "https://www.city.uki.kumamoto.jp/kosodate/shienseido/2666105",
+          "coverage": "unlisted",
+          "reason": ""
+        },
         {
           "title": "個人市民税・県民税（住民税）の減免（令和8年12月1日更新）",
           "url": "https://www.city.uki.kumamoto.jp/kurashi/zeikin/2654249",
@@ -79,8 +85,8 @@
       "name": "八代市",
       "page": "yatsushiro-living-support.html",
       "cardCount": 48,
-      "candidateCount": 21,
-      "listedCount": 9,
+      "candidateCount": 20,
+      "listedCount": 8,
       "siblingCount": 0,
       "knownCount": 8,
       "indexErrors": [],
@@ -126,38 +132,13 @@
       "staleCandidates": []
     }
   ],
-  "deadLinks": [
-    {
-      "page": "kumamoto-living-support.html",
-      "url": "https://www.city.kumamoto.jp/kiji00370581/index.html",
-      "status": 404,
-      "error": ""
-    },
-    {
-      "page": "kumamoto-living-support.html",
-      "url": "https://www.city.kumamoto.jp/kiji00372143/index.html",
-      "status": 404,
-      "error": ""
-    },
-    {
-      "page": "uki-living-support.html",
-      "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2651118",
-      "status": 404,
-      "error": ""
-    },
-    {
-      "page": "hikawa-living-support.html",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036802/index.html",
-      "status": 404,
-      "error": ""
-    }
-  ],
+  "deadLinks": [],
   "blockedLinks": [],
   "indexErrorDetails": [],
   "summary": {
     "cardCount": 328,
-    "unlistedCount": 9,
-    "deadLinkCount": 4,
+    "unlistedCount": 10,
+    "deadLinkCount": 0,
     "blockedLinkCount": 0,
     "indexErrorCount": 0,
     "staleCandidateCount": 0
