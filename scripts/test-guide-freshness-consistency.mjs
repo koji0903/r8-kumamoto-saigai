@@ -71,7 +71,10 @@ assert.ok(utoInterestHtml.includes("2月26日"), "uto-interest-subsidy.html に�
 
 // 4. 宇城市 支援ガイド・相談会ガイド
 const ukiSupportHtml = stripTags(read("uki-support.html"));
-assert.ok(ukiSupportHtml.includes("11月25日まで") && ukiSupportHtml.includes("原本"), "uki-support.html に災害ごみ11/25期限・原本必須がありません");
+assert.ok(ukiSupportHtml.includes("11月25日で終了") && ukiSupportHtml.includes("原本"), "uki-support.html に災害ごみ一般受入の終了（11/25）・証明書原本の記載がありません");
+assert.ok(ukiSupportHtml.includes("12月21日(月)・22日(火)・23日(水)・25日(金)"), "uki-support.html に仮置場 特別開場の搬入日がありません");
+assert.ok(ukiSupportHtml.includes("搬入許可証の申請は12月24日(木)まで") && ukiSupportHtml.includes("本庁新館"), "uki-support.html に搬入許可証の申請期限・受付場所がありません");
+assert.ok(!ukiSupportHtml.includes("稲川グラウンド（小川町）：11月25日まで受入"), "uki-support.html に特別開場前の旧表記（稲川グラウンド11/25まで受入）が残っています");
 assert.ok(ukiSupportHtml.includes("11月30日まで") && ukiSupportHtml.includes("ムービングハウス"), "uki-support.html に建設型応急住宅の最新募集案内がありません");
 assert.ok(ukiSupportHtml.includes("10月31日（土）をもって終了"), "uki-support.html に災害ボランティア受付終了の記載がありません");
 
