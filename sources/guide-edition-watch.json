@@ -1,0 +1,47 @@
+{
+  "description": "版・基準日つきの公式資料と、それを引用しているガイドページの対応表。公式が新しい版に差し替えたことを、ページ側の表記と突き合わせて検知する。pageClaim はガイドページ本文に必ず含まれる表記、sourceClaim は公式ページのリンク文字列（PDFのラベル等）に含まれる表記。公式が版を上げると sourceClaim が消えるため、リンク切れになる前に気づける。",
+  "targets": [
+    {
+      "id": "yatsushiro-guidebook",
+      "municipality": "八代市",
+      "document": "被災者応援ガイドブック",
+      "page": "yatsushiro-support.html",
+      "sourceUrl": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
+      "documentUrl": "https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_163341_up_oheqbe0a.pdf",
+      "pageClaim": "第11版",
+      "sourceClaim": "第１１版"
+    },
+    {
+      "id": "uki-seido-gaiyo",
+      "municipality": "宇城市",
+      "document": "被災者支援に関する各種制度の概要",
+      "page": "uki-support.html",
+      "sourceUrl": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2624365",
+      "documentUrl": "https://www.city.uki.kumamoto.jp/resource.php?e=cff674c1324dd97934a6b9673ad2855338b3d94eb7afdb1b382456f0545d11ef7c615902eccb54c0199afa4ee04400f3",
+      "pageClaim": "令和8年12月14日現在",
+      "sourceClaim": "R8.12.14時点",
+      "note": "URLが変わらずPDFの中身と公式ページのラベルだけが差し替わるため、sourceClaim での検知が要になる。"
+    },
+    {
+      "id": "kumamoto-shienmenu",
+      "municipality": "熊本市",
+      "document": "令和8年熊本地震被災者支援メニュー",
+      "page": "kumamoto-support.html",
+      "sourceUrl": "https://www.city.kumamoto.jp/kiji00372110/index.html",
+      "documentUrl": "https://www.city.kumamoto.jp/kiji00372110/3_72110_up_o12iqerb.pdf",
+      "pageClaim": "第10版",
+      "sourceClaim": "【第10版】"
+    },
+    {
+      "id": "uto-handbook",
+      "municipality": "宇土市",
+      "document": "被災者支援制度ハンドブック",
+      "page": "uto-handbook.html",
+      "sourceUrl": "https://www.city.uto.lg.jp/article/view/1309/16342.html",
+      "documentUrl": "https://www.city.uto.lg.jp/d?q=64a2f70ed8565cbae8ab6cc0030be8e7.pdf",
+      "pageClaim": "令和8年9月24日現在",
+      "sourceClaim": null,
+      "note": "公式の掲載ページが資料リンクを持たないため、sourceClaim では追えない。documentUrl の生死とサイズ変化だけを見る。"
+    }
+  ]
+}

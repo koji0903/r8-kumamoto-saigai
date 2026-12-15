@@ -1,0 +1,185 @@
+#!/usr/bin/env node
+// 版・基準日つきの公式資料が新しい版に差し替わっていないかを監視する。
+//
+// 既存の監視では気づけなかった壊れ方が2つある。
+//   1. 八代市・熊本市：版が上がるとPDFのファイル名が変わり、旧PDFは削除される。
+//      リンク切れ監視では「404が1件」としか出ず、版が上がったことに気づけない。
+//   2. 宇城市：URLは変わらないまま中身と公式ページのラベルだけが差し替わる。
+//      リンク切れにならないので、どの監視にも引っかからない。
+// そこで、ガイドページが名乗っている版・基準日（pageClaim）と、
+// 公式ページのリンク文字列に出ている版・基準日（sourceClaim）の両方を見る。
+//
+// 使い方:
+//   node scripts/monitor-guide-editions.mjs           レポートを更新して結果を表示
+//   node scripts/monitor-guide-editions.mjs --check    新たなずれがあれば終了コード1
+//   node scripts/monitor-guide-editions.mjs --dry-run  レポートを書き込まない
+
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = new URL("..", import.meta.url).pathname;
+const CONFIG_PATH = path.join(ROOT, "sources/guide-edition-watch.json");
+const REPORT_PATH = path.join(ROOT, "reports/guide-edition-watch.json");
+
+const args = process.argv.slice(2);
+const unknown = args.filter(a => !["--check", "--dry-run", "--json"].includes(a));
+if (unknown.length) {
+  console.error(`不明な引数です: ${unknown.join(", ")}`);
+  process.exit(2);
+}
+const checkMode = args.includes("--check");
+const dryRun = args.includes("--dry-run");
+const jsonMode = args.includes("--json");
+
+const USER_AGENT = "YokataiNet-GuideEditionMonitor/1.0 (+https://www.yokatainet.jp/)";
+const TIMEOUT_MS = Number(process.env.EDITION_WATCH_TIMEOUT_MS || 30000);
+const RETRIES = Number(process.env.EDITION_WATCH_RETRIES || 3);
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+const jstNow = () => {
+  const p = new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false
+  }).formatToParts(new Date()).reduce((all, part) => ({ ...all, [part.type]: part.value }), {});
+  return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:${p.second}+09:00`;
+};
+
+const decodeEntities = text => text
+  .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<")
+  .replace(/&gt;/g, ">").replace(/&quot;/g, '"')
+  .replace(/&#(\d+);/g, (_, c) => String.fromCharCode(Number(c)))
+  .replace(/&#x([0-9a-fA-F]+);/g, (_, h) => String.fromCharCode(parseInt(h, 16)));
+
+// 自治体サイトは短時間の連続アクセスを拒否することがあるため、間隔を空けて再試行する
+const request = async (url, method = "GET") => {
+  let last = { ok: false, status: 0, body: "", length: null, error: "" };
+  for (let attempt = 1; attempt <= RETRIES; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
+    try {
+      const res = await fetch(url, {
+        method, redirect: "follow", signal: controller.signal,
+        headers: { "user-agent": USER_AGENT }
+      });
+      const length = Number(res.headers.get("content-length")) || null;
+      const body = method === "GET" && res.ok ? await res.text() : "";
+      if (method !== "GET") await res.body?.cancel();
+      last = { ok: res.ok, status: res.status, body, length, error: "" };
+    } catch (error) {
+      last = { ok: false, status: 0, body: "", length: null, error: String(error?.message || error) };
+    } finally {
+      clearTimeout(timer);
+    }
+    if (last.ok || last.status === 404 || last.status === 410) return last;
+    if (attempt < RETRIES) await sleep(attempt * 2000);
+  }
+  return last;
+};
+
+// 公式ページのリンク文字列（PDFのラベル等）だけを集める。
+// 本文全体だと無関係な日付を拾うため、aタグの中身に絞る。
+const linkLabels = html => {
+  const cleaned = html.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ");
+  return [...cleaned.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)]
+    .map(m => decodeEntities(m[1].replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim())
+    .filter(Boolean);
+};
+
+const config = JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8"));
+const previous = fs.existsSync(REPORT_PATH) ? JSON.parse(fs.readFileSync(REPORT_PATH, "utf8")) : { targets: {} };
+
+const results = {};
+for (const target of config.targets) {
+  const findings = [];
+  const pagePath = path.join(ROOT, target.page);
+  const pageHtml = fs.existsSync(pagePath) ? fs.readFileSync(pagePath, "utf8") : "";
+  const pageText = pageHtml.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+
+  // 1) ガイドページが設定どおりの版・基準日を名乗っているか
+  if (!pageText.includes(target.pageClaim)) {
+    findings.push({ kind: "page-claim-missing", detail: `${target.page} に「${target.pageClaim}」の記載がありません` });
+  }
+
+  // 2) 引用している資料そのものが生きているか（版が上がると旧PDFは消えることが多い）
+  const doc = await request(target.documentUrl, "HEAD");
+  if (!doc.ok) {
+    findings.push({
+      kind: doc.status === 404 || doc.status === 410 ? "document-gone" : "document-unavailable",
+      detail: `[${doc.status}] ${target.documentUrl}`
+    });
+  }
+
+  // 3) 公式ページのラベルに、まだ同じ版・基準日が出ているか
+  //    URLが変わらないまま差し替えられる自治体は、ここでしか気づけない
+  let labels = [];
+  let sourceStatus = null;
+  if (target.sourceClaim) {
+    const src = await request(target.sourceUrl);
+    sourceStatus = src.status;
+    if (!src.ok) {
+      findings.push({ kind: "source-unavailable", detail: `[${src.status}] ${target.sourceUrl}` });
+    } else {
+      labels = linkLabels(src.body);
+      if (!labels.some(label => label.includes(target.sourceClaim))) {
+        const hint = labels.filter(label => /版|時点|現在/.test(label)).slice(0, 4);
+        findings.push({
+          kind: "edition-bumped",
+          detail: `公式ページに「${target.sourceClaim}」が見当たりません。公式の現在のラベル: ${hint.join(" / ") || "（該当なし）"}`
+        });
+      }
+    }
+  }
+
+  // 4) 資料の中身が差し替わっていないか（サイズの変化で見る。ダウンロードはしない）
+  const prevLength = previous.targets?.[target.id]?.documentLength ?? null;
+  if (doc.ok && prevLength && doc.length && prevLength !== doc.length) {
+    findings.push({ kind: "document-replaced", detail: `資料のサイズが ${prevLength} → ${doc.length} に変わりました` });
+  }
+
+  results[target.id] = {
+    municipality: target.municipality,
+    document: target.document,
+    page: target.page,
+    pageClaim: target.pageClaim,
+    sourceClaim: target.sourceClaim ?? null,
+    sourceUrl: target.sourceUrl,
+    documentUrl: target.documentUrl,
+    documentStatus: doc.status,
+    documentLength: doc.length ?? prevLength ?? null,
+    sourceStatus,
+    checkedAt: jstNow(),
+    findings
+  };
+}
+
+const all = Object.entries(results).flatMap(([id, r]) => r.findings.map(f => ({ id, ...r, ...f })));
+const previousKeys = new Set(
+  Object.entries(previous.targets ?? {}).flatMap(([id, r]) => (r.findings ?? []).map(f => `${id}:${f.kind}`))
+);
+const fresh = all.filter(f => !previousKeys.has(`${f.id}:${f.kind}`));
+
+const report = {
+  schemaVersion: "1.0.0",
+  generatedAt: jstNow(),
+  summary: { targetCount: config.targets.length, findingCount: all.length, newFindingCount: fresh.length },
+  targets: results
+};
+
+if (jsonMode) console.log(JSON.stringify(report, null, 2));
+if (!dryRun) {
+  fs.mkdirSync(path.dirname(REPORT_PATH), { recursive: true });
+  fs.writeFileSync(REPORT_PATH, `${JSON.stringify(report, null, 2)}\n`);
+}
+
+if (!jsonMode) {
+  console.log(`公式資料の版 ${config.targets.length}件を確認 / 指摘 ${all.length}件（新規 ${fresh.length}件）`);
+  for (const f of all) {
+    console.log(`- [${f.kind}] ${f.municipality}「${f.document}」（${f.page}）`);
+    console.log(`    ${f.detail}`);
+  }
+  if (fresh.some(f => f.kind === "edition-bumped" || f.kind === "document-gone")) {
+    console.log("::warning::公式資料の版が上がっている可能性があります。ページの版表記と引用ページ番号を確認してください。");
+  }
+}
+
+if (checkMode && fresh.length) process.exit(1);

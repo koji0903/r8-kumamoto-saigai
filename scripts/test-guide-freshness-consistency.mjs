@@ -79,7 +79,7 @@ assert.ok(ukiSupportHtml.includes("令和8年11月30日（月）をもって終�
 assert.ok(ukiSupportHtml.includes("賃貸型応急住宅"), "uki-support.html に建設型終了後の代替（賃貸型応急住宅）の案内がありません");
 assert.ok(ukiSupportHtml.includes("10月31日（土）をもって終了"), "uki-support.html に災害ボランティア受付終了の記載がありません");
 // 12月9日時点の市公式資料で確認した期限
-assert.ok(ukiSupportHtml.includes("令和8年12月9日時点"), "uki-support.html の情報源の基準日（令和8年12月9日時点）がありません");
+assert.ok(ukiSupportHtml.includes("令和8年12月14日現在"), "uki-support.html の情報源の基準日（令和8年12月14日現在）がありません");
 assert.ok(ukiSupportHtml.includes("令和8年12月26日（土）まで"), "uki-support.html に緊急修理の完了報告期限（12/26）がありません");
 assert.ok(ukiSupportHtml.includes("申請期限は令和9年8月31日（火）"), "uki-support.html に保育料の減免の申請期限がありません");
 assert.ok(!ukiSupportHtml.includes("令和8年11月23日時点"), "uki-support.html に旧版（11月23日時点）の基準日が残っています");

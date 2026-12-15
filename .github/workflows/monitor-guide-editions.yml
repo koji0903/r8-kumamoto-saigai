@@ -1,0 +1,123 @@
+name: 公式資料の版・基準日の監視
+
+on:
+  schedule:
+    # 毎日 10:05 JST（自治体が版を差し替えた日のうちに気づけるようにする）
+    - cron: "5 1 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "監視だけを実行し、レポートのcommit/pushとIssue作成を行わない"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: monitor-guide-editions
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    name: 公式資料の版が上がっていないかを監視
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: リポジトリを取得
+        uses: actions/checkout@v7
+
+      - name: Node.jsを準備
+        uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+          package-manager-cache: false
+
+      - name: 公式資料の版を監視
+        id: monitor
+        shell: bash
+        env:
+          EDITION_WATCH_RETRIES: "3"
+        run: |
+          set +e
+          node scripts/monitor-guide-editions.mjs --check > monitor-output.txt 2>&1
+          status=$?
+          set -e
+          cat monitor-output.txt
+          if [ "$status" -gt 1 ]; then
+            echo "::error::版監視スクリプトが異常終了しました（終了コード ${status}）"
+            exit "$status"
+          fi
+          echo "changed=${status}" >> "$GITHUB_OUTPUT"
+          {
+            echo "## 公式資料の版・基準日の監視"
+            echo ""
+            echo '```'
+            cat monitor-output.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$status" -eq 1 ]; then
+            echo "::warning::公式資料の版が上がった可能性があります。ガイドページの版表記と引用ページ番号を更新してください。"
+          fi
+
+      - name: 版の差し替えをIssueに登録
+        if: steps.monitor.outputs.changed == '1' && inputs.dry_run != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          title="【要ガイド更新】公式資料の版が上がった可能性（$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M JST')）"
+          {
+            echo "\`scripts/monitor-guide-editions.mjs\` が、ガイドページの版表記と自治体公式資料のずれを検出しました。"
+            echo ""
+            echo "検出の種類"
+            echo "- \`edition-bumped\`: 公式ページのラベルから、ページが名乗っている版・基準日が消えた（URLが変わらない差し替えはこれでしか気づけない）"
+            echo "- \`document-gone\`: 引用している資料そのものが404になった（版が上がると旧PDFは削除されることが多い）"
+            echo "- \`document-replaced\`: 同じURLのまま資料のサイズが変わった"
+            echo "- \`page-claim-missing\`: ガイドページから版・基準日の表記が消えた"
+            echo ""
+            echo "対応手順"
+            echo "1. 新しい版の資料を取得し、ガイドページの金額・期限・制度構成を照合する"
+            echo "2. 版が変わるとページ番号もずれるため、資料の該当ページへのリンクを張り直す"
+            echo "3. ページの版表記と \`sources/guide-edition-watch.json\` の pageClaim / sourceClaim / documentUrl を更新する"
+            echo "4. \`npm run preflight\` を実行して全テスト合格を確認する"
+            echo ""
+            echo "<details open><summary>監視ログ</summary>"
+            echo ""
+            echo '```'
+            cat monitor-output.txt
+            echo '```'
+            echo ""
+            echo "</details>"
+          } > issue-body.md
+          gh issue create --title "$title" --body-file issue-body.md || true
+
+      - name: 監視レポートを反映
+        if: inputs.dry_run != true
+        shell: bash
+        run: |
+          rm -f monitor-output.txt issue-body.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/guide-edition-watch.json
+          if git diff --cached --quiet; then
+            echo "監視レポートの差分はありません。"
+            exit 0
+          fi
+          checked_at="$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M JST')"
+          git commit -m "公式資料の版の監視スナップショットを更新（${checked_at}）"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if git rebase origin/main; then
+              if git push origin HEAD:main; then
+                echo "反映しました（${attempt}回目）"
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              echo "::warning::rebaseに失敗しました。force pushは行いません。"
+              exit 1
+            fi
+          done

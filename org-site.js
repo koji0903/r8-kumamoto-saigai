@@ -99,7 +99,7 @@
     'uto-interest-subsidy.html':'宇土市公式（2026年11月確認・様式公開・2/26期限反映）',
     'uto-jizokuka.html':'宇土市・中小企業庁公式（2026年11月確認）',
     'uto-public-services.html':'宇土市公式施設情報（全39施設・自動検証済）',
-    'uki-support.html':'宇城市公式（令和8年12月9日時点版）',
+    'uki-support.html':'宇城市公式（令和8年12月14日現在版）',
     'uki-living-support.html':'宇城市公式制度一覧（毎日自動掲載監視中）',
     'uki-einou-saikai.html':'宇城市公式（2026年11月20日更新・3回目12/25締切延長反映）',
     'uki-consultation.html':'宇城市公式（2026年11月確認・祝日休止反映）',

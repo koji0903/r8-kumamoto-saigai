@@ -22,6 +22,15 @@
 - 自治体サイトのWAFがGitHub Actionsからのアクセスを拒否することがある（宇土市で403を確認）。403・429・5xxは「リンク切れ」ではなく判定不能として記録し、索引を取得できなかった自治体はWorkflowのwarningに出す。続く場合は手元で `npm run monitor:living-support` を実行して確認する。
 - カードを追加・削除した場合は、ヒーローバッジ・絞り込み表示・セクションの件数表記と `scripts/test-living-support.mjs` / `scripts/test-uto-support.mjs` の期待値を合わせて更新する。
 
+## 公式資料の版・基準日の監視
+
+- 版や基準日のついた公式資料（八代市の被災者応援ガイドブック、宇城市の各種制度の概要、熊本市の被災者支援メニュー、宇土市の被災者支援制度ハンドブック）を引用しているガイドページは、`scripts/monitor-guide-editions.mjs` が版の差し替えを監視する（毎日10:05 JSTにGitHub Actionsで実行）。
+- 対応表は `sources/guide-edition-watch.json` で管理する。`pageClaim` はガイドページ本文に必ず含まれる版・基準日の表記、`sourceClaim` は公式ページのリンク文字列に含まれる表記。公式が版を上げると `sourceClaim` が消えるため、リンク切れになる前に気づける。
+- 公式ページから資料リンクをたどれない対象は `sourceClaim` を `null` にし、理由を `note` に書く。
+- 版が上がったときは、金額・期限・制度構成を新しい資料と照合したうえで、**資料の該当ページへのリンクを張り直す**。版が変わるとページ番号がずれるため、ファイル名だけの差し替えでは誤ったページを指す。
+- 基準日は、PDFの作成日時（メタデータ）ではなく**資料自身が表紙に書いている日付**を使う。両者は一致しないことがある。
+- ページの版表記を変えたら、`sources/guide-edition-watch.json` の `pageClaim` と `scripts/test-guide-freshness-consistency.mjs` の期待値もあわせて更新する。
+
 ## 作業完了前の検査
 
 - コード、HTML、CSS、データ、Workflowのいずれかを変更した場合は、完了前に必ず `npm run preflight` を実行する。
