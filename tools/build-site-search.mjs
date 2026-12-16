@@ -1,9 +1,17 @@
+import { execFileSync } from "node:child_process";
 import { readdir, readFile, mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const files = (await readdir(root))
+// 作業ツリーだけで再生成した場合も、送信するコミットの不整合を検出する。
+const revision = process.argv.find(arg => arg.startsWith("--commit="))?.slice(9);
+const git = (...args) => execFileSync("git", args, { cwd: root, encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
+if (revision && (!/^[a-f0-9]{40,64}$/.test(revision) || !process.argv.includes("--check"))) {
+  throw new Error("--commit には --check とコミットIDが必要です");
+}
+const readInput = file => revision ? git("show", revision + ":" + file) : readFile(path.join(root, file), "utf8");
+const files = (revision ? git("ls-tree", "--name-only", revision).split("\n") : await readdir(root))
   .filter(file => file.endsWith(".html") && file !== "404.html" && !/^google/i.test(file))
   .sort();
 
@@ -60,7 +68,7 @@ const detectPriority = (file) => {
 
 const items = [];
 for (const file of files) {
-  const html = await readFile(path.join(root, file), "utf8");
+  const html = await readInput(file);
   const robots = html.match(/<meta\s+name="robots"\s+content="([^"]*)"/i)?.[1] || "";
   if (/\bnoindex\b/i.test(robots)) continue;
   const title = match(html, /<title>([\s\S]*?)<\/title>/i).split("｜")[0].trim();
@@ -86,9 +94,12 @@ const target = path.join(root, "public-data/site-search-index.json");
 const checkOnly = process.argv.includes("--check");
 
 if (checkOnly) {
-  const current = JSON.parse(await readFile(target, "utf8"));
+  const current = JSON.parse(await readInput("public-data/site-search-index.json"));
   if (JSON.stringify(current.items) !== JSON.stringify(items)) {
-    throw new Error("サイト内検索インデックスが古いです。node tools/build-site-search.mjs を実行してください");
+    const before = new Map(current.items.map(item => [item.url, JSON.stringify(item)]));
+    const after = new Map(items.map(item => [item.url, JSON.stringify(item)]));
+    const changed = [...new Set([...before.keys(), ...after.keys()])].filter(url => before.get(url) !== after.get(url));
+    throw new Error(`サイト内検索インデックスが古いです（${changed.join("、") || "項目順"}）。npm run preflight を実行し、public-data/site-search-index.json もコミットしてください`);
   }
   console.log(`サイト内検索インデックス ${items.length}ページ 検査OK`);
 } else {

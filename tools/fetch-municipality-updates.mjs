@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // 市町村公式サイトから令和8年熊本地震に関する記事リンクを収集する。
 // 本文の自動要約は行わず、公式記事の表題・日付・URLだけを保存する。
+import { mapLimited } from "./map-limited.mjs";
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -275,7 +276,6 @@ function pagination(html, base, config) {
 }
 
 const checkedAt = new Date().toISOString();
-const records = [];
 // 緊急情報一覧から削除された後も、取得済みの公式アンカー記録は時系列アーカイブに残す。
 const preservedEmergency = new Map();
 const previousMunicipalities = new Map();
@@ -287,7 +287,9 @@ try {
       ?.filter(update => /\/kinkyu\.html#kid/u.test(update.url)) || []);
   }
 } catch {}
-for (const config of municipalities) {
+// 自治体内は直列のまま、最大3自治体を並行取得する。
+const records = await mapLimited(municipalities, 3, async config => {
+  const started = Date.now();
   const queue = [
     ...config.hubs.map(url => ({ url, kind: "hub", trustedByHub: true })),
     { url: config.officialUrl, kind: "home", trustedByHub: false },
@@ -367,9 +369,9 @@ for (const config of municipalities) {
     const key = update.url.includes("/kinkyu.html#kid") ? update.url : `${update.date}|${update.title}`;
     if (!keys.has(key)) { keys.add(key); unique.push(update); }
   }
-  records.push({ name: config.name, officialUrl: config.officialUrl, checkedAt, status: unique.length ? "confirmed" : fetched ? "not-found-by-collector" : "fetch-error", updates: unique, sourcesChecked: [...seen], pagesFetched: fetched, errors });
-  console.log(`${config.name}: ${unique.length}件 (${fetched}ページ取得)`);
-}
+  console.log(`${config.name}: ${unique.length}件 (${fetched}ページ取得、エラー${errors.length}件、${Math.round((Date.now() - started) / 1000)}秒)`);
+  return { name: config.name, officialUrl: config.officialUrl, checkedAt, status: unique.length ? "confirmed" : fetched ? "not-found-by-collector" : "fetch-error", updates: unique, sourcesChecked: [...seen], pagesFetched: fetched, errors };
+});
 
 const dataset = {
   metadata: {

@@ -3,3 +3,9 @@ set -eu
 
 echo "[pre-push] サイト整合性チェック (npm run check) を実行しています..."
 npm run check
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  case "$remote_ref" in refs/heads/*) ;; *) continue ;; esac
+  case "$local_sha" in *[!0]*) ;; *) continue ;; esac
+  node tools/build-site-search.mjs --check --commit="$local_sha"
+done

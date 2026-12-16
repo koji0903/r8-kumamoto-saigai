@@ -16,7 +16,7 @@ assert.ok(index("データ整合性を検査")<index("暮らしの再建・自�
 assert.ok(index("暮らしの再建・自治体公式情報ナビを生成")<index("自治体公式情報ナビを検証・集計"));
 assert.ok(index("自治体公式情報ナビを検証・集計")<index("確認済みデータを反映"));
 assert.ok(index("自治体公式情報ナビを検証・集計")<index("自治体公式情報ナビの未分類を記録"));
-for(const text of ["workflow_dispatch:","dry_run:","concurrency:","cancel-in-progress: false","timeout-minutes: 30","contents: write","run-municipality-official-nav-pipeline.mjs","validate-municipality-official-nav.mjs","test-refresh-official-workflow.mjs","monitor-reconstruction-sources.mjs","build-reconstruction-public-data.js","reconstruction-source-state.json","reconstruction-source-review-queue.json","source-change-events.json","public-data/reconstruction/municipality-official-navigation.json","reports/municipality-official-navigation-quality.json","public-data/site-search-index.json","git diff --check","git add -u","git diff --cached --quiet","git diff --quiet","git fetch origin main","git rebase origin/main","for attempt in 1 2 3"])assert.ok(yaml.includes(text),`${text} が必要`);
+for(const text of ["workflow_dispatch:","dry_run:","concurrency:","cancel-in-progress: false","timeout-minutes: 45","contents: write","run-municipality-official-nav-pipeline.mjs","validate-municipality-official-nav.mjs","test-refresh-official-workflow.mjs","monitor-reconstruction-sources.mjs","build-reconstruction-public-data.js","reconstruction-source-state.json","reconstruction-source-review-queue.json","source-change-events.json","public-data/reconstruction/municipality-official-navigation.json","reports/municipality-official-navigation-quality.json","public-data/site-search-index.json","git diff --check","git add -u","git diff --cached --quiet","git diff --quiet","git fetch origin main","git rebase origin/main","for attempt in 1 2 3"])assert.ok(yaml.includes(text),`${text} が必要`);
 assert.ok(yaml.includes("report-municipality-hq-editorial.mjs"),"未要約回を失敗ではなくWorkflow summaryへ記録する");
 assert.match(yaml,/runs-on:\s*ubuntu-24\.04/,"定期更新は検証済みのUbuntu 24.04へ固定する");
 assert.doesNotMatch(yaml,/runs-on:\s*ubuntu-latest/,"定期更新で移行対象のubuntu-latestを使わない");
@@ -61,3 +61,16 @@ console.log("refresh Workflowの順序・dry-run・fail-safe・commit対象・�
 assert.ok(index("暮らしの再建・運用ステータスを生成") < index("サイト全体の共通検査"));
 assert.ok(index("サイト全体の共通検査") < index("確認済みデータを反映"));
 assert.match(yaml, /run: npm run preflight/, "定期更新も共通の全検査を実行する");
+
+// 完了順が変わっても自治体の掲載順を保ち、同時取得数を制限する。
+const { mapLimited } = await import("../tools/map-limited.mjs");
+let active = 0, peak = 0;
+const values = await mapLimited([30, 5, 1, 2], 2, async delay => {
+  peak = Math.max(peak, ++active);
+  await new Promise(resolve => setTimeout(resolve, delay));
+  active--;
+  return delay;
+});
+assert.equal(peak, 2);
+assert.deepEqual(values, [30, 5, 1, 2]);
+await assert.rejects(mapLimited([1], 1, async () => { throw new Error("failed"); }), /failed/);
