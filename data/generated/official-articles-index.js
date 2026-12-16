@@ -2054,7 +2054,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "断水チラシ（PDF：503.9キロバイト）",
     "municipality": "合志市",
     "date": "2026-12-16",
-    "retrievedAt": "2026-12-16T14:58:20.780Z"
+    "retrievedAt": "2026-12-16T20:34:12.144Z"
   },
   "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23927.html": {
     "id": "kamiamakusa-20261215-a5f2d308",
