@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-15T17:00:49.621Z",
+  "generatedAt": "2026-12-15T23:44:02.791Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 870,
-  "displayCandidateCount": 636,
-  "classifiedPageCount": 738,
+  "inputCount": 872,
+  "displayCandidateCount": 638,
+  "classifiedPageCount": 741,
   "categoryReport": {
     "home": {
-      "total": 191,
+      "total": 190,
       "high": 68,
       "medium": 74,
-      "low": 49
+      "low": 48
     },
     "money": {
-      "total": 276,
+      "total": 277,
       "high": 61,
       "medium": 84,
-      "low": 131
+      "low": 132
     },
     "documents": {
-      "total": 168,
-      "high": 47,
+      "total": 167,
+      "high": 46,
       "medium": 28,
       "low": 93
     },
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 207,
-      "high": 53,
-      "medium": 152,
+      "total": 210,
+      "high": 54,
+      "medium": 154,
       "low": 2
     }
   },
@@ -82,13 +82,13 @@
       "fallback": true
     },
     "municipality_uto": {
-      "classified": 59,
+      "classified": 60,
       "displayCandidates": 56,
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 35,
-      "displayCandidates": 32,
+      "classified": 38,
+      "displayCandidates": 35,
       "fallback": true
     },
     "municipality_uki": {
@@ -127,7 +127,7 @@
       "fallback": true
     },
     "municipality_mifune": {
-      "classified": 20,
+      "classified": 19,
       "displayCandidates": 12,
       "fallback": true
     },
@@ -143,7 +143,7 @@
     },
     "municipality_kosa": {
       "classified": 31,
-      "displayCandidates": 26,
+      "displayCandidates": 25,
       "fallback": true
     },
     "municipality_hikawa": {
@@ -164,10 +164,10 @@
   },
   "confidence": {
     "high": 276,
-    "medium": 360,
-    "low": 102
+    "medium": 362,
+    "low": 103
   },
-  "unclassifiedCount": 27,
+  "unclassifiedCount": 26,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -243,11 +243,6 @@
       "municipalityName": "宇土市",
       "title": "宇土市内設置公共ライブカメラマップ",
       "url": "https://www.city.uto.lg.jp/article/view/1306/1870.html"
-    },
-    {
-      "municipalityName": "宇土市",
-      "title": "令和８年熊本地震に関する県民アンケート",
-      "url": "https://www.city.uto.lg.jp/article/view/1310/17536.html"
     },
     {
       "municipalityName": "宇城市",
@@ -613,7 +608,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月15日 令和8年熊本地震 関連情報 （12月15日8時00分更新）",
+      "title": "2026年12月16日 令和8年熊本地震 関連情報 （12月16日8時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -936,5 +931,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 736
+  "previousClassifiedPageCount": 738
 }

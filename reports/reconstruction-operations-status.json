@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-15T17:21:47.904Z",
+  "generatedAt": "2026-12-16T00:06:00.926Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-15T17:00:49.621Z",
-    "inputCount": 870,
-    "classifiedPageCount": 738,
-    "displayCandidateCount": 636,
+    "generatedAt": "2026-12-15T23:44:02.791Z",
+    "inputCount": 872,
+    "classifiedPageCount": 741,
+    "displayCandidateCount": 638,
     "deltaFromPrevious": {
       "inputCount": 2,
-      "classifiedPageCount": 2,
+      "classifiedPageCount": 3,
       "unclassifiedCount": -1
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 11,
+      "ageHours": 18,
       "limitHours": 336
     }
   },
@@ -56,13 +56,13 @@
         "fallback": true
       },
       "municipality_uto": {
-        "classified": 59,
+        "classified": 60,
         "displayCandidates": 56,
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 35,
-        "displayCandidates": 32,
+        "classified": 38,
+        "displayCandidates": 35,
         "fallback": true
       },
       "municipality_uki": {
@@ -101,7 +101,7 @@
         "fallback": true
       },
       "municipality_mifune": {
-        "classified": 20,
+        "classified": 19,
         "displayCandidates": 12,
         "fallback": true
       },
@@ -117,7 +117,7 @@
       },
       "municipality_kosa": {
         "classified": 31,
-        "displayCandidates": 26,
+        "displayCandidates": 25,
         "fallback": true
       },
       "municipality_hikawa": {
@@ -138,20 +138,20 @@
     },
     "categoryReport": {
       "home": {
-        "total": 191,
+        "total": 190,
         "high": 68,
         "medium": 74,
-        "low": 49
+        "low": 48
       },
       "money": {
-        "total": 276,
+        "total": 277,
         "high": 61,
         "medium": 84,
-        "low": 131
+        "low": 132
       },
       "documents": {
-        "total": 168,
-        "high": 47,
+        "total": 167,
+        "high": 46,
         "medium": 28,
         "low": 93
       },
@@ -180,18 +180,18 @@
         "low": 0
       },
       "daily_life": {
-        "total": 207,
-        "high": 53,
-        "medium": 152,
+        "total": 210,
+        "high": 54,
+        "medium": 154,
         "low": 2
       }
     },
     "confidence": {
       "high": 276,
-      "medium": 360,
-      "low": 102
+      "medium": 362,
+      "low": 103
     },
-    "unclassifiedCount": 27,
+    "unclassifiedCount": 26,
     "excludedCount": 42,
     "overrideCount": 2
   },

@@ -4,8 +4,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-15T17:21:11.518Z",
-    "officialCheckedAt": "12/16 02:21"
+    "retrievedAt": "2026-12-16T00:05:24.766Z",
+    "officialCheckedAt": "12/16 09:05"
   },
   "alerts": [
     "kashima",
@@ -56,6 +56,16 @@ window.DEMOLITION_DATA = {
       "title": "片づけごみ(公費解体申込者)の仮置場への持ち込みについて(令和8年12月7日更新)",
       "url": "https://www.town.kosa.lg.jp/q/aview/184/13515.html",
       "category": "ごみ・生活",
+      "archiveId": null,
+      "archiveUrl": null
+    },
+    {
+      "municipality": "甲佐町",
+      "date": "2026-12-05",
+      "time": null,
+      "title": "公費解体の相談・申込受付は12月25日(金)をもって終了します...",
+      "url": "https://www.town.kosa.lg.jp/q/aview/55/13994.html",
+      "category": "支援・制度",
       "archiveId": null,
       "archiveUrl": null
     },
@@ -188,16 +198,6 @@ window.DEMOLITION_DATA = {
       "category": "ごみ・生活",
       "archiveId": "mashiki-20261023-d598eebb",
       "archiveUrl": "official-articles/mashiki-20261023-d598eebb.html"
-    },
-    {
-      "municipality": "甲佐町",
-      "date": "2026-10-11",
-      "time": null,
-      "title": "被災家屋等の公費解体について",
-      "url": "https://www.town.kosa.lg.jp/q/aview/182/13632.html",
-      "category": "その他",
-      "archiveId": "kosa-20261130-ec745517",
-      "archiveUrl": "official-articles/kosa-20261130-ec745517.html"
     }
   ],
   "municipalities": [
