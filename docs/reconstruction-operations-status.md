@@ -1,9 +1,9 @@
 # 暮らしの再建 運用ステータス
 
 - 状態: **ACTION_REQUIRED**
-- 生成: 2026-12-16T04:17:59.639Z
+- 生成: 2026-12-16T05:29:44.015Z
 - sitePhase: **emergency**
-- 収集: 873件 / 分類 742件 / 表示候補 639件
+- 収集: 874件 / 分類 743件 / 表示候補 640件
 - fallback: 21/21
 - 未分類: 26件
 - low confidence: 103件
@@ -12,7 +12,7 @@
 - 鮮度（厳密制度）: fresh
 - 厳密制度source変更: 7件（変更時は needs_review）
 - ACTION_REQUIRED: 7件
-- WARNING: 33件
+- WARNING: 32件
 
 ## ACTION_REQUIRED
 - STRICT_SOURCE_CHANGED: 内閣府防災担当からの各都道府県等への通知等
@@ -33,7 +33,6 @@
 - HTTP_404_CANDIDATE
 - RETRIEVAL_ISSUE
 - HTTP_404_CANDIDATE
-- RETRIEVAL_ISSUE
 - RETRIEVAL_ISSUE
 - HTTP_404_CANDIDATE
 - RETRIEVAL_ISSUE

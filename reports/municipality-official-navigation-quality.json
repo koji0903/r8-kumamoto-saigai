@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T03:54:24.260Z",
+  "generatedAt": "2026-12-16T05:05:45.989Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 873,
-  "displayCandidateCount": 639,
-  "classifiedPageCount": 742,
+  "inputCount": 874,
+  "displayCandidateCount": 640,
+  "classifiedPageCount": 743,
   "categoryReport": {
     "home": {
       "total": 190,
@@ -25,9 +25,9 @@
       "low": 93
     },
     "health_care": {
-      "total": 65,
+      "total": 66,
       "high": 21,
-      "medium": 44,
+      "medium": 45,
       "low": 0
     },
     "family_education": {
@@ -82,8 +82,8 @@
       "fallback": true
     },
     "municipality_uto": {
-      "classified": 60,
-      "displayCandidates": 56,
+      "classified": 61,
+      "displayCandidates": 57,
       "fallback": true
     },
     "municipality_kamiamakusa": {
@@ -164,7 +164,7 @@
   },
   "confidence": {
     "high": 275,
-    "medium": 364,
+    "medium": 365,
     "low": 103
   },
   "unclassifiedCount": 26,
@@ -766,7 +766,7 @@
     "non_official_url": 3,
     "past_disaster_excluded": 1
   },
-  "warningCount": 33,
+  "warningCount": 32,
   "warnings": [
     {
       "code": "HTTP_404_CANDIDATE",
@@ -817,11 +817,6 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
       "count": 2
-    },
-    {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_uto",
-      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -935,5 +930,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 741
+  "previousClassifiedPageCount": 742
 }
