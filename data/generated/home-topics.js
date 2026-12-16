@@ -4,6 +4,15 @@ window.HOME_TOPICS = {
   "officialCheckedAt": "12/16 14:29",
   "siteTopics": [
     {
+      "date": "2026-12-16",
+      "category": "八代市",
+      "badge": "受取り条件変更",
+      "title": "八代市で12月18日から食料・飲料水の受取り条件が変わります",
+      "url": "yatsushiro-support.html#food-water",
+      "targetPage": "yatsushiro-support.html",
+      "description": "在宅避難者支援カードでの受取りは終了します。井戸の被害で今も水が使えず、調査または洗浄を申込み済みの方は、毎回、住家が一部損壊以上のり災証明書（写し可）と本人確認書類をご提示ください。"
+    },
+    {
       "date": "2026-12-15",
       "category": "宇城市",
       "badge": "12月14日現在版で照合",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "kashima-safetynet4.html",
       "targetPage": "kashima-safetynet4.html",
       "description": "令和8年熊本地震で売上減少等の影響を受ける嘉島町内の事業者向けに、セーフティネット保証4号（別枠・無担保8,000万円・100%保証）の3つの認定要件、必要書類、嘉島町役場企画情報課での申請手順を整理しました。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "熊本市",
-      "badge": "第10版更新",
-      "title": "熊本市 被災者支援制度ガイドを第10版（令和8年12月1日時点）に更新",
-      "url": "kumamoto-support.html",
-      "targetPage": "kumamoto-support.html",
-      "description": "熊本市「【令和8年熊本地震】被災者支援制度（冊子）」第10版（全164ページ）に基づき、新設の高校等進学支援金・給付型奨学金、り災証明・災害援護資金・窓口負担免除等の期限延長、受付終了制度を反映しました。"
     }
   ],
   "municipalityUpdates": [
