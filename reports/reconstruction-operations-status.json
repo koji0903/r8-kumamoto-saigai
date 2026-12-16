@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T00:06:00.926Z",
+  "generatedAt": "2026-12-16T04:17:59.639Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-15T23:44:02.791Z",
-    "inputCount": 872,
-    "classifiedPageCount": 741,
-    "displayCandidateCount": 638,
+    "generatedAt": "2026-12-16T03:54:24.260Z",
+    "inputCount": 873,
+    "classifiedPageCount": 742,
+    "displayCandidateCount": 639,
     "deltaFromPrevious": {
-      "inputCount": 2,
-      "classifiedPageCount": 3,
-      "unclassifiedCount": -1
+      "inputCount": 1,
+      "classifiedPageCount": 1,
+      "unclassifiedCount": 0
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 18,
+      "ageHours": 22,
       "limitHours": 336
     }
   },
@@ -36,8 +36,8 @@
         "fallback": true
       },
       "municipality_yatsushiro": {
-        "classified": 145,
-        "displayCandidates": 119,
+        "classified": 146,
+        "displayCandidates": 120,
         "fallback": true
       },
       "municipality_minamata": {
@@ -168,27 +168,27 @@
         "low": 32
       },
       "work_business": {
-        "total": 82,
+        "total": 81,
         "high": 22,
-        "medium": 60,
+        "medium": 59,
         "low": 0
       },
       "agriculture_fishery": {
-        "total": 22,
-        "high": 6,
+        "total": 21,
+        "high": 5,
         "medium": 16,
         "low": 0
       },
       "daily_life": {
-        "total": 210,
+        "total": 212,
         "high": 54,
-        "medium": 154,
+        "medium": 156,
         "low": 2
       }
     },
     "confidence": {
-      "high": 276,
-      "medium": 362,
+      "high": 275,
+      "medium": 364,
       "low": 103
     },
     "unclassifiedCount": 26,
@@ -324,6 +324,11 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
       "count": 2
+    },
+    {
+      "code": "RETRIEVAL_ISSUE",
+      "municipalityId": "municipality_uto",
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",

@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-16T00:05:24.766Z",
-  "officialCheckedAt": "12/16 09:05",
+  "retrievedAt": "2026-12-16T04:17:16.681Z",
+  "officialCheckedAt": "12/16 13:17",
   "siteTopics": [
     {
       "date": "2026-12-15",
@@ -96,6 +96,16 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "date": "2026-12-16",
+      "time": "11:19",
+      "category": "その他",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261216-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261216-bad1de7e.html"
+    },
+    {
       "title": "2026年12月16日 令和8年熊本地震 関連情報 （12月16日8時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "date": "2026-12-16",
@@ -104,16 +114,6 @@ window.HOME_TOPICS = {
       "municipality": "宇城市",
       "archiveId": "uki-20261216-7912efae",
       "archiveUrl": "official-articles/uki-20261216-7912efae.html"
-    },
-    {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-16",
-      "time": "00:00",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261216-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261216-bad1de7e.html"
     },
     {
       "title": "宇土市の指定緊急避難場所・指定避難所",
