@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-15T23:57:57+09:00",
+  "generatedAt": "2026-12-16T18:11:13+09:00",
   "municipalities": [
     {
       "id": "uto",
@@ -34,7 +34,7 @@
       "indexErrors": [],
       "unlisted": [
         {
-          "title": "こども医療等の公費をお持ちの方へ（R8熊本地震に伴う医療費免除について）",
+          "title": "こども医療等の公費をお持ちの方へ（令和8年熊本地震に伴う医療費免除について）",
           "url": "https://www.city.uki.kumamoto.jp/kosodate/shienseido/2666105",
           "coverage": "unlisted",
           "reason": ""
@@ -85,10 +85,10 @@
       "name": "八代市",
       "page": "yatsushiro-living-support.html",
       "cardCount": 48,
-      "candidateCount": 20,
+      "candidateCount": 18,
       "listedCount": 8,
       "siblingCount": 0,
-      "knownCount": 8,
+      "knownCount": 7,
       "indexErrors": [],
       "unlisted": [
         {
@@ -106,12 +106,6 @@
         {
           "title": "【令和8年熊本地震】被災・家計急変世帯を対象とした修学支援および奨学金等のご案内",
           "url": "https://www.city.yatsushiro.lg.jp/kiji00327519/index.html",
-          "coverage": "unlisted",
-          "reason": ""
-        },
-        {
-          "title": "八代市安心相談確保事業（緊急通報装置の貸与）について",
-          "url": "https://www.city.yatsushiro.lg.jp/kiji003638/index.html",
           "coverage": "unlisted",
           "reason": ""
         }
@@ -132,13 +126,20 @@
       "staleCandidates": []
     }
   ],
-  "deadLinks": [],
+  "deadLinks": [
+    {
+      "page": "uki-living-support.html",
+      "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/shokogyo/2650036",
+      "status": 404,
+      "error": ""
+    }
+  ],
   "blockedLinks": [],
   "indexErrorDetails": [],
   "summary": {
     "cardCount": 328,
-    "unlistedCount": 10,
-    "deadLinkCount": 0,
+    "unlistedCount": 9,
+    "deadLinkCount": 1,
     "blockedLinkCount": 0,
     "indexErrorCount": 0,
     "staleCandidateCount": 0
