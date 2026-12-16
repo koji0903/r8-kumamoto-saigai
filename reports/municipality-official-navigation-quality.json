@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-16T05:05:45.989Z",
+  "generatedAt": "2026-12-16T10:18:18.071Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 874,
-  "displayCandidateCount": 640,
-  "classifiedPageCount": 743,
+  "inputCount": 876,
+  "displayCandidateCount": 642,
+  "classifiedPageCount": 745,
   "categoryReport": {
     "home": {
-      "total": 190,
-      "high": 68,
+      "total": 191,
+      "high": 69,
       "medium": 74,
       "low": 48
     },
     "money": {
-      "total": 277,
-      "high": 61,
+      "total": 278,
+      "high": 62,
       "medium": 84,
       "low": 132
     },
     "documents": {
-      "total": 167,
+      "total": 168,
       "high": 46,
       "medium": 28,
-      "low": 93
+      "low": 94
     },
     "health_care": {
-      "total": 66,
+      "total": 67,
       "high": 21,
-      "medium": 45,
+      "medium": 46,
       "low": 0
     },
     "family_education": {
-      "total": 75,
+      "total": 74,
       "high": 14,
       "medium": 29,
-      "low": 32
+      "low": 31
     },
     "work_business": {
       "total": 81,
@@ -43,15 +43,15 @@
       "low": 0
     },
     "agriculture_fishery": {
-      "total": 21,
-      "high": 5,
+      "total": 20,
+      "high": 4,
       "medium": 16,
       "low": 0
     },
     "daily_life": {
-      "total": 212,
+      "total": 214,
       "high": 54,
-      "medium": 156,
+      "medium": 158,
       "low": 2
     }
   },
@@ -117,8 +117,8 @@
       "fallback": true
     },
     "municipality_kikuyo": {
-      "classified": 28,
-      "displayCandidates": 23,
+      "classified": 29,
+      "displayCandidates": 24,
       "fallback": true
     },
     "municipality_nishihara": {
@@ -142,8 +142,8 @@
       "fallback": true
     },
     "municipality_kosa": {
-      "classified": 31,
-      "displayCandidates": 25,
+      "classified": 32,
+      "displayCandidates": 26,
       "fallback": true
     },
     "municipality_hikawa": {
@@ -163,8 +163,8 @@
     }
   },
   "confidence": {
-    "high": 275,
-    "medium": 365,
+    "high": 276,
+    "medium": 366,
     "low": 103
   },
   "unclassifiedCount": 26,
@@ -425,15 +425,15 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "令和8年熊本地震 関連情報",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "八代市",
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "title": "令和8年熊本地震 関連情報",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
@@ -930,5 +930,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 742
+  "previousClassifiedPageCount": 743
 }

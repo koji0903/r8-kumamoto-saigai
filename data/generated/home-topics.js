@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-16T05:29:04.803Z",
-  "officialCheckedAt": "12/16 14:29",
+  "retrievedAt": "2026-12-16T10:29:42.414Z",
+  "officialCheckedAt": "12/16 19:29",
   "siteTopics": [
     {
       "date": "2026-12-16",
@@ -96,14 +96,34 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "title": "令和8年熊本地震による被災者に対する津奈木町国民健康保険一部負担金の免除等に関する要綱",
+      "url": "https://www.town.tsunagi.lg.jp/page4832.html?type=top",
       "date": "2026-12-16",
-      "time": "11:19",
+      "time": "16:19",
+      "category": "その他",
+      "municipality": "津奈木町",
+      "archiveId": "tsunagi-20261216-7b341ea7",
+      "archiveUrl": "official-articles/tsunagi-20261216-7b341ea7.html"
+    },
+    {
+      "title": "令和8年熊本地震 関連情報",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "date": "2026-12-16",
+      "time": "16:05",
       "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261216-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261216-bad1de7e.html"
+      "archiveId": "yatsushiro-20261216-ad77f47a",
+      "archiveUrl": "official-articles/yatsushiro-20261216-ad77f47a.html"
+    },
+    {
+      "title": "令和8年熊本地震による事業所の災害ごみ処分費の減免について",
+      "url": "https://www.city.kumamoto.jp/kiji00372073/index.html",
+      "date": "2026-12-16",
+      "time": "15:53",
+      "category": "ごみ・生活",
+      "municipality": "熊本市",
+      "archiveId": "kumamoto-20261216-758e71aa",
+      "archiveUrl": "official-articles/kumamoto-20261216-758e71aa.html"
     },
     {
       "title": "2026年12月16日 令和8年熊本地震 関連情報 （12月16日8時00分更新）",
@@ -134,6 +154,16 @@ window.HOME_TOPICS = {
       "municipality": "合志市",
       "archiveId": "koshi-20261216-414f415e",
       "archiveUrl": "official-articles/koshi-20261216-414f415e.html"
+    },
+    {
+      "title": "マイボトルが使える給水スポットがあります",
+      "url": "https://www.town.kikuyo.lg.jp/kiji0034715/index.html",
+      "date": "2026-12-16",
+      "time": null,
+      "category": "ライフライン",
+      "municipality": "菊陽町",
+      "archiveId": "kikuyo-20261216-dc9eb400",
+      "archiveUrl": "official-articles/kikuyo-20261216-dc9eb400.html"
     },
     {
       "title": "【訂正】年末年始のごみ・し尿収集の日程について",
@@ -196,16 +226,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kashima-20261211-5c1ddd9e.html"
     },
     {
-      "title": "【令和8年熊本地震】被災者支援制度 （冊子）をご利用ください",
-      "url": "https://www.city.kumamoto.jp/kiji00372110/index.html",
-      "date": "2026-12-10",
-      "time": "20:55",
-      "category": "支援・制度",
-      "municipality": "熊本市",
-      "archiveId": "kumamoto-20261210-ff682d7b",
-      "archiveUrl": "official-articles/kumamoto-20261210-ff682d7b.html"
-    },
-    {
       "title": "【事業者向け】西原村燃料等高騰対策中小企業緊急支援金のお知らせ",
       "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032066/index.html",
       "date": "2026-12-10",
@@ -224,26 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "天草市",
       "archiveId": "amakusa-20261209-9d4028cf",
       "archiveUrl": "official-articles/amakusa-20261209-9d4028cf.html"
-    },
-    {
-      "title": "2026年12月08日 「令和８年熊本地震」に対する義援金（募金箱の設置）について",
-      "url": "https://www.city.kikuchi.lg.jp/article/view/1088/18921.html",
-      "date": "2026-12-08",
-      "time": null,
-      "category": "支援・制度",
-      "municipality": "菊池市",
-      "archiveId": "kikuchi-20261208-1f971cc0",
-      "archiveUrl": "official-articles/kikuchi-20261208-1f971cc0.html"
-    },
-    {
-      "title": "コミュニティバスについて",
-      "url": "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1022",
-      "date": "2026-12-08",
-      "time": null,
-      "category": "交通",
-      "municipality": "御船町",
-      "archiveId": "mifune-20261208-099d79e3",
-      "archiveUrl": "official-articles/mifune-20261208-099d79e3.html"
     }
   ],
   "prefectureUpdates": [
