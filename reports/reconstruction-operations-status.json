@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T14:58:41.672Z",
+  "generatedAt": "2026-12-16T19:18:10.667Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-16T14:47:37.741Z",
+    "generatedAt": "2026-12-16T19:06:18.478Z",
     "inputCount": 876,
     "classifiedPageCount": 745,
     "displayCandidateCount": 642,
     "deltaFromPrevious": {
       "inputCount": 0,
       "classifiedPageCount": 0,
-      "unclassifiedCount": 0
+      "unclassifiedCount": 1
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 33,
+      "ageHours": 37,
       "limitHours": 336
     }
   },
@@ -81,8 +81,8 @@
         "fallback": true
       },
       "municipality_misato": {
-        "classified": 28,
-        "displayCandidates": 24,
+        "classified": 27,
+        "displayCandidates": 23,
         "fallback": true
       },
       "municipality_ozu": {
@@ -116,8 +116,8 @@
         "fallback": true
       },
       "municipality_kosa": {
-        "classified": 32,
-        "displayCandidates": 26,
+        "classified": 33,
+        "displayCandidates": 27,
         "fallback": true
       },
       "municipality_hikawa": {
@@ -144,15 +144,15 @@
         "low": 48
       },
       "money": {
-        "total": 278,
+        "total": 277,
         "high": 62,
-        "medium": 84,
+        "medium": 83,
         "low": 132
       },
       "documents": {
-        "total": 168,
+        "total": 169,
         "high": 46,
-        "medium": 28,
+        "medium": 29,
         "low": 94
       },
       "health_care": {
@@ -168,9 +168,9 @@
         "low": 31
       },
       "work_business": {
-        "total": 81,
+        "total": 80,
         "high": 22,
-        "medium": 59,
+        "medium": 58,
         "low": 0
       },
       "agriculture_fishery": {
@@ -191,8 +191,8 @@
       "medium": 366,
       "low": 103
     },
-    "unclassifiedCount": 26,
-    "excludedCount": 42,
+    "unclassifiedCount": 27,
+    "excludedCount": 41,
     "overrideCount": 2
   },
   "actions": [

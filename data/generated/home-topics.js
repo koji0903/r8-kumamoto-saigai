@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-16T14:58:14.438Z",
-  "officialCheckedAt": "12/16 23:58",
+  "retrievedAt": "2026-12-16T19:17:44.016Z",
+  "officialCheckedAt": "12/17 04:17",
   "siteTopics": [
     {
       "date": "2026-12-16",
@@ -95,6 +95,16 @@ window.HOME_TOPICS = {
     }
   ],
   "municipalityUpdates": [
+    {
+      "title": "要配慮者利用施設における避難確保計画の作成等について",
+      "url": "https://www.town.mifune.kumamoto.jp/page8998.html",
+      "date": "2026-12-17",
+      "time": "11:16",
+      "category": "避難・安全",
+      "municipality": "御船町",
+      "archiveId": "mifune-20261217-81bedd90",
+      "archiveUrl": "official-articles/mifune-20261217-81bedd90.html"
+    },
     {
       "title": "令和8年熊本地震による被災者に対する津奈木町国民健康保険一部負担金の免除等に関する要綱",
       "url": "https://www.town.tsunagi.lg.jp/page4832.html?type=top",
@@ -234,16 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "西原村",
       "archiveId": "nishihara-20261210-77b80bf3",
       "archiveUrl": "official-articles/nishihara-20261210-77b80bf3.html"
-    },
-    {
-      "title": "令和8年熊本地震における「り災証明書・被災証明書」の申請期限",
-      "url": "https://www.city.amakusa.kumamoto.jp/kiji00315008/index.html",
-      "date": "2026-12-09",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "天草市",
-      "archiveId": "amakusa-20261209-9d4028cf",
-      "archiveUrl": "official-articles/amakusa-20261209-9d4028cf.html"
     }
   ],
   "prefectureUpdates": [

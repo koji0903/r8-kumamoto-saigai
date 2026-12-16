@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:47:37.741Z",
+  "generatedAt": "2026-12-16T19:06:18.478Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
   "inputCount": 876,
@@ -13,15 +13,15 @@
       "low": 48
     },
     "money": {
-      "total": 278,
+      "total": 277,
       "high": 62,
-      "medium": 84,
+      "medium": 83,
       "low": 132
     },
     "documents": {
-      "total": 168,
+      "total": 169,
       "high": 46,
-      "medium": 28,
+      "medium": 29,
       "low": 94
     },
     "health_care": {
@@ -37,9 +37,9 @@
       "low": 31
     },
     "work_business": {
-      "total": 81,
+      "total": 80,
       "high": 22,
-      "medium": 59,
+      "medium": 58,
       "low": 0
     },
     "agriculture_fishery": {
@@ -107,8 +107,8 @@
       "fallback": true
     },
     "municipality_misato": {
-      "classified": 28,
-      "displayCandidates": 24,
+      "classified": 27,
+      "displayCandidates": 23,
       "fallback": true
     },
     "municipality_ozu": {
@@ -142,8 +142,8 @@
       "fallback": true
     },
     "municipality_kosa": {
-      "classified": 32,
-      "displayCandidates": 26,
+      "classified": 33,
+      "displayCandidates": 27,
       "fallback": true
     },
     "municipality_hikawa": {
@@ -167,7 +167,7 @@
     "medium": 366,
     "low": 103
   },
-  "unclassifiedCount": 26,
+  "unclassifiedCount": 27,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -288,6 +288,11 @@
       "municipalityName": "御船町",
       "title": "運動部活動の社会体育移行",
       "url": "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6024"
+    },
+    {
+      "municipalityName": "御船町",
+      "title": "要配慮者利用施設における避難確保計画の作成等について",
+      "url": "https://www.town.mifune.kumamoto.jp/page8998.html"
     },
     {
       "municipalityName": "益城町",
@@ -760,10 +765,10 @@
       "ruleLabel": "広報紙・その配布"
     }
   ],
-  "excludedCount": 42,
+  "excludedCount": 41,
   "excludedByType": {
     "duplicate_url": 38,
-    "non_official_url": 3,
+    "non_official_url": 2,
     "past_disaster_excluded": 1
   },
   "warningCount": 32,
