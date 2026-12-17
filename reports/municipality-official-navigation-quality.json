@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-16T20:21:20.861Z",
+  "generatedAt": "2026-12-17T03:30:03.260Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 877,
-  "displayCandidateCount": 642,
-  "classifiedPageCount": 745,
+  "inputCount": 863,
+  "displayCandidateCount": 631,
+  "classifiedPageCount": 732,
   "categoryReport": {
     "home": {
-      "total": 191,
-      "high": 69,
-      "medium": 74,
-      "low": 48
+      "total": 187,
+      "high": 67,
+      "medium": 73,
+      "low": 47
     },
     "money": {
-      "total": 277,
-      "high": 62,
-      "medium": 83,
-      "low": 132
+      "total": 273,
+      "high": 61,
+      "medium": 82,
+      "low": 130
     },
     "documents": {
-      "total": 169,
-      "high": 46,
-      "medium": 29,
-      "low": 94
+      "total": 164,
+      "high": 45,
+      "medium": 28,
+      "low": 91
     },
     "health_care": {
-      "total": 67,
-      "high": 21,
+      "total": 68,
+      "high": 22,
       "medium": 46,
       "low": 0
     },
@@ -37,21 +37,21 @@
       "low": 31
     },
     "work_business": {
-      "total": 80,
+      "total": 78,
       "high": 22,
-      "medium": 58,
+      "medium": 56,
       "low": 0
     },
     "agriculture_fishery": {
-      "total": 20,
+      "total": 19,
       "high": 4,
-      "medium": 16,
+      "medium": 15,
       "low": 0
     },
     "daily_life": {
-      "total": 214,
-      "high": 54,
-      "medium": 158,
+      "total": 210,
+      "high": 53,
+      "medium": 155,
       "low": 2
     }
   },
@@ -102,8 +102,8 @@
       "fallback": true
     },
     "municipality_koshi": {
-      "classified": 12,
-      "displayCandidates": 11,
+      "classified": 1,
+      "displayCandidates": 1,
       "fallback": true
     },
     "municipality_misato": {
@@ -142,13 +142,13 @@
       "fallback": true
     },
     "municipality_kosa": {
-      "classified": 33,
-      "displayCandidates": 27,
+      "classified": 30,
+      "displayCandidates": 25,
       "fallback": true
     },
     "municipality_hikawa": {
-      "classified": 60,
-      "displayCandidates": 50,
+      "classified": 61,
+      "displayCandidates": 51,
       "fallback": true
     },
     "municipality_ashikita": {
@@ -163,9 +163,9 @@
     }
   },
   "confidence": {
-    "high": 276,
-    "medium": 366,
-    "low": 103
+    "high": 272,
+    "medium": 359,
+    "low": 101
   },
   "unclassifiedCount": 27,
   "unclassifiedItems": [
@@ -246,11 +246,6 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "市役所窓口の再開状況",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/2606668"
-    },
-    {
-      "municipalityName": "宇城市",
       "title": "【職員募集】令和8年熊本地震に伴う宇城市任期付職員（事務職）を募集します",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2645544"
     },
@@ -268,6 +263,11 @@
       "municipalityName": "宇城市",
       "title": "①熊本県被災市町任期付職員合同採用試験申込書（共通様式１） (Word 62KB)",
       "url": "https://www.city.uki.kumamoto.jp/resource.php?e=5612d1560d7d0f536e80d1f235c57934bd22d1b32a2004ed3c154cf00c6ace9072880ca62ab1fb70e6e0563a1b66bb5b"
+    },
+    {
+      "municipalityName": "宇城市",
+      "title": "2026年12月11日 市役所窓口の再開状況",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2606668"
     },
     {
       "municipalityName": "美里町",
@@ -305,14 +305,13 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 64,
+  "outOfScopeCount": 63,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 11,
     "facility_notice": 9,
     "assembly_petition": 1,
     "budget_notice": 3,
-    "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
     "index_page": 14,
@@ -403,13 +402,6 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
-      "ruleId": "event_notice",
-      "ruleLabel": "行事の開催・延期"
-    },
-    {
-      "municipalityName": "八代市",
       "title": "令和８年熊本地震関連「被災者応援ガイドブック」について",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
       "ruleId": "overall_guide",
@@ -438,15 +430,15 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "title": "令和8年熊本地震 関連情報",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "八代市",
-      "title": "令和8年熊本地震 関連情報",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
@@ -620,7 +612,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月16日 令和8年熊本地震 関連情報 （12月16日8時00分更新）",
+      "title": "2026年12月17日 令和8年熊本地震 関連情報 （12月17日8時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -779,7 +771,7 @@
     "non_official_url": 2,
     "past_disaster_excluded": 1
   },
-  "warningCount": 32,
+  "warningCount": 30,
   "warnings": [
     {
       "code": "HTTP_404_CANDIDATE",
@@ -849,7 +841,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 5
+      "count": 6
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -860,16 +852,6 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_amakusa",
       "count": 2
-    },
-    {
-      "code": "HTTP_404_CANDIDATE",
-      "municipalityId": "municipality_koshi",
-      "message": "継続回数を確認後に表示除外を判断してください"
-    },
-    {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_koshi",
-      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",

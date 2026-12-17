@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-16T20:34:06.331Z",
-  "officialCheckedAt": "12/17 05:34",
+  "retrievedAt": "2026-12-17T03:41:44.187Z",
+  "officialCheckedAt": "12/17 12:41",
   "siteTopics": [
     {
       "date": "2026-12-16",
@@ -106,6 +106,26 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/mifune-20261217-81bedd90.html"
     },
     {
+      "title": "避難所開設状況",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00326798/index.html",
+      "date": "2026-12-17",
+      "time": "10:18",
+      "category": "避難・安全",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261217-c2d6b51f",
+      "archiveUrl": "official-articles/yatsushiro-20261217-c2d6b51f.html"
+    },
+    {
+      "title": "2026年12月17日 令和8年熊本地震 関連情報 （12月17日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-17",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261217-7912efae",
+      "archiveUrl": "official-articles/uki-20261217-7912efae.html"
+    },
+    {
       "title": "令和8年熊本地震による被災者に対する津奈木町国民健康保険一部負担金の免除等に関する要綱",
       "url": "https://www.town.tsunagi.lg.jp/page4832.html?type=top",
       "date": "2026-12-16",
@@ -114,16 +134,6 @@ window.HOME_TOPICS = {
       "municipality": "津奈木町",
       "archiveId": "tsunagi-20261216-7b341ea7",
       "archiveUrl": "official-articles/tsunagi-20261216-7b341ea7.html"
-    },
-    {
-      "title": "令和8年熊本地震 関連情報",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
-      "date": "2026-12-16",
-      "time": "16:05",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261216-ad77f47a",
-      "archiveUrl": "official-articles/yatsushiro-20261216-ad77f47a.html"
     },
     {
       "title": "令和8年熊本地震による事業所の災害ごみ処分費の減免について",
@@ -136,16 +146,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kumamoto-20261216-758e71aa.html"
     },
     {
-      "title": "2026年12月16日 令和8年熊本地震 関連情報 （12月16日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-16",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261216-7912efae",
-      "archiveUrl": "official-articles/uki-20261216-7912efae.html"
-    },
-    {
       "title": "宇土市の指定緊急避難場所・指定避難所",
       "url": "https://www.city.uto.lg.jp/article/view/1016/354.html",
       "date": "2026-12-16",
@@ -154,16 +154,6 @@ window.HOME_TOPICS = {
       "municipality": "宇土市",
       "archiveId": "uto-20261216-1c0c2c5b",
       "archiveUrl": "official-articles/uto-20261216-1c0c2c5b.html"
-    },
-    {
-      "title": "断水チラシ（PDF：503.9キロバイト）",
-      "url": "https://www.city.koshi.lg.jp/kiji00326071/3_26071_49242_up_qrqk50ii.pdf",
-      "date": "2026-12-16",
-      "time": null,
-      "category": "ライフライン",
-      "municipality": "合志市",
-      "archiveId": "koshi-20261216-414f415e",
-      "archiveUrl": "official-articles/koshi-20261216-414f415e.html"
     },
     {
       "title": "マイボトルが使える給水スポットがあります",
@@ -244,6 +234,16 @@ window.HOME_TOPICS = {
       "municipality": "西原村",
       "archiveId": "nishihara-20261210-77b80bf3",
       "archiveUrl": "official-articles/nishihara-20261210-77b80bf3.html"
+    },
+    {
+      "title": "令和8年熊本地震における「り災証明書・被災証明書」の申請期限",
+      "url": "https://www.city.amakusa.kumamoto.jp/kiji00315008/index.html",
+      "date": "2026-12-09",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "天草市",
+      "archiveId": "amakusa-20261209-9d4028cf",
+      "archiveUrl": "official-articles/amakusa-20261209-9d4028cf.html"
     }
   ],
   "prefectureUpdates": [
