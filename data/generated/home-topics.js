@@ -4,6 +4,24 @@ window.HOME_TOPICS = {
   "officialCheckedAt": "12/18 02:25",
   "siteTopics": [
     {
+      "date": "2026-12-18",
+      "category": "宇城市",
+      "badge": "注意喚起",
+      "title": "宇城市の公費解体を装った振込要求にご注意ください",
+      "url": "uki-demolition.html#payment-warning",
+      "targetPage": "uki-demolition.html",
+      "description": "片付け費用などの前払いを求められても、その場で契約・振込をせず、宇城市の公費解体専用窓口（0964-27-7533）に確認してください。"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "八代市",
+      "badge": "補助額改正",
+      "title": "八代市の井戸水質検査費補助を更新しました",
+      "url": "yatsushiro-well-repair.html#water-test",
+      "targetPage": "yatsushiro-well-repair.html",
+      "description": "地震の影響で受けた一般的な11項目検査では、補助対象は1項目で合計2,000円です。7月28日以降の検査にさかのぼって申請できます。"
+    },
+    {
       "date": "2026-12-16",
       "category": "八代市",
       "badge": "受取り条件変更",
@@ -74,24 +92,6 @@ window.HOME_TOPICS = {
       "url": "uto-hazard-map.html",
       "targetPage": "uto-hazard-map.html",
       "description": "国土地理院「重ねるハザードマップ」の浸水想定・土砂災害警戒区域を宇土市の地図上で切り替え確認でき、緑川・浜戸川などの河川ライブカメラ・水位観測情報や宇土市公式防災マップへすぐアクセスできるページを公開しました。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "宇土市",
-      "badge": "視覚ガイド",
-      "title": "宇土市 復旧・復興ロードマップ＆期限ガイド（視覚版）を公開",
-      "url": "uto-roadmap.html",
-      "targetPage": "uto-roadmap.html",
-      "description": "宇土市「復旧・復興ロードマップ」（11/25）を視覚的に再構成し、公費解体・自費解体・応急修理・生活再建支援金など「いつ終わるのか」がすぐ分かる期限フィルターと3年間工程表を公開しました。"
-    },
-    {
-      "date": "2026-12-04",
-      "category": "宇土市",
-      "badge": "会議分析",
-      "title": "宇土市 震災復興本部会議（第1回・第2回）と復旧復興ロードマップ分析を公開",
-      "url": "uto-fukko-hq.html",
-      "targetPage": "uto-fukko-hq.html",
-      "description": "災害対策本部から移行した宇土市震災復興本部会議（10/28・11/25）の全公開資料を分析し、被災・申請推移と6つの柱・3年間ロードマップをまとめました。"
     }
   ],
   "municipalityUpdates": [

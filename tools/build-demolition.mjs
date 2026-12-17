@@ -368,7 +368,10 @@ ${cards}
     <!-- MUNI_DEMOLITION_UPDATES_END -->`;
     }
 
-    let nextContent = content;
+    let nextContent = content.replace(
+      /<!-- PAYMENT_WARNING_START -->[\s\S]*?<!-- PAYMENT_WARNING_END -->/,
+      () => `<!-- PAYMENT_WARNING_START -->${view.warnings.get(page.id) || ""}<!-- PAYMENT_WARNING_END -->`
+    );
     if (muniUpdatesHtml) {
       if (nextContent.includes("<!-- MUNI_DEMOLITION_UPDATES_START -->")) {
         nextContent = nextContent.replace(

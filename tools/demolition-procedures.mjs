@@ -49,19 +49,27 @@ export function renderProcedures(data, esc) {
   const upcoming = towns.flatMap(m => m.items).filter(p => p.deadline && !p.relativeRule)
     .sort((a,b) => a.deadline.localeCompare(b.deadline))
     .map(p => `<article class="due-entry" hidden><h3>${esc(p.name)}</h3>${line(p)}${where(p)}</article>`).join('\n');
+  const warnings = new Map(towns.filter(m => m.paymentWarning).map(m => {
+    const phone = m.phones[0];
+    return [m.id, `<aside style="background:#fff4e6;border-left:5px solid #b42318;padding:12px;margin:10px 0;color:#64200e;line-height:1.7;white-space:normal">
+      <strong style="color:#a21b12">公費解体を装った振込要求に注意</strong><br>
+      ${esc(m.paymentWarning)}${esc(m.name)}の公費解体専用窓口
+      <a style="color:#84200d;font-weight:bold;text-decoration:underline;white-space:nowrap" href="tel:${esc(phone.tel)}">${esc(phone.display)}</a> に確認してください。<br>
+      <a style="color:#084967;text-decoration:underline" href="${esc(m.officialUrl)}">${esc(m.name)}公式の注意喚起 ↗</a></aside>`];
+  }));
   const alerts = data.alerts.map(id => {
     const m = towns.find(t => t.id === id);
     return `<details><summary>${esc(m.name)}の受付・期限</summary>${application(m)}${where(m.items[0])}${others(m)}${m.notice ? esc(m.notice) : ''}</details>`;
   }).join('\n');
   const cards = towns.filter(m => m.guide).map(m => `<article class="muni-guide-card">
-    <h3>${esc(m.name)}</h3>${application(m)}${where(m.items[0])}
+    <h3>${esc(m.name)}</h3>${warnings.get(m.id) || ""}${application(m)}${where(m.items[0])}
     <details><summary>自費解体・その他の期限</summary>${others(m)}</details>
     <a class="muni-btn" href="${esc(m.guide)}">${esc(m.name)} 解体ガイドを見る →</a></article>`).join('\n');
   const rows = towns.map(m => {
     const p = m.items[0];
-    return `<tr><td><b>${esc(m.name)}</b></td><td>${esc(m.damageCriteria)}</td><td>${application(m)}</td>
+    return `<tr><td><b>${esc(m.name)}</b></td><td>${esc(m.damageCriteria)}</td><td>${warnings.get(m.id) || ""}${application(m)}</td>
       <td>${esc(p.method)}</td><td>${esc(p.desk).replaceAll('&lt;br&gt;', '<br>')}</td><td>${contact(p)}</td>
       <td>${others(m)}</td><td><a class="doc-link" href="${esc(m.guide || p.url)}">${esc(m.name)}${m.guide ? 'ガイド' : '公式 ↗'}</a></td></tr>`;
   }).join('\n');
-  return {upcoming, alerts, cards, rows};
+  return {upcoming, alerts, cards, rows, warnings};
 }

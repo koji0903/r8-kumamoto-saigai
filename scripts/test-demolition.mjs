@@ -191,3 +191,13 @@ assert.match(townRow('菊陽町'), /2026年12月28日.*環境生活課.*096-232-
 assert.match(townRow('益城町'), /1次調査結果の発行日から30日後のいずれか遅い日まで/);
 assert.equal(townRow('益城町').split('data-due="2026-11-30"').length, 2);
 assert.match(kosaRow, /2026年12月25日（金） 16:30まで/);
+
+for (const [page, count] of [[ukiHtml, 1], [html, 2]]) {
+  const warnings = page.match(/公費解体を装った振込要求に注意[\s\S]*?<\/aside>/g) || [];
+  assert.equal(warnings.length, count);
+  for (const warning of warnings) {
+    assert.ok(warning.includes('その場で契約・振込をせず'));
+    assert.ok(warning.includes('href="tel:0964277533">0964-27-7533</a>'));
+    assert.ok(warning.includes('https://www.city.uki.kumamoto.jp/toppage/important/2641256'));
+  }
+}
