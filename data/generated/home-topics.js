@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-17T10:37:52.039Z",
-  "officialCheckedAt": "12/17 19:37",
+  "retrievedAt": "2026-12-17T15:29:29.691Z",
+  "officialCheckedAt": "12/18 00:29",
   "siteTopics": [
     {
       "date": "2026-12-16",
@@ -96,6 +96,26 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "ふるさと応援寄附",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/furusato",
+      "date": "2026-12-18",
+      "time": null,
+      "category": "支援・制度",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261218-7f692099",
+      "archiveUrl": "official-articles/uki-20261218-7f692099.html"
+    },
+    {
+      "title": "令和8年熊本地震に係る生活必需品の支給について",
+      "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/3987.html",
+      "date": "2026-12-18",
+      "time": null,
+      "category": "その他",
+      "municipality": "美里町",
+      "archiveId": "misato-20261218-dc942763",
+      "archiveUrl": "official-articles/misato-20261218-dc942763.html"
+    },
+    {
       "title": "令和8年熊本地震に係る建設型応急住宅入居者の随時募集について",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327540/index.html",
       "date": "2026-12-17",
@@ -124,26 +144,6 @@ window.HOME_TOPICS = {
       "municipality": "御船町",
       "archiveId": "mifune-20261217-81bedd90",
       "archiveUrl": "official-articles/mifune-20261217-81bedd90.html"
-    },
-    {
-      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月17日9時更新）",
-      "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
-      "date": "2026-12-17",
-      "time": "09:00",
-      "category": "その他",
-      "municipality": "美里町",
-      "archiveId": "misato-20261217-a8f621b2",
-      "archiveUrl": "official-articles/misato-20261217-a8f621b2.html"
-    },
-    {
-      "title": "2026年12月17日 令和8年熊本地震 関連情報 （12月17日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-17",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261217-7912efae",
-      "archiveUrl": "official-articles/uki-20261217-7912efae.html"
     },
     {
       "title": "令和8年熊本地震による被災者に対する津奈木町国民健康保険一部負担金の免除等に関する要綱",
@@ -186,6 +186,16 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kamiamakusa-20261215-a5f2d308.html"
     },
     {
+      "title": "令和8年熊本地震に伴う「り災証明書」のオンライン申請（一部損壊・自己判定方式用）を開始しました。",
+      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032045/index.html",
+      "date": "2026-12-15",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "西原村",
+      "archiveId": "nishihara-20261105-16aeb359",
+      "archiveUrl": "official-articles/nishihara-20261105-16aeb359.html"
+    },
+    {
       "title": "令和８年熊本地震に伴う固定資産の代替資産特例および減免のご案内",
       "url": "https://localcms.city.minamata.lg.jp/page4988.html?type=top",
       "date": "2026-12-14",
@@ -224,16 +234,6 @@ window.HOME_TOPICS = {
       "municipality": "嘉島町",
       "archiveId": "kashima-20261211-5c1ddd9e",
       "archiveUrl": "official-articles/kashima-20261211-5c1ddd9e.html"
-    },
-    {
-      "title": "【事業者向け】西原村燃料等高騰対策中小企業緊急支援金のお知らせ",
-      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032066/index.html",
-      "date": "2026-12-10",
-      "time": "13:23",
-      "category": "支援・制度",
-      "municipality": "西原村",
-      "archiveId": "nishihara-20261210-77b80bf3",
-      "archiveUrl": "official-articles/nishihara-20261210-77b80bf3.html"
     },
     {
       "title": "令和8年熊本地震における「り災証明書・被災証明書」の申請期限",

@@ -2119,5 +2119,21 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "八代市",
     "date": "2026-12-17",
     "retrievedAt": "2026-12-17T10:38:00.914Z"
+  },
+  "https://www.city.uki.kumamoto.jp/toppage/furusato": {
+    "id": "uki-20261218-7f692099",
+    "htmlPath": "official-articles/uki-20261218-7f692099.html",
+    "title": "ふるさと応援寄附",
+    "municipality": "宇城市",
+    "date": "2026-12-18",
+    "retrievedAt": "2026-12-17T15:29:42.044Z"
+  },
+  "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/3987.html": {
+    "id": "misato-20261218-dc942763",
+    "htmlPath": "official-articles/misato-20261218-dc942763.html",
+    "title": "令和8年熊本地震に係る生活必需品の支給について",
+    "municipality": "美里町",
+    "date": "2026-12-18",
+    "retrievedAt": "2026-12-17T15:29:43.223Z"
   }
 };

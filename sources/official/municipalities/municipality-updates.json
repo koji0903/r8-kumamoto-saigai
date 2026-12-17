@@ -2,7 +2,7 @@
   "metadata": {
     "event": "令和8年熊本地震",
     "disasterDate": "2026-07-28",
-    "retrievedAt": "2026-12-17T10:25:49.558Z",
+    "retrievedAt": "2026-12-17T15:19:35.201Z",
     "scope": "各市町村の公式トップページ、確認済みの地震情報集約ページ、そのページに掲載された個別記事、および集約ページのページ送りを確認。令和8年7月28日以降の日付を公式ページ上で確認できた記事リンク",
     "caveat": "公式サイトの構造・公開方式・検索可否により網羅性は保証できません。未検出は情報が存在しないことを意味しません。内容と最新状況はリンク先の一次情報で確認してください。",
     "categoryNote": "分類は記事タイトルに基づく閲覧用の便宜的な分類です。"
@@ -11,7 +11,7 @@
     {
       "name": "熊本市",
       "officialUrl": "https://www.city.kumamoto.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -645,7 +645,7 @@
     {
       "name": "八代市",
       "officialUrl": "https://www.city.yatsushiro.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -2168,7 +2168,7 @@
     {
       "name": "水俣市",
       "officialUrl": "https://localcms.city.minamata.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -2231,15 +2231,17 @@
         "https://localcms.city.minamata.lg.jp/page4988.html?type=top",
         "https://localcms.city.minamata.lg.jp/page4843.html?type=top"
       ],
-      "pagesFetched": 42,
+      "pagesFetched": 40,
       "errors": [
-        "https://localcms.city.minamata.lg.jp/page257.html?type=top: 404 "
+        "https://localcms.city.minamata.lg.jp/page257.html?type=top: 404 ",
+        "https://www.city.minamata.lg.jp/kiji0031914/index.html: 502 ",
+        "https://www.city.minamata.lg.jp/kankyo/kiji0031913/index.html: 502 "
       ]
     },
     {
       "name": "山鹿市",
       "officialUrl": "https://www.city.yamaga.kumamoto.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -2357,93 +2359,18 @@
       ],
       "sourcesChecked": [
         "https://www.city.yamaga.kumamoto.jp/kiji0033159/index.html",
-        "https://www.city.yamaga.kumamoto.jp/",
-        "https://www.city.yamaga.kumamoto.jp/list00107.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0031206/index.html",
-        "https://www.city.yamaga.kumamoto.jp/list00141.html",
-        "https://www.city.yamaga.kumamoto.jp/list00149.html",
-        "https://www.city.yamaga.kumamoto.jp/list00109.html",
-        "https://www.city.yamaga.kumamoto.jp/list00155.html",
-        "https://www.city.yamaga.kumamoto.jp/list00158.html",
-        "https://www.city.yamaga.kumamoto.jp/list00159.html",
-        "https://www.city.yamaga.kumamoto.jp/list00110.html",
-        "https://www.city.yamaga.kumamoto.jp/list00160.html",
-        "https://www.city.yamaga.kumamoto.jp/list00165.html",
-        "https://www.city.yamaga.kumamoto.jp/list00808.html",
-        "https://www.city.yamaga.kumamoto.jp/kosodate/list00718.html",
-        "https://www.city.yamaga.kumamoto.jp/kosodate/list00503.html",
-        "https://www.city.yamaga.kumamoto.jp/kosodate/list00715.html",
-        "https://www.city.yamaga.kumamoto.jp/kosodate/list00505.html",
-        "https://www.city.yamaga.kumamoto.jp/list00117.html",
-        "https://www.city.yamaga.kumamoto.jp/list00181.html",
-        "https://www.city.yamaga.kumamoto.jp/list00182.html",
-        "https://www.city.yamaga.kumamoto.jp/list00185.html",
-        "https://www.city.yamaga.kumamoto.jp/list00187.html",
-        "https://www.city.yamaga.kumamoto.jp/list00207.html",
-        "https://www.city.yamaga.kumamoto.jp/list00126.html",
-        "https://www.city.yamaga.kumamoto.jp/list00209.html",
-        "https://www.city.yamaga.kumamoto.jp/list00211.html",
-        "https://www.city.yamaga.kumamoto.jp/list00127.html",
-        "https://www.city.yamaga.kumamoto.jp/list00862.html",
-        "https://www.city.yamaga.kumamoto.jp/list00213.html",
-        "https://www.city.yamaga.kumamoto.jp/list00128.html",
-        "https://www.city.yamaga.kumamoto.jp/list00215.html",
-        "https://www.city.yamaga.kumamoto.jp/list00130.html",
-        "https://www.city.yamaga.kumamoto.jp/list00222.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033308/index.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/kiji0033172/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033141/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033232/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0031784/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033163/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033212/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033145/index.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/kiji0033160/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033149/index.html",
-        "https://www.city.yamaga.kumamoto.jp/list00232.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033335/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033172/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033173/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0032591/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji00324/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji003613/index.html",
-        "https://www.city.yamaga.kumamoto.jp/kiji0033347/index.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00302.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00315.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00317.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00343.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00344.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/kiji0033153/index.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00330.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00331.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00319.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00336.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00337.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00338.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00340.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00341.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00345.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00346.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00347.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00348.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00350.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00352.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/list00327.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/kiji003306/index.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/kiji003668/index.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/kiji003648/index.html",
-        "https://www.city.yamaga.kumamoto.jp/bousai/kiji003269/index.html"
+        "https://www.city.yamaga.kumamoto.jp/"
       ],
-      "pagesFetched": 75,
+      "pagesFetched": 0,
       "errors": [
-        "https://www.city.yamaga.kumamoto.jp/kiji0033308/index.html: 404 ",
-        "https://www.city.yamaga.kumamoto.jp/bousai/kiji0033153/index.html: 404 "
+        "https://www.city.yamaga.kumamoto.jp/kiji0033159/index.html: 502 ",
+        "https://www.city.yamaga.kumamoto.jp/: 502 "
       ]
     },
     {
       "name": "菊池市",
       "officialUrl": "https://www.city.kikuchi.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -2569,7 +2496,7 @@
     {
       "name": "宇土市",
       "officialUrl": "https://www.city.uto.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -2713,6 +2640,13 @@
           "category": "避難・安全"
         },
         {
+          "title": "令和８年熊本地震に伴う中小企業者向け新資金について",
+          "url": "https://www.city.uto.lg.jp/article/view/1321/16716.html",
+          "date": "2026-08-21",
+          "time": null,
+          "category": "その他"
+        },
+        {
           "title": "災害時用防災井戸設置場所一覧",
           "url": "https://www.city.uto.lg.jp/article/view/1302/8162.html",
           "date": "2026-08-22",
@@ -2725,6 +2659,13 @@
           "date": "2026-08-24",
           "time": null,
           "category": "その他"
+        },
+        {
+          "title": "令和８年熊本地震資金繰り支援チラシ(PDF 約543KB)",
+          "url": "https://www.city.uto.lg.jp/d?q=e7ca153ac4ba8a608b14f1b6761dc8fe.pdf",
+          "date": "2026-08-24",
+          "time": null,
+          "category": "支援・制度"
         },
         {
           "title": "令和８年熊本地震に係る被災者生活再建支援金について",
@@ -2909,9 +2850,9 @@
           "category": "その他"
         },
         {
-          "title": "キーワードマッチ 2026年10月19日 「令和8年熊本地震」セーフティネット保証4号について",
-          "url": "https://www.city.uto.lg.jp/article/view/1114/16441.html",
-          "date": "2026-10-19",
+          "title": "「令和8年熊本地震」セーフティネット保証4号について（サイト内リンク）",
+          "url": "https://www.city.uto.lg.jp/article/view/1321/16441.html",
+          "date": "2026-10-16",
           "time": null,
           "category": "その他"
         },
@@ -3169,11 +3110,11 @@
         "https://www.city.uto.lg.jp/article/view/1321/17145.html",
         "https://www.city.uto.lg.jp/article/view/1321/17233.html",
         "https://www.city.uto.lg.jp/article/view/1321/17311.html",
-        "https://www.city.uto.lg.jp/article/view/1321/16441.html",
         "https://www.city.uto.lg.jp/article/view/1321/17025.html",
         "https://www.city.uto.lg.jp/article/view/1321/16977.html",
         "https://www.city.uto.lg.jp/article/view/1321/16873.html",
         "https://www.city.uto.lg.jp/article/view/1321/16864.html",
+        "https://www.city.uto.lg.jp/article/view/1321/16716.html",
         "https://www.city.uto.lg.jp/article/view/1322/16865.html",
         "https://www.city.uto.lg.jp/article/view/1322/16668.html",
         "https://www.city.uto.lg.jp/article/view/1322/16553.html",
@@ -3215,35 +3156,30 @@
         "https://www.city.uto.lg.jp/article/view/1098/16620.html",
         "https://www.city.uto.lg.jp/article/view/1110/17233.html",
         "https://www.city.uto.lg.jp/article/view/1114/17233.html",
-        "https://www.city.uto.lg.jp/article/view/1114/16441.html",
         "https://www.city.uto.lg.jp/article/view/1115/16873.html",
         "https://www.city.uto.lg.jp/article/view/1121/16865.html",
         "https://www.city.uto.lg.jp/article/view/1121/16551.html",
         "https://www.city.uto.lg.jp/article/view/1189/16691.html",
         "https://www.city.uto.lg.jp/article/view/1243/16523.html",
         "https://www.city.uto.lg.jp/article/view/1018/16524.html",
-        "https://www.city.uto.lg.jp/article/view/1018/16580.html"
+        "https://www.city.uto.lg.jp/article/view/1018/16580.html",
+        "https://www.city.uto.lg.jp/article/view/1321/16441.html"
       ],
-      "pagesFetched": 117,
-      "errors": []
+      "pagesFetched": 116,
+      "errors": [
+        "https://www.city.uto.lg.jp/article/view/1321/16441.html: 404 "
+      ]
     },
     {
       "name": "上天草市",
       "officialUrl": "https://www.city.kamiamakusa.kumamoto.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
           "title": "被災した損壊家屋等の公費による解体を検討されている方へ",
           "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23368.html",
           "date": "2026-07-29",
-          "time": null,
-          "category": "その他"
-        },
-        {
-          "title": "【九州電力】令和8年熊本地震 被災者に対する電気料金等の特別措置の実施について",
-          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/546/23389.html",
-          "date": "2026-07-31",
           "time": null,
           "category": "その他"
         },
@@ -3255,22 +3191,15 @@
           "category": "その他"
         },
         {
-          "title": "【R8.12.14・午前11時】道路の通行規制について",
-          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/546/23164.html",
-          "date": "2026-08-18",
-          "time": null,
-          "category": "避難・安全"
-        },
-        {
-          "title": "令和8年熊本地震被災事業者向け支援策のご案内",
-          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23516.html",
+          "title": "令和8年熊本地震に係る被災者生活再建支援金について",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23393.html",
           "date": "2026-08-18",
           "time": null,
           "category": "支援・制度"
         },
         {
-          "title": "令和8年熊本地震に係る被災者生活再建支援金について",
-          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23393.html",
+          "title": "令和8年熊本地震被災事業者向け支援策のご案内",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23516.html",
           "date": "2026-08-18",
           "time": null,
           "category": "支援・制度"
@@ -3472,13 +3401,6 @@
           "category": "支援・制度"
         },
         {
-          "title": "【R8.12.14時点】全面通行止め一覧(位置図、写真)(PDF 約11MB)",
-          "url": "https://www.city.kamiamakusa.kumamoto.jp/dl?q=130638_filelib_7f3334b8d2d506fff6b877820eb70de4.pdf",
-          "date": "2026-12-14",
-          "time": null,
-          "category": "避難・安全"
-        },
-        {
           "title": "【訂正】年末年始のごみ・し尿収集の日程について",
           "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23927.html",
           "date": "2026-12-15",
@@ -3531,8 +3453,6 @@
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/141/23658.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/81/23784.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/56/23814.html",
-        "https://www.city.kamiamakusa.kumamoto.jp/q/list/546.html",
-        "https://www.city.kamiamakusa.kumamoto.jp/q/aview/546/23164.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/50/23873.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/list/91.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/6348.html",
@@ -3547,8 +3467,6 @@
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/290/23149.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/56/22189.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/56/21570.html",
-        "https://www.city.kamiamakusa.kumamoto.jp/q/aview/546/23284.html",
-        "https://www.city.kamiamakusa.kumamoto.jp/q/aview/546/23389.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/22496.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/22481.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/21176.html",
@@ -3562,7 +3480,6 @@
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/290/21618.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/290/23317.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/290/14259.html",
-        "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23149.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23374.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23393.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/523/23297.html",
@@ -3570,12 +3487,13 @@
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23163.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23366.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23875.html",
+        "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23149.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23844.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23516.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23374.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23334.html"
       ],
-      "pagesFetched": 58,
+      "pagesFetched": 54,
       "errors": [
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/21563.html: 404 "
       ]
@@ -3583,7 +3501,7 @@
     {
       "name": "宇城市",
       "officialUrl": "https://www.city.uki.kumamoto.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -4085,7 +4003,7 @@
         },
         {
           "title": "2026年10月27日 宇城市地域支え合いセンターにご相談ください（令和8年熊本地震）",
-          "url": "https://www.city.uki.kumamoto.jp/kurashi/sumai/sonota_sumai/2647425",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2647425",
           "date": "2026-10-27",
           "time": null,
           "category": "支援・制度"
@@ -4267,7 +4185,7 @@
         },
         {
           "title": "2026年12月03日 令和8年熊本地震の罹災証明・被災証明・罹災届出証明について",
-          "url": "https://www.city.uki.kumamoto.jp/kurashi/sonota_kurashi/2515854",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2515854",
           "date": "2026-12-03",
           "time": null,
           "category": "住まい・証明"
@@ -4411,6 +4329,13 @@
           "date": "2026-12-17",
           "time": "08:00",
           "category": "その他"
+        },
+        {
+          "title": "ふるさと応援寄附",
+          "url": "https://www.city.uki.kumamoto.jp/toppage/furusato",
+          "date": "2026-12-18",
+          "time": null,
+          "category": "支援・制度"
         }
       ],
       "sourcesChecked": [
@@ -4540,7 +4465,7 @@
     {
       "name": "天草市",
       "officialUrl": "https://www.city.amakusa.kumamoto.jp/default.html?site=1",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -4714,46 +4639,18 @@
       ],
       "sourcesChecked": [
         "https://www.city.amakusa.kumamoto.jp/bousai/kiji00313681/index.html",
-        "https://www.city.amakusa.kumamoto.jp/default.html?site=1",
-        "https://www.city.amakusa.kumamoto.jp/bousai/list01516.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/list01531.html",
-        "https://www.city.amakusa.kumamoto.jp/dynamic/hpkiji/mg/cleditor.aspx?c_id=3&id=13681&sub_id=60&dan_id=1&dsphflg=0",
-        "https://www.city.amakusa.kumamoto.jp/dynamic/hpkiji/mg/cleditor.aspx?c_id=3&id=13681&sub_id=36&dan_id=1&dsphflg=0",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314592/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314543/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314614/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314885/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314752/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314600/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314586/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314571/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00313512/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00313473/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314565/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314554/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00315008/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314741/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314592/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314759/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314620/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314586/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00313512/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314546/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314543/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00314302/index.html",
-        "https://www.city.amakusa.kumamoto.jp/bousai/kiji0037942/index.html",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314663/index.html"
+        "https://www.city.amakusa.kumamoto.jp/default.html?site=1"
       ],
-      "pagesFetched": 28,
+      "pagesFetched": 0,
       "errors": [
-        "https://www.city.amakusa.kumamoto.jp/kiji00314885/index.html: 404 ",
-        "https://www.city.amakusa.kumamoto.jp/kiji00314571/index.html: 404 "
+        "https://www.city.amakusa.kumamoto.jp/bousai/kiji00313681/index.html: 502 ",
+        "https://www.city.amakusa.kumamoto.jp/default.html?site=1: 502 "
       ]
     },
     {
       "name": "合志市",
       "officialUrl": "https://www.city.koshi.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -4781,7 +4678,7 @@
     {
       "name": "美里町",
       "officialUrl": "https://www.town.kumamoto-misato.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -5014,6 +4911,13 @@
           "date": "2026-12-17",
           "time": "09:00",
           "category": "その他"
+        },
+        {
+          "title": "令和8年熊本地震に係る生活必需品の支給について",
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/fukushi/3987.html",
+          "date": "2026-12-18",
+          "time": null,
+          "category": "その他"
         }
       ],
       "sourcesChecked": [
@@ -5059,7 +4963,7 @@
     {
       "name": "大津町",
       "officialUrl": "https://www.town.ozu.kumamoto.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "not-found-by-collector",
       "updates": [],
       "sourcesChecked": [
@@ -5074,7 +4978,7 @@
     {
       "name": "菊陽町",
       "officialUrl": "https://www.town.kikuyo.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -5318,96 +5222,18 @@
       ],
       "sourcesChecked": [
         "https://www.town.kikuyo.lg.jp/bousai/list00733.html",
-        "https://www.town.kikuyo.lg.jp/",
-        "https://www.town.kikuyo.lg.jp/kiji0035059/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035887/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035644/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035711/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035840/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035671/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035672/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0031189/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035698/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035675/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035896/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035802/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035059/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035840/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035647/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035677/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035678/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035665/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035669/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035662/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035645/index.html",
-        "https://www.town.kikuyo.lg.jp/bousai/kiji0035651/index.html",
-        "https://www.town.kikuyo.lg.jp/list00114.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035908/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0034715/index.html",
-        "https://www.town.kikuyo.lg.jp/list00107.html",
-        "https://www.town.kikuyo.lg.jp/list00154.html",
-        "https://www.town.kikuyo.lg.jp/list00160.html",
-        "https://www.town.kikuyo.lg.jp/list00568.html",
-        "https://www.town.kikuyo.lg.jp/list00166.html",
-        "https://www.town.kikuyo.lg.jp/list00109.html",
-        "https://www.town.kikuyo.lg.jp/list00170.html",
-        "https://www.town.kikuyo.lg.jp/list00171.html",
-        "https://www.town.kikuyo.lg.jp/list00172.html",
-        "https://www.town.kikuyo.lg.jp/list00173.html",
-        "https://www.town.kikuyo.lg.jp/list00111.html",
-        "https://www.town.kikuyo.lg.jp/list00179.html",
-        "https://www.town.kikuyo.lg.jp/list00180.html",
-        "https://www.town.kikuyo.lg.jp/list00182.html",
-        "https://www.town.kikuyo.lg.jp/list00183.html",
-        "https://www.town.kikuyo.lg.jp/list00187.html",
-        "https://www.town.kikuyo.lg.jp/list00115.html",
-        "https://www.town.kikuyo.lg.jp/list00190.html",
-        "https://www.town.kikuyo.lg.jp/list00117.html",
-        "https://www.town.kikuyo.lg.jp/list00197.html",
-        "https://www.town.kikuyo.lg.jp/list00118.html",
-        "https://www.town.kikuyo.lg.jp/list00201.html",
-        "https://www.town.kikuyo.lg.jp/list00728.html",
-        "https://www.town.kikuyo.lg.jp/list00120.html",
-        "https://www.town.kikuyo.lg.jp/list00210.html",
-        "https://www.town.kikuyo.lg.jp/list00211.html",
-        "https://www.town.kikuyo.lg.jp/list00212.html",
-        "https://www.town.kikuyo.lg.jp/list00213.html",
-        "https://www.town.kikuyo.lg.jp/list00121.html",
-        "https://www.town.kikuyo.lg.jp/list00217.html",
-        "https://www.town.kikuyo.lg.jp/list00218.html",
-        "https://www.town.kikuyo.lg.jp/list00123.html",
-        "https://www.town.kikuyo.lg.jp/list00223.html",
-        "https://www.town.kikuyo.lg.jp/list00709.html",
-        "https://www.town.kikuyo.lg.jp/list00724.html",
-        "https://www.town.kikuyo.lg.jp/list00129.html",
-        "https://www.town.kikuyo.lg.jp/list00734.html",
-        "https://www.town.kikuyo.lg.jp/list00137.html",
-        "https://www.town.kikuyo.lg.jp/list00229.html",
-        "https://www.town.kikuyo.lg.jp/list00138.html",
-        "https://www.town.kikuyo.lg.jp/list00230.html",
-        "https://www.town.kikuyo.lg.jp/list00236.html",
-        "https://www.town.kikuyo.lg.jp/list00259.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035726/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035669/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0032038/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0031715/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0031204/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji003389/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji003236/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji003774/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji003556/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035878/index.html",
-        "https://www.town.kikuyo.lg.jp/kiji0035909/index.html"
+        "https://www.town.kikuyo.lg.jp/"
       ],
-      "pagesFetched": 80,
+      "pagesFetched": 0,
       "errors": [
-        "https://www.town.kikuyo.lg.jp/kiji0035671/index.html: 404 "
+        "https://www.town.kikuyo.lg.jp/bousai/list00733.html: 502 ",
+        "https://www.town.kikuyo.lg.jp/: 502 "
       ]
     },
     {
       "name": "西原村",
       "officialUrl": "https://www.vill.nishihara.kumamoto.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -5487,89 +5313,22 @@
         "https://www.vill.nishihara.kumamoto.jp/bousai/list00307.html",
         "https://www.vill.nishihara.kumamoto.jp/bousai/list00325.html",
         "https://www.vill.nishihara.kumamoto.jp/bousai/list00344.html",
-        "https://www.vill.nishihara.kumamoto.jp/",
-        "https://www.vill.nishihara.kumamoto.jp/list00603.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00604.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00605.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00106.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00130.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00138.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00108.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00144.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00145.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00146.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00149.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00151.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00110.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00154.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00157.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00159.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00160.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00161.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00112.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00165.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00166.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00167.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00171.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00174.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00178.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00179.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00180.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00181.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00196.html",
-        "https://www.vill.nishihara.kumamoto.jp/list00197.html",
-        "https://www.vill.nishihara.kumamoto.jp/jisin/default.html",
-        "https://www.vill.nishihara.kumamoto.jp/dynamic/search/pub/default.aspx?c_id=2&q=%e3%81%94%e3%81%bf%e3%81%ae%e5%87%ba%e3%81%97%e6%96%b9",
-        "https://www.vill.nishihara.kumamoto.jp/kiji0032063/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/kiji0031997/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/kiji0032066/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/kiji0032048/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/kiji003100/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00302.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00308.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00327.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00329.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00330.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00311.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00313.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00335.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00336.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00337.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00339.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00316.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00340.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00341.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00343.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00345.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00346.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00347.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00348.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00585.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00350.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00352.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00322.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/list00324.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/kiji0031985/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/bousai/kiji00372/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/kiji0032000/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/kiji0031990/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/kiji003964/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/jisin/list00501.html",
-        "https://www.vill.nishihara.kumamoto.jp/kiji0032045/index.html",
-        "https://www.vill.nishihara.kumamoto.jp/jisin/list00583.html",
-        "https://www.vill.nishihara.kumamoto.jp/jisin/list00582.html",
-        "https://www.vill.nishihara.kumamoto.jp/jisin/kiji003892/index.html"
+        "https://www.vill.nishihara.kumamoto.jp/"
       ],
-      "pagesFetched": 77,
+      "pagesFetched": 0,
       "errors": [
-        "https://www.vill.nishihara.kumamoto.jp/kiji0032045/index.html: 404 "
+        "https://www.vill.nishihara.kumamoto.jp/default.html: 502 ",
+        "https://www.vill.nishihara.kumamoto.jp/bousai/list00306.html: 502 ",
+        "https://www.vill.nishihara.kumamoto.jp/bousai/list00307.html: 502 ",
+        "https://www.vill.nishihara.kumamoto.jp/bousai/list00325.html: 502 ",
+        "https://www.vill.nishihara.kumamoto.jp/bousai/list00344.html: 502 ",
+        "https://www.vill.nishihara.kumamoto.jp/: 502 "
       ]
     },
     {
       "name": "御船町",
       "officialUrl": "https://www.town.mifune.kumamoto.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -5729,55 +5488,18 @@
       ],
       "sourcesChecked": [
         "https://www.town.mifune.kumamoto.jp/hpkiji/pub/list.aspx?c_id=3&class_id=1008&class_set_id=1",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_id=1008&class_set_id=1&pg=2&kbn=kijilist&top_id=0",
-        "https://www.town.mifune.kumamoto.jp/",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6087",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6086",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1004",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1018",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1019",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1020",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6143",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6148",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1022",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6023",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6153",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6151",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1046",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1048",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1041",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6024",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6149",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1065",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1091",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1093",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1098",
-        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1099",
-        "https://www.town.mifune.kumamoto.jp/page9544.html",
-        "https://www.town.mifune.kumamoto.jp/page9523.html",
-        "https://www.town.mifune.kumamoto.jp/page9543.html",
-        "https://www.town.mifune.kumamoto.jp/page9449.html",
-        "https://www.town.mifune.kumamoto.jp/page9498.html",
-        "https://www.town.mifune.kumamoto.jp/page9478.html",
-        "https://www.town.mifune.kumamoto.jp/page9426.html",
-        "https://www.town.mifune.kumamoto.jp/page9409.html",
-        "https://www.town.mifune.kumamoto.jp/page9414.html",
-        "https://www.town.mifune.kumamoto.jp/page9350.html",
-        "https://www.town.mifune.kumamoto.jp/page8998.html",
-        "https://www.town.mifune.kumamoto.jp/page9393.html",
-        "https://www.town.mifune.kumamoto.jp/page6621.html",
-        "https://www.town.mifune.kumamoto.jp/page9408.html",
-        "https://www.town.mifune.kumamoto.jp/page8660.html",
-        "https://www.town.mifune.kumamoto.jp/page5041.html",
-        "https://www.town.mifune.kumamoto.jp/page9403.html?type=search&q=%E5%AF%84%E9%99%84&radiobutton=4&now_P=1&show_num=20&sc_id=2"
+        "https://www.town.mifune.kumamoto.jp/"
       ],
-      "pagesFetched": 42,
-      "errors": []
+      "pagesFetched": 0,
+      "errors": [
+        "https://www.town.mifune.kumamoto.jp/hpkiji/pub/list.aspx?c_id=3&class_id=1008&class_set_id=1: 502 ",
+        "https://www.town.mifune.kumamoto.jp/: 502 "
+      ]
     },
     {
       "name": "嘉島町",
       "officialUrl": "https://www.town.kumamoto-kashima.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -5987,7 +5709,7 @@
     {
       "name": "益城町",
       "officialUrl": "https://www.town.mashiki.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -6385,96 +6107,20 @@
       ],
       "sourcesChecked": [
         "https://www.town.mashiki.lg.jp/list00538.html",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/hpkijilistpagerhandler.ashx?c_id=3&class_id=538&class_set_id=1&pg=2&kbn=newlist&top_id=0",
-        "https://www.town.mashiki.lg.jp/dynamic/entry/pub/ansform.aspx?c_id=11&entry_ins=1&pg=1&mst=1",
-        "https://www.town.mashiki.lg.jp/dynamic/entry/pub/AnsForm.aspx?c_id=11&entry_ins=1&pg=1&mst=1",
         "https://www.town.mashiki.lg.jp/new_list.html",
-        "https://www.town.mashiki.lg.jp/",
-        "https://www.town.mashiki.lg.jp/list00304.html",
-        "https://www.town.mashiki.lg.jp/list00542.html",
-        "https://www.town.mashiki.lg.jp/list00564.html",
-        "https://www.town.mashiki.lg.jp/list00512.html",
-        "https://www.town.mashiki.lg.jp/list00507.html",
-        "https://www.town.mashiki.lg.jp/list00509.html",
-        "https://www.town.mashiki.lg.jp/list00557.html",
-        "https://www.town.mashiki.lg.jp/list00558.html",
-        "https://www.town.mashiki.lg.jp/list00559.html",
-        "https://www.town.mashiki.lg.jp/list00560.html",
-        "https://www.town.mashiki.lg.jp/list00561.html",
-        "https://www.town.mashiki.lg.jp/list00571.html",
-        "https://www.town.mashiki.lg.jp/list00572.html",
-        "https://www.town.mashiki.lg.jp/list00573.html",
-        "https://www.town.mashiki.lg.jp/list00580.html",
-        "https://www.town.mashiki.lg.jp/list00581.html",
-        "https://www.town.mashiki.lg.jp/list00583.html",
-        "https://www.town.mashiki.lg.jp/list00584.html",
-        "https://www.town.mashiki.lg.jp/list00585.html",
-        "https://www.town.mashiki.lg.jp/list00516.html",
-        "https://www.town.mashiki.lg.jp/list00588.html",
-        "https://www.town.mashiki.lg.jp/list00590.html",
-        "https://www.town.mashiki.lg.jp/list00598.html",
-        "https://www.town.mashiki.lg.jp/list00519.html",
-        "https://www.town.mashiki.lg.jp/list00601.html",
-        "https://www.town.mashiki.lg.jp/list00520.html",
-        "https://www.town.mashiki.lg.jp/list00605.html",
-        "https://www.town.mashiki.lg.jp/list00521.html",
-        "https://www.town.mashiki.lg.jp/list00607.html",
-        "https://www.town.mashiki.lg.jp/list00610.html",
-        "https://www.town.mashiki.lg.jp/list00524.html",
-        "https://www.town.mashiki.lg.jp/list00616.html",
-        "https://www.town.mashiki.lg.jp/list00617.html",
-        "https://www.town.mashiki.lg.jp/list00525.html",
-        "https://www.town.mashiki.lg.jp/list00621.html",
-        "https://www.town.mashiki.lg.jp/list00634.html",
-        "https://www.town.mashiki.lg.jp/list00669.html",
-        "https://www.town.mashiki.lg.jp/list01385.html",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/hpkijilistpagerhandler.ashx?c_id=3&class_id=1385&class_set_id=1&pg=2&kbn=kijilist&top_id=0",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1385&kbn=kijilist&top_id=0&pg=3",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1385&kbn=kijilist&top_id=0&pg=4",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1385&kbn=kijilist&top_id=0&pg=5",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1385&kbn=kijilist&top_id=0&pg=6",
-        "https://www.town.mashiki.lg.jp/list01357.html",
-        "https://www.town.mashiki.lg.jp/kiji0038283/index.html",
-        "https://www.town.mashiki.lg.jp/kiji0038276/index.html",
-        "https://www.town.mashiki.lg.jp/kiji0038293/index.html",
-        "https://www.town.mashiki.lg.jp/kiji0038081/index.html",
-        "https://www.town.mashiki.lg.jp/list01386.html",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/hpkijilistpagerhandler.ashx?c_id=3&class_id=1386&class_set_id=1&pg=2&kbn=kijilist&top_id=0",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1386&kbn=kijilist&top_id=0&pg=3",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1386&kbn=kijilist&top_id=0&pg=4",
-        "https://www.town.mashiki.lg.jp/list01387.html",
-        "https://www.town.mashiki.lg.jp/kiji0038089/index.html",
-        "https://www.town.mashiki.lg.jp/kiji0038090/index.html",
-        "https://www.town.mashiki.lg.jp/kiji0032296/index.html",
-        "https://www.town.mashiki.lg.jp/kiji0037473/index.html",
-        "https://www.town.mashiki.lg.jp/kiji0037475/index.html",
-        "https://www.town.mashiki.lg.jp/bousai/list01014.html",
-        "https://www.town.mashiki.lg.jp/list00305.html",
-        "https://www.town.mashiki.lg.jp/kiji0038122/index.html",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=3&class_id=304",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=542",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=564",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=512",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=507",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=509",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=557",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=558",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=559",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=560",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=561",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=571",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=572",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=573"
+        "https://www.town.mashiki.lg.jp/"
       ],
-      "pagesFetched": 80,
+      "pagesFetched": 0,
       "errors": [
-        "https://www.town.mashiki.lg.jp/bousai/list01014.html: 404 "
+        "https://www.town.mashiki.lg.jp/list00538.html: 502 ",
+        "https://www.town.mashiki.lg.jp/new_list.html: 502 ",
+        "https://www.town.mashiki.lg.jp/: 502 "
       ]
     },
     {
       "name": "甲佐町",
       "officialUrl": "https://www.town.kosa.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -6553,13 +6199,6 @@
           "date": "2026-08-15",
           "time": null,
           "category": "住まい・証明"
-        },
-        {
-          "title": "【熊本県信用保証協会】セーフティネット保証4号(令和8年熊本地震分)について",
-          "url": "https://www.town.kosa.lg.jp/q/aview/55/13599.html",
-          "date": "2026-08-15",
-          "time": null,
-          "category": "その他"
         },
         {
           "title": "被災した住宅の修理を支援する制度があります。(PDF 約342KB)",
@@ -6791,7 +6430,7 @@
         "https://www.town.kosa.lg.jp/q/aview/1/13579.html",
         "https://www.town.kosa.lg.jp/q/aview/1/13894.html"
       ],
-      "pagesFetched": 71,
+      "pagesFetched": 70,
       "errors": [
         "https://www.town.kosa.lg.jp/q/aview/701/13805.html: 404 ",
         "https://www.town.kosa.lg.jp/q/aview/51/13521.html: 404 ",
@@ -6806,6 +6445,7 @@
         "https://www.town.kosa.lg.jp/q/aview/179/13679.html: 404 ",
         "https://www.town.kosa.lg.jp/q/aview/101/13546.html: 404 ",
         "https://www.town.kosa.lg.jp/q/aview/101/13793.html: 404 ",
+        "https://www.town.kosa.lg.jp/q/aview/55/13599.html: 404 ",
         "https://www.town.kosa.lg.jp/q/aview/51/13574.html: 404 ",
         "https://www.town.kosa.lg.jp/q/aview/114/13669.html: 404 ",
         "https://www.town.kosa.lg.jp/q/aview/55/12433.html: 404 "
@@ -6814,7 +6454,7 @@
     {
       "name": "氷川町",
       "officialUrl": "https://www.town.hikawa.kumamoto.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -7519,7 +7159,7 @@
     {
       "name": "芦北町",
       "officialUrl": "https://www.town.ashikita.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
@@ -7583,7 +7223,7 @@
     {
       "name": "津奈木町",
       "officialUrl": "https://www.town.tsunagi.lg.jp/",
-      "checkedAt": "2026-12-17T10:25:49.558Z",
+      "checkedAt": "2026-12-17T15:19:35.201Z",
       "status": "confirmed",
       "updates": [
         {
