@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T03:30:03.260Z",
+  "generatedAt": "2026-12-17T10:25:49.558Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
   "inputCount": 863,
   "displayCandidateCount": 631,
-  "classifiedPageCount": 732,
+  "classifiedPageCount": 733,
   "categoryReport": {
     "home": {
       "total": 187,
@@ -13,15 +13,15 @@
       "low": 47
     },
     "money": {
-      "total": 273,
+      "total": 275,
       "high": 61,
-      "medium": 82,
-      "low": 130
+      "medium": 83,
+      "low": 131
     },
     "documents": {
-      "total": 164,
+      "total": 166,
       "high": 45,
-      "medium": 28,
+      "medium": 30,
       "low": 91
     },
     "health_care": {
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 210,
+      "total": 209,
       "high": 53,
-      "medium": 155,
+      "medium": 154,
       "low": 2
     }
   },
@@ -62,8 +62,8 @@
       "fallback": true
     },
     "municipality_yatsushiro": {
-      "classified": 146,
-      "displayCandidates": 120,
+      "classified": 148,
+      "displayCandidates": 121,
       "fallback": true
     },
     "municipality_minamata": {
@@ -147,8 +147,8 @@
       "fallback": true
     },
     "municipality_hikawa": {
-      "classified": 61,
-      "displayCandidates": 51,
+      "classified": 60,
+      "displayCandidates": 50,
       "fallback": true
     },
     "municipality_ashikita": {
@@ -165,9 +165,9 @@
   "confidence": {
     "high": 272,
     "medium": 359,
-    "low": 101
+    "low": 102
   },
-  "unclassifiedCount": 27,
+  "unclassifiedCount": 26,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -193,11 +193,6 @@
       "municipalityName": "熊本市",
       "title": "【令和8年熊本地震】NPO法人バルビーによる巡回訪問について",
       "url": "https://www.city.kumamoto.jp/kiji00373148/index.html"
-    },
-    {
-      "municipalityName": "八代市",
-      "title": "震災時だからこそ、互いを思いやる心を",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327044/index.html"
     },
     {
       "municipalityName": "八代市",
@@ -308,10 +303,11 @@
   "outOfScopeCount": 63,
   "outOfScopeByRule": {
     "donation_appeal": 3,
-    "disaster_preparedness": 11,
+    "disaster_preparedness": 10,
     "facility_notice": 9,
     "assembly_petition": 1,
     "budget_notice": 3,
+    "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
     "index_page": 14,
@@ -381,13 +377,6 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "防災行政情報配信サービスの登録をお願いします。",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00314856/index.html",
-      "ruleId": "disaster_preparedness",
-      "ruleLabel": "平時の防災・今後への備え"
-    },
-    {
-      "municipalityName": "八代市",
       "title": "令和８年度９月補正予算（９月４日専決分）の概要について",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327013/index.html",
       "ruleId": "budget_notice",
@@ -399,6 +388,13 @@
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327251/index.html",
       "ruleId": "budget_notice",
       "ruleLabel": "補正予算・財政情報"
+    },
+    {
+      "municipalityName": "八代市",
+      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
+      "ruleId": "event_notice",
+      "ruleLabel": "行事の開催・延期"
     },
     {
       "municipalityName": "八代市",
@@ -668,7 +664,7 @@
     },
     {
       "municipalityName": "美里町",
-      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月10日16時更新）",
+      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月17日9時更新）",
       "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -841,7 +837,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 6
+      "count": 5
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -925,5 +921,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 745
+  "previousClassifiedPageCount": 732
 }

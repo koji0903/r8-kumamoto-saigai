@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-17T03:41:44.187Z",
-  "officialCheckedAt": "12/17 12:41",
+  "retrievedAt": "2026-12-17T10:37:52.039Z",
+  "officialCheckedAt": "12/17 19:37",
   "siteTopics": [
     {
       "date": "2026-12-16",
@@ -96,6 +96,26 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "令和8年熊本地震に係る建設型応急住宅入居者の随時募集について",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327540/index.html",
+      "date": "2026-12-17",
+      "time": "18:57",
+      "category": "住まい・証明",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261217-8e5e8bab",
+      "archiveUrl": "official-articles/yatsushiro-20261217-8e5e8bab.html"
+    },
+    {
+      "title": "【オンライン申請の停止中】令和8年熊本地震災害義援金の配分について",
+      "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035802/index.html",
+      "date": "2026-12-17",
+      "time": "17:07",
+      "category": "支援・制度",
+      "municipality": "菊陽町",
+      "archiveId": "kikuyo-20261217-8c2e5a67",
+      "archiveUrl": "official-articles/kikuyo-20261217-8c2e5a67.html"
+    },
+    {
       "title": "要配慮者利用施設における避難確保計画の作成等について",
       "url": "https://www.town.mifune.kumamoto.jp/page8998.html",
       "date": "2026-12-17",
@@ -106,14 +126,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/mifune-20261217-81bedd90.html"
     },
     {
-      "title": "避難所開設状況",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00326798/index.html",
+      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月17日9時更新）",
+      "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
       "date": "2026-12-17",
-      "time": "10:18",
-      "category": "避難・安全",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261217-c2d6b51f",
-      "archiveUrl": "official-articles/yatsushiro-20261217-c2d6b51f.html"
+      "time": "09:00",
+      "category": "その他",
+      "municipality": "美里町",
+      "archiveId": "misato-20261217-a8f621b2",
+      "archiveUrl": "official-articles/misato-20261217-a8f621b2.html"
     },
     {
       "title": "2026年12月17日 令和8年熊本地震 関連情報 （12月17日8時00分更新）",
@@ -156,16 +176,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uto-20261216-1c0c2c5b.html"
     },
     {
-      "title": "マイボトルが使える給水スポットがあります",
-      "url": "https://www.town.kikuyo.lg.jp/kiji0034715/index.html",
-      "date": "2026-12-16",
-      "time": null,
-      "category": "ライフライン",
-      "municipality": "菊陽町",
-      "archiveId": "kikuyo-20261216-dc9eb400",
-      "archiveUrl": "official-articles/kikuyo-20261216-dc9eb400.html"
-    },
-    {
       "title": "【訂正】年末年始のごみ・し尿収集の日程について",
       "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23927.html",
       "date": "2026-12-15",
@@ -174,16 +184,6 @@ window.HOME_TOPICS = {
       "municipality": "上天草市",
       "archiveId": "kamiamakusa-20261215-a5f2d308",
       "archiveUrl": "official-articles/kamiamakusa-20261215-a5f2d308.html"
-    },
-    {
-      "title": "自己判定（写真判定）方式による罹災証明書の交付について",
-      "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/somu/4048.html",
-      "date": "2026-12-15",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "美里町",
-      "archiveId": "misato-20261215-eea4d152",
-      "archiveUrl": "official-articles/misato-20261215-eea4d152.html"
     },
     {
       "title": "令和８年熊本地震に伴う固定資産の代替資産特例および減免のご案内",

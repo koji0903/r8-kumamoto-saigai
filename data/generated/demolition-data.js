@@ -4,8 +4,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-17T03:41:44.187Z",
-    "officialCheckedAt": "12/17 12:41"
+    "retrievedAt": "2026-12-17T10:37:52.039Z",
+    "officialCheckedAt": "12/17 19:37"
   },
   "alerts": [
     "kashima",
@@ -90,6 +90,16 @@ window.DEMOLITION_DATA = {
       "archiveUrl": null
     },
     {
+      "municipality": "宇城市",
+      "date": "2026-12-01",
+      "time": null,
+      "title": "令和8年熊本地震により被災した家屋等の解体・撤去について",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2641256",
+      "category": "その他",
+      "archiveId": null,
+      "archiveUrl": null
+    },
+    {
       "municipality": "美里町",
       "date": "2026-11-30",
       "time": null,
@@ -135,16 +145,6 @@ window.DEMOLITION_DATA = {
       "time": "16:23",
       "title": "令和8年熊本地震で被災した家屋等の解体・撤去について（申請期限を延長しました）",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html",
-      "category": "その他",
-      "archiveId": null,
-      "archiveUrl": null
-    },
-    {
-      "municipality": "宇城市",
-      "date": "2026-11-18",
-      "time": null,
-      "title": "被災した家屋等の解体・撤去について（令和8年11月18日更新）",
-      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2641256",
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null
