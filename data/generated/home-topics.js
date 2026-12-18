@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-17T17:25:57.733Z",
-  "officialCheckedAt": "12/18 02:25",
+  "retrievedAt": "2026-12-18T02:52:07.679Z",
+  "officialCheckedAt": "12/18 11:52",
   "siteTopics": [
     {
       "date": "2026-12-18",
@@ -96,14 +96,64 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "ふるさと応援寄附",
-      "url": "https://www.city.uki.kumamoto.jp/toppage/furusato",
+      "title": "令和8年熊本地震に係る相談窓口開設日について",
+      "url": "https://www.town.hikawa.kumamoto.jp/kinkyu.html#kid78",
+      "date": "2026-12-18",
+      "time": "11:06",
+      "category": "支援・制度",
+      "municipality": "氷川町",
+      "archiveId": "hikawa-20261218-5844bb7a",
+      "archiveUrl": "official-articles/hikawa-20261218-5844bb7a.html"
+    },
+    {
+      "title": "【オンライン申請を再開しました】令和8年熊本地震災害義援金の配分について",
+      "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035802/index.html",
+      "date": "2026-12-18",
+      "time": "10:40",
+      "category": "支援・制度",
+      "municipality": "菊陽町",
+      "archiveId": "kikuyo-20261218-8c2e5a67",
+      "archiveUrl": "official-articles/kikuyo-20261218-8c2e5a67.html"
+    },
+    {
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "date": "2026-12-18",
+      "time": "09:30",
+      "category": "その他",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261218-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261218-bad1de7e.html"
+    },
+    {
+      "title": "2026年12月18日 令和8年熊本地震 関連情報 （12月18日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-18",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261218-7912efae",
+      "archiveUrl": "official-articles/uki-20261218-7912efae.html"
+    },
+    {
+      "title": "2026年12月18日 【令和８年熊本地震】セーフティネット保証４号の認定について",
+      "url": "https://www.city.kikuchi.lg.jp/article/view/1036/19143.html",
       "date": "2026-12-18",
       "time": null,
-      "category": "支援・制度",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261218-7f692099",
-      "archiveUrl": "official-articles/uki-20261218-7f692099.html"
+      "category": "その他",
+      "municipality": "菊池市",
+      "archiveId": "kikuchi-20261218-cdf5cc43",
+      "archiveUrl": "official-articles/kikuchi-20261218-cdf5cc43.html"
+    },
+    {
+      "title": "キーワードマッチ 2026年12月18日 「令和8年熊本地震」セーフティネット保証4号について",
+      "url": "https://www.city.uto.lg.jp/article/view/1114/16441.html",
+      "date": "2026-12-18",
+      "time": null,
+      "category": "その他",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261218-adf06c7c",
+      "archiveUrl": "official-articles/uto-20261218-adf06c7c.html"
     },
     {
       "title": "令和8年熊本地震に係る生活必需品の支給について",
@@ -114,26 +164,6 @@ window.HOME_TOPICS = {
       "municipality": "美里町",
       "archiveId": "misato-20261218-dc942763",
       "archiveUrl": "official-articles/misato-20261218-dc942763.html"
-    },
-    {
-      "title": "令和8年熊本地震に係る建設型応急住宅入居者の随時募集について",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327540/index.html",
-      "date": "2026-12-17",
-      "time": "18:57",
-      "category": "住まい・証明",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261217-8e5e8bab",
-      "archiveUrl": "official-articles/yatsushiro-20261217-8e5e8bab.html"
-    },
-    {
-      "title": "【オンライン申請の停止中】令和8年熊本地震災害義援金の配分について",
-      "url": "https://www.town.kikuyo.lg.jp/bousai/kiji0035802/index.html",
-      "date": "2026-12-17",
-      "time": "17:07",
-      "category": "支援・制度",
-      "municipality": "菊陽町",
-      "archiveId": "kikuyo-20261217-8c2e5a67",
-      "archiveUrl": "official-articles/kikuyo-20261217-8c2e5a67.html"
     },
     {
       "title": "要配慮者利用施設における避難確保計画の作成等について",
@@ -166,16 +196,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kumamoto-20261216-758e71aa.html"
     },
     {
-      "title": "宇土市の指定緊急避難場所・指定避難所",
-      "url": "https://www.city.uto.lg.jp/article/view/1016/354.html",
-      "date": "2026-12-16",
-      "time": null,
-      "category": "避難・安全",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261216-1c0c2c5b",
-      "archiveUrl": "official-articles/uto-20261216-1c0c2c5b.html"
-    },
-    {
       "title": "【訂正】年末年始のごみ・し尿収集の日程について",
       "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23927.html",
       "date": "2026-12-15",
@@ -186,16 +206,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kamiamakusa-20261215-a5f2d308.html"
     },
     {
-      "title": "令和8年熊本地震に伴う「り災証明書」のオンライン申請（一部損壊・自己判定方式用）を開始しました。",
-      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032045/index.html",
-      "date": "2026-12-15",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "西原村",
-      "archiveId": "nishihara-20261105-16aeb359",
-      "archiveUrl": "official-articles/nishihara-20261105-16aeb359.html"
-    },
-    {
       "title": "令和８年熊本地震に伴う固定資産の代替資産特例および減免のご案内",
       "url": "https://localcms.city.minamata.lg.jp/page4988.html?type=top",
       "date": "2026-12-14",
@@ -204,16 +214,6 @@ window.HOME_TOPICS = {
       "municipality": "水俣市",
       "archiveId": "minamata-20261214-d6113fe0",
       "archiveUrl": "official-articles/minamata-20261214-d6113fe0.html"
-    },
-    {
-      "title": "令和8年熊本地震関連情報",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
-      "date": "2026-12-12",
-      "time": "15:04",
-      "category": "その他",
-      "municipality": "氷川町",
-      "archiveId": "hikawa-20261212-edaedf97",
-      "archiveUrl": "official-articles/hikawa-20261212-edaedf97.html"
     },
     {
       "title": "「令和８年熊本地震」により住宅被害を受けた方へ（井戸等の応急修理制度）",
@@ -236,14 +236,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kashima-20261211-5c1ddd9e.html"
     },
     {
-      "title": "令和8年熊本地震における「り災証明書・被災証明書」の申請期限",
-      "url": "https://www.city.amakusa.kumamoto.jp/kiji00315008/index.html",
-      "date": "2026-12-09",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "天草市",
-      "archiveId": "amakusa-20261209-9d4028cf",
-      "archiveUrl": "official-articles/amakusa-20261209-9d4028cf.html"
+      "title": "【事業者向け】西原村燃料等高騰対策中小企業緊急支援金のお知らせ",
+      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032066/index.html",
+      "date": "2026-12-10",
+      "time": "13:23",
+      "category": "支援・制度",
+      "municipality": "西原村",
+      "archiveId": "nishihara-20261210-77b80bf3",
+      "archiveUrl": "official-articles/nishihara-20261210-77b80bf3.html"
     }
   ],
   "prefectureUpdates": [

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-17T17:26:41.716Z",
+  "generatedAt": "2026-12-18T02:52:44.508Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-17T17:15:44.744Z",
+    "generatedAt": "2026-12-18T02:41:08.223Z",
     "inputCount": 862,
-    "classifiedPageCount": 733,
-    "displayCandidateCount": 629,
+    "classifiedPageCount": 730,
+    "displayCandidateCount": 627,
     "deltaFromPrevious": {
-      "inputCount": -1,
-      "classifiedPageCount": 0,
+      "inputCount": 0,
+      "classifiedPageCount": -3,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 59,
+      "ageHours": 69,
       "limitHours": 336
     }
   },
@@ -51,13 +51,13 @@
         "fallback": true
       },
       "municipality_kikuchi": {
-        "classified": 12,
-        "displayCandidates": 9,
+        "classified": 13,
+        "displayCandidates": 10,
         "fallback": true
       },
       "municipality_uto": {
-        "classified": 63,
-        "displayCandidates": 58,
+        "classified": 61,
+        "displayCandidates": 57,
         "fallback": true
       },
       "municipality_kamiamakusa": {
@@ -96,8 +96,8 @@
         "fallback": true
       },
       "municipality_nishihara": {
-        "classified": 10,
-        "displayCandidates": 10,
+        "classified": 9,
+        "displayCandidates": 9,
         "fallback": true
       },
       "municipality_mifune": {
@@ -111,8 +111,8 @@
         "fallback": true
       },
       "municipality_mashiki": {
-        "classified": 53,
-        "displayCandidates": 50,
+        "classified": 52,
+        "displayCandidates": 49,
         "fallback": true
       },
       "municipality_kosa": {
@@ -138,22 +138,22 @@
     },
     "categoryReport": {
       "home": {
-        "total": 187,
-        "high": 67,
-        "medium": 73,
+        "total": 185,
+        "high": 66,
+        "medium": 72,
         "low": 47
       },
       "money": {
         "total": 277,
         "high": 60,
-        "medium": 84,
-        "low": 133
+        "medium": 85,
+        "low": 132
       },
       "documents": {
-        "total": 166,
+        "total": 165,
         "high": 45,
         "medium": 30,
-        "low": 91
+        "low": 90
       },
       "health_care": {
         "total": 68,
@@ -187,12 +187,12 @@
       }
     },
     "confidence": {
-      "high": 270,
-      "medium": 359,
-      "low": 104
+      "high": 269,
+      "medium": 358,
+      "low": 103
     },
     "unclassifiedCount": 26,
-    "excludedCount": 41,
+    "excludedCount": 43,
     "overrideCount": 2
   },
   "actions": [
@@ -303,7 +303,12 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_minamata",
-      "count": 3
+      "count": 1
+    },
+    {
+      "code": "HTTP_404_CANDIDATE",
+      "municipalityId": "municipality_yamaga",
+      "message": "継続回数を確認後に表示除外を判断してください"
     },
     {
       "code": "RETRIEVAL_ISSUE",
@@ -322,16 +327,6 @@
     },
     {
       "code": "HTTP_404_CANDIDATE",
-      "municipalityId": "municipality_uto",
-      "message": "継続回数を確認後に表示除外を判断してください"
-    },
-    {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_uto",
-      "count": 1
-    },
-    {
-      "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_kamiamakusa",
       "message": "継続回数を確認後に表示除外を判断してください"
     },
@@ -348,7 +343,12 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 5
+      "count": 6
+    },
+    {
+      "code": "HTTP_404_CANDIDATE",
+      "municipalityId": "municipality_amakusa",
+      "message": "継続回数を確認後に表示除外を判断してください"
     },
     {
       "code": "RETRIEVAL_ISSUE",
@@ -366,19 +366,24 @@
       "count": 1
     },
     {
+      "code": "HTTP_404_CANDIDATE",
+      "municipalityId": "municipality_kikuyo",
+      "message": "継続回数を確認後に表示除外を判断してください"
+    },
+    {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuyo",
-      "count": 2
+      "count": 1
+    },
+    {
+      "code": "HTTP_404_CANDIDATE",
+      "municipalityId": "municipality_nishihara",
+      "message": "継続回数を確認後に表示除外を判断してください"
     },
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_nishihara",
-      "count": 6
-    },
-    {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_mifune",
-      "count": 2
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -391,9 +396,14 @@
       "count": 1
     },
     {
+      "code": "HTTP_404_CANDIDATE",
+      "municipalityId": "municipality_mashiki",
+      "message": "継続回数を確認後に表示除外を判断してください"
+    },
+    {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_mashiki",
-      "count": 3
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",

@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261216-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261216-bad1de7e.html",
+    "id": "yatsushiro-20261218-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261218-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-16",
-    "retrievedAt": "2026-12-16T00:05:35.437Z"
+    "date": "2026-12-18",
+    "retrievedAt": "2026-12-18T02:52:16.631Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -377,12 +377,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-22T17:36:11.066Z"
   },
   "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699": {
-    "id": "uki-20261217-7912efae",
-    "htmlPath": "official-articles/uki-20261217-7912efae.html",
-    "title": "2026年12月17日 令和8年熊本地震 関連情報 （12月17日8時00分更新）",
+    "id": "uki-20261218-7912efae",
+    "htmlPath": "official-articles/uki-20261218-7912efae.html",
+    "title": "2026年12月18日 令和8年熊本地震 関連情報 （12月18日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-12-17",
-    "retrievedAt": "2026-12-17T03:41:54.452Z"
+    "date": "2026-12-18",
+    "retrievedAt": "2026-12-18T02:52:18.655Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036849/index.html": {
     "id": "hikawa-20261023-2e7c12ab",
@@ -473,12 +473,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-18T12:13:53.287Z"
   },
   "https://www.town.kikuyo.lg.jp/bousai/kiji0035802/index.html": {
-    "id": "kikuyo-20261217-8c2e5a67",
-    "htmlPath": "official-articles/kikuyo-20261217-8c2e5a67.html",
-    "title": "【オンライン申請の停止中】令和8年熊本地震災害義援金の配分について",
+    "id": "kikuyo-20261218-8c2e5a67",
+    "htmlPath": "official-articles/kikuyo-20261218-8c2e5a67.html",
+    "title": "【オンライン申請を再開しました】令和8年熊本地震災害義援金の配分について",
     "municipality": "菊陽町",
-    "date": "2026-12-17",
-    "retrievedAt": "2026-12-17T10:38:02.057Z"
+    "date": "2026-12-18",
+    "retrievedAt": "2026-12-18T02:52:15.743Z"
   },
   "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=6024": {
     "id": "mifune-20261025-2922d2d8",
@@ -857,12 +857,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-02T06:41:15.525Z"
   },
   "https://www.town.mashiki.lg.jp/kiji0038086/index.html": {
-    "id": "mashiki-20261102-bc291ab9",
-    "htmlPath": "official-articles/mashiki-20261102-bc291ab9.html",
+    "id": "mashiki-20261201-bc291ab9",
+    "htmlPath": "official-articles/mashiki-20261201-bc291ab9.html",
     "title": "【事業者向け】セーフティネット保証４号の認定について（令和８年熊本地震関連）",
     "municipality": "益城町",
-    "date": "2026-11-02",
-    "retrievedAt": "2026-11-02T06:41:16.713Z"
+    "date": "2026-12-01",
+    "retrievedAt": "2026-12-18T02:52:21.534Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/dl?q=47079_filelib_bd2d36bd617951daaa2edce42f8df359.pdf": {
     "id": "kashima-20261101-0a0046b7",
@@ -2135,5 +2135,29 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "美里町",
     "date": "2026-12-18",
     "retrievedAt": "2026-12-17T15:29:43.223Z"
+  },
+  "https://www.town.hikawa.kumamoto.jp/kinkyu.html#kid78": {
+    "id": "hikawa-20261218-5844bb7a",
+    "htmlPath": "official-articles/hikawa-20261218-5844bb7a.html",
+    "title": "令和8年熊本地震に係る相談窓口開設日について",
+    "municipality": "氷川町",
+    "date": "2026-12-18",
+    "retrievedAt": "2026-12-18T02:52:14.441Z"
+  },
+  "https://www.city.kikuchi.lg.jp/article/view/1036/19143.html": {
+    "id": "kikuchi-20261218-cdf5cc43",
+    "htmlPath": "official-articles/kikuchi-20261218-cdf5cc43.html",
+    "title": "2026年12月18日 【令和８年熊本地震】セーフティネット保証４号の認定について",
+    "municipality": "菊池市",
+    "date": "2026-12-18",
+    "retrievedAt": "2026-12-18T02:52:19.626Z"
+  },
+  "https://www.city.uto.lg.jp/article/view/1114/16441.html": {
+    "id": "uto-20261218-adf06c7c",
+    "htmlPath": "official-articles/uto-20261218-adf06c7c.html",
+    "title": "キーワードマッチ 2026年12月18日 「令和8年熊本地震」セーフティネット保証4号について",
+    "municipality": "宇土市",
+    "date": "2026-12-18",
+    "retrievedAt": "2026-12-18T02:52:20.479Z"
   }
 };
