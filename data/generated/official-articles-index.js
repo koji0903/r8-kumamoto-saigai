@@ -193,12 +193,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-20T08:58:22.718Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036846/index.html": {
-    "id": "hikawa-20261130-425e281a",
-    "htmlPath": "official-articles/hikawa-20261130-425e281a.html",
-    "title": "令和8年熊本地震営農再開支援事業に伴う事業要望調査の受付について",
+    "id": "hikawa-20261218-425e281a",
+    "htmlPath": "official-articles/hikawa-20261218-425e281a.html",
+    "title": "【受付期間延長】令和8年熊本地震営農再開支援事業に伴う事業要望調査の受付について",
     "municipality": "氷川町",
-    "date": "2026-11-30",
-    "retrievedAt": "2026-11-30T14:38:22.431Z"
+    "date": "2026-12-18",
+    "retrievedAt": "2026-12-18T10:11:57.627Z"
   },
   "https://www.town.ozu.kumamoto.jp/page/27698.html": {
     "id": "muni-20261014-279eab66",
@@ -857,12 +857,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-02T06:41:15.525Z"
   },
   "https://www.town.mashiki.lg.jp/kiji0038086/index.html": {
-    "id": "mashiki-20261201-bc291ab9",
-    "htmlPath": "official-articles/mashiki-20261201-bc291ab9.html",
+    "id": "mashiki-20261218-bc291ab9",
+    "htmlPath": "official-articles/mashiki-20261218-bc291ab9.html",
     "title": "【事業者向け】セーフティネット保証４号の認定について（令和８年熊本地震関連）",
     "municipality": "益城町",
-    "date": "2026-12-01",
-    "retrievedAt": "2026-12-18T02:52:21.534Z"
+    "date": "2026-12-18",
+    "retrievedAt": "2026-12-18T10:11:59.208Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/dl?q=47079_filelib_bd2d36bd617951daaa2edce42f8df359.pdf": {
     "id": "kashima-20261101-0a0046b7",

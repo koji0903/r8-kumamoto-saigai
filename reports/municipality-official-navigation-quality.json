@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-18T02:41:08.223Z",
+  "generatedAt": "2026-12-18T09:59:43.866Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 862,
+  "inputCount": 860,
   "displayCandidateCount": 627,
   "classifiedPageCount": 730,
   "categoryReport": {
     "home": {
-      "total": 185,
+      "total": 184,
       "high": 66,
       "medium": 72,
-      "low": 47
+      "low": 46
     },
     "money": {
-      "total": 277,
+      "total": 278,
       "high": 60,
       "medium": 85,
-      "low": 132
+      "low": 133
     },
     "documents": {
       "total": 165,
       "high": 45,
-      "medium": 30,
-      "low": 90
+      "medium": 31,
+      "low": 89
     },
     "health_care": {
       "total": 68,
@@ -31,15 +31,15 @@
       "low": 0
     },
     "family_education": {
-      "total": 74,
-      "high": 14,
+      "total": 73,
+      "high": 13,
       "medium": 29,
       "low": 31
     },
     "work_business": {
-      "total": 78,
+      "total": 79,
       "high": 21,
-      "medium": 57,
+      "medium": 58,
       "low": 0
     },
     "agriculture_fishery": {
@@ -92,8 +92,8 @@
       "fallback": true
     },
     "municipality_uki": {
-      "classified": 105,
-      "displayCandidates": 90,
+      "classified": 106,
+      "displayCandidates": 91,
       "fallback": true
     },
     "municipality_amakusa": {
@@ -137,8 +137,8 @@
       "fallback": true
     },
     "municipality_mashiki": {
-      "classified": 52,
-      "displayCandidates": 49,
+      "classified": 53,
+      "displayCandidates": 50,
       "fallback": true
     },
     "municipality_kosa": {
@@ -147,8 +147,8 @@
       "fallback": true
     },
     "municipality_hikawa": {
-      "classified": 60,
-      "displayCandidates": 50,
+      "classified": 58,
+      "displayCandidates": 48,
       "fallback": true
     },
     "municipality_ashikita": {
@@ -163,8 +163,8 @@
     }
   },
   "confidence": {
-    "high": 269,
-    "medium": 358,
+    "high": 268,
+    "medium": 359,
     "low": 103
   },
   "unclassifiedCount": 26,
@@ -300,14 +300,13 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 63,
+  "outOfScopeCount": 62,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 10,
     "facility_notice": 9,
     "assembly_petition": 1,
     "budget_notice": 3,
-    "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
     "index_page": 14,
@@ -391,13 +390,6 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
-      "ruleId": "event_notice",
-      "ruleLabel": "行事の開催・延期"
-    },
-    {
-      "municipalityName": "八代市",
       "title": "令和８年熊本地震関連「被災者応援ガイドブック」について",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
       "ruleId": "overall_guide",
@@ -405,8 +397,15 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "第66回災害対策本部会議資料（令和８年１２月１１日（金曜日）午後４時００分）（PDF：23.44メガバイト）",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/3_26750_163371_up_b1lcrejr.pdf",
+      "title": "コミュニティセンターの貸出再開（千丁）について",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00326816/index.html",
+      "ruleId": "facility_notice",
+      "ruleLabel": "公共施設の休止・再開・紹介"
+    },
+    {
+      "municipalityName": "八代市",
+      "title": "第67回災害対策本部会議資料（令和８年１２月１８日（金曜日）午後４時００分）（PDF：19.39メガバイト）",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/3_26750_163610_up_j0ogebgk.pdf",
       "ruleId": "hq_meeting_material",
       "ruleLabel": "災害対策本部会議の資料"
     },
@@ -416,13 +415,6 @@
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327291/index.html",
       "ruleId": "hq_meeting_material",
       "ruleLabel": "災害対策本部会議の資料"
-    },
-    {
-      "municipalityName": "八代市",
-      "title": "コミュニティセンターの貸出再開（千丁）について",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00326816/index.html",
-      "ruleId": "facility_notice",
-      "ruleLabel": "公共施設の休止・再開・紹介"
     },
     {
       "municipalityName": "八代市",
@@ -608,7 +600,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月18日 令和8年熊本地震 関連情報 （12月18日8時00分更新）",
+      "title": "2026年12月18日 令和8年熊本地震 関連情報 （12月18日17時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -761,10 +753,10 @@
       "ruleLabel": "広報紙・その配布"
     }
   ],
-  "excludedCount": 43,
+  "excludedCount": 42,
   "excludedByType": {
     "duplicate_url": 40,
-    "non_official_url": 2,
+    "non_official_url": 1,
     "past_disaster_excluded": 1
   },
   "warningCount": 30,
@@ -917,9 +909,9 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 3
+      "count": 4
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 733
+  "previousClassifiedPageCount": 730
 }

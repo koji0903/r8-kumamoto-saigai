@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-18T02:52:07.679Z",
-  "officialCheckedAt": "12/18 11:52",
+  "retrievedAt": "2026-12-18T10:11:46.663Z",
+  "officialCheckedAt": "12/18 19:11",
   "siteTopics": [
     {
       "date": "2026-12-18",
@@ -96,14 +96,34 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "令和8年熊本地震に係る相談窓口開設日について",
-      "url": "https://www.town.hikawa.kumamoto.jp/kinkyu.html#kid78",
+      "title": "【受付期間延長】令和8年熊本地震営農再開支援事業に伴う事業要望調査の受付について",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036846/index.html",
       "date": "2026-12-18",
-      "time": "11:06",
+      "time": "17:41",
       "category": "支援・制度",
       "municipality": "氷川町",
-      "archiveId": "hikawa-20261218-5844bb7a",
-      "archiveUrl": "official-articles/hikawa-20261218-5844bb7a.html"
+      "archiveId": "hikawa-20261218-425e281a",
+      "archiveUrl": "official-articles/hikawa-20261218-425e281a.html"
+    },
+    {
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "date": "2026-12-18",
+      "time": "17:00",
+      "category": "その他",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261218-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261218-bad1de7e.html"
+    },
+    {
+      "title": "2026年12月18日 令和8年熊本地震 関連情報 （12月18日17時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-18",
+      "time": "17:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261218-7912efae",
+      "archiveUrl": "official-articles/uki-20261218-7912efae.html"
     },
     {
       "title": "【オンライン申請を再開しました】令和8年熊本地震災害義援金の配分について",
@@ -114,26 +134,6 @@ window.HOME_TOPICS = {
       "municipality": "菊陽町",
       "archiveId": "kikuyo-20261218-8c2e5a67",
       "archiveUrl": "official-articles/kikuyo-20261218-8c2e5a67.html"
-    },
-    {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-18",
-      "time": "09:30",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261218-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261218-bad1de7e.html"
-    },
-    {
-      "title": "2026年12月18日 令和8年熊本地震 関連情報 （12月18日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-18",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261218-7912efae",
-      "archiveUrl": "official-articles/uki-20261218-7912efae.html"
     },
     {
       "title": "2026年12月18日 【令和８年熊本地震】セーフティネット保証４号の認定について",
@@ -164,6 +164,16 @@ window.HOME_TOPICS = {
       "municipality": "美里町",
       "archiveId": "misato-20261218-dc942763",
       "archiveUrl": "official-articles/misato-20261218-dc942763.html"
+    },
+    {
+      "title": "【事業者向け】セーフティネット保証４号の認定について（令和８年熊本地震関連）",
+      "url": "https://www.town.mashiki.lg.jp/kiji0038086/index.html",
+      "date": "2026-12-18",
+      "time": null,
+      "category": "その他",
+      "municipality": "益城町",
+      "archiveId": "mashiki-20261218-bc291ab9",
+      "archiveUrl": "official-articles/mashiki-20261218-bc291ab9.html"
     },
     {
       "title": "要配慮者利用施設における避難確保計画の作成等について",
@@ -234,16 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "嘉島町",
       "archiveId": "kashima-20261211-5c1ddd9e",
       "archiveUrl": "official-articles/kashima-20261211-5c1ddd9e.html"
-    },
-    {
-      "title": "【事業者向け】西原村燃料等高騰対策中小企業緊急支援金のお知らせ",
-      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032066/index.html",
-      "date": "2026-12-10",
-      "time": "13:23",
-      "category": "支援・制度",
-      "municipality": "西原村",
-      "archiveId": "nishihara-20261210-77b80bf3",
-      "archiveUrl": "official-articles/nishihara-20261210-77b80bf3.html"
     }
   ],
   "prefectureUpdates": [
