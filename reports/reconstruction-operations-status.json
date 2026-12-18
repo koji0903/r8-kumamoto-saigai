@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-18T15:29:30.913Z",
+  "generatedAt": "2026-12-18T17:03:32.188Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-18T15:15:44.614Z",
-    "inputCount": 861,
+    "generatedAt": "2026-12-18T16:50:52.605Z",
+    "inputCount": 860,
     "classifiedPageCount": 728,
     "displayCandidateCount": 625,
     "deltaFromPrevious": {
-      "inputCount": 1,
-      "classifiedPageCount": -2,
-      "unclassifiedCount": 2
+      "inputCount": -1,
+      "classifiedPageCount": 0,
+      "unclassifiedCount": 0
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 82,
+      "ageHours": 83,
       "limitHours": 336
     }
   },
@@ -403,7 +403,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_mashiki",
-      "count": 2
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
