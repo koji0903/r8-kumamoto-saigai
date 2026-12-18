@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-18T10:12:24.373Z",
+  "generatedAt": "2026-12-18T15:29:30.913Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-18T09:59:43.866Z",
-    "inputCount": 860,
-    "classifiedPageCount": 730,
-    "displayCandidateCount": 627,
+    "generatedAt": "2026-12-18T15:15:44.614Z",
+    "inputCount": 861,
+    "classifiedPageCount": 728,
+    "displayCandidateCount": 625,
     "deltaFromPrevious": {
-      "inputCount": -2,
-      "classifiedPageCount": 0,
-      "unclassifiedCount": 0
+      "inputCount": 1,
+      "classifiedPageCount": -2,
+      "unclassifiedCount": 2
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 76,
+      "ageHours": 82,
       "limitHours": 336
     }
   },
@@ -111,8 +111,8 @@
         "fallback": true
       },
       "municipality_mashiki": {
-        "classified": 53,
-        "displayCandidates": 50,
+        "classified": 51,
+        "displayCandidates": 48,
         "fallback": true
       },
       "municipality_kosa": {
@@ -138,9 +138,9 @@
     },
     "categoryReport": {
       "home": {
-        "total": 184,
+        "total": 181,
         "high": 66,
-        "medium": 72,
+        "medium": 69,
         "low": 46
       },
       "money": {
@@ -150,10 +150,10 @@
         "low": 133
       },
       "documents": {
-        "total": 165,
+        "total": 164,
         "high": 45,
         "medium": 31,
-        "low": 89
+        "low": 88
       },
       "health_care": {
         "total": 68,
@@ -162,8 +162,8 @@
         "low": 0
       },
       "family_education": {
-        "total": 73,
-        "high": 13,
+        "total": 74,
+        "high": 14,
         "medium": 29,
         "low": 31
       },
@@ -180,18 +180,18 @@
         "low": 0
       },
       "daily_life": {
-        "total": 207,
-        "high": 52,
+        "total": 206,
+        "high": 51,
         "medium": 153,
         "low": 2
       }
     },
     "confidence": {
       "high": 268,
-      "medium": 359,
+      "medium": 357,
       "low": 103
     },
-    "unclassifiedCount": 26,
+    "unclassifiedCount": 28,
     "excludedCount": 42,
     "overrideCount": 2
   },
@@ -403,7 +403,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_mashiki",
-      "count": 1
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",

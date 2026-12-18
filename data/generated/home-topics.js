@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-18T10:11:46.663Z",
-  "officialCheckedAt": "12/18 19:11",
+  "retrievedAt": "2026-12-18T15:29:01.515Z",
+  "officialCheckedAt": "12/19 00:29",
   "siteTopics": [
     {
       "date": "2026-12-18",
@@ -96,6 +96,16 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "防災行政無線の放送内容の確認方法について",
+      "url": "https://www.city.uto.lg.jp/article/view/1302/10496.html",
+      "date": "2026-12-19",
+      "time": null,
+      "category": "その他",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261219-8dc1f532",
+      "archiveUrl": "official-articles/uto-20261219-8dc1f532.html"
+    },
+    {
       "title": "【受付期間延長】令和8年熊本地震営農再開支援事業に伴う事業要望調査の受付について",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036846/index.html",
       "date": "2026-12-18",
@@ -144,16 +154,6 @@ window.HOME_TOPICS = {
       "municipality": "菊池市",
       "archiveId": "kikuchi-20261218-cdf5cc43",
       "archiveUrl": "official-articles/kikuchi-20261218-cdf5cc43.html"
-    },
-    {
-      "title": "キーワードマッチ 2026年12月18日 「令和8年熊本地震」セーフティネット保証4号について",
-      "url": "https://www.city.uto.lg.jp/article/view/1114/16441.html",
-      "date": "2026-12-18",
-      "time": null,
-      "category": "その他",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261218-adf06c7c",
-      "archiveUrl": "official-articles/uto-20261218-adf06c7c.html"
     },
     {
       "title": "令和8年熊本地震に係る生活必需品の支給について",

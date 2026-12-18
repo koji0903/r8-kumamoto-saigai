@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T09:59:43.866Z",
+  "generatedAt": "2026-12-18T15:15:44.614Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 860,
-  "displayCandidateCount": 627,
-  "classifiedPageCount": 730,
+  "inputCount": 861,
+  "displayCandidateCount": 625,
+  "classifiedPageCount": 728,
   "categoryReport": {
     "home": {
-      "total": 184,
+      "total": 181,
       "high": 66,
-      "medium": 72,
+      "medium": 69,
       "low": 46
     },
     "money": {
@@ -19,10 +19,10 @@
       "low": 133
     },
     "documents": {
-      "total": 165,
+      "total": 164,
       "high": 45,
       "medium": 31,
-      "low": 89
+      "low": 88
     },
     "health_care": {
       "total": 68,
@@ -31,8 +31,8 @@
       "low": 0
     },
     "family_education": {
-      "total": 73,
-      "high": 13,
+      "total": 74,
+      "high": 14,
       "medium": 29,
       "low": 31
     },
@@ -49,8 +49,8 @@
       "low": 0
     },
     "daily_life": {
-      "total": 207,
-      "high": 52,
+      "total": 206,
+      "high": 51,
       "medium": 153,
       "low": 2
     }
@@ -137,8 +137,8 @@
       "fallback": true
     },
     "municipality_mashiki": {
-      "classified": 53,
-      "displayCandidates": 50,
+      "classified": 51,
+      "displayCandidates": 48,
       "fallback": true
     },
     "municipality_kosa": {
@@ -164,10 +164,10 @@
   },
   "confidence": {
     "high": 268,
-    "medium": 359,
+    "medium": 357,
     "low": 103
   },
-  "unclassifiedCount": 26,
+  "unclassifiedCount": 28,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -240,6 +240,16 @@
       "url": "https://www.city.uto.lg.jp/article/view/1306/1870.html"
     },
     {
+      "municipalityName": "宇土市",
+      "title": "防災行政無線の放送内容の確認方法について",
+      "url": "https://www.city.uto.lg.jp/article/view/1302/10496.html"
+    },
+    {
+      "municipalityName": "宇土市",
+      "title": "宇土市総合防災マップ（令和4年3月【改訂版】）",
+      "url": "https://www.city.uto.lg.jp/article/view/1302/5569.html"
+    },
+    {
       "municipalityName": "宇城市",
       "title": "【職員募集】令和8年熊本地震に伴う宇城市任期付職員（事務職）を募集します",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2645544"
@@ -300,13 +310,14 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 62,
+  "outOfScopeCount": 63,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 10,
     "facility_notice": 9,
     "assembly_petition": 1,
     "budget_notice": 3,
+    "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
     "index_page": 14,
@@ -387,6 +398,13 @@
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327251/index.html",
       "ruleId": "budget_notice",
       "ruleLabel": "補正予算・財政情報"
+    },
+    {
+      "municipalityName": "八代市",
+      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
+      "ruleId": "event_notice",
+      "ruleLabel": "行事の開催・延期"
     },
     {
       "municipalityName": "八代市",
@@ -889,7 +907,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_mashiki",
-      "count": 1
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",
