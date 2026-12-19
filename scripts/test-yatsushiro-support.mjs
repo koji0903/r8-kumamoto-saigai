@@ -100,4 +100,20 @@ assert.ok(thHtml.includes('yatsushiro-support.html'), 'temporary-housing.html �
 
 assert.ok(html.includes('municipalities.html?name=八代市'), '八代市総合ダッシュボードへの導線が必要です');
 
+const summary = fs.readFileSync(new URL('../priority-support-summary.html', import.meta.url), 'utf8');
+for (const page of [html, summary]) {
+  assert.doesNotMatch(page, /市内3仮置場|八代市は12月末|鏡支所で12月末/);
+  assert.ok(page.includes('2026年12月28日（月）まで。水処理センター西側と鏡支所の2か所'));
+  assert.ok(page.includes('2027年1月4日（月）以降は水処理センター西側のみで、公費解体に伴う片付けごみに限ります。公費解体撤去に関する申請書の写し'));
+}
+assert.ok(summary.includes('yatsushiro-support.html#waste') && html.includes('id="waste"'));
+assert.ok(html.includes('住民からの新規支援依頼は2027年1月8日（金）までです。ボランティア活動の終了日ではありません'));
+assert.ok(html.includes('要望調査は12月28日までです。'));
+assert.ok(html.includes('事業の申請期限は2027年2月26日（金）まで延長'));
+assert.ok(html.includes('tel:0965338773">個別給水 0965-33-8773'));
+assert.ok(html.includes('八代市環境課（<a href="tel:0965338773">0965-33-8773'));
+for (const source of ['kiji00324627', 'R08_saigai_vc_needs_kigen.html', 'kiji00327090', 'kiji00327288']) {
+  assert.ok(html.includes(source), source);
+}
+
 console.log(`八代市 被災者応援ガイド: ${items}制度 / ${cards}分野  / 詳細${detailCards}制度・金額・期限・条件・注意事項・窓口・一次資料・判定UI・自治体ナビ導線 OK`);
