@@ -5,6 +5,15 @@ window.HOME_TOPICS = {
   "siteTopics": [
     {
       "date": "2026-12-19",
+      "category": "宇土市",
+      "badge": "申請期限",
+      "title": "宇土市の公費解体は3月31日まで、自費解体の費用償還申請は12月28日まで",
+      "url": "uto-support.html#demolition-deadlines",
+      "targetPage": "uto-support.html",
+      "description": "自費解体は11月27日までの契約分が対象です。書類がそろわなくても先に申請し、不足書類は2月26日までに提出してください。復興支援室の受付時間と手続き別の直通電話も更新しました。"
+    },
+    {
+      "date": "2026-12-19",
       "category": "八代市",
       "badge": "搬入期限",
       "title": "八代市の災害ごみの一般搬入は12月28日まで。年明けは受入条件が変わります",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "demolition.html#deadlines",
       "targetPage": "demolition.html",
       "description": "嘉島町の申請相談と甲佐町の通常受付は12月25日まで。氷川町の窓口移転、菊陽町の申請と不足書類の期限、益城町のり災証明書の2次調査期限も掲載しています。"
-    },
-    {
-      "date": "2026-12-13",
-      "category": "住まい・解体",
-      "badge": "公費解体",
-      "title": "美里町・甲佐町の公費解体は12月25日（金）まで",
-      "url": "demolition.html",
-      "description": "美里町の申請は電話で事前予約が必要です。甲佐町の相談・申込窓口は水道管理センター（有安701）です。1月以降も受付できる条件と事前連絡先を掲載しました。",
-      "targetPage": "demolition.html"
     }
   ],
   "municipalityUpdates": [

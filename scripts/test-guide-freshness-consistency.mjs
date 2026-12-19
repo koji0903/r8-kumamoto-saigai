@@ -48,7 +48,8 @@ assert.ok(ukiDemHtml.includes("様式第10号") || ukiDemHtml.includes("様式10
 const utoHousingHtml = read("uto-housing.html");
 assert.ok(!utoHousingHtml.includes("10月31日（土）は開庁"), "uto-housing.html に過去の10月開庁表記が残っています");
 assert.ok(!utoHousingHtml.includes("10月27日（火）で終了予定"), "uto-housing.html に過去の10月終了予定表記が残っています");
-assert.ok(utoHousingHtml.includes("11/7・14・21・28"), "uto-housing.html に11月土曜開庁日程がありません");
+assert.ok(!utoHousingHtml.includes("11/7・14・21・28"), "uto-housing.html に11月の臨時開庁日程が残っています");
+assert.ok(utoHousingHtml.includes("平日 9:00〜12:00／13:00〜16:00") && utoHousingHtml.includes("土日・祝日はお休み"), "復興支援室の平日受付時間が必要です");
 assert.ok(utoHousingHtml.includes("令和10年") && utoHousingHtml.includes("1月27日"), "uto-housing.html に応急修理完了期限延長（令和10年1月27日）がありません");
 
 const utoRepairHtml = stripTags(read("uto-repair.html"));

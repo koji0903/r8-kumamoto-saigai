@@ -157,7 +157,7 @@ import { execFileSync } from 'node:child_process';
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'demolition-check-'));
 try {
   for (const file of ['tools/build-demolition.mjs', 'tools/demolition-procedures.mjs',
-    'sources/official/topics/latest-topics.json', 'demolition.html']) {
+    'sources/official/topics/latest-topics.json', 'demolition.html', 'uto-support.html']) {
     const target = path.join(temp, file);
     fs.mkdirSync(path.dirname(target), {recursive:true});
     fs.copyFileSync(file, target);
@@ -179,6 +179,15 @@ try {
   assert.equal(rebuilt.split('2027年1月15日').length - 1, 3);
   assert.doesNotMatch(rebuilt, /2027年1月8日/);
   assert.ok(rebuilt.includes('甲佐町水道管理センター'));
+  const readUtoDeadlines = () => fs.readFileSync(path.join(temp, 'uto-support.html'), 'utf8')
+    .split('<!-- UTO_DEADLINES_START -->')[1].split('<!-- UTO_DEADLINES_END -->')[0];
+  const initial = readUtoDeadlines();
+  assert.match(initial, /公費解体<\/strong>　2027年3月31日（水）までに申請/);
+  assert.match(initial, /2026年11月27日.*書類がそろわなくても.*2026年12月28日.*不足書類は2027年2月26日/);
+  fixture.municipalities.find(m => m.id === 'uto').procedures.public.deadline = '2027-04-01';
+  save();
+  build();
+  assert.equal(readUtoDeadlines(), initial.replace('2027年3月31日（水）', '2027年4月1日（木）'));
 } finally {
   fs.rmSync(temp,{recursive:true,force:true});
 }
@@ -201,3 +210,10 @@ for (const [page, count] of [[ukiHtml, 1], [html, 2]]) {
     assert.ok(warning.includes('https://www.city.uki.kumamoto.jp/toppage/important/2641256'));
   }
 }
+
+assert.ok(townRow('宇土市').includes('tel:0964276697'));
+assert.ok(!townRow('宇土市').includes('tel:0964276647'));
+const housingDesk = fs.readFileSync('uto-housing.html', 'utf8').split('id="counter"')[1].split('</section>')[0];
+assert.ok(housingDesk.includes('復興支援室'));
+assert.ok(housingDesk.includes('平日 9:00〜12:00／13:00〜16:00'));
+assert.match(housingDesk, /公費解体.*?tel:0964276697">0964-27-6697.*?応急修理.*?tel:0964276647">0964-27-6647/);

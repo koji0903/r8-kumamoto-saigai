@@ -18,7 +18,7 @@
  *   node tools/build-demolition.mjs --check  # 差分検査
  */
 
-import { renderProcedures } from "./demolition-procedures.mjs";
+import { displayDate, renderProcedures } from "./demolition-procedures.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -395,6 +395,23 @@ ${cards}
         console.log(`${page.file} を更新しました。`);
       }
     }
+  }
+
+  // 宇土市の総合ガイドにも、比較表と同じ手続き別の期限を表示する。
+  const uto = demolitionData.municipalities.find(m => m.id === "uto");
+  const { public: publicApp, contract, refund, refundDocs } = uto.procedures;
+  const supportPath = join(ROOT, "uto-support.html");
+  const support = await readFile(supportPath, "utf8");
+  const marker = /<!-- UTO_DEADLINES_START -->[\s\S]*?<!-- UTO_DEADLINES_END -->/;
+  if (!marker.test(support)) throw new Error("宇土市総合ガイドの期限欄がありません");
+  const updatedSupport = support.replace(marker, () => `<!-- UTO_DEADLINES_START -->
+              <div><strong>公費解体</strong>　${publicApp.deadline ? displayDate(publicApp.deadline) + "までに申請。" : "申請期限は公式窓口へ確認。"}</div>
+              <div style="margin-top:.6em"><strong>自費解体の費用償還</strong>　${contract.deadline ? displayDate(contract.deadline) + "までに契約した分が対象。" : "契約期限は公式窓口へ確認。"}${esc(refund.note || "")}<strong>${refund.deadline ? displayDate(refund.deadline) + "までに申請。" : "申請期限は公式窓口へ確認。"}</strong>${refundDocs.deadline ? "不足書類は" + displayDate(refundDocs.deadline) + "までに提出してください。" : "不足書類の提出期限は公式窓口へ確認。"}</div>
+              <small>当日整理券制・事前予約不要。<a href="${esc(uto.officialUrl)}">宇土市公式の申請案内 ↗</a>（${esc(uto.checked.replaceAll("-", "/"))}確認）</small>
+            <!-- UTO_DEADLINES_END -->`);
+  if (updatedSupport !== support) {
+    individualChanged = true;
+    if (!checkOnly) await writeFile(supportPath, updatedSupport);
   }
 
   if (checkOnly) {

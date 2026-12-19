@@ -14,7 +14,7 @@ export function procedures(m) {
   }));
 }
 
-function displayDate(date) {
+export function displayDate(date) {
   const day = new Date(date + 'T00:00:00Z');
   if (day.toISOString().slice(0,10) !== date) throw new Error('日付を確認してください ' + date);
   return new Intl.DateTimeFormat('ja-JP', {timeZone:'Asia/Tokyo',dateStyle:'long'}).format(day)

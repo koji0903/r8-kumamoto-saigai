@@ -238,16 +238,16 @@ window.DEMOLITION_DATA = {
       "damageCriteria": "全壊〜半壊",
       "statusLabel": "整理券制",
       "statusSub": "事前予約不要・平日",
-      "desk": "市役所1階 すまいの相談窓口",
+      "desk": "復興支援室（市役所1階 市民交流スペース）",
       "phones": [
         {
-          "display": "0964-27-6647",
-          "tel": "0964276647"
+          "display": "0964-27-6697",
+          "tel": "0964276697"
         }
       ],
-      "phoneNote": null,
+      "phoneNote": "公費解体直通・平日9:00〜12:00／13:00〜16:00（祝日を除く）",
       "officialUrl": "https://www.city.uto.lg.jp/article/view/1307/16892.html",
-      "checked": "2026-11-19",
+      "checked": "2026-12-19",
       "guide": "uto-demolition.html",
       "procedures": {
         "public": {
@@ -258,7 +258,8 @@ window.DEMOLITION_DATA = {
           "deadline": "2026-11-27"
         },
         "refund": {
-          "deadline": "2026-12-28"
+          "deadline": "2026-12-28",
+          "note": "書類がそろわなくても先に申請できます。"
         },
         "refundDocs": {
           "deadline": "2027-02-26"
