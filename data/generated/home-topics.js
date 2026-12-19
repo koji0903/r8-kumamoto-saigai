@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-18T17:02:57.521Z",
-  "officialCheckedAt": "12/19 02:02",
+  "retrievedAt": "2026-12-19T15:14:55.702Z",
+  "officialCheckedAt": "12/20 00:14",
   "siteTopics": [
     {
       "date": "2026-12-19",
@@ -96,6 +96,26 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "【令和8年熊本地震】罹災証明書および被災証明書の発行について(12月18日受付終了)",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/77/23149.html",
+      "date": "2026-12-20",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "上天草市",
+      "archiveId": "kamiamakusa-20261220-d450d008",
+      "archiveUrl": "official-articles/kamiamakusa-20261220-d450d008.html"
+    },
+    {
+      "title": "2026年12月19日 令和8年熊本地震 関連情報 （12月19日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-19",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261219-7912efae",
+      "archiveUrl": "official-articles/uki-20261219-7912efae.html"
+    },
+    {
       "title": "防災行政無線の放送内容の確認方法について",
       "url": "https://www.city.uto.lg.jp/article/view/1302/10496.html",
       "date": "2026-12-19",
@@ -124,16 +144,6 @@ window.HOME_TOPICS = {
       "municipality": "八代市",
       "archiveId": "yatsushiro-20261218-bad1de7e",
       "archiveUrl": "official-articles/yatsushiro-20261218-bad1de7e.html"
-    },
-    {
-      "title": "2026年12月18日 令和8年熊本地震 関連情報 （12月18日17時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-18",
-      "time": "17:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261218-7912efae",
-      "archiveUrl": "official-articles/uki-20261218-7912efae.html"
     },
     {
       "title": "【オンライン申請を再開しました】令和8年熊本地震災害義援金の配分について",
@@ -204,16 +214,6 @@ window.HOME_TOPICS = {
       "municipality": "熊本市",
       "archiveId": "kumamoto-20261216-758e71aa",
       "archiveUrl": "official-articles/kumamoto-20261216-758e71aa.html"
-    },
-    {
-      "title": "【訂正】年末年始のごみ・し尿収集の日程について",
-      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23927.html",
-      "date": "2026-12-15",
-      "time": null,
-      "category": "ごみ・生活",
-      "municipality": "上天草市",
-      "archiveId": "kamiamakusa-20261215-a5f2d308",
-      "archiveUrl": "official-articles/kamiamakusa-20261215-a5f2d308.html"
     },
     {
       "title": "令和８年熊本地震に伴う固定資産の代替資産特例および減免のご案内",

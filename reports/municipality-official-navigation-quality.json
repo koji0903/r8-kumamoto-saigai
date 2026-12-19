@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T16:50:52.605Z",
+  "generatedAt": "2026-12-19T15:04:17.758Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 860,
+  "inputCount": 861,
   "displayCandidateCount": 625,
   "classifiedPageCount": 728,
   "categoryReport": {
@@ -310,13 +310,14 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 62,
+  "outOfScopeCount": 63,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 10,
     "facility_notice": 9,
     "assembly_petition": 1,
     "budget_notice": 3,
+    "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
     "index_page": 14,
@@ -397,6 +398,13 @@
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327251/index.html",
       "ruleId": "budget_notice",
       "ruleLabel": "補正予算・財政情報"
+    },
+    {
+      "municipalityName": "八代市",
+      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
+      "ruleId": "event_notice",
+      "ruleLabel": "行事の開催・延期"
     },
     {
       "municipalityName": "八代市",
@@ -610,7 +618,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月18日 令和8年熊本地震 関連情報 （12月18日17時00分更新）",
+      "title": "2026年12月19日 令和8年熊本地震 関連情報 （12月19日8時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -839,7 +847,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 6
+      "count": 5
     },
     {
       "code": "HTTP_404_CANDIDATE",
