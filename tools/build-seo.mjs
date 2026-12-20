@@ -558,7 +558,8 @@ for (const file of files) {
   const pageTitle = title.split("｜")[0];
   const robots = excluded.has(file) ? "noindex,follow" : "index,follow,max-image-preview:large";
   const fileDate = lastModified(file, original);
-  const publishedDate = getFileFirstDate(file) || fileDate;
+  // 浅い履歴での公開ビルドでもトップページの初回公開日を維持する。
+  const publishedDate = file === "index.html" ? "2026-08-05" : getFileFirstDate(file) || fileDate;
   const jsonLd = buildStructuredData(file, pageTitle, description, canonical, publishedDate, fileDate, image, stripSeo(original));
   const tags = [
     `<link rel="canonical" href="${canonical}">`,

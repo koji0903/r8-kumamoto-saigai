@@ -156,6 +156,7 @@ function hubLike(url) {
   return /(?:\/category\/list\/|\/list\d+\.html|\/new(?:_list)?\.html|\/q\/new\.html)/iu.test(new URL(url).pathname);
 }
 const OFFICIAL_URL_OVERRIDES = new Map([
+  ["https://www.city.uki.kumamoto.jp/resource.php?e=cff674c1324dd97934a6b9673ad2855338b3d94eb7afdb1b382456f0545d11ef7c615902eccb54c0199afa4ee04400f3", "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2624365"],
   ["https://www.city.uki.kumamoto.jp/kurashi/kankyo/gomi/2641256", "https://www.city.uki.kumamoto.jp/toppage/important/2641256"],
   ["https://www.city.uki.kumamoto.jp/toppage/important/2515854", "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2515854"]
 ]);

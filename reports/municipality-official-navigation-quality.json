@@ -2,9 +2,9 @@
   "generatedAt": "2026-12-19T15:04:17.758Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 861,
+  "inputCount": 860,
   "displayCandidateCount": 625,
-  "classifiedPageCount": 728,
+  "classifiedPageCount": 727,
   "categoryReport": {
     "home": {
       "total": 181,
@@ -13,10 +13,10 @@
       "low": 46
     },
     "money": {
-      "total": 278,
+      "total": 277,
       "high": 60,
       "medium": 85,
-      "low": 133
+      "low": 132
     },
     "documents": {
       "total": 164,
@@ -92,7 +92,7 @@
       "fallback": true
     },
     "municipality_uki": {
-      "classified": 106,
+      "classified": 105,
       "displayCandidates": 91,
       "fallback": true
     },
@@ -165,7 +165,7 @@
   "confidence": {
     "high": 268,
     "medium": 357,
-    "low": 103
+    "low": 102
   },
   "unclassifiedCount": 28,
   "unclassifiedItems": [
@@ -777,7 +777,7 @@
     "non_official_url": 1,
     "past_disaster_excluded": 1
   },
-  "warningCount": 30,
+  "warningCount": 51,
   "warnings": [
     {
       "code": "HTTP_404_CANDIDATE",
@@ -790,6 +790,11 @@
       "count": 1
     },
     {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_kumamoto",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
       "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_yatsushiro",
       "message": "継続回数を確認後に表示除外を判断してください"
@@ -798,6 +803,11 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yatsushiro",
       "count": 1
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_yatsushiro",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -810,6 +820,11 @@
       "count": 1
     },
     {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_minamata",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
       "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_yamaga",
       "message": "継続回数を確認後に表示除外を判断してください"
@@ -820,6 +835,11 @@
       "count": 2
     },
     {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_yamaga",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
       "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_kikuchi",
       "message": "継続回数を確認後に表示除外を判断してください"
@@ -828,6 +848,16 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
       "count": 2
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_kikuchi",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_uto",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -838,6 +868,11 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kamiamakusa",
       "count": 1
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_kamiamakusa",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -850,6 +885,11 @@
       "count": 5
     },
     {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_uki",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
       "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_amakusa",
       "message": "継続回数を確認後に表示除外を判断してください"
@@ -860,6 +900,21 @@
       "count": 2
     },
     {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_amakusa",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_koshi",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_misato",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
       "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_ozu",
       "message": "継続回数を確認後に表示除外を判断してください"
@@ -868,6 +923,11 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_ozu",
       "count": 1
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_ozu",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -880,6 +940,11 @@
       "count": 1
     },
     {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_kikuyo",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
       "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_nishihara",
       "message": "継続回数を確認後に表示除外を判断してください"
@@ -888,6 +953,16 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_nishihara",
       "count": 1
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_nishihara",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_mifune",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -900,6 +975,11 @@
       "count": 1
     },
     {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_kashima",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
       "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_mashiki",
       "message": "継続回数を確認後に表示除外を判断してください"
@@ -908,6 +988,11 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_mashiki",
       "count": 1
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_mashiki",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -920,6 +1005,11 @@
       "count": 17
     },
     {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_kosa",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
       "code": "HTTP_404_CANDIDATE",
       "municipalityId": "municipality_hikawa",
       "message": "継続回数を確認後に表示除外を判断してください"
@@ -928,8 +1018,23 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
       "count": 4
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_hikawa",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_ashikita",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
+    },
+    {
+      "code": "STALE_RETRIEVAL",
+      "municipalityId": "municipality_tsunagi",
+      "checkedAt": "2026-12-19T15:04:17.758Z"
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 728
+  "previousClassifiedPageCount": 727
 }

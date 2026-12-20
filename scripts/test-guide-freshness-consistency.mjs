@@ -144,3 +144,8 @@ for (const page of [
 }
 
 console.log(`ガイドページ横断最新性・整合性テスト OK（監視台帳 ${watchConfig.targets.length}件・参照基準バー37ページ網羅・横断チェック完了）`);
+
+for (const page of ["uki-support.html", "uki-living-support.html"]) {
+  assert.ok(!read(page).includes("resource.php?e=cff674c1324"), page + " に旧PDFへの直リンクがあります");
+}
+assert.ok(watchConfig.targets.some(t => t.id === "uki-temp-housing" && t.url.endsWith("/2663173")));
