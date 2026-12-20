@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-19T15:14:55.702Z",
-  "officialCheckedAt": "12/20 00:14",
+  "retrievedAt": "2026-12-20T15:30:15.826Z",
+  "officialCheckedAt": "12/21 00:30",
   "siteTopics": [
     {
       "date": "2026-12-20",
@@ -96,6 +96,36 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "date": "2026-12-21",
+      "time": "00:00",
+      "category": "その他",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261221-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261221-bad1de7e.html"
+    },
+    {
+      "title": "サイトの使い方",
+      "url": "https://www.city.uto.lg.jp/article/list/1280.html",
+      "date": "2026-12-21",
+      "time": null,
+      "category": "その他",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261221-ac1b6341",
+      "archiveUrl": "official-articles/uto-20261221-ac1b6341.html"
+    },
+    {
+      "title": "【令和8年熊本地震】被災住宅相談会を開催します",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/sumai/2634401",
+      "date": "2026-12-21",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261221-3610bcf3",
+      "archiveUrl": "official-articles/uki-20261221-3610bcf3.html"
+    },
+    {
       "title": "【令和8年熊本地震】罹災証明書および被災証明書の発行について(12月18日受付終了)",
       "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/77/23149.html",
       "date": "2026-12-20",
@@ -106,26 +136,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kamiamakusa-20261220-d450d008.html"
     },
     {
-      "title": "2026年12月19日 令和8年熊本地震 関連情報 （12月19日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-19",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261219-7912efae",
-      "archiveUrl": "official-articles/uki-20261219-7912efae.html"
-    },
-    {
-      "title": "防災行政無線の放送内容の確認方法について",
-      "url": "https://www.city.uto.lg.jp/article/view/1302/10496.html",
-      "date": "2026-12-19",
-      "time": null,
-      "category": "その他",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261219-8dc1f532",
-      "archiveUrl": "official-articles/uto-20261219-8dc1f532.html"
-    },
-    {
       "title": "【受付期間延長】令和8年熊本地震営農再開支援事業に伴う事業要望調査の受付について",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036846/index.html",
       "date": "2026-12-18",
@@ -134,16 +144,6 @@ window.HOME_TOPICS = {
       "municipality": "氷川町",
       "archiveId": "hikawa-20261218-425e281a",
       "archiveUrl": "official-articles/hikawa-20261218-425e281a.html"
-    },
-    {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-18",
-      "time": "17:00",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261218-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261218-bad1de7e.html"
     },
     {
       "title": "【オンライン申請を再開しました】令和8年熊本地震災害義援金の配分について",

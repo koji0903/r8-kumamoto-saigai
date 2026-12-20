@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-19T15:16:41.403Z",
+  "generatedAt": "2026-12-20T15:30:44.698Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-19T15:04:17.758Z",
-    "inputCount": 861,
+    "generatedAt": "2026-12-20T15:19:02.709Z",
+    "inputCount": 863,
     "classifiedPageCount": 728,
     "displayCandidateCount": 625,
     "deltaFromPrevious": {
-      "inputCount": 1,
+      "inputCount": 2,
       "classifiedPageCount": 0,
-      "unclassifiedCount": 0
+      "unclassifiedCount": 2
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 105,
+      "ageHours": 130,
       "limitHours": 336
     }
   },
@@ -36,7 +36,7 @@
         "fallback": true
       },
       "municipality_yatsushiro": {
-        "classified": 148,
+        "classified": 149,
         "displayCandidates": 121,
         "fallback": true
       },
@@ -66,7 +66,7 @@
         "fallback": true
       },
       "municipality_uki": {
-        "classified": 106,
+        "classified": 105,
         "displayCandidates": 91,
         "fallback": true
       },
@@ -138,22 +138,22 @@
     },
     "categoryReport": {
       "home": {
-        "total": 181,
+        "total": 182,
         "high": 66,
         "medium": 69,
-        "low": 46
+        "low": 47
       },
       "money": {
-        "total": 278,
+        "total": 277,
         "high": 60,
         "medium": 85,
-        "low": 133
+        "low": 132
       },
       "documents": {
-        "total": 164,
+        "total": 165,
         "high": 45,
         "medium": 31,
-        "low": 88
+        "low": 89
       },
       "health_care": {
         "total": 68,
@@ -191,7 +191,7 @@
       "medium": 357,
       "low": 103
     },
-    "unclassifiedCount": 28,
+    "unclassifiedCount": 30,
     "excludedCount": 42,
     "overrideCount": 2
   },
@@ -293,7 +293,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yatsushiro",
-      "count": 1
+      "count": 2
     },
     {
       "code": "HTTP_404_CANDIDATE",

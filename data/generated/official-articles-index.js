@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261218-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261218-bad1de7e.html",
+    "id": "yatsushiro-20261221-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261221-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-18",
-    "retrievedAt": "2026-12-18T02:52:16.631Z"
+    "date": "2026-12-21",
+    "retrievedAt": "2026-12-20T15:30:23.231Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -2175,5 +2175,21 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "上天草市",
     "date": "2026-12-20",
     "retrievedAt": "2026-12-19T15:15:04.181Z"
+  },
+  "https://www.city.uto.lg.jp/article/list/1280.html": {
+    "id": "uto-20261221-ac1b6341",
+    "htmlPath": "official-articles/uto-20261221-ac1b6341.html",
+    "title": "サイトの使い方",
+    "municipality": "宇土市",
+    "date": "2026-12-21",
+    "retrievedAt": "2026-12-20T15:30:24.526Z"
+  },
+  "https://www.city.uki.kumamoto.jp/kurashi/sumai/2634401": {
+    "id": "uki-20261221-3610bcf3",
+    "htmlPath": "official-articles/uki-20261221-3610bcf3.html",
+    "title": "【令和8年熊本地震】被災住宅相談会を開催します",
+    "municipality": "宇城市",
+    "date": "2026-12-21",
+    "retrievedAt": "2026-12-20T15:30:26.463Z"
   }
 };
