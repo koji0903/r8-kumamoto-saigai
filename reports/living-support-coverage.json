@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-20T16:27:19+09:00",
+  "generatedAt": "2026-12-21T08:14:00+09:00",
   "municipalities": [
     {
       "id": "uto",
@@ -21,12 +21,20 @@
       "page": "uki-living-support.html",
       "cardCount": 56,
       "candidateCount": 47,
-      "listedCount": 35,
+      "listedCount": 34,
       "siblingCount": 0,
       "knownCount": 11,
       "indexErrors": [],
       "unlisted": [],
-      "staleCandidates": []
+      "staleCandidates": [
+        {
+          "title": "小規模事業者持続化補助金に係る証明書の発行（令和8年10月27日）",
+          "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/shokogyo/2650036",
+          "coverage": "unlisted",
+          "reason": "",
+          "status": 404
+        }
+      ]
     },
     {
       "id": "hikawa",
@@ -68,22 +76,15 @@
       "staleCandidates": []
     }
   ],
-  "deadLinks": [
-    {
-      "page": "uki-living-support.html",
-      "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/shokogyo/2650036",
-      "status": 404,
-      "error": ""
-    }
-  ],
+  "deadLinks": [],
   "blockedLinks": [],
   "indexErrorDetails": [],
   "summary": {
     "cardCount": 330,
     "unlistedCount": 0,
-    "deadLinkCount": 1,
+    "deadLinkCount": 0,
     "blockedLinkCount": 0,
     "indexErrorCount": 0,
-    "staleCandidateCount": 0
+    "staleCandidateCount": 1
   }
 }
