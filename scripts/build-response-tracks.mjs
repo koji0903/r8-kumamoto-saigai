@@ -86,11 +86,12 @@ for (const [name, cert] of Object.entries(hq.certification || {})) {
   }
 }
 
-// 災害VC：火の国会議の一覧（最後に掲載された回を使う）
-const vcMeetings = minutes.meetings.filter(meeting => meeting.sections.some(section => section.vcTable));
+// 災害VC：開所日を掲載した最後の一覧を参照。年末の活動予定などの表は除く。
+const hasOpeningDates = section => section.vcTable?.rows.some(row => /\d{1,2}\/\d{1,2}\s*開所/.test(row.status));
+const vcMeetings = minutes.meetings.filter(meeting => meeting.sections.some(hasOpeningDates));
 const vcMeeting = vcMeetings.at(-1);
 if (vcMeeting) {
-  const table = vcMeeting.sections.find(section => section.vcTable).vcTable;
+  const table = vcMeeting.sections.find(hasOpeningDates).vcTable;
   for (const row of table.rows || []) {
     // 「7/29開所・8/10活動開始」から2つの節目を取り出す
     const opened = row.status.match(/(\d{1,2}\/\d{1,2})\s*開所/);

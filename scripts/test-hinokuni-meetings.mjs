@@ -80,3 +80,33 @@ for (const [number, date, total] of [[543, "2026-11-24", 39], [544, "2026-12-01"
   assert.ok(Object.values(window.REPORT_DATA).some(items => Array.isArray(items)
     && items.some(item => item.meeting === number && item.pdf === entry.pdf && item.date === date)));
 }
+
+const latestRecord = window.MINUTES_DATA.meetings.find(m => m.meeting === 546);
+assert.equal(latestRecord.date, "2026-12-15");
+assert.equal(latestRecord.series, 55);
+assert.equal(latestRecord.pages, 21);
+assert.equal(latestRecord.disasterDay, 141);
+assert.deepEqual(latestRecord.attendance, { onsite: 12, online: 21, total: 33 });
+const groups546 = latestRecord.sections.flatMap(s => s.groups);
+assert.ok(groups546.every(g => g.page >= 1 && g.page <= latestRecord.pages && g.items.length));
+for (const theme of window.MINUTES_DATA.themes) assert.ok(groups546.some(g => g.theme === theme.key), theme.key);
+const table546 = latestRecord.sections.find(s => s.key === "vc").vcTable;
+assert.equal(table546.page, 7);
+assert.deepEqual(table546.rows.map(row => row.name), ["八代市", "宇土市", "宇城市", "氷川町"]);
+const vc546 = JSON.stringify(table546);
+assert.match(vc546, /宇城市.*12月は活動休止中/);
+assert.match(vc546, /宇土市.*随時型/);
+assert.doesNotMatch(JSON.stringify(latestRecord), /zoom\.us|パスコード|ミーティングID/);
+for (const [number, evacuees, shelters] of [[545, 685, 17], [546, 638, 16]]) {
+  const m = window.MINUTES_DATA.meetings.find(entry => entry.meeting === number);
+  const rows = window.REPORT_DATA.days.filter(day => day.meeting === number);
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].date, m.date);
+  assert.equal(rows[0].pdf, m.pdf);
+  assert.equal(rows[0].stats.evacuees, evacuees);
+  assert.equal(rows[0].stats.shelters, shelters);
+  assert.ok(fs.existsSync(path.join(root, m.pdf)) && html.includes(encodeURI(m.pdf)));
+}
+assert.ok(topics.some(item => item.url === "meetings.html?meeting=546"));
+assert.ok(read("volunteer-centers.html").includes(encodeURI(latestRecord.pdf) + "#page=7"));
+console.log("火の国会議第545・546回の日々の記録、全分野・PDF・災害VCの出典 OK");

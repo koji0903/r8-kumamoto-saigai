@@ -37,7 +37,9 @@ for (const milestone of milestones) {
 }
 // 罹災証明と災害VCは実日付が取れるはずの流れ
 assert.ok(milestones.some(item => item.trackId === "certificate"), "罹災証明の実日付を取り込めていません");
-assert.ok(milestones.some(item => item.trackId === "volunteer"), "災害VCの実日付を取り込めていません");
+const vcMilestones = milestones.filter(item => item.trackId === "volunteer");
+assert.ok(vcMilestones.length >= 19, "活動予定の追加で過去の災害VCの開所・活動開始日が欠落しています");
+assert.ok(vcMilestones.every(item => !item.source.url.includes("546回.pdf")), "第546回の活動予定は開所日の出典ではありません");
 assert.ok(data.sources?.certificate?.url, "罹災証明の節目の出典URLが必要です");
 
 // 発信と節目を混ぜないこと
