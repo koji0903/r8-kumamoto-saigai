@@ -334,7 +334,7 @@
   box-shadow: 0 3px 6px rgba(0,0,0,0.05);
 }
 
-.doc-card h4 {
+.doc-card :is(h4,h3) {
   margin: 0 0 8px;
   font-size: 17px;
   color: var(--r-ink);

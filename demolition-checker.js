@@ -93,7 +93,7 @@
           "自治体ごとの契約締切日および申請締切日を必ずご確認ください。",
           "自治体の事前届出・事前相談が必須となっている場合があります。着工前に窓口へ確認してください。"
         ],
-        link: ["#demolition-self", "自費解体の注意点と必要書類を見る →"]
+        link: [document.getElementById("self-demolition") ? "#self-demolition" : "#demolition-self", "自費解体の注意点と必要書類を見る →"]
       };
     }
 

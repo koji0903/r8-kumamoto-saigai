@@ -95,6 +95,9 @@ const specialImages = new Map([
   ["yatsushiro-well-repair.html", "/ogp-yatsushiro-well-repair.png"]
 ]);
 const checkOnly = process.argv.includes("--check");
+execFileSync(process.execPath, ["tools/build-hq-page-data.mjs", ...(checkOnly ? ["--check"] : [])], {
+  cwd: root, stdio: "inherit"
+});
 const stale = [];
 const todayInJapan = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(new Date());
 

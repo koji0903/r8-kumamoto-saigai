@@ -10,8 +10,9 @@ assert.equal(config.outputDirectory, ".", "公開HTMLがあるリポジトリ直
 assert.equal(typeof pkg.scripts?.build, "string", "package.jsonにbuildスクリプトが必要です");
 assert.deepEqual(
   config.redirects,
-  [{ source: "/municipality-updates.html", destination: "/municipalities.html?tab=updates", permanent: true }],
-  "旧自治体更新ページは検索重複を避けるため恒久リダイレクトしてください"
+  [{ source: "/index.html", destination: "/", permanent: true },
+   { source: "/municipality-updates.html", destination: "/municipalities.html?tab=updates", permanent: true }],
+  "トップページと旧自治体更新ページは検索重複を避けるため恒久リダイレクトしてください"
 );
 
 console.log("Vercel: 静的サイト / buildコマンド / 出力先ルート / 恒久リダイレクト OK");

@@ -666,7 +666,7 @@
     }
     const body = [...grouped].map(([id, blocks]) => `
       <div class="hq-record-theme tone-${esc(id)}">
-        <b>${esc(themeLabel(id))}</b>
+        <h3>${esc(themeLabel(id))}</h3>
         ${blocks.map(block => `
           <div class="hq-block">
             <h4>${esc(block.title)}</h4>

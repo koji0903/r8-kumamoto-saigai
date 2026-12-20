@@ -607,7 +607,7 @@
   border-radius: 10px;
 }
 
-.sim-result-card h4 {
+.sim-result-card :is(h4,h3) {
   margin: 0 0 10px;
   font-size: 15px;
   font-weight: 900;

@@ -245,7 +245,7 @@
 .hq-record-figures dd small { font-size: 13px; font-weight: 400; color: var(--hq-muted); margin-left: 2px; }
 
 .hq-record-theme { margin: 0 0 26px; }
-.hq-record-theme > b { display: inline-block; font-size: 13.5px; color: #fff; background: var(--tone); border-radius: 999px; padding: 5px 14px; margin-bottom: 14px; }
+.hq-record-theme > h3 { margin-top:0; display: inline-block; font-size: 13.5px; color: #fff; background: var(--tone); border-radius: 999px; padding: 5px 14px; margin-bottom: 14px; }
 .hq-record-empty, .hq-record-page { font-size: 13px; color: var(--hq-muted); margin: 0 0 12px; }
 .hq-record-links { margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 16px; }
 .hq-record-links a { font-size: 14.5px; font-weight: 700; color: #0f766e; min-height: 44px; display: inline-flex; align-items: center; }

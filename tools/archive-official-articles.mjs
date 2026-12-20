@@ -412,7 +412,7 @@ function renderArticleHtml(article) {
   </main>
 
   <footer class="site-footer"></footer>
-  <script src="../org-site.js?v=20260907-2"></script>
+  <script src="../org-site.js?v=20261221-1"></script>
 </body>
 </html>
 `;
@@ -428,7 +428,7 @@ function renderArchiveIndexHtml(articles) {
 
   const muniCardsHtml = Object.entries(muniGroups).map(([muni, items]) => `
     <section class="muni-archive-group" id="muni-${esc(MUNI_KEYS[muni] || 'other')}">
-      <h3>${esc(muni)} （${items.length}件）</h3>
+      <h2>${esc(muni)} （${items.length}件）</h2>
       <div class="archive-list">
         ${items.map(item => `
           <div class="archive-item">
@@ -436,9 +436,9 @@ function renderArchiveIndexHtml(articles) {
               <time datetime="${esc(item.date)}">${esc(item.date)}</time>
               <span class="category-tag">${esc(item.category || "公式発表")}</span>
             </div>
-            <h4>
+            <h3>
               <a href="${esc(item.id)}.html">${esc(item.title)}</a>
-            </h4>
+            </h3>
             <div class="item-ext">
               <a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" title="自治体元リンク">公式元ページ ↗</a>
             </div>
@@ -526,14 +526,14 @@ function renderArchiveIndexHtml(articles) {
     .muni-jump-btn { font-size: 0.85rem; font-weight: 700; color: #0f766e; background: #f0fdfa; border: 1px solid #ccfbf1; padding: 0.3rem 0.65rem; border-radius: 4px; text-decoration: none; }
     .muni-jump-btn:hover { background: #0f766e; color: #ffffff; }
     .muni-archive-group { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.5rem; margin-bottom: 1.75rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
-    .muni-archive-group h3 { font-size: 1.25rem; font-weight: 800; color: #0f172a; margin: 0 0 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid #f1f5f9; display: flex; align-items: center; justify-content: space-between; }
+    .muni-archive-group h2 { font-size: 1.25rem; font-weight: 800; color: #0f172a; margin: 0 0 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid #f1f5f9; display: flex; align-items: center; justify-content: space-between; }
     .archive-list { display: flex; flex-direction: column; gap: 0.85rem; }
     .archive-item { display: flex; flex-direction: column; gap: 0.25rem; padding-bottom: 0.85rem; border-bottom: 1px dashed #e2e8f0; }
     .archive-item:last-child { border-bottom: none; padding-bottom: 0; }
     .item-meta { display: flex; align-items: center; gap: 0.5rem; font-size: 0.82rem; color: #64748b; }
-    .archive-item h4 { font-size: 1.02rem; font-weight: 700; margin: 0; line-height: 1.4; }
-    .archive-item h4 a { color: #0284c7; text-decoration: none; }
-    .archive-item h4 a:hover { text-decoration: underline; color: #0369a1; }
+    .archive-item h3 { font-size: 1.02rem; font-weight: 700; margin: 0; line-height: 1.4; }
+    .archive-item h3 a { color: #0284c7; text-decoration: none; }
+    .archive-item h3 a:hover { text-decoration: underline; color: #0369a1; }
     .item-ext { font-size: 0.8rem; }
     .item-ext a { color: #64748b; text-decoration: none; }
     .item-ext a:hover { text-decoration: underline; }
@@ -565,7 +565,7 @@ function renderArchiveIndexHtml(articles) {
   </main>
 
   <footer class="site-footer"></footer>
-  <script src="../org-site.js?v=20260907-2"></script>
+  <script src="../org-site.js?v=20261221-1"></script>
 </body>
 </html>
 `;

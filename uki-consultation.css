@@ -327,7 +327,7 @@
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
 }
 
-.nav-box h4 {
+.nav-box :is(h4,h3) {
   font-size: 16px;
   font-weight: 700;
   margin: 0 0 8px;

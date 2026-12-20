@@ -404,12 +404,12 @@ window.DEMOLITION_DATA = {
         },
         "contract": {
           "deadline": "2026-09-30",
-          "url": "https://www.town.mashiki.lg.jp/kiji0038215/index.html",
+          "url": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
           "checked": "2026-12-13"
         },
         "refund": {
           "deadline": "2026-12-18",
-          "url": "https://www.town.mashiki.lg.jp/kiji0038215/index.html",
+          "url": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
           "checked": "2026-12-13"
         },
         "damage": {

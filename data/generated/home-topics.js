@@ -4,6 +4,15 @@ window.HOME_TOPICS = {
   "officialCheckedAt": "12/21 00:30",
   "siteTopics": [
     {
+      "date": "2026-12-21",
+      "category": "サイト更新",
+      "badge": "改善",
+      "title": "自治体の公式発表アーカイブから保存記事を開けるようにしました",
+      "url": "official-articles/index.html",
+      "targetPage": "official-articles/index.html",
+      "description": "市町村別の一覧から保存記事に進むリンクを修正し、仮設住宅やり災証明書などの案内先も更新しました。"
+    },
+    {
       "date": "2026-12-20",
       "category": "氷川町",
       "badge": "更新",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "meetings.html?meeting=546",
       "targetPage": "meetings.html",
       "description": "12月15日、県内の避難所は前回から47人減の638人。宇城市での訪問と寝具の支援、氷川町の入浴支援、4市町の災害ボランティアの年末年始の対応をまとめました。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "事業者支援",
-      "badge": "期限延長",
-      "title": "宇土市・八代市のセーフティネット保証4号の認定申請は2027年3月17日まで",
-      "url": "uto-handbook.html#p-sn4",
-      "targetPage": "uto-handbook.html",
-      "description": "金融機関または信用保証協会への保証申込みは認定日から30日以内です。宇土市の復興支援室の平日受付時間と年末年始の閉庁日も更新しました。"
     }
   ],
   "municipalityUpdates": [

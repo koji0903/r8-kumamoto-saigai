@@ -26,7 +26,7 @@
         </div>
         <div class="sim-result-grid">
           <div class="sim-result-card" style="grid-column: 1 / -1;">
-            <h4>ご注意・別の支援策の検討</h4>
+            <h3>ご注意・別の支援策の検討</h3>
             <p>本補助金は「小規模事業者」を対象としています。従業員数が商業・サービス業（宿泊・娯楽除く）で5人、その他の業種で20人を超える場合は、小規模事業者持続化補助金の対象外となります。</p>
             <p><strong>次のステップ：</strong>中規模・中小企業向けの「なりわい再建支援補助金」など、他の災害支援制度が活用できる可能性があります。宇土市役所 商工振興係（0964-27-3328）または熊本県産業復興相談センターへご相談ください。</p>
           </div>
@@ -44,7 +44,7 @@
         </div>
         <div class="sim-result-grid">
           <div class="sim-result-card" style="grid-column: 1 / -1;">
-            <h4>要件のご確認</h4>
+            <h3>要件のご確認</h3>
             <p>本補助金（災害支援枠）は、令和8年熊本地震により事業用資産に損壊を受けた事業者（直接被害）、または地震に起因して売上が20%以上減少した事業者（間接被害）が対象です。</p>
             <p>通常の販路開拓等を支援する一般型の持続化補助金など、別枠の公募をご確認ください。</p>
           </div>
@@ -91,14 +91,14 @@
       </div>
       <div class="sim-result-grid">
         <div class="sim-result-card">
-          <h4>自治体（宇土市）で事前に取得する書類</h4>
+          <h3>自治体（宇土市）で事前に取得する書類</h3>
           <ul>
             <li><strong>${requiredProof}</strong></li>
             <li>※宇土市役所（経済部・税務課・防災関連窓口）で発行申請を行ってください。</li>
           </ul>
         </div>
         <div class="sim-result-card">
-          <h4>公募申請に必須の書類</h4>
+          <h3>公募申請に必須の書類</h3>
           <ul>
             <li>応募対象者確認シート</li>
             <li>様式1（交付申請書）</li>
@@ -109,7 +109,7 @@
           </ul>
         </div>
         <div class="sim-result-card" style="grid-column: 1 / -1; background: #fffbeb; border-color: #fcd34d;">
-          <h4 style="color: #b45309;">今すぐ行うべきアクション</h4>
+          <h3 style="color: #b45309;">今すぐ行うべきアクション</h3>
           <ol style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.65; color: #78350f;">
             <li>宇土市商工会（<strong>0964-22-5555</strong>）へ事前相談の電話予約を入れる。</li>
             <li>経営計画書（様式2）の骨子を作成する（被害状況、復旧・販路開拓計画、必要な設備見積り）。</li>

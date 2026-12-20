@@ -30,6 +30,7 @@ const HTML_PATH = join(ROOT, "risai-certificate.html");
 
 const checkOnly = process.argv.includes("--check");
 const OFFICIAL_URL_OVERRIDES = new Map([
+  ["https://www.vill.nishihara.kumamoto.jp/kiji0032045/index.html", "https://www.vill.nishihara.kumamoto.jp/kiji0032063/index.html"],
   ["https://www.city.uki.kumamoto.jp/toppage/important/2515854", "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2515854"]
 ]);
 
@@ -120,7 +121,9 @@ ${risaiData.alerts.map(a => `            <li><b>${esc(a.muni)}：</b>${a.text}</
 
   // 3. タイムラインHTML
   const cardsHtml = sortedUpdates.map(item => {
-    const art = archiveIndex[item.url];
+    // 甲佐町の同じ記事に複数のカテゴリURLがあり、現在は両方とも公開終了。
+    const savedOnly = item.url === "https://www.town.kosa.lg.jp/q/aview/101/13690.html";
+    const art = archiveIndex[savedOnly ? item.url.replace("/101/", "/51/") : item.url];
     const currentOfficialUrl = OFFICIAL_URL_OVERRIDES.get(item.url) || item.url;
     const targetUrl = art ? art.htmlPath : currentOfficialUrl;
     const isArchived = Boolean(art);
@@ -132,9 +135,9 @@ ${risaiData.alerts.map(a => `            <li><b>${esc(a.muni)}：</b>${a.text}</
             ${isArchived ? '<span class="portal-update-archive-badge" title="リンク切れ防止のためサイト内に全文保存済み">保存済</span>' : ""}
           </div>
           <h3 class="portal-update-title">
-            <a href="${esc(targetUrl)}"${isArchived ? "" : ' target="_blank" rel="noopener"'}>${esc(item.title)} <span aria-hidden="true">${isArchived ? "→" : "↗"}</span></a>
+            <a href="${esc(targetUrl)}"${isArchived ? "" : ' target="_blank" rel="noopener"'}>${esc(item.title) + (savedOnly ? "（保存版・現在の受付は町に要確認）" : "")} <span aria-hidden="true">${isArchived ? "→" : "↗"}</span></a>
           </h3>
-          ${isArchived ? `          <div class="portal-update-sublink">
+          ${isArchived && !savedOnly ? `          <div class="portal-update-sublink">
             <small><a href="${esc(currentOfficialUrl)}" target="_blank" rel="noopener">自治体公式の現行案内 ↗</a></small>
           </div>` : ""}
         </article>`;
