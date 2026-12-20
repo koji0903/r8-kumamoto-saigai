@@ -94,7 +94,7 @@ assert.ok(html.includes('id="p-shizei"') && html.includes('id="p-kaigo-hokenryo"
 // ---- 期限のある制度 ---------------------------------------------------------
 const withDeadline = cards.filter(card => card.includes('data-deadline="1"')).length;
 assert.equal(withDeadline, 11, `期限があり受付中の制度は11件である必要があります（現在 ${withDeadline} 件。期限経過の1件を除く）`);
-for (const d of ["9月30日", "11月27日", "12月8日", "12月15日", "12月17日", "12月28日"]) {
+for (const d of ["9月30日", "11月27日", "12月8日", "12月15日", "2027年3月17日", "12月28日"]) {
   assert.ok(text.includes(d), `期限「${d}」の記載が必要です`);
 }
 assert.match(text, /11月27日（金）/, "住家の緊急修理の延長期限は令和8年11月27日（金）と表示する必要があります");
@@ -224,3 +224,13 @@ const disasterHtml = read("disaster.html");
 assert.ok(disasterHtml.includes("uto-handbook.html"), "disaster.html からの導線が必要です");
 
 console.log("宇土市 被災者支援制度ハンドブック検索ガイド: 全69制度・11分野・判定53件・期限・申請不要・連絡先・絞り込み・導線 OK");
+
+assert.doesNotMatch(html, /12月17日|yatsushiro-safetynet4.html|11月〜土曜|土日祝も9:00|11月以降、土日祝/);
+assert.ok(html.includes('/1114/16441.html') && html.includes('認定日から30日以内'));
+assert.ok(html.includes('#認定申請2027年3月17日まで'));
+for (const label of ['住まいの相談は市役所1階へ', '条件を減らすか', '住宅修繕・再建支援の相談', 'まず相談したいとき']) {
+  const index = html.indexOf(label);
+  assert.ok(index >= 0, label);
+  const guidance = html.slice(index, index + 500);
+  assert.ok(guidance.includes('平日9:00〜12:00／13:00〜16:00') && guidance.includes('市役所は12月29日〜1月3日閉庁'), label);
+}

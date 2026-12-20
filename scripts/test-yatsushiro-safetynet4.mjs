@@ -26,7 +26,9 @@ for (const url of officialUrls) {
 // 2. 重要な制度数値（保証割合・限度額・期間・要件・電話番号）の検査
 assert.ok(html.includes("100％") || html.includes("100%"), "保証割合100%の記載が必要です");
 assert.ok(html.includes("8,000万円") || html.includes("8000万円"), "無担保8,000万円別枠の記載が必要です");
-assert.ok(html.includes("令和8年12月17日"), "八代市指定期間（令和8年12月17日）の記載が必要です");
+assert.equal(html.split("2027年3月17日（水）").length - 1, 3);
+assert.doesNotMatch(html, /12月17日|発行日から30|交付日から/);
+assert.ok(html.includes("認定日から30日以内") && html.includes("kanpo.go.jp/20261217/") && html.includes(".pdf#page=5"));
 assert.ok(html.includes("30日間") || html.includes("30日"), "認定書有効期間30日間の記載が必要です");
 assert.ok(html.includes("20％") || html.includes("20%"), "売上減少要件20%以上の記載が必要です");
 assert.ok(html.includes("0965-33-8513"), "商工政策課の電話番号が必要です");

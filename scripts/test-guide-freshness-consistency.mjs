@@ -19,7 +19,10 @@ for (const [label, content] of [
   assert.ok(!content.includes("入場券制"), `${label} に廃止済みの「入場券制」が残っています`);
   assert.ok(!content.includes("宇土市・宇城市は9月末まで"), `${label} に古い受入期間表記が残っています`);
   assert.ok(content.includes("KIREKAのみ"), `${label} に宇土市KIREKA一本化の最新運用がありません`);
-  assert.ok(content.includes("11/25まで"), `${label} に宇城市稲川グラウンド11/25期限がありません`);
+  assert.ok(!content.includes("稲川グラウンドのみ11/25まで") && !content.includes("宇城市（稲川グラウンド）は11月25日まで"));
+  assert.ok(content.includes("宇城市：一般受入は11/25終了。対象世帯の特別開場は12/21・22・23・25、搬入許可証の申請は12/24まで。"));
+  assert.ok(content.includes("一般受入は11/25終了。対象世帯の特別開場は12/21・22・23・25、搬入許可証の申請は12/24まで。品目ごとに搬入先が異なります。"));
+  assert.ok(content.includes("uki-support.html#cleanup"));
 }
 
 // 2. 公費解体・自費解体 (sources/demolition-data.json / demolition.html / 個別ガイド)
@@ -60,7 +63,8 @@ assert.ok(utoWasteHtml.includes("10月20日") && utoWasteHtml.includes("KIREKA�
 assert.ok(utoWasteHtml.includes("搬入許可証"), "uto-waste.html に搬入許可証の記載がありません");
 
 const utoHandbookHtml = stripTags(read("uto-handbook.html"));
-assert.ok(utoHandbookHtml.includes("土曜日のみ開庁"), "uto-handbook.html に11月以降の土曜のみ開庁注記がありません");
+assert.ok(!utoHandbookHtml.includes("土曜日のみ開庁"), "宇土市の11月の臨時開庁案内が残っています");
+assert.ok(utoHandbookHtml.includes("平日9:00〜12:00／13:00〜16:00") && utoHandbookHtml.includes("市役所は12月29日〜1月3日閉庁"), "復興支援室の受付時間・年末年始の閉庁日が必要です");
 assert.ok(utoHandbookHtml.includes("11月27日まで"), "uto-handbook.html に自費解体契約期限（11月27日）注記がありません");
 assert.ok(utoHandbookHtml.includes("環境再生センターKIREKA") && utoHandbookHtml.includes("10月20日で閉鎖"), "uto-handbook.html に災害ごみ仮置場閉鎖・KIREKA一本化の注記がありません");
 assert.ok(utoHandbookHtml.includes("修理完了・完了報告書等の提出 令和8年11月27日"), "uto-handbook.html に住家の緊急修理の延長期限（11月27日）がありません");
