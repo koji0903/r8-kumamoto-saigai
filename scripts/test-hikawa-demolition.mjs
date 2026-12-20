@@ -12,7 +12,8 @@ const shown = `${html}\n${js}`;
 // ---- 出典・自治体 -----------------------------------------------------------
 assert.equal(data.municipality, "氷川町", "自治体名は氷川町である必要があります");
 assert.ok(html.includes(data.officialUrl), "氷川町公式ページへのリンクが必要です");
-assert.match(text, /竜北体育センター/, "受付場所（竜北体育センター）の記載が必要です");
+assert.match(text, /氷川町役場2階 大会議室/);
+assert.doesNotMatch(html, /竜北体育センター|島地651|土日祝日も受付/);
 
 // ---- 電話番号 ---------------------------------------------------------------
 for (const tel of data.phones.reservation) {
@@ -23,9 +24,10 @@ const inquiryClean = data.phones.inquiry.replaceAll("-", "");
 assert.ok(html.includes(`tel:${inquiryClean}`), `問合せ電話番号 ${data.phones.inquiry} の発信リンクがありません`);
 
 // ---- 受付ルール・注意点 -----------------------------------------------------
-assert.match(text, /完全電話予約制|完全予約制/, "完全予約制の明記が必要です");
+assert.match(text, /初回は電話予約制/);
 assert.match(text, /解体工事の日程ではありません|解体工事の実施日/, "予約は書類提出日であり工事日ではない注意が必要です");
-assert.match(text, /土日祝日も受付/, "土日祝対応の案内が必要です");
+assert.match(text, /月〜土曜受付/);
+assert.doesNotMatch(js + JSON.stringify(data.reception), /竜北体育センター|島地651|土日祝も対応|土日祝日も受付/);
 
 // ---- 判定対象 ---------------------------------------------------------------
 for (const criteria of data.eligibility.damageCriteria) {

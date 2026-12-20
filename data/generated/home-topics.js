@@ -5,6 +5,69 @@ window.HOME_TOPICS = {
   "siteTopics": [
     {
       "date": "2026-12-20",
+      "category": "氷川町",
+      "badge": "更新",
+      "title": "公費・自費解体の申請先は氷川町役場2階の大会議室です",
+      "url": "hikawa-demolition.html",
+      "targetPage": "hikawa-demolition.html",
+      "description": "12月1日からの受付場所と地図、月曜から土曜の受付時間、公費解体書類を再提出する場合の案内を更新しました。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "氷川町",
+      "badge": "更新",
+      "title": "障害福祉サービス等の利用料免除は令和9年2月分まで延長",
+      "url": "hikawa-living-support.html",
+      "targetPage": "hikawa-living-support.html",
+      "description": "対象となる方は事業所に口頭で申告してください。町税・保険料の減免案内も追加しました。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "宇城市",
+      "badge": "更新",
+      "title": "医療費の免除期間と保育料・住民税・固定資産税の減免案内を更新",
+      "url": "uki-living-support.html",
+      "targetPage": "uki-living-support.html",
+      "description": "医療費は令和9年2月診療分まで。保育料や税の申請期限と必要な手続きを確認できます。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "宇城市",
+      "badge": "更新",
+      "title": "営農再開支援の申請締切を追加",
+      "url": "uki-einou-saikai.html",
+      "targetPage": "uki-einou-saikai.html",
+      "description": "ハード事業の第4回は令和9年1月29日、第5回は2月26日の各17時締切です。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "八代市",
+      "badge": "更新",
+      "title": "井戸の水質検査費補助と被災者応援ガイド第11版を案内",
+      "url": "yatsushiro-living-support.html",
+      "targetPage": "yatsushiro-living-support.html",
+      "description": "地震の影響で井戸水を検査した方の補助額と年度末の申請期限を掲載しました。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "宇土市",
+      "badge": "更新",
+      "title": "後期高齢者医療保険料の減免手続きを追記",
+      "url": "uto-support.html",
+      "targetPage": "uto-support.html",
+      "description": "住家被害に応じた減免割合と、転入などで申請が必要になる場合を案内しています。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "熊本市",
+      "badge": "更新",
+      "title": "住家のり災証明書で申出書が不要な期間を更新",
+      "url": "kumamoto-support.html",
+      "targetPage": "kumamoto-support.html",
+      "description": "令和8年熊本地震が原因の場合、令和9年3月31日まで申出書の提出は不要です。"
+    },
+    {
+      "date": "2026-12-20",
       "category": "宇城市",
       "badge": "更新",
       "title": "宇城市の支援制度資料と応急住宅の案内先を更新",
@@ -29,69 +92,6 @@ window.HOME_TOPICS = {
       "url": "uto-handbook.html#p-sn4",
       "targetPage": "uto-handbook.html",
       "description": "金融機関または信用保証協会への保証申込みは認定日から30日以内です。宇土市の復興支援室の平日受付時間と年末年始の閉庁日も更新しました。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "宇城市",
-      "badge": "特別開場",
-      "title": "宇城市の災害ごみ特別開場は12月21・22・23・25日。品目別の搬入先をご確認ください",
-      "url": "uki-support.html#cleanup",
-      "targetPage": "uki-support.html",
-      "description": "対象世帯の搬入許可証の申請は12月24日までです。家電4品目と布団・ソファなどの搬入先、罹災証明等の新規窓口受付期限と年末年始の休みを掲載しました。"
-    },
-    {
-      "date": "2026-12-19",
-      "category": "宇土市",
-      "badge": "申請期限",
-      "title": "宇土市の公費解体は3月31日まで、自費解体の費用償還申請は12月28日まで",
-      "url": "uto-support.html#demolition-deadlines",
-      "targetPage": "uto-support.html",
-      "description": "自費解体は11月27日までの契約分が対象です。書類がそろわなくても先に申請し、不足書類は2月26日までに提出してください。復興支援室の受付時間と手続き別の直通電話も更新しました。"
-    },
-    {
-      "date": "2026-12-19",
-      "category": "八代市",
-      "badge": "搬入期限",
-      "title": "八代市の災害ごみの一般搬入は12月28日まで。年明けは受入条件が変わります",
-      "url": "yatsushiro-support.html#waste",
-      "targetPage": "yatsushiro-support.html",
-      "description": "水処理センター西側と鏡支所の休場日、1月4日以降の搬入条件を掲載しました。災害ボランティアへの新規依頼期限、農業用機械・施設等の復旧支援の申請期限、個別給水の連絡先も更新しました。"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "宇城市",
-      "badge": "注意喚起",
-      "title": "宇城市の公費解体を装った振込要求にご注意ください",
-      "url": "uki-demolition.html#payment-warning",
-      "targetPage": "uki-demolition.html",
-      "description": "片付け費用などの前払いを求められても、その場で契約・振込をせず、宇城市の公費解体専用窓口（0964-27-7533）に確認してください。"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "八代市",
-      "badge": "補助額改正",
-      "title": "八代市の井戸水質検査費補助を更新しました",
-      "url": "yatsushiro-well-repair.html#water-test",
-      "targetPage": "yatsushiro-well-repair.html",
-      "description": "地震の影響で受けた一般的な11項目検査では、補助対象は1項目で合計2,000円です。7月28日以降の検査にさかのぼって申請できます。"
-    },
-    {
-      "date": "2026-12-16",
-      "category": "八代市",
-      "badge": "受取り条件変更",
-      "title": "八代市で12月18日から食料・飲料水の受取り条件が変わります",
-      "url": "yatsushiro-support.html#food-water",
-      "targetPage": "yatsushiro-support.html",
-      "description": "在宅避難者支援カードでの受取りは終了します。井戸の被害で今も水が使えず、調査または洗浄を申込み済みの方は、毎回、住家が一部損壊以上のり災証明書（写し可）と本人確認書類をご提示ください。"
-    },
-    {
-      "date": "2026-12-16",
-      "category": "宇土市",
-      "badge": "出典の移転に追従",
-      "title": "宇土市 被災者支援制度ハンドブック 検索ガイドの出典を、市の新しい掲載ページとPDFへ張り直しました",
-      "url": "uto-handbook.html",
-      "targetPage": "uto-handbook.html",
-      "description": "宇土市のハンドブックは「令和8年熊本地震」の総合記事から専用記事（【令和8年熊本地震】被災者支援制度ハンドブック）へ移り、原本PDFのURLも差し替わっていました。旧PDFは404、旧記事は本文が空になっていたため、当ガイドは出典を失った状態でした。新しい掲載ページとPDFへ張り直したうえで、全69制度のカードから原本の該当ページ（PDFの該当枚数）を直接開けるようにしています。基準日は令和8年9月24日現在のままですが、原本は10月7日に再発行されており、災害援護資金の貸付に申請期限（令和8年11月2日）が追記されたほか、国民年金保険料の猶予・医療機関等の受診の窓口が市民保険課 国保年金係（直通0964-27-3312）に訂正されていました。これらを反映し、市の記事で番号を確認したうえで担当課の電話番号一覧も修正しています。"
     }
   ],
   "municipalityUpdates": [

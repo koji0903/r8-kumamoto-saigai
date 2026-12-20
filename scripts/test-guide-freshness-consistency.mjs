@@ -108,8 +108,8 @@ assert.ok(hikawaDemHtml.includes("月〜土曜受付（日曜・祝日除く）"
 assert.ok(!hikawaDemHtml.includes("土日祝日も受付中"), "hikawa-demolition.html に11月以降と異なる土日祝受付表記が残っています");
 
 const yatsushiroLivingHtml = stripTags(read("yatsushiro-living-support.html"));
-assert.ok(yatsushiroLivingHtml.includes("被災者応援ガイドブック第10版"), "yatsushiro-living-support.html に公式第10版表記がありません");
-assert.ok(yatsushiroLivingHtml.includes("全59制度"), "yatsushiro-living-support.html に第10版の制度数がありません");
+assert.ok(yatsushiroLivingHtml.includes("被災者応援ガイドブック第11版"), "yatsushiro-living-support.html に公式第11版表記がありません");
+assert.ok(yatsushiroLivingHtml.includes("全59制度"), "yatsushiro-living-support.html に第11版の制度数がありません");
 assert.ok(!yatsushiroLivingHtml.includes("全58制度の対象・金額・期限・条件・相談先を完全網羅"), "yatsushiro-living-support.html に第8版由来の完全網羅表現が残っています");
 
 // 5. 熊本市 支援ガイド
@@ -149,3 +149,15 @@ for (const page of ["uki-support.html", "uki-living-support.html"]) {
   assert.ok(!read(page).includes("resource.php?e=cff674c1324"), page + " に旧PDFへの直リンクがあります");
 }
 assert.ok(watchConfig.targets.some(t => t.id === "uki-temp-housing" && t.url.endsWith("/2663173")));
+
+for (const [page, claims] of Object.entries({
+  "uto-support.html": ["1018/16830.html"],
+  "uki-living-support.html": ["2666105", "2654249", "2652528", "2647579", "令和9年2月診療分", "令和9年2月サービス利用分"],
+  "hikawa-living-support.html": ["kiji0036802", "kiji0036918", "令和9年2月サービス利用分"],
+  "yatsushiro-living-support.html": ["kiji00327518", "1井戸につき年2回"],
+  "uki-einou-saikai.html": ["令和9年1月29日", "令和9年2月26日", "第6回の締切は未定"],
+  "yatsushiro-well-repair.html": ["令和9年1月4日以降は平日のみ"],
+  "kumamoto-support.html": ["令和9年3月31日まで申出書が不要"]
+})) {
+  for (const claim of claims) assert.ok(read(page).includes(claim), page + " の案内を確認してください " + claim);
+}
