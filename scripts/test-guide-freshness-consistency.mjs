@@ -11,6 +11,15 @@ console.log("ガイドページ横断最新性・整合性テスト開始");
 // 1. 主要支援制度まとめ (priority-support-summary.html / sources/priority-support-matrix.json)
 const priorityMatrix = read("sources/priority-support-matrix.json");
 const priorityHtml = read("priority-support-summary.html");
+assert.ok(!priorityHtml.includes("すまい再建支援室"));
+const utoContact = priorityHtml.split('<h3>宇土市</h3>').at(-1).split("</article>")[0];
+for (const text of [
+  "復興支援室（市役所1階・市民交流スペース）", "平日9:00〜12:00／13:00〜16:00",
+  '住まい相談：<a href="tel:0964276647">0964-27-6647</a>',
+  '公費解体：<a href="tel:0964276697">0964-27-6697</a>',
+  "令和8年12月29日〜令和9年1月3日閉庁", "1018/16522.html", "広報うと12月号"
+]) assert.ok(utoContact.includes(text), "比較ページの宇土市窓口に必要な情報がありません " + text);
+assert.doesNotMatch(utoContact, /土日祝も対応|16:30/);
 for (const [label, content] of [
   ["sources/priority-support-matrix.json", priorityMatrix],
   ["priority-support-summary.html", priorityHtml]

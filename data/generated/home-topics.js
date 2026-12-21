@@ -5,6 +5,15 @@ window.HOME_TOPICS = {
   "siteTopics": [
     {
       "date": "2026-12-21",
+      "category": "宇土市",
+      "badge": "更新",
+      "title": "5市町比較ガイドの宇土市復興支援室の窓口案内を更新",
+      "url": "priority-support-summary.html#contacts-title",
+      "targetPage": "priority-support-summary.html",
+      "description": "市役所1階の受付時間は平日9時〜12時・13時〜16時です。住まい相談と公費解体の直通番号、12月29日〜1月3日の閉庁日を掲載しました。"
+    },
+    {
+      "date": "2026-12-21",
       "category": "サイト更新",
       "badge": "改善",
       "title": "自治体の公式発表アーカイブから保存記事を開けるようにしました",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "uki-support.html",
       "targetPage": "uki-support.html",
       "description": "市の制度概要PDFが開けないため、掲載ページに案内しています。建設型応急住宅の募集終了とみなし仮設の案内も確認できます。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "火の国会議",
-      "badge": "議事録",
-      "title": "第546回火の国会議｜在宅避難者の冬支度と地域支え合いセンターへの引き継ぎ",
-      "url": "meetings.html?meeting=546",
-      "targetPage": "meetings.html",
-      "description": "12月15日、県内の避難所は前回から47人減の638人。宇城市での訪問と寝具の支援、氷川町の入浴支援、4市町の災害ボランティアの年末年始の対応をまとめました。"
     }
   ],
   "municipalityUpdates": [

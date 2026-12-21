@@ -13,9 +13,19 @@
     {
       "key": "uto",
       "name": "宇土市",
-      "phone": "0964-22-1111",
-      "hours": "9:00〜16:30（土日祝も対応）",
-      "desk": "宇土市 すまい再建支援室（市役所1階 市民交流スペース）",
+      "phone": "0964-27-6647",
+      "phoneLabel": "住まい相談",
+      "additionalPhones": [
+        {
+          "label": "公費解体",
+          "phone": "0964-27-6697"
+        }
+      ],
+      "hours": "平日9:00〜12:00／13:00〜16:00",
+      "desk": "宇土市 復興支援室（市役所1階・市民交流スペース）",
+      "closure": "市役所は令和8年12月29日〜令和9年1月3日閉庁です。",
+      "closureUrl": "https://www.city.uto.lg.jp/d?q=6c8d6375bc15c1abc4f807e6a73e567c.pdf#page=1",
+      "closureSource": "広報うと12月号（PDF）",
       "guideUrl": "uto-housing.html",
       "officialUrl": "https://www.city.uto.lg.jp/article/view/1018/16522.html"
     },
@@ -100,7 +110,7 @@
         },
         "uto": {
           "status": "active",
-          "desc": "法・県支援適用。すまい再建支援室受付。",
+          "desc": "法・県支援適用。復興支援室受付。",
           "link": "uto-housing.html",
           "linkText": "宇土市住まいガイド →"
         },
@@ -144,7 +154,7 @@
         },
         "uto": {
           "status": "guide",
-          "desc": "最大75.7万円。すまい再建支援室受付。",
+          "desc": "最大75.7万円。復興支援室受付。",
           "link": "uto-repair.html",
           "linkText": "宇土市応急修理ガイド →"
         },
@@ -188,7 +198,7 @@
         },
         "uto": {
           "status": "guide",
-          "desc": "家賃補助・遡及契約。すまい再建支援室。",
+          "desc": "家賃補助・遡及契約。復興支援室。",
           "link": "uto-housing.html#rental",
           "linkText": "宇土市住まいガイド →"
         },

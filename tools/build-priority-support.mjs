@@ -193,11 +193,20 @@ function generateContactsSection(matrix) {
     lines.push('          <article class="contact-card">');
     lines.push(`            <h3>${muni.name}</h3>`);
     lines.push(`            <p class="contact-desk">${muni.desk}</p>`);
-    lines.push(`            <p class="contact-phone">電話：<a href="tel:${muni.phone.replace(/[^0-9]/g, "")}">${muni.phone}</a></p>`);
+    const phones = [{ label: muni.phoneLabel || "電話", phone: muni.phone }, ...(muni.additionalPhones || [])];
+    for (const { label, phone } of phones) {
+      lines.push(`            <p class="contact-phone">${label}：<a href="tel:${phone.replace(/[^0-9]/g, "")}">${phone}</a></p>`);
+    }
     lines.push(`            <p class="contact-hours">受付：${muni.hours}</p>`);
+    if (muni.closure) {
+      lines.push(`            <p class="contact-hours">${muni.closure}</p>`);
+    }
     lines.push('            <div class="contact-links">');
     lines.push(`              <a href="${muni.guideUrl}">${muni.name}支援ガイド →</a>`);
     lines.push(`              <a href="${muni.officialUrl}" target="_blank" rel="noopener">${muni.name}公式窓口案内 ↗</a>`);
+    if (muni.closureUrl) {
+      lines.push(`              <a href="${muni.closureUrl}" target="_blank" rel="noopener">${muni.closureSource} ↗</a>`);
+    }
     lines.push('            </div>');
     lines.push('          </article>');
   }
