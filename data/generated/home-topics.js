@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-21T11:17:08.724Z",
-  "officialCheckedAt": "12/21 20:17",
+  "retrievedAt": "2026-12-21T18:20:27.337Z",
+  "officialCheckedAt": "12/22 03:20",
   "siteTopics": [
     {
       "date": "2026-12-21",

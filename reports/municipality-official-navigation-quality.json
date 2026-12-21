@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-21T11:06:20.295Z",
+  "generatedAt": "2026-12-21T18:09:21.390Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 868,
-  "displayCandidateCount": 629,
-  "classifiedPageCount": 734,
+  "inputCount": 867,
+  "displayCandidateCount": 628,
+  "classifiedPageCount": 733,
   "categoryReport": {
     "home": {
-      "total": 185,
+      "total": 184,
       "high": 66,
       "medium": 73,
-      "low": 46
+      "low": 45
     },
     "money": {
       "total": 280,
@@ -19,8 +19,8 @@
       "low": 134
     },
     "documents": {
-      "total": 165,
-      "high": 45,
+      "total": 164,
+      "high": 44,
       "medium": 30,
       "low": 90
     },
@@ -127,8 +127,8 @@
       "fallback": true
     },
     "municipality_mifune": {
-      "classified": 19,
-      "displayCandidates": 12,
+      "classified": 18,
+      "displayCandidates": 11,
       "fallback": true
     },
     "municipality_kashima": {
@@ -163,7 +163,7 @@
     }
   },
   "confidence": {
-    "high": 270,
+    "high": 269,
     "medium": 359,
     "low": 105
   },
@@ -941,5 +941,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 727
+  "previousClassifiedPageCount": 734
 }

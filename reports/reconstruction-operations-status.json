@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-21T11:17:44.285Z",
+  "generatedAt": "2026-12-21T18:21:00.746Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-21T11:06:20.295Z",
-    "inputCount": 868,
-    "classifiedPageCount": 734,
-    "displayCandidateCount": 629,
+    "generatedAt": "2026-12-21T18:09:21.390Z",
+    "inputCount": 867,
+    "classifiedPageCount": 733,
+    "displayCandidateCount": 628,
     "deltaFromPrevious": {
-      "inputCount": 5,
-      "classifiedPageCount": 7,
-      "unclassifiedCount": -2
+      "inputCount": -1,
+      "classifiedPageCount": -1,
+      "unclassifiedCount": 0
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 7,
       "limitHours": 336
     }
   },
@@ -101,8 +101,8 @@
         "fallback": true
       },
       "municipality_mifune": {
-        "classified": 19,
-        "displayCandidates": 12,
+        "classified": 18,
+        "displayCandidates": 11,
         "fallback": true
       },
       "municipality_kashima": {
@@ -138,10 +138,10 @@
     },
     "categoryReport": {
       "home": {
-        "total": 185,
+        "total": 184,
         "high": 66,
         "medium": 73,
-        "low": 46
+        "low": 45
       },
       "money": {
         "total": 280,
@@ -150,8 +150,8 @@
         "low": 134
       },
       "documents": {
-        "total": 165,
-        "high": 45,
+        "total": 164,
+        "high": 44,
         "medium": 30,
         "low": 90
       },
@@ -187,7 +187,7 @@
       }
     },
     "confidence": {
-      "high": 270,
+      "high": 269,
       "medium": 359,
       "low": 105
     },
