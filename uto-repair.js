@@ -49,7 +49,7 @@
         (result.docs?`<div class="check-docs"><b>申込みに必要な書類</b><ol>${result.docs.map(d=>`<li>${d}</li>`).join("")}</ol></div>`:"")+
         (result.notes?`<ul class="check-notes">${result.notes.map(n=>`<li>${n}</li>`).join("")}</ul>`:"")+
         (result.link?`<a class="waste-button secondary" href="${result.link[0]}">${result.link[1]}</a>`:"")+
-        `<p class="check-contact">相談：すまい再建支援室 <a href="tel:0964276647">0964-27-6647</a></p></article>`;
+        `<p class="check-contact">相談：復興支援室 <a href="tel:0964276647">0964-27-6647</a></p></article>`;
     }
     qBox.querySelectorAll("button").forEach(b=>b.onclick=()=>{answers[b.dataset.q]=b.dataset.v;renderCheck()});
   };

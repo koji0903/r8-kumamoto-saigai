@@ -7,6 +7,15 @@ window.HOME_TOPICS = {
       "date": "2026-12-21",
       "category": "宇土市",
       "badge": "更新",
+      "title": "住宅の応急修理と広報うと臨時号に復興支援室の現在の連絡先を掲載",
+      "url": "uto-bulletin.html#current-desk",
+      "targetPage": "uto-bulletin.html",
+      "description": "住まい相談と公費解体の直通番号、平日の受付時間、年末年始の閉庁日を掲載しました。8月の広報紙に載った当時の窓口と区別しています。"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "宇土市",
+      "badge": "更新",
       "title": "5市町比較ガイドの宇土市復興支援室の窓口案内を更新",
       "url": "priority-support-summary.html#contacts-title",
       "targetPage": "priority-support-summary.html",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "kumamoto-support.html",
       "targetPage": "kumamoto-support.html",
       "description": "令和8年熊本地震が原因の場合、令和9年3月31日まで申出書の提出は不要です。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "宇城市",
-      "badge": "更新",
-      "title": "宇城市の支援制度資料と応急住宅の案内先を更新",
-      "url": "uki-support.html",
-      "targetPage": "uki-support.html",
-      "description": "市の制度概要PDFが開けないため、掲載ページに案内しています。建設型応急住宅の募集終了とみなし仮設の案内も確認できます。"
     }
   ],
   "municipalityUpdates": [

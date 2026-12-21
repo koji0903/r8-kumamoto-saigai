@@ -11,7 +11,12 @@ import fs from "node:fs";
 
 const read = file => fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
 const data = JSON.parse(read("data/reconstruction/uto-bulletin-vol1.json"));
-const html = read("uto-bulletin.html");
+// 紙面の照合対象から、出典付きの現行窓口案内だけを分離する。
+const page = read("uto-bulletin.html");
+const current = page.match(/<aside [^>]*id="current-desk"[^>]*>[\s\S]*?<\/aside>/)?.[0];
+assert.ok(current?.includes("総務部 復興支援室"));
+assert.deepEqual([...current.matchAll(/href="tel:(\d+)"/g)].map(m => m[1]), ["0964276647", "0964276697"]);
+const html = page.replace(current, "");
 const bulletinCss = read("uto-bulletin.css");
 const text = html.replace(/<script\b[\s\S]*?<\/script>/gi, " ").replace(/<style\b[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
