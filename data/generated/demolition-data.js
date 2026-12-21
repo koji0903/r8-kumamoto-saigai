@@ -4,8 +4,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-21T02:48:06.189Z",
-    "officialCheckedAt": "12/21 11:48"
+    "retrievedAt": "2026-12-21T11:17:08.724Z",
+    "officialCheckedAt": "12/21 20:17"
   },
   "alerts": [
     "kashima",
@@ -39,6 +39,26 @@ window.DEMOLITION_DATA = {
     }
   ],
   "recentOfficialUpdates": [
+    {
+      "municipality": "上天草市",
+      "date": "2026-12-21",
+      "time": null,
+      "title": "熊本地震に伴う解体工事等に便乗した不審な勧誘にご注意ください",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23961.html",
+      "category": "その他",
+      "archiveId": "kamiamakusa-20261221-14324be3",
+      "archiveUrl": "official-articles/kamiamakusa-20261221-14324be3.html"
+    },
+    {
+      "municipality": "合志市",
+      "date": "2026-12-14",
+      "time": null,
+      "title": "令和8年熊本地震で被災した家屋等の解体・撤去（公費解体）について",
+      "url": "https://www.city.koshi.lg.jp/kiji00325787/index.html",
+      "category": "その他",
+      "archiveId": "koshi-20261214-2c6d646e",
+      "archiveUrl": "official-articles/koshi-20261214-2c6d646e.html"
+    },
     {
       "municipality": "山鹿市",
       "date": "2026-12-10",
@@ -178,26 +198,6 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null
-    },
-    {
-      "municipality": "氷川町",
-      "date": "2026-10-26",
-      "time": "17:40",
-      "title": "【令和8年熊本地震】被災家屋の解体・撤去に伴う浄化槽の手続きについて",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036865/index.html",
-      "category": "その他",
-      "archiveId": "hikawa-20261026-cf66038b",
-      "archiveUrl": "official-articles/hikawa-20261026-cf66038b.html"
-    },
-    {
-      "municipality": "甲佐町",
-      "date": "2026-10-11",
-      "time": null,
-      "title": "被災家屋等の公費解体について",
-      "url": "https://www.town.kosa.lg.jp/q/aview/182/13632.html",
-      "category": "その他",
-      "archiveId": "kosa-20261130-ec745517",
-      "archiveUrl": "official-articles/kosa-20261130-ec745517.html"
     }
   ],
   "municipalities": [

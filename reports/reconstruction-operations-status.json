@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-21T02:48:41.231Z",
+  "generatedAt": "2026-12-21T11:17:44.285Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-21T02:35:19.855Z",
-    "inputCount": 863,
-    "classifiedPageCount": 727,
-    "displayCandidateCount": 623,
+    "generatedAt": "2026-12-21T11:06:20.295Z",
+    "inputCount": 868,
+    "classifiedPageCount": 734,
+    "displayCandidateCount": 629,
     "deltaFromPrevious": {
-      "inputCount": 0,
-      "classifiedPageCount": -1,
-      "unclassifiedCount": 1
+      "inputCount": 5,
+      "classifiedPageCount": 7,
+      "unclassifiedCount": -2
     }
   },
   "freshness": {
@@ -31,8 +31,8 @@
     "municipalityFallbackRate": "21/21",
     "municipalityReport": {
       "municipality_kumamoto": {
-        "classified": 70,
-        "displayCandidates": 61,
+        "classified": 69,
+        "displayCandidates": 60,
         "fallback": true
       },
       "municipality_yatsushiro": {
@@ -66,8 +66,8 @@
         "fallback": true
       },
       "municipality_uki": {
-        "classified": 106,
-        "displayCandidates": 91,
+        "classified": 105,
+        "displayCandidates": 90,
         "fallback": true
       },
       "municipality_amakusa": {
@@ -76,8 +76,8 @@
         "fallback": true
       },
       "municipality_koshi": {
-        "classified": 1,
-        "displayCandidates": 1,
+        "classified": 10,
+        "displayCandidates": 9,
         "fallback": true
       },
       "municipality_misato": {
@@ -138,27 +138,27 @@
     },
     "categoryReport": {
       "home": {
-        "total": 182,
+        "total": 185,
         "high": 66,
-        "medium": 70,
+        "medium": 73,
         "low": 46
       },
       "money": {
-        "total": 276,
+        "total": 280,
         "high": 60,
-        "medium": 83,
-        "low": 133
+        "medium": 86,
+        "low": 134
       },
       "documents": {
         "total": 165,
-        "high": 44,
-        "medium": 31,
+        "high": 45,
+        "medium": 30,
         "low": 90
       },
       "health_care": {
-        "total": 68,
+        "total": 67,
         "high": 22,
-        "medium": 46,
+        "medium": 45,
         "low": 0
       },
       "family_education": {
@@ -168,30 +168,30 @@
         "low": 31
       },
       "work_business": {
-        "total": 79,
-        "high": 21,
+        "total": 80,
+        "high": 22,
         "medium": 58,
         "low": 0
       },
       "agriculture_fishery": {
-        "total": 20,
+        "total": 21,
         "high": 4,
-        "medium": 16,
+        "medium": 17,
         "low": 0
       },
       "daily_life": {
-        "total": 206,
-        "high": 51,
-        "medium": 153,
-        "low": 2
+        "total": 207,
+        "high": 52,
+        "medium": 152,
+        "low": 3
       }
     },
     "confidence": {
-      "high": 267,
-      "medium": 356,
-      "low": 104
+      "high": 270,
+      "medium": 359,
+      "low": 105
     },
-    "unclassifiedCount": 31,
+    "unclassifiedCount": 29,
     "excludedCount": 42,
     "overrideCount": 2
   },
@@ -236,7 +236,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:644f4b050c4dc0865fa7a745729998ad147113649891138db5a4c14188aaf894",
+        "currentHash": "sha256:f473f0eef9543d06907d552fe0acfcde64d3aef7dbf54bc75f5c13ac350b3324",
         "verificationStatus": "needs_review"
       }
     },
@@ -247,7 +247,7 @@
         "title": "災害救助法に基づく被災住宅の応急修理制度について",
         "url": "https://www.city.uto.lg.jp/article/view/1243/16523.html",
         "previousHash": "sha256:58bce5921a3eab92d30023394afda7b18b4401562def2809f9c0c51bce0e0050",
-        "currentHash": "sha256:58c62424b1ed1d42c7d8228ceb8f4100fc8b44a3101429fedfcea5f22767a6ec",
+        "currentHash": "sha256:0c18dffbbb3cc597fccd34ad65937e0b7988af2db9c26ddb1133a5caff640e0d",
         "verificationStatus": "needs_review"
       }
     },
@@ -258,7 +258,7 @@
         "title": "令和8年熊本地震被害に関する「すまいの相談窓口」の開設について",
         "url": "https://www.city.uto.lg.jp/article/view/1307/16522.html",
         "previousHash": "sha256:83be58e3c56963e18140658412145c461d5542c4e79c399f4bb85f687ef7beab",
-        "currentHash": "sha256:6136818b4b1cfbdcfbf52dfed32345c047ffb9ec2d6fca53f1939ca52cf3b40b",
+        "currentHash": "sha256:fba6a04796320149f448784671928fcd0b9e0fa3c4f8fd39ca3f1b849df45752",
         "verificationStatus": "needs_review"
       }
     },
@@ -336,14 +336,9 @@
       "count": 1
     },
     {
-      "code": "HTTP_404_CANDIDATE",
-      "municipalityId": "municipality_uki",
-      "message": "継続回数を確認後に表示除外を判断してください"
-    },
-    {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 5
+      "count": 3
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -354,6 +349,16 @@
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_amakusa",
       "count": 2
+    },
+    {
+      "code": "HTTP_404_CANDIDATE",
+      "municipalityId": "municipality_koshi",
+      "message": "継続回数を確認後に表示除外を判断してください"
+    },
+    {
+      "code": "RETRIEVAL_ISSUE",
+      "municipalityId": "municipality_koshi",
+      "count": 1
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -423,7 +428,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 4
+      "count": 1
     }
   ],
   "strictSources": {
@@ -459,7 +464,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:644f4b050c4dc0865fa7a745729998ad147113649891138db5a4c14188aaf894",
+        "currentHash": "sha256:f473f0eef9543d06907d552fe0acfcde64d3aef7dbf54bc75f5c13ac350b3324",
         "verificationStatus": "needs_review"
       },
       {
@@ -467,7 +472,7 @@
         "title": "災害救助法に基づく被災住宅の応急修理制度について",
         "url": "https://www.city.uto.lg.jp/article/view/1243/16523.html",
         "previousHash": "sha256:58bce5921a3eab92d30023394afda7b18b4401562def2809f9c0c51bce0e0050",
-        "currentHash": "sha256:58c62424b1ed1d42c7d8228ceb8f4100fc8b44a3101429fedfcea5f22767a6ec",
+        "currentHash": "sha256:0c18dffbbb3cc597fccd34ad65937e0b7988af2db9c26ddb1133a5caff640e0d",
         "verificationStatus": "needs_review"
       },
       {
@@ -475,7 +480,7 @@
         "title": "令和8年熊本地震被害に関する「すまいの相談窓口」の開設について",
         "url": "https://www.city.uto.lg.jp/article/view/1307/16522.html",
         "previousHash": "sha256:83be58e3c56963e18140658412145c461d5542c4e79c399f4bb85f687ef7beab",
-        "currentHash": "sha256:6136818b4b1cfbdcfbf52dfed32345c047ffb9ec2d6fca53f1939ca52cf3b40b",
+        "currentHash": "sha256:fba6a04796320149f448784671928fcd0b9e0fa3c4f8fd39ca3f1b849df45752",
         "verificationStatus": "needs_review"
       },
       {
