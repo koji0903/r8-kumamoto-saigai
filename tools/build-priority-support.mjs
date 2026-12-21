@@ -60,6 +60,8 @@ function renderStatusBadge(status) {
       return '<span class="status-badge status-guide">特設ガイドあり</span>';
     case "active":
       return '<span class="status-badge status-active">公式で受付中</span>';
+    case "closed":
+      return '<span class="status-badge status-closed">受付終了</span>';
     case "pending":
       return '<span class="status-badge status-pending">準備中・詳細未定</span>';
     case "na":
@@ -130,7 +132,9 @@ function generateDetailsSection(matrix) {
       
       // 代表ステータスバッジ
       const hasGuide = Object.values(prog.data).some(d => d.status === "guide");
-      if (hasGuide) {
+      if (matrix.municipalities.every(m => prog.data[m.key]?.status === "closed")) {
+        lines.push(`                ${renderStatusBadge("closed")}`);
+      } else if (hasGuide) {
         lines.push(`                <span class="status-badge status-guide">特設ガイドあり</span>`);
       } else {
         lines.push(`                <span class="status-badge status-active">公式情報あり</span>`);

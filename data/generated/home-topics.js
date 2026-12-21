@@ -5,6 +5,15 @@ window.HOME_TOPICS = {
   "siteTopics": [
     {
       "date": "2026-12-21",
+      "category": "生活支援",
+      "badge": "訂正",
+      "title": "5市町比較の緊急小口資金特例貸付を「受付終了」に訂正",
+      "url": "priority-support-summary.html#card-emergency-small-loan",
+      "targetPage": "priority-support-summary.html",
+      "description": "特例貸付は10月30日に終了しました。別制度の災害援護資金は、宇土市では2027年1月29日まで申請できます（要件あり）。"
+    },
+    {
+      "date": "2026-12-21",
       "category": "宇土市",
       "badge": "更新",
       "title": "住宅の応急修理と広報うと臨時号に復興支援室の現在の連絡先を掲載",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "uto-support.html",
       "targetPage": "uto-support.html",
       "description": "住家被害に応じた減免割合と、転入などで申請が必要になる場合を案内しています。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "熊本市",
-      "badge": "更新",
-      "title": "住家のり災証明書で申出書が不要な期間を更新",
-      "url": "kumamoto-support.html",
-      "targetPage": "kumamoto-support.html",
-      "description": "令和8年熊本地震が原因の場合、令和9年3月31日まで申出書の提出は不要です。"
     }
   ],
   "municipalityUpdates": [

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-17",
+  "updatedAt": "2026-12-21",
   "municipalities": [
     {
       "key": "kumamoto",
@@ -371,9 +371,9 @@
         },
         "uto": {
           "status": "active",
-          "desc": "福祉課にて相談・申請受付中。",
-          "link": "uto-housing.html",
-          "linkText": "宇土市住まいガイド →"
+          "desc": "2027年1月29日まで。被害状況・所得などの要件あり。相談は宇土市福祉課へ。",
+          "link": "https://www.city.uto.lg.jp/d?q=154ec52b0232d0e4e263c795e49e8eef.pdf#page=8",
+          "linkText": "宇土市資料（PDF・本文6頁）"
         },
         "uki": {
           "status": "active",
@@ -399,42 +399,42 @@
       "id": "emergency-small-loan",
       "categoryId": "cat-money",
       "name": "緊急小口資金特例貸付",
-      "subName": "社協窓口・10万〜20万円無利子",
-      "lead": "被災により当面の生活費を必要とする世帯に、迅速に無利子で生活費を貸し付ける制度です（据置期間1年、返済期間2年以内）。",
+      "subName": "2026年10月30日受付終了",
+      "lead": "令和8年熊本地震に伴う緊急小口資金の特例貸付は、5市町すべてで2026年10月30日に受付を終了しました。",
       "points": [
-        "貸付限度額：原則10万円（全壊や負傷等の特例条件を満たす場合は最大20万円）",
-        "条件：無利子・保証人不要。各市町社会福祉協議会が窓口。"
+        "生活再建のための借入れを検討中の方は、別制度の<a href=\"#card-disaster-loan\">災害援護資金貸付の要件と申請期限</a>をご確認ください。",
+        "宇土市の災害援護資金は2027年1月29日まで申請できます。被害状況や所得などの要件があります。"
       ],
       "data": {
         "kumamoto": {
-          "status": "active",
-          "desc": "熊本市社協受付。原則10万（特例20万）。",
-          "link": "kumamoto-support.html#money",
-          "linkText": "熊本市ガイド →"
+          "status": "closed",
+          "desc": "2026年10月30日で受付終了。",
+          "link": "https://www.mhlw.go.jp/stf/newpage_73935.html",
+          "linkText": "厚労省の案内"
         },
         "uto": {
-          "status": "active",
-          "desc": "宇土市社協受付（0964-23-3776）。",
-          "link": "uto-housing.html",
-          "linkText": "宇土市住まいガイド →"
+          "status": "closed",
+          "desc": "2026年10月30日で受付終了。問い合わせは宇土市社協（0964-23-3756）。",
+          "link": "https://www.utoshakyou.jp/R8-TokureiKashitsuke.html",
+          "linkText": "宇土市社協の終了案内"
         },
         "uki": {
-          "status": "active",
-          "desc": "宇城市社協受付（0964-32-1335）。",
-          "link": "uki-support.html",
-          "linkText": "宇城市ガイド →"
+          "status": "closed",
+          "desc": "2026年10月30日で受付終了。",
+          "link": "https://www.mhlw.go.jp/stf/newpage_73935.html",
+          "linkText": "厚労省の案内"
         },
         "hikawa": {
-          "status": "active",
-          "desc": "氷川町社協受付（0965-62-4111）。",
-          "link": "hikawa-support.html",
-          "linkText": "氷川町ガイド →"
+          "status": "closed",
+          "desc": "2026年10月30日で受付終了。",
+          "link": "https://www.mhlw.go.jp/stf/newpage_73935.html",
+          "linkText": "厚労省の案内"
         },
         "yatsushiro": {
-          "status": "active",
-          "desc": "八代市社協受付（0965-37-6001）。",
-          "link": "yatsushiro-support.html#money",
-          "linkText": "八代市ガイド →"
+          "status": "closed",
+          "desc": "2026年10月30日で受付終了。",
+          "link": "https://www.mhlw.go.jp/stf/newpage_73935.html",
+          "linkText": "厚労省の案内"
         }
       }
     },

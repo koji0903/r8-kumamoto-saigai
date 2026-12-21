@@ -60,7 +60,22 @@ for (const prog of EXPECTED_PROGRAMS) {
 }
 
 // 5. 4つのステータスバッジの利用確認
-const STATUS_BADGES = ["status-guide", "status-active", "status-pending", "status-na"];
+const loanRow = html.match(/<tr data-program="emergency-small-loan">[\s\S]*?<\/tr>/)?.[0];
+const loanCard = html.match(/id="card-emergency-small-loan"[\s\S]*?<\/article>/)?.[0];
+for (const [section, count] of [[loanRow, 5], [loanCard, 6]]) {
+  assert.ok(section);
+  assert.equal(section.match(/status-closed">受付終了/g)?.length, count);
+  assert.doesNotMatch(section, /公式で受付中|0964-23-3776/);
+  assert.match(section, /2026年10月30日/);
+  assert.match(section, /0964-23-3756/);
+}
+assert.match(loanCard, /href="#card-disaster-loan"/);
+for (const section of [html.match(/<tr data-program="disaster-loan">[\s\S]*?<\/tr>/)?.[0],
+  html.match(/id="card-disaster-loan"[\s\S]*?<\/article>/)?.[0]]) {
+  assert.match(section, /2027年1月29日まで。被害状況・所得などの要件あり/);
+}
+
+const STATUS_BADGES = ["status-guide", "status-active", "status-pending", "status-closed", "status-na"];
 for (const badge of STATUS_BADGES) {
   assert.match(html, new RegExp(`class="[^"]*${badge}[^"]*"`), `ステータスバッジ ${badge} がHTML内で使用されていません`);
 }
@@ -122,4 +137,4 @@ assert.ok(taxProg, "tax-reduction が存在しません");
 assert.equal(taxProg.data["yatsushiro"]?.status, "active", "八代市の税減免は受付中 (active) である必要があります");
 assert.equal(taxProg.data["uto"]?.status, "active", "宇土市の税減免は受付中 (active) である必要があります");
 
-console.log("5市町 災害支援制度まとめ・比較ページ検査（5市町・全20制度・4ステータス・特設リンク・SEO・窓口・精査データ整合性）: すべて合格");
+console.log("5市町 災害支援制度まとめ・比較ページ検査（5市町・全20制度・5ステータス・特設リンク・SEO・窓口・精査データ整合性）: すべて合格");
