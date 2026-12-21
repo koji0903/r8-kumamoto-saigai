@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-20T15:30:44.698Z",
+  "generatedAt": "2026-12-21T02:48:41.231Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-20T15:19:02.709Z",
+    "generatedAt": "2026-12-21T02:35:19.855Z",
     "inputCount": 863,
-    "classifiedPageCount": 728,
-    "displayCandidateCount": 625,
+    "classifiedPageCount": 727,
+    "displayCandidateCount": 623,
     "deltaFromPrevious": {
-      "inputCount": 2,
-      "classifiedPageCount": 0,
-      "unclassifiedCount": 2
+      "inputCount": 0,
+      "classifiedPageCount": -1,
+      "unclassifiedCount": 1
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 130,
+      "ageHours": 0,
       "limitHours": 336
     }
   },
@@ -56,8 +56,8 @@
         "fallback": true
       },
       "municipality_uto": {
-        "classified": 61,
-        "displayCandidates": 57,
+        "classified": 60,
+        "displayCandidates": 56,
         "fallback": true
       },
       "municipality_kamiamakusa": {
@@ -66,7 +66,7 @@
         "fallback": true
       },
       "municipality_uki": {
-        "classified": 105,
+        "classified": 106,
         "displayCandidates": 91,
         "fallback": true
       },
@@ -91,8 +91,8 @@
         "fallback": true
       },
       "municipality_kikuyo": {
-        "classified": 29,
-        "displayCandidates": 24,
+        "classified": 28,
+        "displayCandidates": 23,
         "fallback": true
       },
       "municipality_nishihara": {
@@ -140,20 +140,20 @@
       "home": {
         "total": 182,
         "high": 66,
-        "medium": 69,
-        "low": 47
+        "medium": 70,
+        "low": 46
       },
       "money": {
-        "total": 277,
+        "total": 276,
         "high": 60,
-        "medium": 85,
-        "low": 132
+        "medium": 83,
+        "low": 133
       },
       "documents": {
         "total": 165,
-        "high": 45,
+        "high": 44,
         "medium": 31,
-        "low": 89
+        "low": 90
       },
       "health_care": {
         "total": 68,
@@ -162,9 +162,9 @@
         "low": 0
       },
       "family_education": {
-        "total": 74,
+        "total": 73,
         "high": 14,
-        "medium": 29,
+        "medium": 28,
         "low": 31
       },
       "work_business": {
@@ -174,9 +174,9 @@
         "low": 0
       },
       "agriculture_fishery": {
-        "total": 19,
+        "total": 20,
         "high": 4,
-        "medium": 15,
+        "medium": 16,
         "low": 0
       },
       "daily_life": {
@@ -187,11 +187,11 @@
       }
     },
     "confidence": {
-      "high": 268,
-      "medium": 357,
-      "low": 103
+      "high": 267,
+      "medium": 356,
+      "low": 104
     },
-    "unclassifiedCount": 30,
+    "unclassifiedCount": 31,
     "excludedCount": 42,
     "overrideCount": 2
   },
@@ -236,7 +236,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:d3268f832e532f01f98b1303bf3ba51394606eb3934362bc40960d9ff9d60985",
+        "currentHash": "sha256:644f4b050c4dc0865fa7a745729998ad147113649891138db5a4c14188aaf894",
         "verificationStatus": "needs_review"
       }
     },
@@ -373,7 +373,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuyo",
-      "count": 1
+      "count": 3
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -459,7 +459,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:d3268f832e532f01f98b1303bf3ba51394606eb3934362bc40960d9ff9d60985",
+        "currentHash": "sha256:644f4b050c4dc0865fa7a745729998ad147113649891138db5a4c14188aaf894",
         "verificationStatus": "needs_review"
       },
       {

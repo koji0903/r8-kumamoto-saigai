@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-20T15:19:02.709Z",
+  "generatedAt": "2026-12-21T02:35:19.855Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
   "inputCount": 863,
-  "displayCandidateCount": 625,
-  "classifiedPageCount": 728,
+  "displayCandidateCount": 623,
+  "classifiedPageCount": 727,
   "categoryReport": {
     "home": {
       "total": 182,
       "high": 66,
-      "medium": 69,
-      "low": 47
+      "medium": 70,
+      "low": 46
     },
     "money": {
-      "total": 277,
+      "total": 276,
       "high": 60,
-      "medium": 85,
-      "low": 132
+      "medium": 83,
+      "low": 133
     },
     "documents": {
       "total": 165,
-      "high": 45,
+      "high": 44,
       "medium": 31,
-      "low": 89
+      "low": 90
     },
     "health_care": {
       "total": 68,
@@ -31,9 +31,9 @@
       "low": 0
     },
     "family_education": {
-      "total": 74,
+      "total": 73,
       "high": 14,
-      "medium": 29,
+      "medium": 28,
       "low": 31
     },
     "work_business": {
@@ -43,9 +43,9 @@
       "low": 0
     },
     "agriculture_fishery": {
-      "total": 19,
+      "total": 20,
       "high": 4,
-      "medium": 15,
+      "medium": 16,
       "low": 0
     },
     "daily_life": {
@@ -82,8 +82,8 @@
       "fallback": true
     },
     "municipality_uto": {
-      "classified": 61,
-      "displayCandidates": 57,
+      "classified": 60,
+      "displayCandidates": 56,
       "fallback": true
     },
     "municipality_kamiamakusa": {
@@ -92,7 +92,7 @@
       "fallback": true
     },
     "municipality_uki": {
-      "classified": 105,
+      "classified": 106,
       "displayCandidates": 91,
       "fallback": true
     },
@@ -117,8 +117,8 @@
       "fallback": true
     },
     "municipality_kikuyo": {
-      "classified": 29,
-      "displayCandidates": 24,
+      "classified": 28,
+      "displayCandidates": 23,
       "fallback": true
     },
     "municipality_nishihara": {
@@ -163,11 +163,11 @@
     }
   },
   "confidence": {
-    "high": 268,
-    "medium": 357,
-    "low": 103
+    "high": 267,
+    "medium": 356,
+    "low": 104
   },
-  "unclassifiedCount": 30,
+  "unclassifiedCount": 31,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -318,6 +318,11 @@
       "municipalityName": "氷川町",
       "title": "令和8年熊本地震による「水田」の被害について（稲刈り後の被害確認）",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
+    },
+    {
+      "municipalityName": "氷川町",
+      "title": "熊本県被災市町任期付職員合同採用試験（氷川町試験）第1次試験の合格者について",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036941/index.html"
     }
   ],
   "outOfScopeCount": 63,
@@ -509,13 +514,6 @@
     },
     {
       "municipalityName": "宇土市",
-      "title": "キーワード「2026」の記事一覧",
-      "url": "https://www.city.uto.lg.jp/article/keyword/29211.html",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
-    },
-    {
-      "municipalityName": "宇土市",
       "title": "宇土市立図書館開館について",
       "url": "https://www.city.uto.lg.jp/article/view/1305/16828.html",
       "ruleId": "facility_notice",
@@ -534,6 +532,13 @@
       "url": "https://www.city.uto.lg.jp/article/view/1304/17076.html",
       "ruleId": "facility_notice",
       "ruleLabel": "公共施設の休止・再開・紹介"
+    },
+    {
+      "municipalityName": "宇土市",
+      "title": "キーワード「2026」の記事一覧",
+      "url": "https://www.city.uto.lg.jp/article/keyword/29211.html",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "宇土市",
@@ -628,7 +633,7 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月20日 令和8年熊本地震 関連情報 （12月20日8時00分更新）",
+      "title": "2026年12月21日 令和8年熊本地震 関連情報 （12月21日11時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -887,7 +892,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuyo",
-      "count": 1
+      "count": 3
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -941,5 +946,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 727
+  "previousClassifiedPageCount": 728
 }
