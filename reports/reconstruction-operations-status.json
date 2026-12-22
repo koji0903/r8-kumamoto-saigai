@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-21T20:32:44.275Z",
+  "generatedAt": "2026-12-22T04:20:59.515Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-21T20:18:49.522Z",
+    "generatedAt": "2026-12-22T04:07:47.668Z",
     "inputCount": 867,
-    "classifiedPageCount": 733,
-    "displayCandidateCount": 628,
+    "classifiedPageCount": 734,
+    "displayCandidateCount": 629,
     "deltaFromPrevious": {
       "inputCount": 0,
-      "classifiedPageCount": 0,
+      "classifiedPageCount": 1,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 9,
+      "ageHours": 17,
       "limitHours": 336
     }
   },
@@ -31,8 +31,8 @@
     "municipalityFallbackRate": "21/21",
     "municipalityReport": {
       "municipality_kumamoto": {
-        "classified": 69,
-        "displayCandidates": 60,
+        "classified": 70,
+        "displayCandidates": 61,
         "fallback": true
       },
       "municipality_yatsushiro": {
@@ -56,8 +56,8 @@
         "fallback": true
       },
       "municipality_uto": {
-        "classified": 60,
-        "displayCandidates": 56,
+        "classified": 59,
+        "displayCandidates": 55,
         "fallback": true
       },
       "municipality_kamiamakusa": {
@@ -96,8 +96,8 @@
         "fallback": true
       },
       "municipality_nishihara": {
-        "classified": 9,
-        "displayCandidates": 9,
+        "classified": 10,
+        "displayCandidates": 10,
         "fallback": true
       },
       "municipality_mifune": {
@@ -144,9 +144,9 @@
         "low": 45
       },
       "money": {
-        "total": 280,
+        "total": 281,
         "high": 60,
-        "medium": 86,
+        "medium": 87,
         "low": 134
       },
       "documents": {
@@ -156,9 +156,9 @@
         "low": 90
       },
       "health_care": {
-        "total": 67,
+        "total": 66,
         "high": 22,
-        "medium": 45,
+        "medium": 44,
         "low": 0
       },
       "family_education": {
@@ -180,15 +180,15 @@
         "low": 0
       },
       "daily_life": {
-        "total": 207,
+        "total": 208,
         "high": 52,
-        "medium": 152,
+        "medium": 153,
         "low": 3
       }
     },
     "confidence": {
       "high": 269,
-      "medium": 359,
+      "medium": 360,
       "low": 105
     },
     "unclassifiedCount": 29,
@@ -428,7 +428,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 1
+      "count": 2
     }
   ],
   "strictSources": {

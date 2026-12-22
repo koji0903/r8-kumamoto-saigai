@@ -4,8 +4,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-21T20:32:07.212Z",
-    "officialCheckedAt": "12/22 05:32"
+    "retrievedAt": "2026-12-22T04:20:25.041Z",
+    "officialCheckedAt": "12/22 13:20"
   },
   "alerts": [
     "kashima",
@@ -39,6 +39,16 @@ window.DEMOLITION_DATA = {
     }
   ],
   "recentOfficialUpdates": [
+    {
+      "municipality": "熊本市",
+      "date": "2026-12-22",
+      "time": "11:57",
+      "title": "令和8年熊本地震で被災した家屋等の解体・撤去について",
+      "url": "https://www.city.kumamoto.jp/kiji00372403/index.html",
+      "category": "その他",
+      "archiveId": "kumamoto-20261222-d473aaf5",
+      "archiveUrl": "official-articles/kumamoto-20261222-d473aaf5.html"
+    },
     {
       "municipality": "上天草市",
       "date": "2026-12-21",
@@ -86,16 +96,6 @@ window.DEMOLITION_DATA = {
       "title": "公費解体の相談・申込受付は12月25日(金)をもって終了します...",
       "url": "https://www.town.kosa.lg.jp/q/aview/55/13994.html",
       "category": "支援・制度",
-      "archiveId": null,
-      "archiveUrl": null
-    },
-    {
-      "municipality": "熊本市",
-      "date": "2026-12-02",
-      "time": "23:26",
-      "title": "令和8年熊本地震で被災した家屋等の解体・撤去について",
-      "url": "https://www.city.kumamoto.jp/kiji00372403/index.html",
-      "category": "その他",
       "archiveId": null,
       "archiveUrl": null
     },
