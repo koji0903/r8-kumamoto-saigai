@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-21T08:14:00+09:00",
+  "generatedAt": "2026-12-22T11:01:45+09:00",
   "municipalities": [
     {
       "id": "uto",
@@ -20,21 +20,13 @@
       "name": "宇城市",
       "page": "uki-living-support.html",
       "cardCount": 56,
-      "candidateCount": 47,
+      "candidateCount": 46,
       "listedCount": 34,
       "siblingCount": 0,
       "knownCount": 11,
       "indexErrors": [],
       "unlisted": [],
-      "staleCandidates": [
-        {
-          "title": "小規模事業者持続化補助金に係る証明書の発行（令和8年10月27日）",
-          "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/shokogyo/2650036",
-          "coverage": "unlisted",
-          "reason": "",
-          "status": 404
-        }
-      ]
+      "staleCandidates": []
     },
     {
       "id": "hikawa",
@@ -54,8 +46,8 @@
       "name": "八代市",
       "page": "yatsushiro-living-support.html",
       "cardCount": 49,
-      "candidateCount": 16,
-      "listedCount": 8,
+      "candidateCount": 17,
+      "listedCount": 9,
       "siblingCount": 0,
       "knownCount": 8,
       "indexErrors": [],
@@ -68,23 +60,37 @@
       "page": "kumamoto-living-support.html",
       "cardCount": 105,
       "candidateCount": 124,
-      "listedCount": 81,
+      "listedCount": 80,
       "siblingCount": 0,
       "knownCount": 43,
       "indexErrors": [],
-      "unlisted": [],
+      "unlisted": [
+        {
+          "title": "くらし再建包括支援金について",
+          "url": "https://www.city.kumamoto.jp/kiji00374271/index.html",
+          "coverage": "unlisted",
+          "reason": ""
+        }
+      ],
       "staleCandidates": []
     }
   ],
-  "deadLinks": [],
+  "deadLinks": [
+    {
+      "page": "kumamoto-living-support.html",
+      "url": "https://www.city.kumamoto.jp/kiji00372200/index.html",
+      "status": 404,
+      "error": ""
+    }
+  ],
   "blockedLinks": [],
   "indexErrorDetails": [],
   "summary": {
     "cardCount": 330,
-    "unlistedCount": 0,
-    "deadLinkCount": 0,
+    "unlistedCount": 1,
+    "deadLinkCount": 1,
     "blockedLinkCount": 0,
     "indexErrorCount": 0,
-    "staleCandidateCount": 1
+    "staleCandidateCount": 0
   }
 }
