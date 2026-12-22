@@ -97,7 +97,7 @@ for (const [town, phone, source, desk] of [
 }
 assert.doesNotMatch(html, /益城町・美里町 11\/30|美里町の解体申請、益城町/);
 
-import { deadlineState } from '../demolition-deadlines.mjs';
+import { deadlineState, refreshDeadlines } from '../demolition-deadlines.mjs';
 import { renderProcedures } from '../tools/demolition-procedures.mjs';
 import { reviewDemolition } from './review-demolition.mjs';
 
@@ -130,6 +130,40 @@ assert.equal(deadlineState(day,null,new Date('2026-12-25T15:00Z')), 'past');
 assert.equal(deadlineState(day,'16:30',new Date('2026-12-25T07:29Z')), 'today');
 assert.equal(deadlineState(day,'16:30',new Date('2026-12-25T07:30Z')), 'past');
 assert.equal(deadlineState(null), 'unknown');
+// 実際のカードを使い、同じ画面で時刻を進めて表示の切り替えを確認する。
+{
+  const cards = [...html.matchAll(/<article class="due-entry" hidden><h3>([^<]+)<\/h3>.*?data-due="([^"]*)" data-time="([^"]*)"/g)]
+    .map(([, name, due, time]) => ({name, due, time, hidden:true}));
+  cards.push({name:'期限不明', due:'', time:'', hidden:false});
+  const items = cards.map(card => ({
+    dataset:card, closest:() => card, querySelector:() => ({textContent:''})
+  }));
+  const empty = {};
+  const root = {
+    querySelectorAll:() => items,
+    querySelector:selector => selector === '#due-empty' ? empty : {}
+  };
+  for (const [time, names] of [
+    ['16:29', ['嘉島町','甲佐町','美里町']],
+    ['16:30', ['嘉島町','美里町']],
+    ['17:00', ['美里町']],
+    ['23:59', ['美里町']]
+  ]) {
+    refreshDeadlines(root, new Date(day + 'T' + time + ':00+09:00'));
+    const visible = cards.filter(card => !card.hidden);
+    assert.deepEqual(visible.filter(card => card.due === day).map(card => card.name).sort(), names, time);
+    assert.deepEqual([...new Set(visible.map(card => card.due))], [day,'2026-12-28','2027-02-26']);
+    assert.equal(empty.hidden, true);
+  }
+  items.reverse();
+  refreshDeadlines(root, new Date('2026-12-26T00:00:00+09:00'));
+  assert.deepEqual([...new Set(cards.filter(c => !c.hidden).map(c => c.due))],
+    ['2026-12-28','2027-02-26','2027-02-28']);
+  refreshDeadlines(root, new Date('2027-06-01T00:00:00+09:00'));
+  assert.ok(cards.every(c => c.hidden));
+  assert.equal(empty.hidden, false);
+}
+
 const snapshot = structuredClone(master);
 assert.ok(reviewDemolition(master,new Map()).every(item => item.field === '取得失敗'));
 const candidates = reviewDemolition(fixture,new Map([[misato.officialUrl,{

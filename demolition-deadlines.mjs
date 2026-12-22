@@ -8,7 +8,7 @@ export function deadlineState(date, time, now = new Date()) {
 }
 
 export function refreshDeadlines(root, now = new Date()) {
-  const dates = new Set();
+  const eligible = new Map();
   for (const item of root.querySelectorAll('[data-due]')) {
     const {due, time} = item.dataset;
     const state = deadlineState(due, time, now);
@@ -18,12 +18,20 @@ export function refreshDeadlines(root, now = new Date()) {
     if (state === 'today') message = time ? '本日締切' : '本日締切・受付時間は公式案内へ';
     if (status.textContent !== message) status.textContent = message;
     const entry = item.closest('.due-entry');
-    if (entry) {
-      if (state === 'upcoming' || state === 'today') dates.add(due);
-      entry.hidden = !dates.has(due) || dates.size > 3;
+    if (!entry) continue;
+    if (state === 'past' || state === 'unknown') {
+      entry.hidden = true;
+      continue;
     }
+    if (!eligible.has(due)) eligible.set(due, []);
+    eligible.get(due).push(entry);
   }
-  root.querySelector('#due-empty').hidden = dates.size > 0;
+  // 同じ日の別のカードが締切前でも、期限を過ぎたカードは再表示しない。
+  const dates = [...eligible.keys()].sort();
+  dates.forEach((date, index) => {
+    for (const entry of eligible.get(date)) entry.hidden = index >= 3;
+  });
+  root.querySelector('#due-empty').hidden = dates.length > 0;
   root.querySelector('#due-now').hidden = false;
 }
 
