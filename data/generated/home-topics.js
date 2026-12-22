@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-22T04:20:25.041Z",
-  "officialCheckedAt": "12/22 13:20",
+  "retrievedAt": "2026-12-22T10:53:29.476Z",
+  "officialCheckedAt": "12/22 19:53",
   "siteTopics": [
     {
       "date": "2026-12-21",
@@ -96,14 +96,34 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "くらし再建包括支援金について",
+      "url": "https://www.city.kumamoto.jp/kiji00374271/index.html",
+      "date": "2026-12-22",
+      "time": "17:03",
+      "category": "支援・制度",
+      "municipality": "熊本市",
+      "archiveId": "kumamoto-20261222-f55b3280",
+      "archiveUrl": "official-articles/kumamoto-20261222-f55b3280.html"
+    },
+    {
       "title": "熊本県八代市",
       "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "date": "2026-12-22",
-      "time": "13:00",
+      "time": "16:08",
       "category": "その他",
       "municipality": "八代市",
       "archiveId": "yatsushiro-20261222-bad1de7e",
       "archiveUrl": "official-articles/yatsushiro-20261222-bad1de7e.html"
+    },
+    {
+      "title": "令和8年熊本地震関連情報",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
+      "date": "2026-12-22",
+      "time": "15:20",
+      "category": "その他",
+      "municipality": "氷川町",
+      "archiveId": "hikawa-20261222-edaedf97",
+      "archiveUrl": "official-articles/hikawa-20261222-edaedf97.html"
     },
     {
       "title": "西原農業振興地域整備計画変更案の公告及び縦覧について",
@@ -116,26 +136,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/nishihara-20261222-cdabac57.html"
     },
     {
-      "title": "令和8年熊本地震で被災した家屋等の解体・撤去について",
-      "url": "https://www.city.kumamoto.jp/kiji00372403/index.html",
-      "date": "2026-12-22",
-      "time": "11:57",
-      "category": "その他",
-      "municipality": "熊本市",
-      "archiveId": "kumamoto-20261222-d473aaf5",
-      "archiveUrl": "official-articles/kumamoto-20261222-d473aaf5.html"
-    },
-    {
-      "title": "令和8年熊本地震に伴う災害ごみ仮置場への受入れについて",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036942/index.html",
-      "date": "2026-12-22",
-      "time": "09:35",
-      "category": "ごみ・生活",
-      "municipality": "氷川町",
-      "archiveId": "hikawa-20261222-1a322c8a",
-      "archiveUrl": "official-articles/hikawa-20261222-1a322c8a.html"
-    },
-    {
       "title": "2026年12月22日 令和8年熊本地震 関連情報 （12月22日8時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "date": "2026-12-22",
@@ -146,6 +146,16 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uki-20261222-7912efae.html"
     },
     {
+      "title": "宇土市内設置公共ライブカメラマップ",
+      "url": "https://www.city.uto.lg.jp/article/view/1306/1870.html",
+      "date": "2026-12-22",
+      "time": null,
+      "category": "その他",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261222-b02af6a9",
+      "archiveUrl": "official-articles/uto-20261222-b02af6a9.html"
+    },
+    {
       "title": "津奈木町令和8年度熊本地震融資資金利子補給補助金交付要綱の制定について",
       "url": "https://www.town.tsunagi.lg.jp/page4841.html?type=top",
       "date": "2026-12-21",
@@ -154,16 +164,6 @@ window.HOME_TOPICS = {
       "municipality": "津奈木町",
       "archiveId": "tsunagi-20261221-8489fc1b",
       "archiveUrl": "official-articles/tsunagi-20261221-8489fc1b.html"
-    },
-    {
-      "title": "避難所について（12/21 17:00時点）",
-      "url": "https://www.city.uto.lg.jp/article/view/1302/17349.html",
-      "date": "2026-12-21",
-      "time": "17:00",
-      "category": "避難・安全",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261221-1d92d642",
-      "archiveUrl": "official-articles/uto-20261221-1d92d642.html"
     },
     {
       "title": "令和8年熊本地震に係る罹災証明等受付の終了について",
