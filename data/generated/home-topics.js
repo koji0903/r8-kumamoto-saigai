@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-22T10:53:29.476Z",
-  "officialCheckedAt": "12/22 19:53",
+  "retrievedAt": "2026-12-22T16:18:18.548Z",
+  "officialCheckedAt": "12/23 01:18",
   "siteTopics": [
     {
       "date": "2026-12-21",
@@ -96,6 +96,16 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "date": "2026-12-22",
+      "time": "20:30",
+      "category": "その他",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261222-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261222-bad1de7e.html"
+    },
+    {
       "title": "くらし再建包括支援金について",
       "url": "https://www.city.kumamoto.jp/kiji00374271/index.html",
       "date": "2026-12-22",
@@ -104,16 +114,6 @@ window.HOME_TOPICS = {
       "municipality": "熊本市",
       "archiveId": "kumamoto-20261222-f55b3280",
       "archiveUrl": "official-articles/kumamoto-20261222-f55b3280.html"
-    },
-    {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-22",
-      "time": "16:08",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261222-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261222-bad1de7e.html"
     },
     {
       "title": "令和8年熊本地震関連情報",

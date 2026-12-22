@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T10:54:06.482Z",
+  "generatedAt": "2026-12-22T16:18:52.160Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-22T10:42:03.200Z",
-    "inputCount": 870,
-    "classifiedPageCount": 737,
-    "displayCandidateCount": 631,
+    "generatedAt": "2026-12-22T16:06:16.282Z",
+    "inputCount": 872,
+    "classifiedPageCount": 738,
+    "displayCandidateCount": 632,
     "deltaFromPrevious": {
-      "inputCount": 3,
-      "classifiedPageCount": 3,
+      "inputCount": 2,
+      "classifiedPageCount": 1,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 24,
+      "ageHours": 29,
       "limitHours": 336
     }
   },
@@ -61,8 +61,8 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 35,
-        "displayCandidates": 32,
+        "classified": 36,
+        "displayCandidates": 33,
         "fallback": true
       },
       "municipality_uki": {
@@ -180,14 +180,14 @@
         "low": 0
       },
       "daily_life": {
-        "total": 208,
-        "high": 52,
+        "total": 209,
+        "high": 53,
         "medium": 153,
         "low": 3
       }
     },
     "confidence": {
-      "high": 269,
+      "high": 270,
       "medium": 362,
       "low": 106
     },
