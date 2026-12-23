@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:58:10.169Z",
+  "generatedAt": "2026-12-23T17:57:16.793Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
   "inputCount": 866,
@@ -773,7 +773,7 @@
     "duplicate_url": 40,
     "past_disaster_excluded": 1
   },
-  "warningCount": 30,
+  "warningCount": 29,
   "warnings": [
     {
       "code": "HTTP_404_CANDIDATE",
@@ -823,11 +823,6 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
-      "count": 2
-    },
-    {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_uto",
       "count": 1
     },
     {
@@ -927,5 +922,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 733
+  "previousClassifiedPageCount": 734
 }

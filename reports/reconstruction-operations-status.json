@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T16:11:37.072Z",
+  "generatedAt": "2026-12-23T18:10:52.101Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-23T15:58:10.169Z",
+    "generatedAt": "2026-12-23T17:57:16.793Z",
     "inputCount": 866,
     "classifiedPageCount": 734,
     "displayCandidateCount": 628,
     "deltaFromPrevious": {
       "inputCount": 0,
-      "classifiedPageCount": 1,
+      "classifiedPageCount": 0,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 5,
+      "ageHours": 7,
       "limitHours": 336
     }
   },
@@ -323,11 +323,6 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
-      "count": 2
-    },
-    {
-      "code": "RETRIEVAL_ISSUE",
-      "municipalityId": "municipality_uto",
       "count": 1
     },
     {
