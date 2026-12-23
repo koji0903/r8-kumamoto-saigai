@@ -4,8 +4,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-22T18:12:22.310Z",
-    "officialCheckedAt": "12/23 03:12"
+    "retrievedAt": "2026-12-23T03:48:14.825Z",
+    "officialCheckedAt": "12/23 12:48"
   },
   "alerts": [
     "kashima",
@@ -39,6 +39,16 @@ window.DEMOLITION_DATA = {
     }
   ],
   "recentOfficialUpdates": [
+    {
+      "municipality": "甲佐町",
+      "date": "2026-12-23",
+      "time": null,
+      "title": "片付けごみ(公費解体申込者)の仮置場への持ち込みについて(令和8年12月23日更新)",
+      "url": "https://www.town.kosa.lg.jp/q/aview/184/13515.html",
+      "category": "ごみ・生活",
+      "archiveId": "kosa-20261223-db1a8e61",
+      "archiveUrl": "official-articles/kosa-20261223-db1a8e61.html"
+    },
     {
       "municipality": "熊本市",
       "date": "2026-12-22",
@@ -78,26 +88,6 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": "yamaga-20261210-97ec42e1",
       "archiveUrl": "official-articles/yamaga-20261210-97ec42e1.html"
-    },
-    {
-      "municipality": "甲佐町",
-      "date": "2026-12-07",
-      "time": null,
-      "title": "片づけごみ(公費解体申込者)の仮置場への持ち込みについて(令和8年12月7日更新)",
-      "url": "https://www.town.kosa.lg.jp/q/aview/184/13515.html",
-      "category": "ごみ・生活",
-      "archiveId": null,
-      "archiveUrl": null
-    },
-    {
-      "municipality": "甲佐町",
-      "date": "2026-12-05",
-      "time": null,
-      "title": "公費解体の相談・申込受付は12月25日(金)をもって終了します...",
-      "url": "https://www.town.kosa.lg.jp/q/aview/55/13994.html",
-      "category": "支援・制度",
-      "archiveId": null,
-      "archiveUrl": null
     },
     {
       "municipality": "上天草市",
@@ -198,6 +188,16 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null
+    },
+    {
+      "municipality": "氷川町",
+      "date": "2026-10-26",
+      "time": "17:40",
+      "title": "【令和8年熊本地震】被災家屋の解体・撤去に伴う浄化槽の手続きについて",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036865/index.html",
+      "category": "その他",
+      "archiveId": "hikawa-20261026-cf66038b",
+      "archiveUrl": "official-articles/hikawa-20261026-cf66038b.html"
     }
   ],
   "municipalities": [

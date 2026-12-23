@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261222-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261222-bad1de7e.html",
+    "id": "yatsushiro-20261223-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261223-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-22",
-    "retrievedAt": "2026-12-22T04:20:31.138Z"
+    "date": "2026-12-23",
+    "retrievedAt": "2026-12-23T03:48:21.001Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -377,12 +377,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-22T17:36:11.066Z"
   },
   "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699": {
-    "id": "uki-20261222-7912efae",
-    "htmlPath": "official-articles/uki-20261222-7912efae.html",
-    "title": "2026年12月22日 令和8年熊本地震 関連情報 （12月22日8時00分更新）",
+    "id": "uki-20261223-7912efae",
+    "htmlPath": "official-articles/uki-20261223-7912efae.html",
+    "title": "2026年12月23日 令和8年熊本地震 関連情報 （12月23日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-12-22",
-    "retrievedAt": "2026-12-22T04:20:37.399Z"
+    "date": "2026-12-23",
+    "retrievedAt": "2026-12-23T03:48:24.538Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036849/index.html": {
     "id": "hikawa-20261023-2e7c12ab",
@@ -2257,12 +2257,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-12-22T04:20:35.376Z"
   },
   "https://www.city.kumamoto.jp/kiji00374271/index.html": {
-    "id": "kumamoto-20261222-f55b3280",
-    "htmlPath": "official-articles/kumamoto-20261222-f55b3280.html",
+    "id": "kumamoto-20261223-f55b3280",
+    "htmlPath": "official-articles/kumamoto-20261223-f55b3280.html",
     "title": "くらし再建包括支援金について",
     "municipality": "熊本市",
-    "date": "2026-12-22",
-    "retrievedAt": "2026-12-22T10:53:39.811Z"
+    "date": "2026-12-23",
+    "retrievedAt": "2026-12-23T03:48:22.554Z"
   },
   "https://www.city.uto.lg.jp/article/view/1306/1870.html": {
     "id": "uto-20261222-b02af6a9",
@@ -2271,5 +2271,21 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "宇土市",
     "date": "2026-12-22",
     "retrievedAt": "2026-12-22T10:53:43.114Z"
+  },
+  "https://www.town.kosa.lg.jp/q/aview/184/13515.html": {
+    "id": "kosa-20261223-db1a8e61",
+    "htmlPath": "official-articles/kosa-20261223-db1a8e61.html",
+    "title": "片付けごみ(公費解体申込者)の仮置場への持ち込みについて(令和8年12月23日更新)",
+    "municipality": "甲佐町",
+    "date": "2026-12-23",
+    "retrievedAt": "2026-12-23T03:48:25.967Z"
+  },
+  "https://www.town.mashiki.lg.jp/kiji0038322/index.html": {
+    "id": "mashiki-20261221-b473c6bf",
+    "htmlPath": "official-articles/mashiki-20261221-b473c6bf.html",
+    "title": "公私連携型保育所移行（第２保育所）に伴う第２回三者協議会を開催しました",
+    "municipality": "益城町",
+    "date": "2026-12-21",
+    "retrievedAt": "2026-12-23T03:48:26.953Z"
   }
 };

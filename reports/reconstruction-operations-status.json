@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T18:12:53.964Z",
+  "generatedAt": "2026-12-23T03:48:46.513Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-22T18:00:31.823Z",
-    "inputCount": 871,
-    "classifiedPageCount": 738,
-    "displayCandidateCount": 632,
+    "generatedAt": "2026-12-23T03:37:09.104Z",
+    "inputCount": 873,
+    "classifiedPageCount": 740,
+    "displayCandidateCount": 634,
     "deltaFromPrevious": {
-      "inputCount": -1,
-      "classifiedPageCount": 0,
+      "inputCount": 2,
+      "classifiedPageCount": 2,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 31,
+      "ageHours": 41,
       "limitHours": 336
     }
   },
@@ -66,8 +66,8 @@
         "fallback": true
       },
       "municipality_uki": {
-        "classified": 105,
-        "displayCandidates": 90,
+        "classified": 106,
+        "displayCandidates": 91,
         "fallback": true
       },
       "municipality_amakusa": {
@@ -96,8 +96,8 @@
         "fallback": true
       },
       "municipality_nishihara": {
-        "classified": 10,
-        "displayCandidates": 10,
+        "classified": 9,
+        "displayCandidates": 9,
         "fallback": true
       },
       "municipality_mifune": {
@@ -111,8 +111,8 @@
         "fallback": true
       },
       "municipality_mashiki": {
-        "classified": 51,
-        "displayCandidates": 48,
+        "classified": 53,
+        "displayCandidates": 50,
         "fallback": true
       },
       "municipality_kosa": {
@@ -146,8 +146,8 @@
       "money": {
         "total": 283,
         "high": 60,
-        "medium": 88,
-        "low": 135
+        "medium": 87,
+        "low": 136
       },
       "documents": {
         "total": 165,
@@ -162,14 +162,14 @@
         "low": 0
       },
       "family_education": {
-        "total": 73,
+        "total": 76,
         "high": 14,
-        "medium": 28,
+        "medium": 31,
         "low": 31
       },
       "work_business": {
-        "total": 81,
-        "high": 22,
+        "total": 80,
+        "high": 21,
         "medium": 59,
         "low": 0
       },
@@ -187,12 +187,12 @@
       }
     },
     "confidence": {
-      "high": 270,
-      "medium": 362,
+      "high": 269,
+      "medium": 365,
       "low": 106
     },
     "unclassifiedCount": 29,
-    "excludedCount": 42,
+    "excludedCount": 41,
     "overrideCount": 2
   },
   "actions": [

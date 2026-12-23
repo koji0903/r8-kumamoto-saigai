@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-22T18:12:22.310Z",
-  "officialCheckedAt": "12/23 03:12",
+  "retrievedAt": "2026-12-23T03:48:14.825Z",
+  "officialCheckedAt": "12/23 12:48",
   "siteTopics": [
     {
       "date": "2026-12-23",
@@ -98,22 +98,42 @@ window.HOME_TOPICS = {
     {
       "title": "熊本県八代市",
       "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-22",
-      "time": "20:30",
+      "date": "2026-12-23",
+      "time": "11:12",
       "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261222-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261222-bad1de7e.html"
+      "archiveId": "yatsushiro-20261223-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261223-bad1de7e.html"
     },
     {
       "title": "くらし再建包括支援金について",
       "url": "https://www.city.kumamoto.jp/kiji00374271/index.html",
-      "date": "2026-12-22",
-      "time": "17:03",
+      "date": "2026-12-23",
+      "time": "10:39",
       "category": "支援・制度",
       "municipality": "熊本市",
-      "archiveId": "kumamoto-20261222-f55b3280",
-      "archiveUrl": "official-articles/kumamoto-20261222-f55b3280.html"
+      "archiveId": "kumamoto-20261223-f55b3280",
+      "archiveUrl": "official-articles/kumamoto-20261223-f55b3280.html"
+    },
+    {
+      "title": "2026年12月23日 令和8年熊本地震 関連情報 （12月23日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-23",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261223-7912efae",
+      "archiveUrl": "official-articles/uki-20261223-7912efae.html"
+    },
+    {
+      "title": "片付けごみ(公費解体申込者)の仮置場への持ち込みについて(令和8年12月23日更新)",
+      "url": "https://www.town.kosa.lg.jp/q/aview/184/13515.html",
+      "date": "2026-12-23",
+      "time": null,
+      "category": "ごみ・生活",
+      "municipality": "甲佐町",
+      "archiveId": "kosa-20261223-db1a8e61",
+      "archiveUrl": "official-articles/kosa-20261223-db1a8e61.html"
     },
     {
       "title": "令和8年熊本地震関連情報",
@@ -134,16 +154,6 @@ window.HOME_TOPICS = {
       "municipality": "西原村",
       "archiveId": "nishihara-20261222-cdabac57",
       "archiveUrl": "official-articles/nishihara-20261222-cdabac57.html"
-    },
-    {
-      "title": "2026年12月22日 令和8年熊本地震 関連情報 （12月22日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-22",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261222-7912efae",
-      "archiveUrl": "official-articles/uki-20261222-7912efae.html"
     },
     {
       "title": "宇土市内設置公共ライブカメラマップ",
@@ -186,6 +196,16 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kamiamakusa-20261221-14324be3.html"
     },
     {
+      "title": "公私連携型保育所移行（第２保育所）に伴う第２回三者協議会を開催しました",
+      "url": "https://www.town.mashiki.lg.jp/kiji0038322/index.html",
+      "date": "2026-12-21",
+      "time": null,
+      "category": "施設・学校",
+      "municipality": "益城町",
+      "archiveId": "mashiki-20261221-b473c6bf",
+      "archiveUrl": "official-articles/mashiki-20261221-b473c6bf.html"
+    },
+    {
       "title": "2026年12月18日 【令和８年熊本地震】セーフティネット保証４号の認定について",
       "url": "https://www.city.kikuchi.lg.jp/article/view/1036/19143.html",
       "date": "2026-12-18",
@@ -206,16 +226,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/misato-20261218-dc942763.html"
     },
     {
-      "title": "【事業者向け】セーフティネット保証４号の認定について（令和８年熊本地震関連）",
-      "url": "https://www.town.mashiki.lg.jp/kiji0038086/index.html",
-      "date": "2026-12-18",
-      "time": null,
-      "category": "その他",
-      "municipality": "益城町",
-      "archiveId": "mashiki-20261218-bc291ab9",
-      "archiveUrl": "official-articles/mashiki-20261218-bc291ab9.html"
-    },
-    {
       "title": "要配慮者利用施設における避難確保計画の作成等について",
       "url": "https://www.town.mifune.kumamoto.jp/page8998.html",
       "date": "2026-12-17",
@@ -224,16 +234,6 @@ window.HOME_TOPICS = {
       "municipality": "御船町",
       "archiveId": "mifune-20261217-81bedd90",
       "archiveUrl": "official-articles/mifune-20261217-81bedd90.html"
-    },
-    {
-      "title": "令和８年熊本地震に伴う固定資産の代替資産特例および減免のご案内",
-      "url": "https://localcms.city.minamata.lg.jp/page4988.html?type=top",
-      "date": "2026-12-14",
-      "time": "11:21",
-      "category": "その他",
-      "municipality": "水俣市",
-      "archiveId": "minamata-20261214-d6113fe0",
-      "archiveUrl": "official-articles/minamata-20261214-d6113fe0.html"
     },
     {
       "title": "令和8年熊本地震で被災した家屋等の解体・撤去（公費解体）について",
