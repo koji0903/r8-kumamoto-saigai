@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-22T16:28:58+09:00",
+  "generatedAt": "2026-12-23T16:04:43+09:00",
   "summary": {
     "targetCount": 4,
     "findingCount": 2,
@@ -18,7 +18,7 @@
       "documentStatus": 200,
       "documentLength": 2193043,
       "sourceStatus": 200,
-      "checkedAt": "2026-12-22T16:28:52+09:00",
+      "checkedAt": "2026-12-23T16:04:34+09:00",
       "findings": []
     },
     "uki-seido-gaiyo": {
@@ -32,7 +32,7 @@
       "documentStatus": 404,
       "documentLength": 2273803,
       "sourceStatus": 200,
-      "checkedAt": "2026-12-22T16:28:55+09:00",
+      "checkedAt": "2026-12-23T16:04:37+09:00",
       "findings": [
         {
           "kind": "document-gone",
@@ -40,7 +40,7 @@
         },
         {
           "kind": "edition-bumped",
-          "detail": "公式ページのリンク名に「各種制度の概要（令和8年12月14日時点）」が見当たりません。公式に出ている版・基準日: 令和8年熊本地震被災者支援に関する各種制度の概要（令和8年12月21日時点） (PDF 2,221KB) / 令和８年熊本地震被災者支援制度等一覧（令和8年12月21日時点） (PDF 689KB)"
+          "detail": "公式ページのリンク名に「各種制度の概要（令和8年12月14日時点）」が見当たりません。公式に出ている版・基準日: 令和8年熊本地震被災者支援に関する各種制度の概要（令和8年12月21日時点） / 令和８年熊本地震被災者支援制度等一覧（令和8年12月21日時点）"
         }
       ]
     },
@@ -55,7 +55,7 @@
       "documentStatus": 200,
       "documentLength": 7820158,
       "sourceStatus": 200,
-      "checkedAt": "2026-12-22T16:28:56+09:00",
+      "checkedAt": "2026-12-23T16:04:40+09:00",
       "findings": []
     },
     "uto-handbook": {
@@ -69,7 +69,7 @@
       "documentStatus": 200,
       "documentLength": 1436971,
       "sourceStatus": 200,
-      "checkedAt": "2026-12-22T16:28:58+09:00",
+      "checkedAt": "2026-12-23T16:04:43+09:00",
       "findings": []
     }
   }
