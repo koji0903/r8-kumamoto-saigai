@@ -2287,5 +2287,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "益城町",
     "date": "2026-12-21",
     "retrievedAt": "2026-12-23T03:48:26.953Z"
+  },
+  "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html": {
+    "id": "yatsushiro-20261223-67c8b860",
+    "htmlPath": "official-articles/yatsushiro-20261223-67c8b860.html",
+    "title": "令和８年熊本地震関連「被災者応援ガイドブック」について",
+    "municipality": "八代市",
+    "date": "2026-12-23",
+    "retrievedAt": "2026-12-23T10:57:58.661Z"
   }
 };

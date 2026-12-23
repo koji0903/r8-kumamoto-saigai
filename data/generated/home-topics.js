@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-23T03:48:14.825Z",
-  "officialCheckedAt": "12/23 12:48",
+  "retrievedAt": "2026-12-23T10:57:47.292Z",
+  "officialCheckedAt": "12/23 19:57",
   "siteTopics": [
     {
       "date": "2026-12-23",
@@ -96,14 +96,24 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "title": "令和８年熊本地震関連「被災者応援ガイドブック」について",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
       "date": "2026-12-23",
-      "time": "11:12",
+      "time": "19:26",
       "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261223-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261223-bad1de7e.html"
+      "archiveId": "yatsushiro-20261223-67c8b860",
+      "archiveUrl": "official-articles/yatsushiro-20261223-67c8b860.html"
+    },
+    {
+      "title": "2026年12月23日 令和8年熊本地震 関連情報 （12月23日13時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-23",
+      "time": "13:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261223-7912efae",
+      "archiveUrl": "official-articles/uki-20261223-7912efae.html"
     },
     {
       "title": "くらし再建包括支援金について",
@@ -114,16 +124,6 @@ window.HOME_TOPICS = {
       "municipality": "熊本市",
       "archiveId": "kumamoto-20261223-f55b3280",
       "archiveUrl": "official-articles/kumamoto-20261223-f55b3280.html"
-    },
-    {
-      "title": "2026年12月23日 令和8年熊本地震 関連情報 （12月23日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-23",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261223-7912efae",
-      "archiveUrl": "official-articles/uki-20261223-7912efae.html"
     },
     {
       "title": "片付けごみ(公費解体申込者)の仮置場への持ち込みについて(令和8年12月23日更新)",
@@ -236,14 +236,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/mifune-20261217-81bedd90.html"
     },
     {
-      "title": "令和8年熊本地震で被災した家屋等の解体・撤去（公費解体）について",
-      "url": "https://www.city.koshi.lg.jp/kiji00325787/index.html",
-      "date": "2026-12-14",
-      "time": null,
-      "category": "その他",
-      "municipality": "合志市",
-      "archiveId": "koshi-20261214-2c6d646e",
-      "archiveUrl": "official-articles/koshi-20261214-2c6d646e.html"
+      "title": "「令和８年熊本地震」により住宅被害を受けた方へ（井戸等の応急修理制度）",
+      "url": "https://www.city.yamaga.kumamoto.jp/kiji0033232/index.html",
+      "date": "2026-12-11",
+      "time": "16:08",
+      "category": "住まい・証明",
+      "municipality": "山鹿市",
+      "archiveId": "yamaga-20261211-0f68bd29",
+      "archiveUrl": "official-articles/yamaga-20261211-0f68bd29.html"
     }
   ],
   "prefectureUpdates": [
