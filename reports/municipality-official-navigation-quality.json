@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T10:45:29.350Z",
+  "generatedAt": "2026-12-23T15:58:10.169Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
   "inputCount": 866,
-  "displayCandidateCount": 627,
-  "classifiedPageCount": 733,
+  "displayCandidateCount": 628,
+  "classifiedPageCount": 734,
   "categoryReport": {
     "home": {
       "total": 181,
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 209,
+      "total": 210,
       "high": 51,
-      "medium": 155,
+      "medium": 156,
       "low": 3
     }
   },
@@ -122,8 +122,8 @@
       "fallback": true
     },
     "municipality_nishihara": {
-      "classified": 9,
-      "displayCandidates": 9,
+      "classified": 10,
+      "displayCandidates": 10,
       "fallback": true
     },
     "municipality_mifune": {
@@ -164,7 +164,7 @@
   },
   "confidence": {
     "high": 265,
-    "medium": 362,
+    "medium": 363,
     "low": 106
   },
   "unclassifiedCount": 29,
@@ -315,14 +315,13 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036941/index.html"
     }
   ],
-  "outOfScopeCount": 63,
+  "outOfScopeCount": 62,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 10,
     "facility_notice": 9,
     "assembly_petition": 1,
     "budget_notice": 3,
-    "event_notice": 1,
     "hq_meeting_material": 3,
     "index_page": 14,
     "overall_guide": 5,
@@ -403,13 +402,6 @@
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327251/index.html",
       "ruleId": "budget_notice",
       "ruleLabel": "補正予算・財政情報"
-    },
-    {
-      "municipalityName": "八代市",
-      "title": "【12月6日１０時販売開始】令和8年熊本地震復興祈願 鏡文化センター自主文化事業 秋川雅史～「千の風になって」20周年記念コンサート～",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327382/index.html",
-      "ruleId": "event_notice",
-      "ruleLabel": "行事の開催・延期"
     },
     {
       "municipalityName": "八代市",
@@ -781,7 +773,7 @@
     "duplicate_url": 40,
     "past_disaster_excluded": 1
   },
-  "warningCount": 29,
+  "warningCount": 30,
   "warnings": [
     {
       "code": "HTTP_404_CANDIDATE",
@@ -831,6 +823,11 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
+      "count": 2
+    },
+    {
+      "code": "RETRIEVAL_ISSUE",
+      "municipalityId": "municipality_uto",
       "count": 1
     },
     {
@@ -930,5 +927,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 740
+  "previousClassifiedPageCount": 733
 }

@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-23T10:57:47.292Z",
-  "officialCheckedAt": "12/23 19:57",
+  "retrievedAt": "2026-12-23T16:10:58.406Z",
+  "officialCheckedAt": "12/24 01:10",
   "siteTopics": [
     {
       "date": "2026-12-23",
@@ -96,24 +96,34 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "令和８年熊本地震関連「被災者応援ガイドブック」について",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
-      "date": "2026-12-23",
-      "time": "19:26",
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "date": "2026-12-24",
+      "time": "00:00",
       "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261223-67c8b860",
-      "archiveUrl": "official-articles/yatsushiro-20261223-67c8b860.html"
+      "archiveId": "yatsushiro-20261224-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261224-bad1de7e.html"
     },
     {
-      "title": "2026年12月23日 令和8年熊本地震 関連情報 （12月23日13時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-23",
-      "time": "13:00",
-      "category": "その他",
+      "title": "仮置場を特別開場します。（罹災証明等の判定が半壊以上の方向け）",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2663357",
+      "date": "2026-12-24",
+      "time": null,
+      "category": "住まい・証明",
       "municipality": "宇城市",
-      "archiveId": "uki-20261223-7912efae",
-      "archiveUrl": "official-articles/uki-20261223-7912efae.html"
+      "archiveId": "uki-20261224-b9c1796e",
+      "archiveUrl": "official-articles/uki-20261224-b9c1796e.html"
+    },
+    {
+      "title": "冬期通行止め（PDF：379.1キロバイト）",
+      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032085/3_2085_up_h55qurad.pdf",
+      "date": "2026-12-24",
+      "time": null,
+      "category": "避難・安全",
+      "municipality": "西原村",
+      "archiveId": "nishihara-20261224-48911c09",
+      "archiveUrl": "official-articles/nishihara-20261224-48911c09.html"
     },
     {
       "title": "くらし再建包括支援金について",
@@ -144,16 +154,6 @@ window.HOME_TOPICS = {
       "municipality": "氷川町",
       "archiveId": "hikawa-20261222-edaedf97",
       "archiveUrl": "official-articles/hikawa-20261222-edaedf97.html"
-    },
-    {
-      "title": "西原農業振興地域整備計画変更案の公告及び縦覧について",
-      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032082/index.html",
-      "date": "2026-12-22",
-      "time": "12:38",
-      "category": "その他",
-      "municipality": "西原村",
-      "archiveId": "nishihara-20261222-cdabac57",
-      "archiveUrl": "official-articles/nishihara-20261222-cdabac57.html"
     },
     {
       "title": "宇土市内設置公共ライブカメラマップ",

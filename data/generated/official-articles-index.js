@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261223-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261223-bad1de7e.html",
+    "id": "yatsushiro-20261224-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261224-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-23",
-    "retrievedAt": "2026-12-23T03:48:21.001Z"
+    "date": "2026-12-24",
+    "retrievedAt": "2026-12-23T16:11:08.679Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -2295,5 +2295,21 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "八代市",
     "date": "2026-12-23",
     "retrievedAt": "2026-12-23T10:57:58.661Z"
+  },
+  "https://www.city.uki.kumamoto.jp/toppage/important/2663357": {
+    "id": "uki-20261224-b9c1796e",
+    "htmlPath": "official-articles/uki-20261224-b9c1796e.html",
+    "title": "仮置場を特別開場します。（罹災証明等の判定が半壊以上の方向け）",
+    "municipality": "宇城市",
+    "date": "2026-12-24",
+    "retrievedAt": "2026-12-23T16:11:10.870Z"
+  },
+  "https://www.vill.nishihara.kumamoto.jp/kiji0032085/3_2085_up_h55qurad.pdf": {
+    "id": "nishihara-20261224-48911c09",
+    "htmlPath": "official-articles/nishihara-20261224-48911c09.html",
+    "title": "冬期通行止め（PDF：379.1キロバイト）",
+    "municipality": "西原村",
+    "date": "2026-12-24",
+    "retrievedAt": "2026-12-23T16:11:12.145Z"
   }
 };

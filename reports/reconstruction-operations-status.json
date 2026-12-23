@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T10:58:24.139Z",
+  "generatedAt": "2026-12-23T16:11:37.072Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-23T10:45:29.350Z",
+    "generatedAt": "2026-12-23T15:58:10.169Z",
     "inputCount": 866,
-    "classifiedPageCount": 733,
-    "displayCandidateCount": 627,
+    "classifiedPageCount": 734,
+    "displayCandidateCount": 628,
     "deltaFromPrevious": {
-      "inputCount": -7,
-      "classifiedPageCount": -7,
+      "inputCount": 0,
+      "classifiedPageCount": 1,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 5,
       "limitHours": 336
     }
   },
@@ -96,8 +96,8 @@
         "fallback": true
       },
       "municipality_nishihara": {
-        "classified": 9,
-        "displayCandidates": 9,
+        "classified": 10,
+        "displayCandidates": 10,
         "fallback": true
       },
       "municipality_mifune": {
@@ -180,15 +180,15 @@
         "low": 0
       },
       "daily_life": {
-        "total": 209,
+        "total": 210,
         "high": 51,
-        "medium": 155,
+        "medium": 156,
         "low": 3
       }
     },
     "confidence": {
       "high": 265,
-      "medium": 362,
+      "medium": 363,
       "low": 106
     },
     "unclassifiedCount": 29,
@@ -323,6 +323,11 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_kikuchi",
+      "count": 2
+    },
+    {
+      "code": "RETRIEVAL_ISSUE",
+      "municipalityId": "municipality_uto",
       "count": 1
     },
     {
