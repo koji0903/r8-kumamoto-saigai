@@ -4,6 +4,15 @@ window.HOME_TOPICS = {
   "officialCheckedAt": "12/24 12:51",
   "siteTopics": [
     {
+      "date": "2026-12-24",
+      "category": "宇土市",
+      "badge": "募集",
+      "title": "宇土市の建設型応急住宅、第4回募集は1月8日必着",
+      "url": "temporary-housing.html#uto-application-4",
+      "targetPage": "temporary-housing.html",
+      "description": "浦田1戸・高柳4戸の計5戸。年内は12月28日まで、年始は1月4日から8日まで。申請書と必要書類を市役所2階の都市整備課へ持参してください。"
+    },
+    {
       "date": "2026-12-23",
       "category": "住まい",
       "badge": "日程変更",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "uki-einou-saikai.html",
       "targetPage": "uki-einou-saikai.html",
       "description": "ハード事業の第4回は令和9年1月29日、第5回は2月26日の各17時締切です。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "八代市",
-      "badge": "更新",
-      "title": "井戸の水質検査費補助と被災者応援ガイド第11版を案内",
-      "url": "yatsushiro-living-support.html",
-      "targetPage": "yatsushiro-living-support.html",
-      "description": "地震の影響で井戸水を検査した方の補助額と年度末の申請期限を掲載しました。"
     }
   ],
   "municipalityUpdates": [
