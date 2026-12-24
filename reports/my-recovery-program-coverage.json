@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-24T23:18:55.086Z",
+  "note": "母数と対象範囲が異なるため、単純合算した網羅率は算出しません。未登録制度は公式一次情報の確認が取れたものから順次追加します。",
+  "municipalities": [
+    {
+      "municipalityId": "uto",
+      "label": "宇土市",
+      "existingGuide": "uto-support.html",
+      "existingGuideCount": 72,
+      "note": "暮らしの支援ガイド72制度（ハンドブック69制度とは集計範囲が異なる）",
+      "navTotal": 11,
+      "navCommon": 5,
+      "navDedicated": 6,
+      "navOpenOrConsult": 10,
+      "navClosed": 1
+    },
+    {
+      "municipalityId": "uki",
+      "label": "宇城市",
+      "existingGuide": "uki-support.html",
+      "existingGuideCount": null,
+      "note": "12月21日版PDFがHTTP 404で未取得のため母数は確認中",
+      "navTotal": 9,
+      "navCommon": 5,
+      "navDedicated": 4,
+      "navOpenOrConsult": 8,
+      "navClosed": 1
+    },
+    {
+      "municipalityId": "hikawa",
+      "label": "氷川町",
+      "existingGuide": "hikawa-support.html",
+      "existingGuideCount": null,
+      "note": "暮らしの支援ガイドと対象範囲を個別に確認中",
+      "navTotal": 8,
+      "navCommon": 5,
+      "navDedicated": 3,
+      "navOpenOrConsult": 7,
+      "navClosed": 1
+    },
+    {
+      "municipalityId": "yatsushiro",
+      "label": "八代市",
+      "existingGuide": "yatsushiro-support.html",
+      "existingGuideCount": 62,
+      "note": "被災者応援ガイドブック第12版（令和8年12月23日現在）62制度",
+      "navTotal": 15,
+      "navCommon": 5,
+      "navDedicated": 10,
+      "navOpenOrConsult": 14,
+      "navClosed": 1
+    },
+    {
+      "municipalityId": "kumamoto",
+      "label": "熊本市",
+      "existingGuide": "kumamoto-support.html",
+      "existingGuideCount": null,
+      "note": "被災者支援メニュー第10版と照合中",
+      "navTotal": 8,
+      "navCommon": 5,
+      "navDedicated": 3,
+      "navOpenOrConsult": 7,
+      "navClosed": 1
+    }
+  ]
+}

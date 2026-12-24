@@ -100,4 +100,54 @@ const qualityMd = [
 ].join("\n");
 
 fs.writeFileSync(path.join(ROOT, "reports/my-recovery-quality.md"), qualityMd, "utf8");
+
+// 既存ガイド掲載制度数との比較レポート（母数・対象範囲が異なるため単純合算の網羅率は出さない）
+const guideComparisons = [
+  { municipalityId: "uto", label: "宇土市", existingGuide: "uto-support.html", existingGuideCount: 72, note: "暮らしの支援ガイド72制度（ハンドブック69制度とは集計範囲が異なる）" },
+  { municipalityId: "uki", label: "宇城市", existingGuide: "uki-support.html", existingGuideCount: null, note: "12月21日版PDFがHTTP 404で未取得のため母数は確認中" },
+  { municipalityId: "hikawa", label: "氷川町", existingGuide: "hikawa-support.html", existingGuideCount: null, note: "暮らしの支援ガイドと対象範囲を個別に確認中" },
+  { municipalityId: "yatsushiro", label: "八代市", existingGuide: "yatsushiro-support.html", existingGuideCount: 62, note: "被災者応援ガイドブック第12版（令和8年12月23日現在）62制度" },
+  { municipalityId: "kumamoto", label: "熊本市", existingGuide: "kumamoto-support.html", existingGuideCount: null, note: "被災者支援メニュー第10版と照合中" },
+].map((row) => ({
+  ...row,
+  navTotal: matrix[row.municipalityId].total,
+  navCommon: matrix[row.municipalityId].common,
+  navDedicated: matrix[row.municipalityId].dedicated,
+  navOpenOrConsult: matrix[row.municipalityId].openOrConsult,
+  navClosed: matrix[row.municipalityId].closed,
+}));
+
+fs.writeFileSync(
+  path.join(ROOT, "reports/my-recovery-program-coverage.json"),
+  JSON.stringify({
+    schemaVersion: "1.0.0",
+    generatedAt: new Date().toISOString(),
+    note: "母数と対象範囲が異なるため、単純合算した網羅率は算出しません。未登録制度は公式一次情報の確認が取れたものから順次追加します。",
+    municipalities: guideComparisons,
+  }, null, 2) + "\n",
+  "utf8"
+);
+
+const missingMd = [
+  "# わたしの生活再建ナビ 収録範囲・未登録制度状況（自動生成）",
+  "",
+  `- 生成日時: ${new Date().toISOString()}`,
+  `- ナビ登録制度数: **${programs.length}件**（共通 ${programs.filter((p) => p.isCommon).length}件 / 自治体限定 ${programs.filter((p) => !p.isCommon).length}件）`,
+  "",
+  "※ 既存ガイドと公式資料では集計範囲が異なるため、単純合算の網羅率は算出していません。",
+  "",
+  "| 自治体 | 既存ガイド | 既存ガイド制度数 | ナビ合計（共通/限定） | 備考 |",
+  "|---|---|---:|---:|---|",
+  ...guideComparisons.map((r) => `| ${r.label} | \`${r.existingGuide}\` | ${r.existingGuideCount ?? "確認中"} | ${r.navTotal}（${r.navCommon}/${r.navDedicated}） | ${r.note} |`),
+  "",
+  "## 優先して今後追加確認する分野",
+  "",
+  "- 高齢者・介護・在宅被災者向けの継続支援・見守り制度",
+  "- 子育て世帯・学校関連の就学援助・保育料減免",
+  "- 各市町の義援金・独自支援金・税金／国保／介護保険料減免",
+  "- 宇城市12月21日版PDF（公式サイト HTTP 404 のため復旧後に照合）",
+  "",
+].join("\n");
+
+fs.writeFileSync(path.join(ROOT, "reports/my-recovery-missing-programs.md"), missingMd, "utf8");
 console.log(`Generated my-recovery reports: ${programs.length} programs, ${deadlines.length} deadlines, ${checklist.items.length} checklist items.`);

@@ -2,4 +2,4 @@
 
 1. 自治体の公式資料（版・期限・金額・窓口）が変わったら、`public-data/recovery/programs.json` と `public-data/recovery/deadlines.json` を更新する。
 2. 受付終了した制度は削除せず `status: "closed"` へ変更し、過去の保存利用者が誤認しないようにする。
-3. 更新後は `npm run preflight` を実行し、`scripts/test-my-recovery.mjs`（20シナリオ・プライバシー・ICS・禁止表現）を含む全テストの通過を確認する。
+3. 更新後は `node scripts/build-my-recovery-reports.mjs` で品質・収録範囲レポートを再生成し、`npm run preflight` を実行して `scripts/test-my-recovery.mjs`（自治体別期限分離・動的リンク＆アンカー検査・ICS UTC時刻・プライバシー・禁止表現）を含む全テストの通過を確認する。

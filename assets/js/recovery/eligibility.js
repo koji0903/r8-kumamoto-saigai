@@ -149,14 +149,140 @@ export function evaluateDeadline(dl, now = new Date()) {
   return { css: "open", label: "受付中", isActive: true, remainingDays: rem };
 }
 
-/** 複数回募集のある制度から、現在有効な次の締切を返す */
-export function getNextActiveDeadline(programId, deadlines = [], now = new Date()) {
+const APPLICATION_DEADLINE_TYPES = new Set([
+  "申請期限",
+  "郵送必着",
+  "消印有効",
+  "募集期間",
+  "事前相談期限",
+]);
+
+const DOCS_OR_COMPLETION_TYPES = new Set([
+  "不足書類提出期限",
+  "工事完了期限",
+  "実績報告期限",
+]);
+
+/** 期限データが対象自治体に適用可能か厳格に判定する（自治体未選択時に限定期限を絶対に流用しない） */
+export function deadlineAppliesToMunicipality(dl, selectedMuni) {
+  if (dl.scope === "common") return true;
+  if (!selectedMuni || selectedMuni === "unknown") return false;
+  return dl.municipalityId === selectedMuni;
+}
+
+/** 複数回募集のある制度から、現在有効な次の締切を返す（自治体・新規申請区分を厳格に絞る） */
+export function getNextActiveDeadline(programId, deadlines = [], now = new Date(), options = {}) {
+  const { municipalityId = null, procedureId = null, applicationOnly = true } = options;
   const candidates = deadlines
     .filter((d) => d.programId === programId)
+    .filter((d) => municipalityId === null ? true : deadlineAppliesToMunicipality(d, municipalityId))
+    .filter((d) => procedureId ? d.procedureId === procedureId : true)
+    .filter((d) => applicationOnly ? APPLICATION_DEADLINE_TYPES.has(d.deadlineType) : true)
     .map((d) => ({ dl: d, ev: evaluateDeadline(d, now) }))
     .filter((x) => x.ev.isActive && x.dl.date)
     .sort((a, b) => a.dl.date.localeCompare(b.dl.date));
   return candidates[0] || null;
+}
+
+/** 固定 status と現在時刻（JST）の期限データを統合して実効状態を返す */
+export function resolveEffectiveStatus(program, deadlines = [], now = new Date(), municipalityId = "") {
+  if (program.status === "closed") {
+    return { css: "closed", label: "受付終了", isOpenForNew: false, nextAppDeadline: null, nextOtherDeadline: null, extraNote: "" };
+  }
+  if (program.status === "checking") {
+    return { css: "checking", label: "最新情報を確認中", isOpenForNew: false, nextAppDeadline: null, nextOtherDeadline: null, extraNote: "" };
+  }
+
+  const scoped = deadlines
+    .filter((d) => d.programId === program.programId)
+    .filter((d) => deadlineAppliesToMunicipality(d, municipalityId));
+
+  const appDls = scoped.filter((d) => APPLICATION_DEADLINE_TYPES.has(d.deadlineType));
+  const otherDls = scoped.filter((d) => DOCS_OR_COMPLETION_TYPES.has(d.deadlineType));
+
+  const evaluatedApp = appDls.map((d) => ({ dl: d, ev: evaluateDeadline(d, now) }));
+  const activeApp = evaluatedApp.filter((x) => x.ev.isActive && x.dl.date).sort((a, b) => a.dl.date.localeCompare(b.dl.date));
+  const activeOther = otherDls
+    .map((d) => ({ dl: d, ev: evaluateDeadline(d, now) }))
+    .filter((x) => x.ev.isActive && x.dl.date)
+    .sort((a, b) => a.dl.date.localeCompare(b.dl.date));
+
+  const nextOther = activeOther[0] || null;
+  const extraNote = nextOther
+    ? `※既に申請済みの方の${nextOther.dl.deadlineType}は ${nextOther.dl.date} です（新規申請の締切ではありません）。`
+    : "";
+
+  // 新規申請系の期限が登録されており、有効なものがある場合
+  if (activeApp.length > 0) {
+    const next = activeApp[0];
+    if (program.status === "consult" && next.ev.css === "open") {
+      return { css: "consult", label: "事前相談が必要", isOpenForNew: true, nextAppDeadline: next, nextOtherDeadline: nextOther, extraNote };
+    }
+    return { css: next.ev.css, label: next.ev.label, isOpenForNew: true, nextAppDeadline: next, nextOtherDeadline: nextOther, extraNote };
+  }
+
+  // 新規申請系の期限が登録されているが、すべて経過・終了している場合
+  if (evaluatedApp.length > 0) {
+    const hasTbd = evaluatedApp.some((x) => x.dl.officialStatus === "tbd");
+    if (hasTbd) {
+      return { css: "upcoming", label: "次回未定", isOpenForNew: false, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote };
+    }
+    return { css: "checking", label: "期限経過・延長確認中", isOpenForNew: false, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote };
+  }
+
+  // この地域向けの期限が未登録の場合（随時受付と偽らない）
+  if (program.status === "consult") {
+    return { css: "consult", label: "事前相談が必要", isOpenForNew: true, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote, deadlineMissing: true };
+  }
+  return { css: "unknown", label: "期限未確認", isOpenForNew: true, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote, deadlineMissing: true };
+}
+
+/** 説明可能な優先順位で「まず確認すること」を最大3件選ぶ */
+export function rankPriorityActions(groups, answers = {}, savedIds = []) {
+  const doneSet = new Set(Array.isArray(answers.done) ? answers.done : []);
+  const savedSet = new Set(savedIds);
+  const candidates = [...groups.A, ...groups.B, ...groups.D].filter((e) => {
+    if (!e.effectiveStatus.isOpenForNew) return false;
+    if (e.program.programId === "common-risai-certificate" && doneSet.has("risai_received")) return false;
+    return true;
+  });
+
+  const reasonFor = (e) => {
+    const reasons = [];
+    if (e.nextDeadline && e.nextDeadline.ev.remainingDays !== null && e.nextDeadline.ev.remainingDays <= 30) {
+      reasons.push(`期限まであと${e.nextDeadline.ev.remainingDays}日`);
+    }
+    if (e.program.status === "consult") reasons.push("契約・着工前の確認が必要");
+    if (e.program.programId === "common-risai-certificate") reasons.push("他の多くの申請の前提手続き");
+    if (savedSet.has(e.program.programId)) reasons.push("あとで確認するため保存済み");
+    return reasons[0] || "現在の回答内容に関連する手続き";
+  };
+
+  candidates.sort((a, b) => {
+    const remA = a.nextDeadline?.ev?.remainingDays ?? 9999;
+    const remB = b.nextDeadline?.ev?.remainingDays ?? 9999;
+    const urgentA = remA <= 30 ? 0 : 1;
+    const urgentB = remB <= 30 ? 0 : 1;
+    if (urgentA !== urgentB) return urgentA - urgentB;
+    if (remA !== remB) return remA - remB;
+    const preA = a.program.programId === "common-risai-certificate" ? 0 : 1;
+    const preB = b.program.programId === "common-risai-certificate" ? 0 : 1;
+    if (preA !== preB) return preA - preB;
+    const conA = a.program.status === "consult" ? 0 : 1;
+    const conB = b.program.status === "consult" ? 0 : 1;
+    if (conA !== conB) return conA - conB;
+    const savA = savedSet.has(a.program.programId) ? 0 : 1;
+    const savB = savedSet.has(b.program.programId) ? 0 : 1;
+    return savA - savB;
+  });
+
+  return candidates.slice(0, 3).map((e) => ({ ...e, priorityReason: reasonFor(e) }));
+}
+
+/** 自治体ごとのチェックリスト進捗キー（地域変更時の流用を防止） */
+export function getChecklistKey(itemId, muniId = "") {
+  const scope = muniId && muniId !== "unknown" ? muniId : "common";
+  return `${scope}::${itemId}`;
 }
 
 /** 回答の矛盾（例：「まだ何もしていない」と「り災証明申請済み」）を検出する */
@@ -207,7 +333,8 @@ export function matchPrograms(answers, programs, deadlines = [], now = new Date(
     const isUnselectedLocal = !hasMuni && !rawProgram.isCommon;
 
     const p = resolveProgramForMunicipality(rawProgram, muni);
-    const nextDl = getNextActiveDeadline(p.programId, deadlines, now);
+    const effectiveStatus = resolveEffectiveStatus(rawProgram, deadlines, now, muni);
+    const nextDl = effectiveStatus.nextAppDeadline;
     const reasons = [];
     const checks = [];
 
@@ -278,10 +405,16 @@ export function matchPrograms(answers, programs, deadlines = [], now = new Date(
       checks.push(`この制度は${rawProgram.municipalityIds.map(getMunicipalityLabel).join("・")}限定の参考情報です。`);
     }
 
-    const entry = { program: p, reasons, checks, nextDeadline: nextDl };
+    if (effectiveStatus.extraNote) {
+      checks.push(effectiveStatus.extraNote);
+    }
 
-    if (p.status === "closed") {
+    const entry = { program: p, reasons, checks, nextDeadline: nextDl, effectiveStatus };
+
+    if (!effectiveStatus.isOpenForNew && (p.status === "closed" || effectiveStatus.css === "closed")) {
       groups.E.push(entry);
+    } else if (!effectiveStatus.isOpenForNew && effectiveStatus.css === "checking") {
+      groups.F.push(entry);
     } else if (p.status === "checking") {
       groups.F.push(entry);
     } else if (isUnselectedLocal) {
@@ -305,8 +438,16 @@ export function matchPrograms(answers, programs, deadlines = [], now = new Date(
   return { groups, totalUnique: uniqueIds.size, contradictions: detectAnswerContradictions(answers) };
 }
 
-/** 終了・過去予定を除外して公開期限のみを ICS 出力する */
-export function buildIcsCalendar(deadlines, now = new Date()) {
+/** ISO時刻（+09:00等）を ICS UTC形式（YYYYMMDDTHHMMSSZ）へ変換 */
+function toIcsUtc(isoStr) {
+  const ms = Date.parse(isoStr);
+  if (Number.isNaN(ms)) return "";
+  return new Date(ms).toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
+}
+
+/** 終了・過去予定・未定・他自治体予定を除外して公開期限のみを ICS 出力する */
+export function buildIcsCalendar(deadlines, now = new Date(), options = {}) {
+  const { alarmDays = null, municipalityId = null } = options;
   const esc = (s) => String(s || "").replace(/[\\,;]/g, (m) => `\\${m}`).replace(/\r?\n/g, "\\n");
   const stamp = (now instanceof Date ? now : new Date(now)).toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
   const lines = [
@@ -316,19 +457,42 @@ export function buildIcsCalendar(deadlines, now = new Date()) {
     "CALSCALE:GREGORIAN",
   ];
   for (const d of deadlines) {
+    if (municipalityId !== null && !deadlineAppliesToMunicipality(d, municipalityId)) continue;
     const ev = evaluateDeadline(d, now);
     if (!ev.isActive || !/^\d{4}-\d{2}-\d{2}$/.test(d.date)) continue;
     const id = d.deadlineId || d.id;
-    const dt = d.date.replace(/-/g, "");
+    const muniName = d.scope === "common" ? "県内共通" : getMunicipalityLabel(d.municipalityId);
+    const fullUrl = d.url && d.url.startsWith("http") ? d.url : `https://www.yokatainet.jp/${d.url || "my-recovery.html"}`;
+    const desc = `自治体: ${muniName} / 区分: ${d.deadlineType} / 公式ページで最新情報をご確認ください（端末へ登録後、制度変更は自動更新されません）`;
+
+    lines.push("BEGIN:VEVENT", `UID:${esc(id)}@yokatainet.jp`, `DTSTAMP:${stamp}`);
+    if (d.endAt) {
+      const endUtc = toIcsUtc(d.endAt);
+      const startMs = Date.parse(d.endAt) - 3_600_000;
+      const startUtc = Number.isNaN(startMs) ? "" : new Date(startMs).toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
+      if (startUtc && endUtc) {
+        lines.push(`DTSTART:${startUtc}`, `DTEND:${endUtc}`);
+      } else {
+        lines.push(`DTSTART;VALUE=DATE:${d.date.replace(/-/g, "")}`);
+      }
+    } else {
+      lines.push(`DTSTART;VALUE=DATE:${d.date.replace(/-/g, "")}`);
+    }
     lines.push(
-      "BEGIN:VEVENT",
-      `UID:${esc(id)}@yokatainet.jp`,
-      `DTSTAMP:${stamp}`,
-      `DTSTART;VALUE=DATE:${dt}`,
       `SUMMARY:${esc(d.title)}`,
-      `DESCRIPTION:${esc(`区分: ${d.deadlineType} / 公式ページで最新情報をご確認ください（自動更新されません）`)}`,
-      "END:VEVENT"
+      `DESCRIPTION:${esc(desc)}`,
+      `URL:${esc(fullUrl)}`
     );
+    if (Number.isFinite(alarmDays) && alarmDays > 0) {
+      lines.push(
+        "BEGIN:VALARM",
+        "ACTION:DISPLAY",
+        `DESCRIPTION:${esc(`${d.title}（${alarmDays}日前）`)}`,
+        `TRIGGER:-P${alarmDays}D`,
+        "END:VALARM"
+      );
+    }
+    lines.push("END:VEVENT");
   }
   lines.push("END:VCALENDAR");
   return lines.join("\r\n");

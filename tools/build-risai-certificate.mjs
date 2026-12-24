@@ -217,6 +217,12 @@ ${cardsHtml}
     );
   }
 
+  // 宇土市窓口カードへのページ内アンカー（#uto）を保持
+  nextHtml = nextHtml.replace(
+    /<article><span class="contact-icon" aria-hidden="true">市<\/span><div><h3>宇土市<\/h3>/,
+    '<article id="uto"><span class="contact-icon" aria-hidden="true">市</span><div><h3>宇土市</h3>'
+  );
+
   const normalizedNext = normalizeGeneratedText(nextHtml);
   const normalizedCurrent = normalizeGeneratedText(htmlContent);
   const changed = normalizedNext !== normalizedCurrent;

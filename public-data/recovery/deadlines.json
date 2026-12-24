@@ -73,7 +73,7 @@
     },
     {
       "deadlineId": "dl-yatsushiro-waste-20261228",
-      "programId": "yatsushiro-volunteer",
+      "programId": "yatsushiro-disaster-waste",
       "municipalityId": "yatsushiro",
       "title": "八代市 災害ごみの一般搬入期限（水処理センター西側・鏡支所）",
       "date": "2026-12-28",
@@ -82,7 +82,8 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "yatsushiro-support.html#waste",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-25",
+      "procedureId": "yatsushiro-waste-dropoff"
     },
     {
       "deadlineId": "dl-yatsushiro-agri-survey-20261228",
@@ -226,7 +227,8 @@
       "deadlineType": "申請期限",
       "officialStatus": "closed",
       "url": "kumamoto-support.html#money",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-25",
+      "scope": "common"
     },
     {
       "deadlineId": "dl-hikawa-genmen-20270331",
@@ -285,28 +287,45 @@
       "deadlineId": "dl-kumamoto-self-demolition-20270331",
       "programId": "kumamoto-public-demolition",
       "municipalityId": "kumamoto",
-      "round": "自費解体償還",
-      "title": "熊本市 自費解体費用償還 申請期限",
+      "round": "自費解体費用償還",
+      "title": "熊本市 自費解体費用償還 申請・必要書類提出期限",
       "date": "2027-03-31",
       "endAt": "",
       "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "kumamoto-demolition.html",
-      "verifiedAt": "2026-12-25"
+      "url": "https://www.city.kumamoto.jp/kiji00372403/index.html",
+      "verifiedAt": "2026-12-25",
+      "procedureId": "self-demolition-apply"
     },
     {
       "deadlineId": "dl-kumamoto-public-demolition-20270531",
       "programId": "kumamoto-public-demolition",
       "municipalityId": "kumamoto",
-      "round": "公費解体",
-      "title": "熊本市 公費解体 申請期限",
+      "round": "公費解体（既申請者）",
+      "title": "熊本市 公費解体 不足書類提出期限（既申請者向け）",
       "date": "2027-05-31",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "不足書類提出期限",
+      "officialStatus": "open",
+      "url": "https://www.city.kumamoto.jp/kiji00372403/index.html",
+      "verifiedAt": "2026-12-25",
+      "procedureId": "public-demolition-docs"
+    },
+    {
+      "deadlineId": "dl-kumamoto-public-demolition-20270331",
+      "programId": "kumamoto-public-demolition",
+      "procedureId": "public-demolition-apply",
+      "municipalityId": "kumamoto",
+      "round": "公費解体（新規申請）",
+      "title": "熊本市 公費解体 新規申請期限（事前予約制）",
+      "date": "2027-03-31",
       "endAt": "",
       "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "kumamoto-demolition.html",
+      "url": "https://www.city.kumamoto.jp/kiji00372403/index.html",
       "verifiedAt": "2026-12-25"
     }
   ]
