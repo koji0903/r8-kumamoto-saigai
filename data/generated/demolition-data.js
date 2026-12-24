@@ -4,8 +4,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-24T03:51:33.914Z",
-    "officialCheckedAt": "12/24 12:51"
+    "retrievedAt": "2026-12-24T18:02:10.032Z",
+    "officialCheckedAt": "12/25 03:02"
   },
   "alerts": [
     "kashima",
@@ -41,6 +41,16 @@ window.DEMOLITION_DATA = {
   "recentOfficialUpdates": [
     {
       "municipality": "甲佐町",
+      "date": "2026-12-25",
+      "time": null,
+      "title": "公費解体の相談・申込受付は12月25日(金)をもって終了します",
+      "url": "https://www.town.kosa.lg.jp/q/aview/179/13994.html",
+      "category": "支援・制度",
+      "archiveId": null,
+      "archiveUrl": null
+    },
+    {
+      "municipality": "甲佐町",
       "date": "2026-12-23",
       "time": null,
       "title": "片付けごみ(公費解体申込者)の仮置場への持ち込みについて(令和8年12月23日更新)",
@@ -60,16 +70,6 @@ window.DEMOLITION_DATA = {
       "archiveUrl": "official-articles/kumamoto-20261222-d473aaf5.html"
     },
     {
-      "municipality": "上天草市",
-      "date": "2026-12-21",
-      "time": null,
-      "title": "熊本地震に伴う解体工事等に便乗した不審な勧誘にご注意ください",
-      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23961.html",
-      "category": "その他",
-      "archiveId": "kamiamakusa-20261221-14324be3",
-      "archiveUrl": "official-articles/kamiamakusa-20261221-14324be3.html"
-    },
-    {
       "municipality": "山鹿市",
       "date": "2026-12-10",
       "time": "16:59",
@@ -78,6 +78,16 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": "yamaga-20261210-97ec42e1",
       "archiveUrl": "official-articles/yamaga-20261210-97ec42e1.html"
+    },
+    {
+      "municipality": "上天草市",
+      "date": "2026-12-10",
+      "time": null,
+      "title": "熊本地震に伴う解体工事等に便乗した不審な勧誘にご注意ください",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23961.html",
+      "category": "その他",
+      "archiveId": null,
+      "archiveUrl": null
     },
     {
       "municipality": "上天草市",
@@ -188,16 +198,6 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": "hikawa-20261026-cf66038b",
       "archiveUrl": "official-articles/hikawa-20261026-cf66038b.html"
-    },
-    {
-      "municipality": "甲佐町",
-      "date": "2026-10-11",
-      "time": null,
-      "title": "被災家屋等の公費解体について",
-      "url": "https://www.town.kosa.lg.jp/q/aview/182/13632.html",
-      "category": "その他",
-      "archiveId": "kosa-20261130-ec745517",
-      "archiveUrl": "official-articles/kosa-20261130-ec745517.html"
     }
   ],
   "municipalities": [

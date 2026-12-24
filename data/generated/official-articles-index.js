@@ -121,12 +121,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-12-10T01:57:46.315Z"
   },
   "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html": {
-    "id": "misato-20261217-a8f621b2",
-    "htmlPath": "official-articles/misato-20261217-a8f621b2.html",
-    "title": "令和8年熊本地震（7月28日発生）に関する情報（12月17日9時更新）",
+    "id": "misato-20261221-a8f621b2",
+    "htmlPath": "official-articles/misato-20261221-a8f621b2.html",
+    "title": "令和8年熊本地震（7月28日発生）に関する情報（12月21日9時更新）",
     "municipality": "美里町",
-    "date": "2026-12-17",
-    "retrievedAt": "2026-12-17T10:38:04.384Z"
+    "date": "2026-12-21",
+    "retrievedAt": "2026-12-24T11:04:24.428Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6347.html": {
     "id": "kashima-20261009-42416a0a",
@@ -1729,12 +1729,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-12-01T12:33:19.162Z"
   },
   "https://www.city.kamiamakusa.kumamoto.jp/q/aview/545/23163.html": {
-    "id": "kamiamakusa-20261201-ae68edcd",
-    "htmlPath": "official-articles/kamiamakusa-20261201-ae68edcd.html",
+    "id": "kamiamakusa-20261221-ae68edcd",
+    "htmlPath": "official-articles/kamiamakusa-20261221-ae68edcd.html",
     "title": "【令和8年熊本地震】地震により被災した住宅の応急修理について",
     "municipality": "上天草市",
-    "date": "2026-12-01",
-    "retrievedAt": "2026-12-01T12:33:20.596Z"
+    "date": "2026-12-21",
+    "retrievedAt": "2026-12-24T11:04:25.522Z"
   },
   "https://www.town.mashiki.lg.jp/kiji0038276/index.html": {
     "id": "mashiki-20261201-56da9553",
@@ -2319,5 +2319,45 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "御船町",
     "date": "2026-12-24",
     "retrievedAt": "2026-12-24T03:51:41.965Z"
+  },
+  "https://www.vill.nishihara.kumamoto.jp/kiji0031548/index.html": {
+    "id": "nishihara-20261224-9da1799b",
+    "htmlPath": "official-articles/nishihara-20261224-9da1799b.html",
+    "title": "水道管の凍結による宅内漏水にご注意ください",
+    "municipality": "西原村",
+    "date": "2026-12-24",
+    "retrievedAt": "2026-12-24T11:04:23.041Z"
+  },
+  "https://www.vill.nishihara.kumamoto.jp/kiji0032072/index.html": {
+    "id": "nishihara-20261225-7f18fb0f",
+    "htmlPath": "official-articles/nishihara-20261225-7f18fb0f.html",
+    "title": "令和9年4月1日から指定ごみ袋の料金等を一部改定します",
+    "municipality": "西原村",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-24T16:04:48.133Z"
+  },
+  "https://www.city.kumamoto.jp/kiji00372691/index.html": {
+    "id": "kumamoto-20261225-06f9c805",
+    "htmlPath": "official-articles/kumamoto-20261225-06f9c805.html",
+    "title": "令和8年熊本地震で被災した住宅用井戸の不具合解消に向けた原因調査・洗浄等を支援します",
+    "municipality": "熊本市",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-24T16:04:49.261Z"
+  },
+  "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1099": {
+    "id": "mifune-20261225-b3c916de",
+    "htmlPath": "official-articles/mifune-20261225-b3c916de.html",
+    "title": "これまでの寄附状況",
+    "municipality": "御船町",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-24T18:02:20.114Z"
+  },
+  "https://www.town.kosa.lg.jp/q/aview/51/13522.html": {
+    "id": "kosa-20261225-d3547c4b",
+    "htmlPath": "official-articles/kosa-20261225-d3547c4b.html",
+    "title": "予約制町営バスの運行再開について",
+    "municipality": "甲佐町",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-24T16:04:52.039Z"
   }
 };
