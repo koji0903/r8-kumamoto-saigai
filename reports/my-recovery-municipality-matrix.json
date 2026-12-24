@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-24T22:10:15.486Z",
+  "generatedAt": "2026-12-24T22:26:31.476Z",
   "municipalities": {
     "uto": {
-      "total": 8,
+      "total": 11,
       "common": 5,
-      "dedicated": 3,
-      "openOrConsult": 7,
+      "dedicated": 6,
+      "openOrConsult": 10,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -17,14 +17,17 @@
         "uto-temp-housing-4",
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
-        "common-general-consultation"
+        "common-general-consultation",
+        "uto-jizokuka-disaster",
+        "uto-interest-subsidy",
+        "uto-disaster-waste"
       ]
     },
     "uki": {
-      "total": 7,
+      "total": 9,
       "common": 5,
-      "dedicated": 2,
-      "openOrConsult": 6,
+      "dedicated": 4,
+      "openOrConsult": 8,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -34,14 +37,16 @@
         "uki-unesco-scholarship",
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
-        "common-general-consultation"
+        "common-general-consultation",
+        "uki-public-demolition",
+        "uki-expert-consultation"
       ]
     },
     "hikawa": {
-      "total": 6,
+      "total": 8,
       "common": 5,
-      "dedicated": 1,
-      "openOrConsult": 5,
+      "dedicated": 3,
+      "openOrConsult": 7,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -50,14 +55,16 @@
         "hikawa-public-demolition",
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
-        "common-general-consultation"
+        "common-general-consultation",
+        "hikawa-tax-genmen",
+        "hikawa-interest-subsidy"
       ]
     },
     "yatsushiro": {
-      "total": 10,
+      "total": 14,
       "common": 5,
-      "dedicated": 5,
-      "openOrConsult": 9,
+      "dedicated": 9,
+      "openOrConsult": 13,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -70,14 +77,18 @@
         "yatsushiro-agri-recovery",
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
-        "common-general-consultation"
+        "common-general-consultation",
+        "yatsushiro-saigai-engo-loan",
+        "yatsushiro-public-demolition",
+        "yatsushiro-safetynet4",
+        "yatsushiro-well-repair"
       ]
     },
     "kumamoto": {
-      "total": 7,
+      "total": 8,
       "common": 5,
-      "dedicated": 2,
-      "openOrConsult": 6,
+      "dedicated": 3,
+      "openOrConsult": 7,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -87,7 +98,8 @@
         "kumamoto-emergency-repair",
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
-        "common-general-consultation"
+        "common-general-consultation",
+        "kumamoto-public-demolition"
       ]
     },
     "other": {

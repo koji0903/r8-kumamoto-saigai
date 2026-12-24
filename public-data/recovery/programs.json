@@ -7,21 +7,56 @@
       "programId": "common-risai-certificate",
       "name": "り災証明書・被災証明書の発行",
       "citizenName": "被害の証明書（り災証明書）をとる",
-      "municipalityIds": ["uto", "uki", "hikawa", "yatsushiro", "kumamoto", "other"],
+      "municipalityIds": [
+        "uto",
+        "uki",
+        "hikawa",
+        "yatsushiro",
+        "kumamoto",
+        "other"
+      ],
       "isCommon": true,
       "requiresDamageGrade": false,
       "category": "documents",
       "supportType": "手続き",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "minor", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "public", "relative", "other", "unknown"],
-      "needs": ["documents", "repair", "demolish", "housing", "money", "tax", "unknown"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "documents",
+        "repair",
+        "demolish",
+        "housing",
+        "money",
+        "tax",
+        "unknown"
+      ],
       "household": [],
       "status": "open",
       "priority": "urgent",
       "amount": "手数料無料",
       "summary": "支援金・応急修理・仮設住宅・減免など多くの手続きの入口となる証明書です。賃貸の方も対象になり得ます。",
       "firstStep": "片付けや修理の前に、建物全体と被害箇所の写真を複数方向から撮影し、お住まいの自治体の窓口またはオンラインで申請してください。",
-      "documents": ["本人確認書類", "被害状況の写真（撮影済みの場合）"],
+      "documents": [
+        "本人確認書類",
+        "被害状況の写真（撮影済みの場合）"
+      ],
       "caution": "住家には「り災証明書」、倉庫・店舗・家財などには「被災証明書（被災届出証明）」を使います。",
       "contactName": "お住まいの市町村の税務・福祉・防災窓口",
       "phone": "",
@@ -77,21 +112,53 @@
       "programId": "common-seikatsu-saiken",
       "name": "被災者生活再建支援制度",
       "citizenName": "生活再建の支援金（最大300万円）",
-      "municipalityIds": ["uto", "uki", "hikawa", "yatsushiro", "kumamoto", "other"],
+      "municipalityIds": [
+        "uto",
+        "uki",
+        "hikawa",
+        "yatsushiro",
+        "kumamoto",
+        "other"
+      ],
       "isCommon": true,
       "requiresDamageGrade": true,
       "category": "money",
       "supportType": "給付",
-      "damageGrades": ["full", "large", "middle", "half", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "other", "unknown"],
-      "needs": ["money", "housing", "repair", "demolish", "unknown"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "money",
+        "housing",
+        "repair",
+        "demolish",
+        "unknown"
+      ],
       "household": [],
       "status": "open",
       "priority": "high",
       "amount": "複数人世帯：合計最大300万円（全壊・解体等）／大規模半壊 最大250万円／中規模半壊 最大100万円（単身世帯は各4分の3）",
       "summary": "返済不要の給付金です。住宅の被害程度による「基礎支援金」と、再建方法による「加算支援金」があります。",
       "firstStep": "り災証明書の判定を確認し、半壊でやむを得ず解体する場合は必ず解体前に自治体窓口へ相談してください。",
-      "documents": ["り災証明書", "住民票（世帯全員・続柄記載）", "預金通帳の写し", "（加算分）契約書等"],
+      "documents": [
+        "り災証明書",
+        "住民票（世帯全員・続柄記載）",
+        "預金通帳の写し",
+        "（加算分）契約書等"
+      ],
       "caution": "発災時に居住していない大家・所有者は対象外です。半壊や敷地被害による申請は全部解体など追加要件があります。",
       "contactName": "被災したお住まいの市町村の生活再建支援窓口",
       "phone": "",
@@ -147,21 +214,47 @@
       "programId": "uto-emergency-repair",
       "name": "宇土市 被災した住宅の応急修理制度",
       "citizenName": "自宅の修理費の公費支援（宇土市）",
-      "municipalityIds": ["uto"],
+      "municipalityIds": [
+        "uto"
+      ],
       "isCommon": false,
       "requiresDamageGrade": true,
       "category": "home",
       "supportType": "現物支援",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "unknown"],
-      "needs": ["repair", "water", "unknown"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "unknown"
+      ],
+      "needs": [
+        "repair",
+        "water",
+        "unknown"
+      ],
       "household": [],
       "status": "consult",
       "priority": "urgent",
       "amount": "全壊〜半壊：上限75万7千円／準半壊：上限36万7千円（市から業者へ直接支払い）",
       "summary": "日常生活に欠かせない最小限の修理（屋根・壁・配管・トイレ等）を、市が業者へ直接支払う制度です。現金給付ではありません。",
       "firstStep": "修理の契約・支払いの前に、被害箇所の写真を撮り宇土市役所1階「復興支援室」へ相談してください。",
-      "documents": ["り災証明書", "応急修理申込書", "資力に関する申出書", "修理見積書", "施工前・中・後の写真"],
+      "documents": [
+        "り災証明書",
+        "応急修理申込書",
+        "資力に関する申出書",
+        "修理見積書",
+        "施工前・中・後の写真"
+      ],
       "caution": "すでに修理が完了し支払いを済ませた場合は原則対象外です。借家は所有者に資力がない場合など要件が厳格です。",
       "contactName": "宇土市 復興支援室（住まい相談・平日9:00〜12:00／13:00〜16:00）",
       "phone": "0964-27-6647",
@@ -177,21 +270,43 @@
       "programId": "uto-public-demolition",
       "name": "宇土市 被災家屋等の公費解体",
       "citizenName": "被災した家の公費解体（宇土市）",
-      "municipalityIds": ["uto"],
+      "municipalityIds": [
+        "uto"
+      ],
       "isCommon": false,
       "requiresDamageGrade": true,
       "category": "home",
       "supportType": "現物支援",
-      "damageGrades": ["full", "large", "middle", "half", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "other", "unknown"],
-      "needs": ["demolish", "waste"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "demolish",
+        "waste"
+      ],
       "household": [],
       "status": "open",
       "priority": "high",
       "amount": "原則、自己負担なし（市が所有者に代わって解体・撤去）",
       "summary": "り災証明で半壊以上の家屋等を、市が所有者に代わって解体・撤去します。事前予約不要・当日整理券制です。",
       "firstStep": "宇土市役所1階すまいの相談窓口へ必要書類を持参する前に、残置物やライフライン手続きを確認してください。",
-      "documents": ["公費解体申請書（様式第1号）", "り災証明書の写し", "登記事項証明書（未登記は評価証明書）", "同意書（共有・賃借・相続等）"],
+      "documents": [
+        "公費解体申請書（様式第1号）",
+        "り災証明書の写し",
+        "登記事項証明書（未登記は評価証明書）",
+        "同意書（共有・賃借・相続等）"
+      ],
       "caution": "建物の一部解体や塀・樹木は対象外です。自費解体費用の償還とは期限・条件が異なります。",
       "contactName": "宇土市 復興支援室（公費解体・平日9:00〜12:00／13:00〜16:00）",
       "phone": "0964-27-6697",
@@ -207,21 +322,41 @@
       "programId": "uto-temp-housing-4",
       "name": "宇土市 建設型応急住宅（第4回募集）",
       "citizenName": "仮設住宅（建設型）第4回募集（宇土市）",
-      "municipalityIds": ["uto"],
+      "municipalityIds": [
+        "uto"
+      ],
       "isCommon": false,
       "requiresDamageGrade": true,
       "category": "home",
       "supportType": "現物支援",
-      "damageGrades": ["full", "large", "middle", "half", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "unknown"],
-      "needs": ["housing"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "unknown"
+      ],
+      "needs": [
+        "housing"
+      ],
       "household": [],
       "status": "closing",
       "priority": "urgent",
       "amount": "原則無償入居（光熱水費・駐車場等は自己負担）",
       "summary": "住まいを失い自力で確保できない方向けの建設型応急住宅です。年内は12月28日まで、年始は1月4日から受付。",
       "firstStep": "申請書と必要書類を準備し、宇土市役所2階の都市整備課へ持参してください。",
-      "documents": ["入居申込書", "り災証明書等"],
+      "documents": [
+        "入居申込書",
+        "り災証明書等"
+      ],
       "caution": "住宅の応急修理制度とは原則併用できません。",
       "contactName": "宇土市 都市整備課（市役所2階）",
       "phone": "0964-27-6647",
@@ -235,21 +370,43 @@
       "programId": "yatsushiro-jc-water-supply",
       "name": "八代青年会議所による生活用水の給水支援",
       "citizenName": "井戸断水世帯への給水支援（八代市）",
-      "municipalityIds": ["yatsushiro"],
+      "municipalityIds": [
+        "yatsushiro"
+      ],
       "isCommon": false,
       "requiresDamageGrade": false,
       "category": "daily",
       "supportType": "現物支援",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "minor", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "other", "unknown"],
-      "needs": ["water"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "water"
+      ],
       "household": [],
       "status": "open",
       "priority": "high",
       "amount": "1回最大500L・原則2日に1回（支援数目安500世帯）",
       "summary": "上水道を利用せず井戸断水が継続しており、市の給水支援対象外かつ自宅前に給水タンクを設置している世帯向けです。",
       "firstStep": "対象通知を確認のうえ、電話または申込フォームからお申し込みください。",
-      "documents": ["給水支援対象の確認通知（八代市から12月送付）"],
+      "documents": [
+        "給水支援対象の確認通知（八代市から12月送付）"
+      ],
       "caution": "上水道利用世帯は対象外です。状況によりすべての希望に対応できない場合があります。",
       "contactName": "一般社団法人 八代青年会議所",
       "phone": "0965-32-7063",
@@ -265,21 +422,45 @@
       "programId": "yatsushiro-water-quality-subsidy",
       "name": "水質検査の補助（上乗せ補助）",
       "citizenName": "井戸水の水質検査費用の補助（八代市）",
-      "municipalityIds": ["yatsushiro"],
+      "municipalityIds": [
+        "yatsushiro"
+      ],
       "isCommon": false,
       "requiresDamageGrade": false,
       "category": "daily",
       "supportType": "補助",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "minor", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "other", "unknown"],
-      "needs": ["water", "health"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "water",
+        "health"
+      ],
       "household": [],
       "status": "open",
       "priority": "high",
       "amount": "指定1項目あたり2,000円（従来1,000円から上乗せ）",
       "summary": "井戸の不具合が解消し、飲用できるか調べる水質検査への上乗せ補助です。り災証明書等は不要です。",
       "firstStep": "水質検査を受けた後に、オンラインフォームまたはエコエイトやつしろ内環境課窓口で申請してください。",
-      "documents": ["水質検査結果書の写し", "振込先がわかる通帳等"],
+      "documents": [
+        "水質検査結果書の写し",
+        "振込先がわかる通帳等"
+      ],
       "caution": "市役所本庁では申請できません。7/28〜12/9に申請済みの方は連絡の上で上乗せ分1,000円が再交付されます。",
       "contactName": "八代市 環境課（エコエイトやつしろ）",
       "phone": "0965-33-4114",
@@ -295,21 +476,41 @@
       "programId": "yatsushiro-temp-housing",
       "name": "八代市 建設型応急住宅（仮設住宅）",
       "citizenName": "仮設住宅（建設型）の入居募集（八代市）",
-      "municipalityIds": ["yatsushiro"],
+      "municipalityIds": [
+        "yatsushiro"
+      ],
       "isCommon": false,
       "requiresDamageGrade": true,
       "category": "home",
       "supportType": "現物支援",
-      "damageGrades": ["full", "large", "middle", "half", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "unknown"],
-      "needs": ["housing"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "unknown"
+      ],
+      "needs": [
+        "housing"
+      ],
       "household": [],
       "status": "closing",
       "priority": "urgent",
       "amount": "原則無償入居（駐車場・光熱水費等は自己負担）",
       "summary": "住まいを失い自力で確保できない方向けの仮設住宅です。先着順ではありません。",
       "firstStep": "最新の募集・空き状況やみなし仮設住宅との違いを八代市住宅課へ確認してください。",
-      "documents": ["り災証明書", "入居申込書等"],
+      "documents": [
+        "り災証明書",
+        "入居申込書等"
+      ],
       "caution": "住宅の応急修理や障害物除去制度とは原則併用できません。",
       "contactName": "八代市 住宅課（本庁舎5階）",
       "phone": "0965-33-4122",
@@ -325,15 +526,41 @@
       "programId": "yatsushiro-volunteer",
       "name": "八代市 災害ボランティアの派遣依頼",
       "citizenName": "家の片付け・泥出しのボランティア依頼（八代市）",
-      "municipalityIds": ["yatsushiro"],
+      "municipalityIds": [
+        "yatsushiro"
+      ],
       "isCommon": false,
       "requiresDamageGrade": false,
       "category": "daily",
       "supportType": "相談",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "minor", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "other", "unknown"],
-      "needs": ["waste", "community", "no_advisor"],
-      "household": ["senior", "care_needed", "alone"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "waste",
+        "community",
+        "no_advisor"
+      ],
+      "household": [
+        "senior",
+        "care_needed",
+        "alone"
+      ],
       "status": "closing",
       "priority": "high",
       "amount": "無料（力仕事・片付け等のボランティア派遣）",
@@ -355,21 +582,47 @@
       "programId": "yatsushiro-agri-recovery",
       "name": "八代市農業用機械・施設等復旧支援事業",
       "citizenName": "農業用機械・施設の復旧支援（八代市）",
-      "municipalityIds": ["yatsushiro"],
+      "municipalityIds": [
+        "yatsushiro"
+      ],
       "isCommon": false,
       "requiresDamageGrade": false,
       "category": "business",
       "supportType": "補助",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "minor", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "other", "unknown"],
-      "needs": ["agriculture", "business"],
-      "household": ["agriculture"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "agriculture",
+        "business"
+      ],
+      "household": [
+        "agriculture"
+      ],
       "status": "open",
       "priority": "high",
       "amount": "国2分の1以内＋県・市上乗せ（ガイドブック案内：補助率9/10以内）",
       "summary": "農産物の生産・加工に必要な農業用機械・施設の再取得・修繕を支援します。",
       "firstStep": "片付け・修理前に被害写真を撮り、営農再開ワンストップ窓口へ相談してください。",
-      "documents": ["被害写真", "見積書等（窓口で確認）"],
+      "documents": [
+        "被害写真",
+        "見積書等（窓口で確認）"
+      ],
       "caution": "工事・購入前に必ず窓口へ相談してください。",
       "contactName": "八代市 営農再開ワンストップ窓口（千丁支所第1会議室）",
       "phone": "0965-30-1671",
@@ -385,21 +638,42 @@
       "programId": "hikawa-public-demolition",
       "name": "氷川町 被災家屋等の公費解体",
       "citizenName": "被災した家の公費解体（氷川町）",
-      "municipalityIds": ["hikawa"],
+      "municipalityIds": [
+        "hikawa"
+      ],
       "isCommon": false,
       "requiresDamageGrade": true,
       "category": "home",
       "supportType": "現物支援",
-      "damageGrades": ["full", "large", "middle", "half", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "other", "unknown"],
-      "needs": ["demolish", "waste"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "demolish",
+        "waste"
+      ],
       "household": [],
       "status": "consult",
       "priority": "high",
       "amount": "原則、自己負担なし（町が所有者に代わって解体・撤去）",
       "summary": "全壊・半壊などの大きな被害を受けた家屋や事業所を、氷川町が所有者に代わって解体・撤去します。",
       "firstStep": "まずは初回電話予約を行い、必要書類や対象判定区分を確認してください。",
-      "documents": ["公費解体申請書", "り災証明書", "登記事項証明書等"],
+      "documents": [
+        "公費解体申請書",
+        "り災証明書",
+        "登記事項証明書等"
+      ],
       "caution": "自費解体の場合、契約前に町へ確認し領収書・写真・マニフェスト等の書類保管が必要です。",
       "contactName": "氷川町 公費解体受付窓口",
       "phone": "",
@@ -413,21 +687,49 @@
       "programId": "uki-einou-saikai",
       "name": "宇城市 営農再開支援事業（ハード事業）",
       "citizenName": "農業用機械・施設の復旧支援（宇城市）",
-      "municipalityIds": ["uki"],
+      "municipalityIds": [
+        "uki"
+      ],
       "isCommon": false,
       "requiresDamageGrade": false,
       "category": "business",
       "supportType": "補助",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "minor", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "other", "unknown"],
-      "needs": ["agriculture", "business"],
-      "household": ["agriculture"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "agriculture",
+        "business"
+      ],
+      "household": [
+        "agriculture"
+      ],
       "status": "open",
       "priority": "urgent",
       "amount": "農業用機械・畜舎等：9/10以内／農業用ハウス等：7/10以内／撤去：8/10以内",
       "summary": "被災した農業者の農業用機械・施設等の復旧を支援する事業です。第3回〜第5回の複数回募集が行われています（第6回は未定）。",
       "firstStep": "宇城市の公式電子申請フォームから事前相談・申込を行ってください。",
-      "documents": ["被害証明書", "被害写真", "見積書（複数社）", "申告書等"],
+      "documents": [
+        "被害証明書",
+        "被害写真",
+        "見積書（複数社）",
+        "申告書等"
+      ],
       "caution": "補助金交付決定は令和9年4月以降の見込みです。事前着工の場合は写真・領収書等の保管が必要です。",
       "contactName": "宇城市 農政課（代表）",
       "phone": "0964-32-1111",
@@ -443,21 +745,47 @@
       "programId": "uki-unesco-scholarship",
       "name": "災害子ども教育支援事業（給付型奨学金支援）",
       "citizenName": "被災した中学3年生向け給付型奨学金（宇城市掲載）",
-      "municipalityIds": ["uki"],
+      "municipalityIds": [
+        "uki"
+      ],
       "isCommon": false,
       "requiresDamageGrade": false,
       "category": "child",
       "supportType": "給付",
-      "damageGrades": ["full", "large", "middle", "half", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "public", "relative", "other", "unknown"],
-      "needs": ["child", "money"],
-      "household": ["child"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "child",
+        "money"
+      ],
+      "household": [
+        "child"
+      ],
       "status": "open",
       "priority": "high",
       "amount": "月額2万円×3年間（合計72万円・返済不要）",
       "summary": "公益社団法人日本ユネスコ協会連盟が実施する、中学3年生向けの給付型奨学金です。",
       "firstStep": "奨学金A/Bの対象要件を募集要項で確認し、日本ユネスコ協会連盟へ直接申請してください。",
-      "documents": ["申請書・口座情報連絡書", "誓約書", "（Bのみ）就学援助認定照会同意書"],
+      "documents": [
+        "申請書・口座情報連絡書",
+        "誓約書",
+        "（Bのみ）就学援助認定照会同意書"
+      ],
       "caution": "市ではなく日本ユネスコ協会連盟への直接申請となります。",
       "contactName": "公益社団法人日本ユネスコ協会連盟 災害子ども教育支援担当",
       "phone": "03-5424-1121",
@@ -473,21 +801,47 @@
       "programId": "kumamoto-kurashi-saiken-grant",
       "name": "熊本市 くらし再建包括支援金",
       "citizenName": "住家修理・家財買替えの支援金（熊本市）",
-      "municipalityIds": ["kumamoto"],
+      "municipalityIds": [
+        "kumamoto"
+      ],
       "isCommon": false,
       "requiresDamageGrade": true,
       "category": "money",
       "supportType": "給付",
-      "damageGrades": ["middle", "half", "semi", "minor", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "other", "unknown"],
-      "needs": ["money", "repair", "goods", "unknown"],
+      "damageGrades": [
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "money",
+        "repair",
+        "goods",
+        "unknown"
+      ],
       "household": [],
       "status": "open",
       "priority": "urgent",
       "amount": "修理上限：一般 最大15万円／重点支援世帯 最大20万円（半壊）。家財買替上限：一般5万円／重点7万円",
       "summary": "既存の支援だけでは十分な支援を受けられない中規模半壊〜一部損壊世帯の住家修理費・家財買替費を支援する給付金です。",
       "firstStep": "り災証明書と修理・家財買替の費用が分かる領収書等を準備し、オンライン（Logoフォーム）または特設窓口で申請してください。",
-      "documents": ["支給申請書（請求書）", "住家修理費・家財買替費の申請書", "誓約書等", "り災証明書"],
+      "documents": [
+        "支給申請書（請求書）",
+        "住家修理費・家財買替費の申請書",
+        "誓約書等",
+        "り災証明書"
+      ],
       "caution": "地震保険等の補償額を差し引いて算定します。半壊等で解体し全壊扱いとなる世帯は対象外です。",
       "contactName": "熊本市コールセンター（ひごまるコール・年中無休8:00〜20:00）",
       "phone": "096-334-1500",
@@ -503,21 +857,44 @@
       "programId": "kumamoto-emergency-repair",
       "name": "熊本市 被災した住宅の応急修理",
       "citizenName": "自宅の修理費の公費支援（熊本市）",
-      "municipalityIds": ["kumamoto"],
+      "municipalityIds": [
+        "kumamoto"
+      ],
       "isCommon": false,
       "requiresDamageGrade": true,
       "category": "home",
       "supportType": "現物支援",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "relative", "unknown"],
-      "needs": ["repair", "water"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "unknown"
+      ],
+      "needs": [
+        "repair",
+        "water"
+      ],
       "household": [],
       "status": "consult",
       "priority": "urgent",
       "amount": "全壊〜半壊：757,000円以内／準半壊：367,000円以内（市から業者へ直接支払い）",
       "summary": "日常生活に欠かせない最小限の修理を、市が業者へ直接支払う制度です。現金給付ではありません。",
       "firstStep": "熊本市役所本庁舎9階 住宅政策課、または城南まちづくりセンター3階 総合相談窓口へ相談してください。",
-      "documents": ["り災証明書", "申込書・見積書", "施工前・施工後の写真"],
+      "documents": [
+        "り災証明書",
+        "申込書・見積書",
+        "施工前・施工後の写真"
+      ],
       "caution": "一部損壊は対象外です。写真不足や対象外工事では支払いできない場合があります。",
       "contactName": "熊本市 住宅政策課",
       "phone": "096-328-2449",
@@ -533,14 +910,40 @@
       "programId": "kumamoto-emergency-small-loan-special",
       "name": "生活福祉資金（緊急小口資金・災害特例貸付）",
       "citizenName": "緊急小口資金の災害特例貸付（受付終了）",
-      "municipalityIds": ["uto", "uki", "hikawa", "yatsushiro", "kumamoto", "other"],
+      "municipalityIds": [
+        "uto",
+        "uki",
+        "hikawa",
+        "yatsushiro",
+        "kumamoto",
+        "other"
+      ],
       "isCommon": true,
       "requiresDamageGrade": false,
       "category": "money",
       "supportType": "貸付",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "minor", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "public", "relative", "other", "unknown"],
-      "needs": ["money"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "money"
+      ],
       "household": [],
       "status": "closed",
       "priority": "low",
@@ -569,21 +972,52 @@
       "programId": "common-saishuppatsu",
       "name": "くまもと事業者再出発支援補助金",
       "citizenName": "事業所・店舗・設備の復旧補助（県内共通）",
-      "municipalityIds": ["uto", "uki", "hikawa", "yatsushiro", "kumamoto", "other"],
+      "municipalityIds": [
+        "uto",
+        "uki",
+        "hikawa",
+        "yatsushiro",
+        "kumamoto",
+        "other"
+      ],
       "isCommon": true,
       "requiresDamageGrade": false,
       "category": "business",
       "supportType": "補助",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "minor", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "other", "unknown"],
-      "needs": ["business", "work"],
-      "household": ["business"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "business",
+        "work"
+      ],
+      "household": [
+        "business"
+      ],
       "status": "open",
       "priority": "high",
       "amount": "中小企業等：補助率3/4（上限3億円）／中堅企業：1/2（上限3億円）",
       "summary": "被災した事業者の施設・設備・車両等の復旧費を補助する県制度です。",
       "firstStep": "商工会議所・商工会または受付センターへ書類作成支援を含めて相談してください。",
-      "documents": ["被災証明書", "見積書・領収書", "被害写真"],
+      "documents": [
+        "被災証明書",
+        "見積書・領収書",
+        "被害写真"
+      ],
       "caution": "交付決定前の着手経費も一定要件で対象となりますが、事前に要件を確認してください。",
       "contactName": "くまもと事業者再出発支援補助金 受付センター",
       "phone": "096-284-7660",
@@ -597,15 +1031,50 @@
       "programId": "common-general-consultation",
       "name": "自治体・地域の総合相談窓口／支え合い",
       "citizenName": "まず誰かに相談する（総合窓口・社協）",
-      "municipalityIds": ["uto", "uki", "hikawa", "yatsushiro", "kumamoto", "other", "unknown"],
+      "municipalityIds": [
+        "uto",
+        "uki",
+        "hikawa",
+        "yatsushiro",
+        "kumamoto",
+        "other",
+        "unknown"
+      ],
       "isCommon": true,
       "requiresDamageGrade": false,
       "category": "daily",
       "supportType": "相談",
-      "damageGrades": ["full", "large", "middle", "half", "semi", "minor", "unassessed", "applying", "unknown"],
-      "ownership": ["owned", "rental", "public", "relative", "other", "unknown"],
-      "needs": ["community", "no_advisor", "health", "care", "unknown"],
-      "household": ["senior", "care_needed", "alone"],
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "community",
+        "no_advisor",
+        "health",
+        "care",
+        "unknown"
+      ],
+      "household": [
+        "senior",
+        "care_needed",
+        "alone"
+      ],
       "status": "open",
       "priority": "high",
       "amount": "無料（電話・窓口相談）",
@@ -621,11 +1090,667 @@
       "verifiedAt": "2026-12-25",
       "checklistId": "chk-general-consult",
       "byMunicipality": {
-        "uto": { "contactName": "宇土市 復興支援室", "phone": "0964-27-6647", "guideUrl": "uto-support.html", "guideLabel": "宇土市の支援ガイドを見る" },
-        "uki": { "contactName": "宇城市役所（代表）", "phone": "0964-32-1111", "guideUrl": "uki-support.html", "guideLabel": "宇城市の支援ガイドを見る" },
-        "yatsushiro": { "contactName": "八代市 災害相談窓口", "phone": "0965-33-4452", "guideUrl": "yatsushiro-support.html", "guideLabel": "八代市の支援ガイドを見る" },
-        "kumamoto": { "contactName": "熊本市コールセンター（ひごまるコール）", "phone": "096-334-1500", "guideUrl": "kumamoto-support.html", "guideLabel": "熊本市の支援ガイドを見る" }
+        "uto": {
+          "contactName": "宇土市 復興支援室",
+          "phone": "0964-27-6647",
+          "guideUrl": "uto-support.html",
+          "guideLabel": "宇土市の支援ガイドを見る"
+        },
+        "uki": {
+          "contactName": "宇城市役所（代表）",
+          "phone": "0964-32-1111",
+          "guideUrl": "uki-support.html",
+          "guideLabel": "宇城市の支援ガイドを見る"
+        },
+        "yatsushiro": {
+          "contactName": "八代市 災害相談窓口",
+          "phone": "0965-33-4452",
+          "guideUrl": "yatsushiro-support.html",
+          "guideLabel": "八代市の支援ガイドを見る"
+        },
+        "kumamoto": {
+          "contactName": "熊本市コールセンター（ひごまるコール）",
+          "phone": "096-334-1500",
+          "guideUrl": "kumamoto-support.html",
+          "guideLabel": "熊本市の支援ガイドを見る"
+        }
       }
+    },
+    {
+      "programId": "hikawa-tax-genmen",
+      "name": "氷川町 町税・国保・後期高齢・介護保険料の減免",
+      "citizenName": "税金・保険料の減額・免除（氷川町）",
+      "municipalityIds": [
+        "hikawa"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": true,
+      "category": "money",
+      "supportType": "減免",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "tax",
+        "money",
+        "health",
+        "care"
+      ],
+      "household": [
+        "senior",
+        "care_needed"
+      ],
+      "status": "open",
+      "priority": "high",
+      "amount": "被害区分・所得要件により減額または全額免除",
+      "summary": "個人住民税・固定資産税、国民健康保険税・後期高齢者医療保険料、介護保険料の減免制度です。申請不要の自動適用と申請が必要なケースがあります。",
+      "firstStep": "り災証明書の判定と税目ごとの適用方法（申請要否）を氷川町役場税務課へ確認してください。",
+      "documents": [
+        "り災証明書",
+        "減免申請書",
+        "（所得減少時）収入見込み・保険金補てん額が分かる書類等"
+      ],
+      "caution": "税目・保険料ごとに対象要件・申請窓口が異なります。",
+      "contactName": "氷川町役場 税務課 住民税係（平日9:00〜17:00）",
+      "phone": "0965-52-5853",
+      "officialUrl": "hikawa-genmen.html",
+      "officialLinkLabel": "よか隊ネットの氷川町減免ガイドを見る",
+      "sourceLabel": "氷川町公式PDF（hikawa-genmen.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-tax"
+    },
+    {
+      "programId": "hikawa-interest-subsidy",
+      "name": "氷川町 中小企業資金繰り支援（利子補給制度）",
+      "citizenName": "事業者の借入利子の全額補助（氷川町）",
+      "municipalityIds": [
+        "hikawa"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": false,
+      "category": "business",
+      "supportType": "補助",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "business",
+        "work"
+      ],
+      "household": [
+        "business"
+      ],
+      "status": "open",
+      "priority": "high",
+      "amount": "対象融資の支払利子を最長5年間・全額補助",
+      "summary": "熊本県金融円滑化特別資金・小規模おうえん資金・日本政策金融公庫の支払利子を補助し、実質無利子化を支援します。",
+      "firstStep": "対象融資の借入要件と申請書類を氷川町役場産業振興課へ確認してください。",
+      "documents": [
+        "交付申請書",
+        "融資契約書・返済予定表",
+        "利子支払証明書類等"
+      ],
+      "caution": "翌年1月末日までに前年支払分の利子補給を申請する仕組みです。",
+      "contactName": "氷川町役場 産業振興課",
+      "phone": "0965-52-7111",
+      "officialUrl": "hikawa-interest-subsidy.html",
+      "officialLinkLabel": "よか隊ネットの氷川町利子補給ガイドを見る",
+      "sourceLabel": "氷川町公式情報（hikawa-interest-subsidy.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-business"
+    },
+    {
+      "programId": "uki-public-demolition",
+      "name": "宇城市 被災家屋の公費解体・自費解体費用償還",
+      "citizenName": "被災した家の公費解体・自費解体払い戻し（宇城市）",
+      "municipalityIds": [
+        "uki"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": true,
+      "category": "home",
+      "supportType": "現物支援",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "demolish",
+        "waste"
+      ],
+      "household": [],
+      "status": "consult",
+      "priority": "high",
+      "amount": "原則自己負担なし（公費解体）／要件を満たす自費解体は規定額を償還",
+      "summary": "全壊・大規模半壊・中規模半壊・半壊の家屋等を、宇城市が解体・撤去する制度と、自費解体費用の払い戻し制度です。",
+      "firstStep": "解体前に電話またはWebで事前予約し、宇城市の公費解体専用窓口へ相談してください。",
+      "documents": [
+        "り災証明書",
+        "同意書",
+        "登記事項証明書等"
+      ],
+      "caution": "片付け費用などの前払いを求める悪質な勧誘に注意し、必ず専用窓口で確認してください。",
+      "contactName": "宇城市 公費解体専用窓口",
+      "phone": "0964-27-7533",
+      "officialUrl": "uki-demolition.html",
+      "officialLinkLabel": "よか隊ネットの宇城市解体ガイドを見る",
+      "sourceLabel": "宇城市公式情報（uki-demolition.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-demolition"
+    },
+    {
+      "programId": "uki-expert-consultation",
+      "name": "宇城市 被災者のための専門家無料相談会",
+      "citizenName": "弁護士・司法書士等の無料相談会（宇城市）",
+      "municipalityIds": [
+        "uki"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": false,
+      "category": "daily",
+      "supportType": "相談",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "documents",
+        "money",
+        "demolish",
+        "repair",
+        "no_advisor"
+      ],
+      "household": [
+        "senior",
+        "alone"
+      ],
+      "status": "open",
+      "priority": "medium",
+      "amount": "無料（予約不要）",
+      "summary": "被災ローン減免（自然災害債務整理ガイドライン）、住宅再建、相続・登記、解体トラブル等を専門士業に相談できます。",
+      "firstStep": "最新の開催日程と会場を宇城市ガイドで確認し、相談メモを準備してください。",
+      "documents": [
+        "相談内容に関する資料（任意）"
+      ],
+      "caution": "開催日程は変更される場合があります。事前に宇城市総務課またはガイドをご確認ください。",
+      "contactName": "宇城市 総務部 総務課 文書法規係",
+      "phone": "0964-32-1798",
+      "officialUrl": "uki-consultation.html",
+      "officialLinkLabel": "よか隊ネットの宇城市相談会ガイドを見る",
+      "sourceLabel": "宇城市公式情報（uki-consultation.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-general-consult"
+    },
+    {
+      "programId": "uto-jizokuka-disaster",
+      "name": "宇土市 小規模事業者持続化補助金＜災害支援枠＞",
+      "citizenName": "小規模事業者の販路開拓・復旧補助（最大200万円・宇土市）",
+      "municipalityIds": [
+        "uto"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": false,
+      "category": "business",
+      "supportType": "補助",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "business",
+        "work"
+      ],
+      "household": [
+        "business"
+      ],
+      "status": "open",
+      "priority": "high",
+      "amount": "直接被害：最大200万円／間接被害：最大100万円",
+      "summary": "被災した小規模事業者の事業再建・販路開拓等を支援する補助金です。",
+      "firstStep": "罹災証明書またはセーフティネット保証4号認定書等を用意し、宇土市商工会へご相談ください。",
+      "documents": [
+        "罹災証明書または売上減少証明（セーフティネット4号認定書等）",
+        "事業計画書等"
+      ],
+      "caution": "申請手続き・公募回ごとに要件が異なります。早めに商工会へ相談してください。",
+      "contactName": "宇土市商工会",
+      "phone": "0964-22-5555",
+      "officialUrl": "uto-jizokuka.html",
+      "officialLinkLabel": "よか隊ネットの宇土市持続化補助金ガイドを見る",
+      "sourceLabel": "公式情報（uto-jizokuka.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-business"
+    },
+    {
+      "programId": "uto-interest-subsidy",
+      "name": "宇土市 中小企業等利子補給金",
+      "citizenName": "事業者の借入利子の全額補助（最長3年・宇土市）",
+      "municipalityIds": [
+        "uto"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": false,
+      "category": "business",
+      "supportType": "補助",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "business",
+        "work"
+      ],
+      "household": [
+        "business"
+      ],
+      "status": "open",
+      "priority": "high",
+      "amount": "最長3年間・支払利子全額補助（年最大100万円）",
+      "summary": "熊本県制度融資や日本政策金融公庫の支払利子を宇土市が補給し、実質無利子化を支援します。",
+      "firstStep": "初年度（令和8年7月28日〜12月31日支払分）の申請期限（令和9年2月26日必着）までに商工観光課へ確認してください。",
+      "documents": [
+        "申請書",
+        "融資契約書・返済予定表",
+        "利子支払証明書類"
+      ],
+      "caution": "初年度分は令和9年2月26日（必着）です。",
+      "contactName": "宇土市 商工観光課",
+      "phone": "0964-27-3328",
+      "officialUrl": "uto-interest-subsidy.html",
+      "officialLinkLabel": "よか隊ネットの宇土市利子補給ガイドを見る",
+      "sourceLabel": "宇土市公式情報（uto-interest-subsidy.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-business"
+    },
+    {
+      "programId": "uto-disaster-waste",
+      "name": "宇土市 災害ごみ持ち込み案内（仮置場）",
+      "citizenName": "災害ごみの仮置場持ち込み（宇土市）",
+      "municipalityIds": [
+        "uto"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": false,
+      "category": "daily",
+      "supportType": "手続き",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "waste"
+      ],
+      "household": [],
+      "status": "open",
+      "priority": "medium",
+      "amount": "無料（分別・搬入許可証等の条件あり）",
+      "summary": "災害ごみ仮置場の開設場所・受付時間・分別区分・持ち込み手順を案内しています。",
+      "firstStep": "搬入許可証や最新の開設状況を確認し、木くず・金属・家電等を分別して持ち込んでください。",
+      "documents": [
+        "搬入許可証（未取得の場合は窓口へ相談）",
+        "本人確認書類"
+      ],
+      "caution": "搬入先や入場ルールは更新される場合があります。持ち込み前に宇土市の最新案内を確認してください。",
+      "contactName": "宇土市 環境交通課",
+      "phone": "0964-27-3316",
+      "officialUrl": "uto-waste.html",
+      "officialLinkLabel": "よか隊ネットの宇土市災害ごみガイドを見る",
+      "sourceLabel": "宇土市公式発表（uto-waste.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-volunteer"
+    },
+    {
+      "programId": "yatsushiro-saigai-engo-loan",
+      "name": "八代市 災害援護資金貸付",
+      "citizenName": "生活再建のための貸付（最大350万円・八代市）",
+      "municipalityIds": [
+        "yatsushiro"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": true,
+      "category": "money",
+      "supportType": "貸付",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "money",
+        "repair",
+        "goods",
+        "housing"
+      ],
+      "household": [],
+      "status": "open",
+      "priority": "high",
+      "amount": "最大350万円（保証人あり無利子・据置最長5年）※貸付のため返済が必要",
+      "summary": "世帯主の負傷や住家・家財の損害を受けた方向けの貸付制度です。所得制限があります。",
+      "firstStep": "所得要件と対象被害区分を確認し、延長後の期限（2027年2月1日）までに八代市へ相談してください。",
+      "documents": [
+        "り災証明書",
+        "所得証明書等",
+        "借入申込書"
+      ],
+      "caution": "返済が必要な貸付金です。返済不要の給付金（生活再建支援金）とは別制度です。",
+      "contactName": "八代市 災害援護資金担当窓口（平日9:00〜17:00）",
+      "phone": "0965-33-4003",
+      "officialUrl": "yatsushiro-loan.html",
+      "officialLinkLabel": "よか隊ネットの八代市災害援護資金ガイドを見る",
+      "sourceLabel": "八代市公式情報（yatsushiro-loan.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-money-consult"
+    },
+    {
+      "programId": "yatsushiro-public-demolition",
+      "name": "八代市 被災家屋の公費解体・自費解体費用償還",
+      "citizenName": "被災した家の公費解体・自費解体払い戻し（八代市）",
+      "municipalityIds": [
+        "yatsushiro"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": true,
+      "category": "home",
+      "supportType": "現物支援",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "demolish",
+        "waste"
+      ],
+      "household": [],
+      "status": "consult",
+      "priority": "high",
+      "amount": "原則自己負担なし（公費解体）／自費解体は規定額を償還",
+      "summary": "全壊・大規模半壊・半壊等の家屋を市が解体・撤去する制度と、自費解体費用の払い戻し制度です。準半壊・一部損壊は対象外です。",
+      "firstStep": "お手元にり災証明書を用意し、予約専用ダイヤルまたはWebから申請予約を行ってください。",
+      "documents": [
+        "り災証明書",
+        "同意書",
+        "登記事項証明書等"
+      ],
+      "caution": "準半壊・一部損壊は対象外です。自費解体の場合は契約・解体前の確認と書類保管が必要です。",
+      "contactName": "八代市 公費解体 予約専用ダイヤル（平日9:00〜17:00）",
+      "phone": "0965-37-7550",
+      "officialUrl": "yatsushiro-demolition.html",
+      "officialLinkLabel": "よか隊ネットの八代市解体ガイドを見る",
+      "sourceLabel": "八代市公式情報（yatsushiro-demolition.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-demolition"
+    },
+    {
+      "programId": "yatsushiro-safetynet4",
+      "name": "八代市 セーフティネット保証4号認定",
+      "citizenName": "売上減の事業者向け信用保証認定（八代市）",
+      "municipalityIds": [
+        "yatsushiro"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": false,
+      "category": "business",
+      "supportType": "手続き",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "business",
+        "work"
+      ],
+      "household": [
+        "business"
+      ],
+      "status": "open",
+      "priority": "medium",
+      "amount": "一般枠と別枠で無担保8,000万円（全体最大2.8億円）・100%保証",
+      "summary": "地震による売上高20%減少等に直面する事業者向けの認定制度です。金融機関を通じて融資を受けやすくなります。",
+      "firstStep": "借入予定の金融機関または八代市商工政策課へ相談してください。",
+      "documents": [
+        "認定申請書",
+        "売上高確認書類等"
+      ],
+      "caution": "認定書取得後、金融機関による融資審査が別途必要です。",
+      "contactName": "八代市 商工政策課",
+      "phone": "0965-33-8513",
+      "officialUrl": "yatsushiro-safetynet4.html",
+      "officialLinkLabel": "よか隊ネットの八代市セーフティネット4号ガイドを見る",
+      "sourceLabel": "八代市公式情報（yatsushiro-safetynet4.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-business"
+    },
+    {
+      "programId": "yatsushiro-well-repair",
+      "name": "八代市 井戸の応急修理制度",
+      "citizenName": "井戸・ポンプの公費応急修理（最大75.7万円・八代市）",
+      "municipalityIds": [
+        "yatsushiro"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": false,
+      "category": "daily",
+      "supportType": "現物支援",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "water",
+        "repair"
+      ],
+      "household": [],
+      "status": "consult",
+      "priority": "high",
+      "amount": "1世帯あたり最大75万7,000円（公費負担）",
+      "summary": "令和8年熊本地震で壊れた井戸やポンプの応急修理を支援する制度です。",
+      "firstStep": "工事の前に被害写真を撮り、八代市環境課 地下水緊急対応担当へ相談してください。",
+      "documents": [
+        "工事前の被害写真",
+        "見積書等（窓口で確認）"
+      ],
+      "caution": "工事前の相談・写真撮影が必要です。",
+      "contactName": "八代市 環境課 地下水緊急対応担当",
+      "phone": "0965-33-8773",
+      "officialUrl": "yatsushiro-well-repair.html",
+      "officialLinkLabel": "よか隊ネットの八代市井戸修理ガイドを見る",
+      "sourceLabel": "八代市公式情報（yatsushiro-well-repair.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-water"
+    },
+    {
+      "programId": "kumamoto-public-demolition",
+      "name": "熊本市 被災家屋の公費解体・自費解体費用償還",
+      "citizenName": "被災した家の公費解体・自費解体払い戻し（熊本市）",
+      "municipalityIds": [
+        "kumamoto"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": true,
+      "category": "home",
+      "supportType": "現物支援",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "demolish",
+        "waste"
+      ],
+      "household": [],
+      "status": "consult",
+      "priority": "high",
+      "amount": "原則自己負担なし（公費解体）／自費解体は規定額を償還",
+      "summary": "全壊〜半壊の家屋等を熊本市が解体・撤去する制度と、自費解体費用の払い戻し制度です。準半壊・一部損壊は対象外です。",
+      "firstStep": "予約専用ダイヤルから事前予約し、城南まちづくりセンターまたは熊本市役所本庁舎で相談・申請してください。",
+      "documents": [
+        "り災証明書",
+        "同意書",
+        "登記事項証明書等",
+        "（自費）解体前後の写真・領収書等"
+      ],
+      "caution": "申請期限が公費解体（令和9年5月31日）と自費解体（令和9年3月31日）で異なります。",
+      "contactName": "熊本市 公費解体PT 予約専用ダイヤル（平日9:00〜17:00）",
+      "phone": "096-328-2430",
+      "officialUrl": "kumamoto-demolition.html",
+      "officialLinkLabel": "よか隊ネットの熊本市解体ガイドを見る",
+      "sourceLabel": "熊本市公式情報（kumamoto-demolition.html掲載）",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-demolition"
     }
   ]
 }
