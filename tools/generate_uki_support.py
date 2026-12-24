@@ -774,7 +774,7 @@ def generate_html():
   <link rel="stylesheet" href="styles.css?v=20260907-2">
   <link rel="stylesheet" href="design-system.css?v=20260907-2">
   <link rel="stylesheet" href="org-site.css?v=20260918-1">
-  <link rel="stylesheet" href="uki-living-support.css?v=20260921-2">
+  <link rel="stylesheet" href="assets/css/municipalities/uki-living-support.css?v=20260921-2">
   <link rel="canonical" href="https://www.yokatainet.jp/uki-living-support.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
@@ -1245,7 +1245,7 @@ def generate_html():
   </main>
   <footer class="site-footer"></footer>
   <script src="org-site.js?v=20260907-2"></script>
-  <script src="uki-living-support.js?v=20260921-2"></script>
+  <script src="assets/js/municipalities/uki-living-support.js?v=20260921-2"></script>
 </body>
 </html>
 ''')

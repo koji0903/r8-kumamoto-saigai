@@ -12,7 +12,7 @@ import fs from "node:fs";
 const read = file => fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
 const data = JSON.parse(read("data/reconstruction/uto-emergency-repair.json"));
 const html = read("uto-repair.html");
-const js = read("uto-repair.js");
+const js = read("assets/js/municipalities/uto-repair.js");
 const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 const shown = `${html}\n${js}`;
 

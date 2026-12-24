@@ -7,9 +7,9 @@ const exists = file => fs.existsSync(new URL(`../${file}`, import.meta.url));
 
 // ---- ファイル存在確認 --------------------------------------------------------
 assert.ok(exists("kumamoto-saishuppatsu.html"), "kumamoto-saishuppatsu.html が存在しません");
-assert.ok(exists("kumamoto-saishuppatsu.css"), "kumamoto-saishuppatsu.css が存在しません");
-assert.ok(exists("kumamoto-saishuppatsu.js"), "kumamoto-saishuppatsu.js が存在しません");
-assert.ok(exists("ogp-kumamoto-saishuppatsu.png"), "ogp-kumamoto-saishuppatsu.png が存在しません");
+assert.ok(exists("assets/css/municipalities/kumamoto-saishuppatsu.css"), "assets/css/municipalities/kumamoto-saishuppatsu.css が存在しません");
+assert.ok(exists("assets/js/municipalities/kumamoto-saishuppatsu.js"), "assets/js/municipalities/kumamoto-saishuppatsu.js が存在しません");
+assert.ok(exists("assets/ogp/ogp-kumamoto-saishuppatsu.png"), "assets/ogp/ogp-kumamoto-saishuppatsu.png が存在しません");
 assert.ok(exists("sources/official/subsidy/kumamoto-saishuppatsu.txt"), "抽出テキストファイルが存在しません");
 assert.ok(exists("sources/official/subsidy/kumamoto-saishuppatsu-vehicles.txt"), "車両取扱いの抽出テキストが存在しません");
 assert.ok(exists("sources/official/subsidy/kumamoto-saishuppatsu-multiple-disaster.txt"), "多重被災マニュアルの抽出テキストが存在しません");
@@ -17,7 +17,7 @@ assert.ok(exists("sources/official/subsidy/kumamoto-saishuppatsu-briefing.txt"),
 
 const html = read("kumamoto-saishuppatsu.html");
 const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
-const js = read("kumamoto-saishuppatsu.js");
+const js = read("assets/js/municipalities/kumamoto-saishuppatsu.js");
 
 // ---- 基本メタ・タイトル ------------------------------------------------------
 assert.match(html, /<title>[^<]*くまもと事業者再出発支援補助金[^<]*<\/title>/, "適切なタイトルが設定されていません");

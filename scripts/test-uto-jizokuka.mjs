@@ -8,13 +8,13 @@ console.log("宇土市 小規模事業者持続化補助金＜災害支援枠＞
 
 // 1. ファイルの存在確認
 const htmlPath = resolve(root, "uto-jizokuka.html");
-const cssPath = resolve(root, "uto-jizokuka.css");
-const jsPath = resolve(root, "uto-jizokuka.js");
-const ogpPath = resolve(root, "ogp-uto-jizokuka.png");
+const cssPath = resolve(root, "assets/css/municipalities/uto-jizokuka.css");
+const jsPath = resolve(root, "assets/js/municipalities/uto-jizokuka.js");
+const ogpPath = resolve(root, "assets/ogp/ogp-uto-jizokuka.png");
 
 assert.ok(existsSync(htmlPath), "uto-jizokuka.html が存在すること");
-assert.ok(existsSync(cssPath), "uto-jizokuka.css が存在すること");
-assert.ok(existsSync(jsPath), "uto-jizokuka.js が存在すること");
+assert.ok(existsSync(cssPath), "assets/css/municipalities/uto-jizokuka.css が存在すること");
+assert.ok(existsSync(jsPath), "assets/js/municipalities/uto-jizokuka.js が存在すること");
 assert.ok(existsSync(ogpPath), "ogp-uto-jizokuka.png が存在すること");
 
 const html = readFileSync(htmlPath, "utf-8");

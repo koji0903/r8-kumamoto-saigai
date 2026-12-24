@@ -4,7 +4,7 @@ import vm from "node:vm";
 import {sourceDecision} from "./reconstruction-operations-policy.mjs";
 
 const read=file=>fs.readFileSync(file,"utf8");
-const code=read("reconstruction-action-nav.js"),css=read("reconstruction-action-nav.css"),loader=read("municipality-official-nav.js"),main=read("reconstruction.js");
+const code=read("assets/js/pages/reconstruction-action-nav.js"),css=read("assets/css/pages/reconstruction-action-nav.css"),loader=read("municipality-official-nav.js"),main=read("assets/js/pages/reconstruction.js");
 const config=JSON.parse(read("config/reconstruction-action-navigation.json"));
 assert.equal(Object.keys(config.categories).length,8,"8カテゴリの一般ナビ");
 for(const [id,item] of Object.entries(config.categories)){assert.ok(item.title&&item.reason,`${id}: 行動名と理由`);assert.doesNotMatch(item.title,/申請してください|契約してください|今日中|今すぐ/)}

@@ -6,7 +6,7 @@ import fs from "node:fs";
 import { gzipSync } from "node:zlib";
 import vm from "node:vm";
 import {spawnSync} from "node:child_process";
-const read=file=>fs.readFileSync(file,"utf8"),code=read("reconstruction-search.js"),html=read("reconstruction-search.html"),css=read("reconstruction-search.css"),workflow=read(".github/workflows/refresh-official-data.yml"),pipeline=read("scripts/run-municipality-official-nav-pipeline.mjs");
+const read=file=>fs.readFileSync(file,"utf8"),code=read("assets/js/pages/reconstruction-search.js"),html=read("reconstruction-search.html"),css=read("assets/css/pages/reconstruction-search.css"),workflow=read(".github/workflows/refresh-official-data.yml"),pipeline=read("scripts/run-municipality-official-nav-pipeline.mjs");
 const context={window:{},document:{querySelector:()=>null},URLSearchParams,console};vm.createContext(context);vm.runInContext(code,context);const api=context.window.ReconstructionOfficialSearch;
 const index=JSON.parse(read("public-data/reconstruction/official-search-index.json")),synonyms=JSON.parse(read("config/reconstruction-search-synonyms.json"));
 assert.ok(index.count>=200,"既存の自治体公式発信を再利用");assert.equal(index.count,index.items.length);assert.ok(index.items.some(item=>item.governmentLevel==="国"));assert.ok(index.items.some(item=>item.governmentLevel==="熊本県"));assert.ok(index.items.some(item=>item.governmentLevel==="市町村"));assert.ok(index.items.every(item=>/^https:\/\//.test(item.url)&&item.organizationName));assert.ok(index.items.every(item=>!['draft','unverified','needs_review','source_unreachable','fixture'].includes(item.verificationStatus)));

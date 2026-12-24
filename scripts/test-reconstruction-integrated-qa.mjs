@@ -19,7 +19,7 @@ const pages=["reconstruction.html","reconstruction-official.html",...new Set(Obj
 const specialized=pages.filter(file=>!['reconstruction.html','reconstruction-official.html'].includes(file));
 
 for(const file of pages)assert(fs.existsSync(path.join(root,file)),`${file} がありません`);
-const combined=pages.map(read).join("\n")+read("reconstruction.js")+read("municipality-official-nav.js");
+const combined=pages.map(read).join("\n")+read("assets/js/pages/reconstruction.js")+read("municipality-official-nav.js");
 for(const label of labels)assert(combined.includes(label),`カテゴリ名「${label}」が見つかりません`);
 assert(!combined.includes("証明・手続き"),"旧カテゴリ名「証明・手続き」が残っています");
 
@@ -57,7 +57,7 @@ for(const municipality of nav.municipalities){
   }
 }
 
-const css=["reconstruction.css","reconstruction-money.css","reconstruction-documents.css","reconstruction-health-care.css"].map(read).join("\n");
+const css=["assets/css/pages/reconstruction.css","assets/css/pages/reconstruction-money.css","assets/css/pages/reconstruction-documents.css","assets/css/pages/reconstruction-health-care.css"].map(read).join("\n");
 assert(css.includes(":focus-visible"),"キーボードフォーカスのスタイルがありません");
 assert(css.includes("@media print"),"印刷スタイルがありません");
 assert(/@media\s*\(max-width/.test(css),"モバイル向けスタイルがありません");

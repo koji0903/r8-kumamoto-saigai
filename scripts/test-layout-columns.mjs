@@ -24,11 +24,11 @@ const FLEXIBLE = [
   ["municipality-categories.css", ".feed-category-overview>div"],
   ["navigation-enhancements.css", ".feed-period-nav>div"],
   ["timeline-redesign.css", ".modern-site .actions"],
-  ["uto-waste.css", ".accepted-list"],
-  ["uto-waste.css", ".waste-filter"],
+  ["assets/css/municipalities/uto-waste.css", ".accepted-list"],
+  ["assets/css/municipalities/uto-waste.css", ".waste-filter"],
   ["org-site.css", ".page-municipality-updates .feed-filter-control fieldset div"],
   ["styles.css", ".need-grid"],
-  ["uto-bulletin.css", ".waste-facilities"]
+  ["assets/css/municipalities/uto-bulletin.css", ".waste-facilities"]
 ];
 for (const [file, selector] of FLEXIBLE) {
   const source = css(file);
@@ -50,7 +50,7 @@ for (const [file, selector] of FLEXIBLE) {
 // ---- 2. 2カラム前提の節は、HTMLの子要素の数と合っていること -------------------
 // 「相談を受けている方へ」は、アイコンを置いていないのに2カラムのままで、
 // 本文がアイコン用の80px列に入っていた。
-const reconstructionCss = css("reconstruction.css");
+const reconstructionCss = css("assets/css/pages/reconstruction.css");
 const orgSiteCss = css("org-site.css");
 const reconstructionHtml = read("reconstruction.html");
 const supporter = reconstructionHtml.match(/<section class="rebuild-supporter">([\s\S]*?)<\/section>/);

@@ -132,7 +132,7 @@ assert.ok(page.includes('この節の内容は第40回まで'),'「次の支援�
 assert.ok(page.includes('1次調査済は4,409件'),'1次調査済件数（4,409件）が反映されていません');
 assert.ok(page.includes('申請1,115件に対し408件が調査済'),'2次調査の申請1,115件・調査済408件が反映されていません');
 assert.ok(!page.includes('2次調査申込は一部損壊を中心に3,898件'),'2次調査の件数誤りが残っています');
-assert.ok(!fs.readFileSync('uto-hq.js','utf8').includes("'08/22〜09/04'"),'最後の期間の終わりが固定のままです');
+assert.ok(!fs.readFileSync('assets/js/municipalities/uto-hq.js','utf8').includes("'08/22〜09/04'"),'最後の期間の終わりが固定のままです');
 assert.ok(fs.readFileSync('app.js','utf8').includes('href="hq-uto.html"'));
 const pyCmd = process.platform === 'win32'
   ? (spawnSync('where.exe', ['python3']).status === 0 ? 'python3' : (spawnSync('where.exe', ['python']).status === 0 ? 'python' : 'py'))

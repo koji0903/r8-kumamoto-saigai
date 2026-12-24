@@ -79,7 +79,7 @@ def build_ogp():
     output = image.convert("RGB")
     output.save(ROOT / "ogp.png", quality=95, optimize=True)
     # SNS側の旧OGPキャッシュを避けるため、HTML参照用は日付付きにする。
-    output.save(ROOT / "ogp-20260808.png", quality=95, optimize=True)
+    output.save(ROOT / "assets" / "ogp" / "ogp-20260808.png", quality=95, optimize=True)
 
 
 def build_icons():

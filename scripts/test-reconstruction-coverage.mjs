@@ -14,7 +14,7 @@ const read = file => fs.readFileSync(new URL(`../${file}`, import.meta.url), "ut
 const nav = JSON.parse(read("public-data/reconstruction/municipality-official-navigation.json"));
 const hubs = JSON.parse(read("config/municipality-disaster-hubs.json"));
 const navCode = read("municipality-official-nav.js");
-const relationsCode = read("reconstruction-category-relations.js");
+const relationsCode = read("assets/js/pages/reconstruction-category-relations.js");
 
 // ---- 落ちてはいけない支援 ---------------------------------------------------
 // 表題は実際に市町村が出しているもの。分野を1つでも当てられればよい。

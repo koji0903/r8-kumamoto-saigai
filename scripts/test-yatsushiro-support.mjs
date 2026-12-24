@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
 const html = fs.readFileSync(new URL('../yatsushiro-support.html', import.meta.url), 'utf8');
-const js = fs.readFileSync(new URL('../yatsushiro-support.js', import.meta.url), 'utf8');
+const js = fs.readFileSync(new URL('../assets/js/municipalities/yatsushiro-support.js', import.meta.url), 'utf8');
 
 const cards = [...html.matchAll(/<article data-category=/g)].length;
 const items = [...html.matchAll(/<li><b>/g)].length;

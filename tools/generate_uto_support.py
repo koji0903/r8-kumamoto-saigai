@@ -1532,7 +1532,7 @@ def generate_html():
   <link rel="stylesheet" href="styles.css?v=20260907-2">
   <link rel="stylesheet" href="design-system.css?v=20260907-2">
   <link rel="stylesheet" href="org-site.css?v=20260918-1">
-  <link rel="stylesheet" href="uto-support.css?v=20260921-4">
+  <link rel="stylesheet" href="assets/css/municipalities/uto-support.css?v=20260921-4">
 </head>
 <body class="organization-site uto-support-page">
   <a class="skip" href="#mainContent">本文へ移動</a>
@@ -1964,7 +1964,7 @@ def generate_html():
   </main>
   <footer class="site-footer"></footer>
   <script src="org-site.js?v=20260907-2"></script>
-  <script src="uto-support.js?v=20260921-4"></script>
+  <script src="assets/js/municipalities/uto-support.js?v=20260921-4"></script>
 </body>
 </html>
 ''')

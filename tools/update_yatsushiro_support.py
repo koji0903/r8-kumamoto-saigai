@@ -7,8 +7,8 @@ with open('yatsushiro-support.html', 'r', encoding='utf-8') as f:
 # 1. Update Head
 html = html.replace('八代市 被災者応援ガイドブック第6版を分かりやすく', '八代市 被災者応援ガイドブック第7版を分かりやすく')
 html = html.replace('第6版全50制度', '第7版全54制度')
-html = html.replace('yatsushiro-support.css?v=20260911-2', 'yatsushiro-support.css?v=20260921-1')
-html = html.replace('yatsushiro-support.js?v=20260911-2', 'yatsushiro-support.js?v=20260921-1')
+html = html.replace('assets/css/municipalities/yatsushiro-support.css?v=20260911-2', 'assets/css/municipalities/yatsushiro-support.css?v=20260921-1')
+html = html.replace('assets/js/municipalities/yatsushiro-support.js?v=20260911-2', 'assets/js/municipalities/yatsushiro-support.js?v=20260921-1')
 
 # 2. Update Hero & Lead
 html = html.replace(

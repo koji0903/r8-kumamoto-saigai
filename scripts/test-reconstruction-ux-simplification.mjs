@@ -30,8 +30,8 @@ for(const file of categoryPages){
 }
 assert.doesNotMatch(top+js,/相談メモ/,"利用者向け名称を確認メモへ統一");
 assert.doesNotMatch(js,/localStorage|sessionStorage|document\.cookie|gtag\(|dataLayer/,"選択内容を保存・計測しない");
-assert.match(read("reconstruction.css"),/@media\(max-width:800px\)/);
-assert.match(read("reconstruction.css"),/:focus-visible/);
-assert.match(read("reconstruction.css"),/@media print/);
+assert.match(read("assets/css/pages/reconstruction.css"),/@media\(max-width:800px\)/);
+assert.match(read("assets/css/pages/reconstruction.css"),/:focus-visible/);
+assert.match(read("assets/css/pages/reconstruction.css"),/@media print/);
 
 console.log("UX簡素化: 主導線3・8カテゴリ簡潔化・補助機能降格・用語統一・noscript・privacy・mobile・keyboard・print OK");

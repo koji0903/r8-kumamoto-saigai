@@ -8,10 +8,10 @@ const html = fs.readFileSync('uto-interest-subsidy.html', 'utf8');
 // 基本メタデータ
 assert.ok(html.includes('<title>宇土市 中小企業等利子補給金'), 'タイトルが正しくありません');
 assert.ok(html.includes('<meta name="description"'), 'descriptionがありません');
-assert.ok(html.includes('uto-interest-subsidy.css'), 'CSSリンクがありません');
-assert.ok(html.includes('uto-interest-subsidy.js'), 'JSリンクがありません');
-assert.ok(fs.existsSync('uto-interest-subsidy.css'), 'CSSファイルが存在しません');
-assert.ok(fs.existsSync('uto-interest-subsidy.js'), 'JSファイルが存在しません');
+assert.ok(html.includes('assets/css/municipalities/uto-interest-subsidy.css'), 'CSSリンクがありません');
+assert.ok(html.includes('assets/js/municipalities/uto-interest-subsidy.js'), 'JSリンクがありません');
+assert.ok(fs.existsSync('assets/css/municipalities/uto-interest-subsidy.css'), 'CSSファイルが存在しません');
+assert.ok(fs.existsSync('assets/js/municipalities/uto-interest-subsidy.js'), 'JSファイルが存在しません');
 
 // 制度要件と主要数値
 assert.ok(html.includes('全額') && html.includes('10/10'), '全額補給の記載がありません');

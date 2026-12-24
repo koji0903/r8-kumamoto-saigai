@@ -4,7 +4,7 @@ import fs from "node:fs";
 
 const read = file => fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
 const html = read("yatsushiro-rebuild.html");
-const js = read("yatsushiro-rebuild.js");
+const js = read("assets/js/municipalities/yatsushiro-rebuild.js");
 const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
 // 1. 公式ページおよび添付PDFリンクの検査

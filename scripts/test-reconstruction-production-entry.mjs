@@ -11,10 +11,10 @@ assert.match(pages["supporters.html"],/相談を受けている方へ[\s\S]*制�
 assert.match(pages["municipalities.html"],/<noscript>[\s\S]*href="reconstruction\.html"/,"自治体別ページのJavaScript無効時導線がありません");
 
 const app=read("app.js");
-const reconstruction=read("reconstruction.js");
+const reconstruction=read("assets/js/pages/reconstruction.js");
 const officialNav=read("municipality-official-nav.js");
 const organization=read("org-site.js");
-const responsiveCss=read("org-site.css")+read("reconstruction.css")+read("municipality-nav.css");
+const responsiveCss=read("org-site.css")+read("assets/css/pages/reconstruction.css")+read("municipality-nav.css");
 const data=JSON.parse(read("public-data/reconstruction/municipality-official-navigation.json"));
 for(const municipality of data.municipalities){
   assert.ok(app.includes(`"${municipality.municipalityName}":"${municipality.municipalityId}"`),`${municipality.municipalityName} の引き継ぎIDがありません`);

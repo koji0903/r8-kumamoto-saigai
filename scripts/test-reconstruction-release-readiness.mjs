@@ -8,13 +8,13 @@ for(const file of pages){
   for(const href of html.matchAll(/href=["']([^"'#?]+\.html)(?:[?#][^"']*)?["']/g))if(!/^https?:\/\//.test(href[1]))assert.ok(fs.existsSync(path.resolve(href[1])),`${file}: ${href[1]} が存在しません`);
   for(const text of ["<title>","name=\"description\"","rel=\"canonical\"","property=\"og:title\""])assert.ok(html.includes(text),`${file}: ${text}`);
 }
-const browserCode=["reconstruction.js","reconstruction-money.js","reconstruction-health-care.js","reconstruction-family.js","reconstruction-work-business.js","reconstruction-agriculture-fishery.js","municipality-official-nav.js"].map(file=>fs.readFileSync(file,"utf8")).join("\n");
+const browserCode=["assets/js/pages/reconstruction.js","assets/js/pages/reconstruction-money.js","assets/js/pages/reconstruction-health-care.js","assets/js/pages/reconstruction-family.js","assets/js/pages/reconstruction-work-business.js","assets/js/pages/reconstruction-agriculture-fishery.js","municipality-official-nav.js"].map(file=>fs.readFileSync(file,"utf8")).join("\n");
 assert.doesNotMatch(browserCode,/localStorage|sessionStorage|document\.cookie|gtag\(|dataLayer\.push/);
-assert.doesNotMatch(fs.readFileSync("reconstruction-money.js","utf8"),/uto-housing\.html/);
+assert.doesNotMatch(fs.readFileSync("assets/js/pages/reconstruction-money.js","utf8"),/uto-housing\.html/);
 const navCode=fs.readFileSync("municipality-official-nav.js","utf8");
 assert.match(navCode,/category==="home"&&municipality\.municipalityId==="municipality_uto"/);
 assert.match(navCode,/公式情報一覧を読み込めませんでした/);
-const relationCode=fs.readFileSync("reconstruction-category-relations.js","utf8");
+const relationCode=fs.readFileSync("assets/js/pages/reconstruction-category-relations.js","utf8");
 assert.match(relationCode,/municipalityIds\.has\(requestedMunicipality\)/,"関連カテゴリが不正な自治体パラメータを引き継がない");
 const money=JSON.parse(fs.readFileSync("public-data/reconstruction/money.json","utf8"));
 assert.equal(money.programs.length,0,"未承認制度カードは0件のまま公開する");

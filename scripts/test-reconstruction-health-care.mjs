@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
-const html=fs.readFileSync("reconstruction-health-care.html","utf8"),css=fs.readFileSync("reconstruction-health-care.css","utf8"),js=fs.readFileSync("reconstruction-health-care.js","utf8"),data=JSON.parse(fs.readFileSync("public-data/reconstruction/municipality-official-navigation.json","utf8"));
+const html=fs.readFileSync("reconstruction-health-care.html","utf8"),css=fs.readFileSync("assets/css/pages/reconstruction-health-care.css","utf8"),js=fs.readFileSync("assets/js/pages/reconstruction-health-care.js","utf8"),data=JSON.parse(fs.readFileSync("public-data/reconstruction/municipality-official-navigation.json","utf8"));
 for(const text of ["体調や受診のことが心配","薬や治療を続けられるか心配","高齢者の生活・介護が心配","障がいのある方の支援を確認したい","こころの負担や不安が大きい","何に当てはまるか分からない","生命・身体に関わる緊急時","自治体の公式情報","熊本県等の公式情報","暮らし全体の困りごとを整理する","相談を受けている方へ"])assert.ok(html.includes(text),`${text} が必要`);
 for(const text of ["<noscript>","data-municipality-select","aria-live=","aria-pressed=","type=\"button\""])assert.ok(html.includes(text),`${text} が必要`);
 for(const forbidden of ["localStorage","sessionStorage","document.cookie","gtag(","dataLayer.push","fetch("])assert.ok(!js.includes(forbidden),`${forbidden} で機微情報を保存・送信しない`);
