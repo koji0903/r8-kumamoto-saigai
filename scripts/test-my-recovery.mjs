@@ -14,7 +14,14 @@ import {
   rankPriorityActions,
   getChecklistKey,
   deadlineAppliesToMunicipality,
+  formatDeadlineTime,
+  getCautionTier,
 } from "../assets/js/recovery/eligibility.js";
+import {
+  getProgressKey,
+  migrateChecklistRecords,
+  calculateProgress,
+} from "../assets/js/recovery/progress.js";
 import {
   createInitialState,
   saveState,
@@ -148,12 +155,14 @@ assert.equal(dec2026.length % 7, 0);
 assert.equal(dec2026[2].ymd, "2026-12-01", "2026年12月1日は火曜日（index 2）");
 assert.equal(dec2026.filter(Boolean).length, 31, "2026年12月は31日");
 
-// 21. checklistNextDates は保存され、checklistNotes は永続保存されない
-selfState.checklistNextDates = { "chk-repair": "2027-01-15" };
-selfState.checklistNotes = { "chk-repair": "秘密のメモ" };
+// 21. v3 3要素キーの checklistNextDates は保存・復元され、checklistNotes は永続保存されない（旧1要素キーは legacyChecklistRecords に安全退避）
+const repairKeyV3 = getProgressKey("uto", "uto-emergency-repair", "chk-repair");
+selfState.checklistNextDates = { [repairKeyV3]: "2027-01-15", "chk-repair": "2027-01-20" };
+selfState.checklistNotes = { [repairKeyV3]: "秘密のメモ" };
 assert.equal(saveState(selfState, fakeStorage).ok, true);
 const reloadedSelf = loadSavedState("self", fakeStorage);
-assert.equal(reloadedSelf.checklistNextDates["chk-repair"], "2027-01-15", "次の確認日は復元されること");
+assert.equal(reloadedSelf.checklistNextDates[repairKeyV3], "2027-01-15", "v3キーの次の確認日は復元されること");
+assert.equal(reloadedSelf.legacyChecklistRecords["chk-repair"].nextDate, "2027-01-20", "旧1要素キーは自動複製せず安全退避されること");
 assert.deepEqual(reloadedSelf.checklistNotes, {}, "自由記述メモは永続保存されないこと");
 
 // 22. 第5次 P0 回帰テスト（自治体別期限分離・熊本市公費/自費解体・宇土市窓口/アンカー・実効状態・ICS時刻）
@@ -235,6 +244,99 @@ assert.equal(evaluateDeadline(bdl, "2026-12-26T00:01:00+09:00").isActive, false)
 // 25: 古い期限のみ残った場合の期限経過・要確認検出
 const staleEff = resolveEffectiveStatus(yatsuTemp, deadlines, "2027-02-01T10:00:00+09:00", "yatsushiro");
 assert.equal(staleEff.label, "期限経過・延長確認中");
+
+// === 第6次回帰テスト ===
+// 01-06: 八代市証明書の申請方法別・種類別・再発行期限分離
+const yRisaiWin = deadlines.find((d) => d.deadlineId === "dl-yatsushiro-risai-20270129");
+const yRisaiOnl = deadlines.find((d) => d.deadlineId === "dl-yatsushiro-risai-online-20270131");
+const yHisai = deadlines.find((d) => d.deadlineId === "dl-yatsushiro-hisai-20270331");
+assert.equal(evaluateDeadline(yRisaiWin, "2027-01-29T15:59:00+09:00").isActive, true, "1/29 15:59は窓口受付中");
+assert.equal(evaluateDeadline(yRisaiWin, "2027-01-29T16:01:00+09:00").label, "受付時刻経過", "1/29 16:01は窓口締切経過");
+const yJan30 = resolveEffectiveStatus(risaiProg, deadlines, "2027-01-30T10:00:00+09:00", "yatsushiro");
+assert.equal(yJan30.isOpenForNew, true, "1/30にオンライン/被災証明書が残るため全体終了としない");
+assert.ok(yJan30.availableProcedures.some((x) => x.dl.deadlineId === "dl-yatsushiro-risai-online-20270131"), "1/30にオンライン申請が表示されること");
+assert.equal(evaluateDeadline(yRisaiOnl, "2027-01-31T16:01:00+09:00").isActive, false, "1/31 16:01はオンライン終了");
+const yFeb01 = resolveEffectiveStatus(risaiProg, deadlines, "2027-02-01T10:00:00+09:00", "yatsushiro");
+assert.ok(yFeb01.availableProcedures.some((x) => x.dl.deadlineId === "dl-yatsushiro-hisai-20270331"), "2/1に被災証明書の案内が残ること");
+assert.ok(yFeb01.availableProcedures.some((x) => x.dl.deadlineId === "dl-yatsushiro-cert-reissue"), "再発行の案内が期限後も残ること");
+
+// 08-10: 4月1日以降の未申請者 vs 申請済み利用者（不足書類5/31）
+const kumaProgKey = getProgressKey("kumamoto", "kumamoto-public-demolition", "chk-demolition");
+const kumaGroupsApr1 = matchPrograms({ municipality: "kumamoto", needs: ["demolish"] }, programs, deadlines, "2027-04-01T10:00:00+09:00").groups;
+assert.ok(!rankPriorityActions(kumaGroupsApr1, { municipality: "kumamoto" }, [], {}).some((e) => e.program.programId === "kumamoto-public-demolition"), "4/1未申請者は優先行動に入れない");
+assert.ok(rankPriorityActions(kumaGroupsApr1, { municipality: "kumamoto" }, [], { [kumaProgKey]: "申請済み" }).some((e) => e.program.programId === "kumamoto-public-demolition"), "4/1申請済みの不足書類提出は優先行動に残す");
+
+// 12-15: 制度別3要素キー分離（水質検査完了でも井戸修理は未完了、持続化と利子補給も独立）
+const kWaterQ = getProgressKey("yatsushiro", "yatsushiro-water-quality-subsidy", "chk-water");
+const kWell = getProgressKey("yatsushiro", "yatsushiro-well-repair", "chk-water");
+const kJizo = getProgressKey("uto", "uto-jizokuka-disaster", "chk-business");
+const kInt = getProgressKey("uto", "uto-interest-subsidy", "chk-business");
+assert.notEqual(kWaterQ, kWell);
+assert.notEqual(kJizo, kInt);
+const progMapTest = { [kWaterQ]: "手続き完了" };
+assert.equal(progMapTest[kWell] || "未確認", "未確認", "水質検査完了後も井戸修理は未完了であること");
+
+// 16: 旧保存データの安全なべき等移行（自動複製しない）
+const mig1 = migrateChecklistRecords({ "yatsushiro::chk-water": "手続き完了", [kWaterQ]: "相談中" }, {});
+const mig2 = migrateChecklistRecords(mig1.checklistStatus, mig1.checklistNextDates, mig1.legacyChecklistRecords);
+assert.deepEqual(mig1, mig2, "移行処理はべき等であること");
+assert.equal(mig1.checklistStatus[kWell], undefined, "旧キーを別制度の完了として自動複製しないこと");
+assert.equal(mig1.legacyChecklistRecords["yatsushiro::chk-water"].status, "手続き完了", "旧記録は安全退避されること");
+
+// 17: calculateProgress 共通集計
+const pSum = calculateProgress([{ key: kWaterQ }, { key: kWell }, { key: kJizo }], { [kWaterQ]: "相談中", [kWell]: "手続き完了", [kJizo]: "今回は必要ない" });
+assert.equal(pSum.consultingCount, 1);
+assert.equal(pSum.completedCount, 1);
+assert.equal(pSum.skippedCount, 1);
+assert.equal(pSum.targetCount, 2);
+
+// 19: 宇城市営農再開支援 第5回経過後（2027-02-27）の「次回未定」判定
+const ukiEinouEff = resolveEffectiveStatus(utoEinou, deadlines, "2027-02-27T10:00:00+09:00", "uki");
+assert.equal(ukiEinouEff.label, "次回未定");
+assert.ok(ukiEinouEff.extraNote.includes("第6回"), "第6回未定の案内が含まれること");
+
+// 20: 相談窓口に不要な「期限未確認」を出さない
+const genConsult = programs.find((p) => p.programId === "common-general-consultation");
+assert.equal(resolveEffectiveStatus(genConsult, deadlines, "2026-12-25T10:00:00+09:00", "uto").label, "相談窓口");
+
+// 22: 完了済み手続きが優先行動から除外される
+const yatsuWaterGroups = matchPrograms({ municipality: "yatsushiro", needs: ["water"] }, programs, deadlines, "2026-12-25T10:00:00+09:00").groups;
+assert.ok(!rankPriorityActions(yatsuWaterGroups, { municipality: "yatsushiro" }, [], { [kWaterQ]: "手続き完了" }).some((e) => e.program.programId === "yatsushiro-water-quality-subsidy"));
+
+// 23: 全31制度に caution が存在し重要度分類できる
+for (const p of programs) {
+  assert.ok(p.caution && p.caution.length > 0, `caution 未設定: ${p.programId}`);
+  assert.notEqual(getCautionTier(p), "none");
+}
+
+// 25: 16:00 JST 締切の ICS UTC 変換（07:00 UTC）
+const icsYatsu = buildIcsCalendar([yRisaiWin], "2026-12-25T10:00:00+09:00", { municipalityId: "yatsushiro" });
+assert.ok(icsYatsu.includes("DTEND:20270129T070000Z"), "16:00 JST が 07:00 UTC としてICS出力されること");
+assert.equal(formatDeadlineTime(yRisaiWin), "16:00まで");
+
+// 26: カレンダーと本人の次回確認日の整合性（calculateProgress の nextConfirmDate）
+const dateSum = calculateProgress([{ key: kWaterQ }, { key: kWell }], {}, { [kWaterQ]: "2027-01-20", [kWell]: "2027-01-10" });
+assert.equal(dateSum.nextConfirmDate, "2027-01-10", "最も近い次回確認日が算出されること");
+
+// 27: 期限経過後も申請済み進捗を維持すること
+const apr1Progress = calculateProgress([{ key: kumaProgKey }], { [kumaProgKey]: "申請済み" }, {});
+assert.equal(apr1Progress.appliedCount, 1, "期限経過後も申請済み進捗が維持・集計されること");
+
+// 28: 端末保存を利用しない場合（persist=false）でも全判定機能が動作すること
+const volatileState = createInitialState("self");
+assert.equal(volatileState.persist, false);
+assert.equal(saveState(volatileState, fakeStorage).ok, false);
+assert.ok(matchPrograms({ municipality: "uto", needs: ["repair"] }, programs, deadlines, "2026-12-25T10:00:00+09:00").totalUnique > 0);
+
+// 29: 支援員モードでの初期生成・非保存・消去の安全性
+const supInit = createInitialState("supporter");
+assert.equal(supInit.mode, "supporter");
+assert.equal(saveState({ ...supInit, persist: true }, fakeStorage).ok, false);
+
+// 30: 未登録制度への代替導線（自治体総合ガイドHTMLが存在すること）
+for (const guideHtml of ["uto-support.html", "uki-support.html", "hikawa-support.html", "yatsushiro-support.html", "kumamoto-support.html", "municipalities.html"]) {
+  assert.ok(fs.existsSync(new URL(`../${guideHtml}`, import.meta.url)), `代替導線が存在すること: ${guideHtml}`);
+}
 
 // §12: 動的リンク自動検査（全31制度＋全24期限の内部HTML・ハッシュアンカー存在確認）
 const htmlCache = new Map();

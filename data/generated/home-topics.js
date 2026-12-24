@@ -4,6 +4,15 @@ window.HOME_TOPICS = {
   "officialCheckedAt": "12/25 03:02",
   "siteTopics": [
     {
+      "date": "2026-12-25",
+      "category": "わたしの生活再建ナビ",
+      "badge": "重要修正",
+      "title": "わたしの生活再建ナビ：八代市証明書の申請方法別期限・申請後支援・制度別進捗管理に対応",
+      "url": "my-recovery.html",
+      "targetPage": "my-recovery.html",
+      "description": "八代市の証明書申請を窓口（1/29 16時）・オンライン（1/31 16時）・被災証明書（3/31 16時）・再発行（随時）に分離し、宇城市営農再開支援の第6回未定表示、申請後手続きの相談シート継続、制度別3要素キーによる進捗管理・共通集計・重要注意事項の常時表示を実装しました。"
+    },
+    {
       "id": "my-recovery-v5-accuracy-fix-2026-12-25",
       "date": "2026-12-25",
       "category": "わたしの生活再建ナビ",
@@ -84,15 +93,6 @@ window.HOME_TOPICS = {
       "url": "temporary-housing.html#uto-application-4",
       "targetPage": "temporary-housing.html",
       "description": "浦田1戸・高柳4戸の計5戸。年内は12月28日まで、年始は1月4日から8日まで。申請書と必要書類を市役所2階の都市整備課へ持参してください。"
-    },
-    {
-      "date": "2026-12-23",
-      "category": "住まい",
-      "badge": "日程変更",
-      "title": "八代市｜建築士の電話相談は年内12月23日まで、年明けは1月6日から",
-      "url": "yatsushiro-support.html#architect-phone",
-      "targetPage": "yatsushiro-support.html",
-      "description": "2027年1月6日〜27日は月・水のみ（祝日を除く）。受付は9〜12時、13〜16時です。12月24日の八代市役所での対面相談会は別の制度です。"
     }
   ],
   "municipalityUpdates": [
