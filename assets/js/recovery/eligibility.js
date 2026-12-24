@@ -14,8 +14,56 @@ const MUNI_LABELS = {
   unknown: "未選択・分からない",
 };
 
+const NEED_LABELS = {
+  repair: "住宅を修理したい",
+  demolish: "住宅を解体したい",
+  housing: "住む場所を探したい",
+  money: "生活費が不足している",
+  tax: "税金・保険料の支払いが難しい",
+  goods: "家具・家電・生活用品が必要",
+  waste: "災害ごみ・片付け",
+  water: "水道・井戸・生活用水",
+  documents: "り災証明書・申請手続き",
+  health: "健康・医療",
+  care: "高齢者・介護",
+  child: "子育て・学校",
+  work: "仕事・雇用",
+  business: "事業再開",
+  agriculture: "農業・漁業",
+  community: "人とのつながり・移動・買い物",
+  no_advisor: "相談できる相手がいない",
+  unknown: "何から始めればよいか分からない",
+};
+
+const HOUSEHOLD_LABELS = {
+  child: "子どもがいる",
+  senior: "高齢の家族がいる",
+  care_needed: "介護や生活上の配慮が必要な方がいる",
+  alone: "ひとり暮らし",
+  business: "事業を営んでいる",
+  agriculture: "農業・漁業を営んでいる",
+};
+
+const LIVING_LABELS = {
+  home: "被災した自宅（在宅）",
+  temp_prefab: "建設型仮設住宅",
+  temp_rental: "みなし仮設住宅",
+  private_rental: "民間賃貸住宅",
+  relative_home: "親族・知人宅",
+  shelter: "避難所",
+  other: "その他・分からない",
+};
+
 export function getMunicipalityLabel(muniId) {
   return MUNI_LABELS[muniId] || "対象地域未選択";
+}
+
+export function getNeedLabel(needId) {
+  return NEED_LABELS[needId] || needId;
+}
+
+export function getLivingLabel(livingId) {
+  return LIVING_LABELS[livingId] || "未選択";
 }
 
 /** 結果とカレンダーで共通利用する地域一致判定 */
@@ -89,6 +137,9 @@ export function evaluateDeadline(dl, now = new Date()) {
   if (!dl.date) return { css: "open", label: "随時受付", isActive: true, remainingDays: null };
 
   const today = toJstYmd(nowDate);
+  if (dl.startDate && diffJstDays(today, toJstYmd(dl.startDate)) > 0) {
+    return { css: "upcoming", label: "受付開始前", isActive: false, remainingDays: diffJstDays(today, toJstYmd(dl.startDate)) };
+  }
   const rem = diffJstDays(today, dl.date);
   if (rem < 0) return { css: "checking", label: "期限経過・延長確認中", isActive: false, remainingDays: rem };
   if (rem === 0) return { css: "closing", label: "本日締切", isActive: true, remainingDays: 0 };
@@ -111,11 +162,29 @@ export function getNextActiveDeadline(programId, deadlines = [], now = new Date(
 /** 回答の矛盾（例：「まだ何もしていない」と「り災証明申請済み」）を検出する */
 export function detectAnswerContradictions(answers) {
   const done = Array.isArray(answers.done) ? answers.done : [];
+  const damage = answers.damage || "";
   const warnings = [];
   if (done.includes("none") && done.some((x) => x !== "none" && x !== "unknown")) {
     warnings.push("「まだ何もしていない」と他の手続き完了が両方選ばれています。該当する内容をご確認ください。");
   }
+  if (done.includes("risai_received") && (damage === "unassessed" || damage === "applying")) {
+    warnings.push("「り災証明書の受取り」と「まだ被害認定を受けていない／申請中」が両方選ばれています。証明書の判定内容をご確認ください。");
+  }
   return warnings;
+}
+
+/** 指定年月の月間カレンダー用セル配列（日〜土）を返す */
+export function buildMonthGrid(year, month1to12) {
+  const firstDow = new Date(Date.UTC(year, month1to12 - 1, 1)).getUTCDay();
+  const daysInMonth = new Date(Date.UTC(year, month1to12, 0)).getUTCDate();
+  const pad2 = (n) => String(n).padStart(2, "0");
+  const cells = [];
+  for (let i = 0; i < firstDow; i++) cells.push(null);
+  for (let d = 1; d <= daysInMonth; d++) {
+    cells.push({ day: d, ymd: `${year}-${pad2(month1to12)}-${pad2(d)}` });
+  }
+  while (cells.length % 7 !== 0) cells.push(null);
+  return cells;
 }
 
 /** 決定論的な制度候補抽出 */
@@ -123,16 +192,19 @@ export function matchPrograms(answers, programs, deadlines = [], now = new Date(
   const muni = answers.municipality || "unknown";
   const damage = answers.damage || "unknown";
   const ownership = answers.ownership || "unknown";
+  const living = answers.living || "";
   const needs = Array.isArray(answers.needs) ? answers.needs : [];
   const household = Array.isArray(answers.household) ? answers.household : [];
+  const done = new Set(Array.isArray(answers.done) ? answers.done : []);
 
   const groups = { A: [], B: [], C: [], D: [], E: [], F: [] };
   const muniLabel = getMunicipalityLabel(muni);
+  const hasMuni = muni && muni !== "unknown";
 
   for (const rawProgram of programs) {
     if (!matchesMunicipality(muni, rawProgram.municipalityIds)) continue;
     // 自治体未選択時は、共通制度を優先（地域限定制度は地域参考としてC/分離）
-    const isUnselectedLocal = (muni === "" || muni === "unknown") && !rawProgram.isCommon;
+    const isUnselectedLocal = !hasMuni && !rawProgram.isCommon;
 
     const p = resolveProgramForMunicipality(rawProgram, muni);
     const nextDl = getNextActiveDeadline(p.programId, deadlines, now);
@@ -142,17 +214,48 @@ export function matchPrograms(answers, programs, deadlines = [], now = new Date(
     const matchedNeeds = needs.filter((n) => p.needs.includes(n));
     const matchedHousehold = household.filter((h) => p.household.includes(h));
     const isAllUnknown = (needs.length === 0 || needs.includes("unknown")) && damage === "unknown";
+    const isShelterHousing = living === "shelter" && p.needs.includes("housing");
 
     if (matchedNeeds.length > 0) {
-      reasons.push(`${muni === "unknown" || !muni ? "選択された" : `${muniLabel}で`}困りごとに関連する制度としてご案内しています。`);
+      const needText = matchedNeeds.map((n) => `「${getNeedLabel(n)}」`).join("・");
+      reasons.push(`${hasMuni ? `${muniLabel}で` : ""}${needText}を選ばれたため、関連制度としてご案内しています。`);
+    } else if (isShelterHousing) {
+      reasons.push("現在「避難所」で生活されているため、住まいの確保に関する制度としてご案内しています。");
     } else if (matchedHousehold.length > 0) {
-      reasons.push("世帯の状況に関連する制度としてご案内しています。");
+      const hhText = matchedHousehold.map((h) => `「${HOUSEHOLD_LABELS[h] || h}」`).join("・");
+      reasons.push(`世帯の状況で${hhText}を選ばれたため、関連する制度としてご案内しています。`);
     } else if (p.programId === "common-risai-certificate" || p.programId === "common-general-consultation") {
-      reasons.push("まず確認しておきたい基本的な手続き・相談窓口です。");
+      reasons.push(
+        p.programId === "common-risai-certificate" && done.has("risai_received")
+          ? "り災証明書は受取済みと回答されています。内容変更や再発行が必要な場合の参考として表示しています。"
+          : "まず確認しておきたい基本的な手続き・相談窓口です。"
+      );
     } else if (isAllUnknown && p.programId === "common-seikatsu-saiken") {
       reasons.push("状況がまだ分からない場合でも確認しておきたい主要制度です。");
     } else {
       continue;
+    }
+
+    // 現在の生活場所（living）に応じた補足
+    if (living === "home" && (p.category === "home" || p.supportType === "相談")) {
+      checks.push("在宅避難（被災した自宅での生活）の方でも、条件を満たせば対象となる制度や相談窓口があります。");
+    }
+    if ((living === "temp_prefab" || living === "temp_rental") && p.needs.includes("repair")) {
+      checks.push("仮設住宅・みなし仮設住宅に入居中の場合、住宅の応急修理制度との併用制限がないか必ず窓口でご確認ください。");
+    }
+
+    // 既に済ませた手続き（done）に応じた補足
+    if (p.programId === "common-risai-certificate" && done.has("risai_applied") && !done.has("risai_received")) {
+      checks.push("り災証明書は申請済みのため、調査・受取予定を窓口でご確認ください。");
+    }
+    if (p.needs.includes("repair") && done.has("repair_consulted")) {
+      checks.push("住宅修理の相談済みと回答されています。見積書や契約前確認の進捗を担当窓口と続けてご確認ください。");
+    }
+    if (p.needs.includes("demolish") && done.has("demolish_consulted")) {
+      checks.push("解体の相談済みと回答されています。予約番号や必要書類の期限をご確認ください。");
+    }
+    if (p.needs.includes("housing") && done.has("temp_consulted")) {
+      checks.push("仮設住宅の相談済みと回答されています。募集回や必要書類の提出期限をご確認ください。");
     }
 
     if (p.requiresDamageGrade && UNKNOWN_VALUES.has(damage)) {
@@ -183,6 +286,8 @@ export function matchPrograms(answers, programs, deadlines = [], now = new Date(
       groups.F.push(entry);
     } else if (isUnselectedLocal) {
       groups.C.push(entry);
+    } else if (p.programId === "common-risai-certificate" && done.has("risai_received")) {
+      groups.D.push(entry);
     } else if (p.supportType === "相談") {
       groups.D.push(entry);
     } else if (p.requiresDamageGrade && !UNKNOWN_VALUES.has(damage) && !p.damageGrades.includes(damage)) {
