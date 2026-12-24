@@ -9,21 +9,25 @@ const items = [...html.matchAll(/<li><b>/g)].length;
 const detailCards = [...html.matchAll(/<details(?: open)?>/g)].length;
 
 assert.equal(cards, 7, '7分野で整理してください');
-assert.equal(items, 59, '第11版の全59制度を掲載してください');
+assert.equal(items, 62, '第12版の全62制度を掲載してください');
 assert.equal(detailCards, 15, '条件の多い主要制度を15カードで詳しく説明してください');
 
 const currentOfficialUrl = 'https://www.city.yatsushiro.lg.jp/kiji00326858/';
 const sourcePageLinks = [...html.matchAll(/<li><b><a href="https:\/\/www\.city\.yatsushiro\.lg\.jp\/kiji00326858\/"/g)];
-const currentPdfUrl = 'https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_163341_up_oheqbe0a.pdf';
-const pdfLinks = [...html.matchAll(/<li><b><a href="https:\/\/www\.city\.yatsushiro\.lg\.jp\/kiji00326858\/3_26858_163341_up_oheqbe0a\.pdf#page=/g)];
-assert.equal(pdfLinks.length, 59, '全59制度から公式第11版PDFの該当ページへリンクしてください');
+const currentPdfUrl = 'https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_163763_up_1wcqq6vs.pdf';
+const pdfLinks = [...html.matchAll(/<li><b><a href="https:\/\/www\.city\.yatsushiro\.lg\.jp\/kiji00326858\/3_26858_163763_up_1wcqq6vs\.pdf#page=/g)];
+assert.equal(pdfLinks.length, 62, '全62制度から公式第12版PDFの該当ページへリンクしてください');
 // 版が上がったPDFは八代市が削除するため、古い直リンクを残さない
-for (const retired of ['161072_up_eh14ogek.pdf', '3_26858_162529_up_cabdrsb4.pdf']) {
+for (const retired of ['161072_up_eh14ogek.pdf', '3_26858_162529_up_cabdrsb4.pdf', '3_26858_163341_up_oheqbe0a.pdf']) {
   assert.ok(!html.includes(retired), `公開終了したPDF（${retired}）への直リンクを掲載しないでください`);
 }
 assert.ok(html.includes(currentOfficialUrl), '八代市の現在有効な公式掲載ページが必要です');
-assert.ok(html.includes(currentPdfUrl), '八代市公式第11版PDFが必要です');
-assert.ok(html.includes('第11版・全59制度'), '本ページが第11版全59制度である旨が必要です');
+assert.ok(html.includes(currentPdfUrl), '八代市公式第12版PDFが必要です');
+assert.ok(html.includes('第12版・全62制度'), '本ページが第12版全62制度である旨が必要です');
+// 第12版で新たに掲載された3制度（給水支援・軽トラック貸出・水質検査補助）
+for (const added of ['八代青年会議所による生活用水の給水支援', '軽トラック貸出サービス', '水質検査の補助']) {
+  assert.ok(html.includes(added), `第12版の新規制度「${added}」の掲載が必要です`);
+}
 // 第11版で新たに掲載された制度・掲載を追加した制度
 for (const added of ['くらしとお金の無料相談会', '旅券(パスポート)の交付手数料の免除', '災害義援金の配分(第2次配分)']) {
   assert.ok(html.includes(added), `第11版の制度「${added}」の掲載が必要です`);
@@ -36,8 +40,8 @@ for (const removed of ['自宅敷地内への建設型応急住宅', '商店街�
 assert.ok(html.includes('第11版で掲載がなくなった制度'), '第11版で掲載がなくなった制度の経緯説明が必要です');
 
 for (const value of [
-  '2026年12月10日現在',
-  '第11版',
+  '2026年12月23日現在',
+  '第12版',
   '12月15日',
   '11月30日',
   '12月27日',

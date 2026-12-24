@@ -117,7 +117,7 @@ assert.ok(hikawaDemHtml.includes("月〜土曜受付（日曜・祝日除く）"
 assert.ok(!hikawaDemHtml.includes("土日祝日も受付中"), "hikawa-demolition.html に11月以降と異なる土日祝受付表記が残っています");
 
 const yatsushiroLivingHtml = stripTags(read("yatsushiro-living-support.html"));
-assert.ok(yatsushiroLivingHtml.includes("被災者応援ガイドブック第11版"), "yatsushiro-living-support.html に公式第11版表記がありません");
+assert.ok(yatsushiroLivingHtml.includes("被災者応援ガイドブック第12版"), "yatsushiro-living-support.html に公式第12版表記がありません");
 assert.ok(yatsushiroLivingHtml.includes("全59制度"), "yatsushiro-living-support.html に第11版の制度数がありません");
 assert.ok(!yatsushiroLivingHtml.includes("全58制度の対象・金額・期限・条件・相談先を完全網羅"), "yatsushiro-living-support.html に第8版由来の完全網羅表現が残っています");
 

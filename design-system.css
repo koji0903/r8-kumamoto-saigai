@@ -35,7 +35,7 @@
   --text-body:1rem;
   --text-body-sm:.9375rem;
   --text-label:.8125rem;
-  --text-caption:.75rem;
+  --text-caption:.875rem;
   --leading-display:1.3;
   --leading-heading:1.45;
   --leading-body:1.9;
@@ -80,7 +80,7 @@
   --ease-emphasized:cubic-bezier(.2,.8,.2,1);
 
   /* Breakpoints are documented because CSS custom properties cannot drive media queries. */
-  --touch-target-min:2.75rem;
+  --touch-target-min:3rem;
 }
 
 /* Layout primitives */
@@ -153,3 +153,28 @@
 @media(hover:hover) and (pointer:fine){.ds-button:hover{transform:translateY(-1px)}.ds-button:active{transform:scale(.98)}}
 @media(max-width:800px){.ds-section{padding-block:var(--space-16)}.ds-card{padding:var(--space-4)}.ds-page-hero{padding-inline:var(--space-4)}.graphic-field,.graphic-dot-grid{opacity:.45}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}[data-motion="enabled"] :is(.motion-reveal,.motion-line-draw,.motion-dot-reveal){opacity:1!important;transform:none!important;animation:none!important;transition:none!important}}
+
+/* Citizen quick finder on home page */
+.ds-citizen-finder{padding-block:clamp(2.5rem,5vw,4rem);background:var(--color-background-subtle);border-block:1px solid var(--color-border)}
+.ds-citizen-finder .ds-section-header{margin-bottom:var(--space-6);max-width:48rem}
+.ds-finder-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-3);margin-bottom:var(--space-6)}
+.ds-finder-action{display:grid;gap:.25rem;min-height:4.5rem;padding:var(--space-4);border:2px solid var(--color-border);border-radius:var(--radius-md);background:var(--color-surface);color:var(--color-text);text-decoration:none;transition:border-color var(--motion-fast) var(--ease-standard),box-shadow var(--motion-fast) var(--ease-standard)}
+.ds-finder-action strong{font-size:1.0625rem;line-height:1.4;color:var(--color-brand-primary-dark)}
+.ds-finder-action span{font-size:var(--text-caption);color:var(--color-text-muted);line-height:1.5}
+.ds-finder-action.is-accent{border-color:var(--color-brand-primary);background:var(--color-mint)}
+.ds-finder-action:hover{border-color:var(--color-brand-primary);box-shadow:var(--shadow-subtle)}
+.ds-needs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-3)}
+.ds-needs-grid a{display:flex;align-items:center;min-height:var(--touch-target-min);padding:.75rem 1rem;border:1px solid var(--color-border);border-radius:var(--radius-sm);background:var(--color-surface);color:var(--color-brand-primary-dark);font-size:1rem;font-weight:700;line-height:1.4;text-decoration:none}
+.ds-needs-grid a:hover{border-color:var(--color-brand-primary);background:var(--color-mint)}
+@media(max-width:960px){.ds-finder-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.ds-needs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ds-finder-actions,.ds-needs-grid{grid-template-columns:1fr}}
+
+/* Standardized reception status badges (always paired with text, never color alone) */
+.ds-status{display:inline-flex;align-items:center;gap:.375rem;min-height:2rem;padding:.25rem .75rem;border-radius:var(--radius-pill);font-size:var(--text-caption);font-weight:800;line-height:1.3;border:1px solid transparent}
+.ds-status[data-status="open"]{background:#e3f3ec;border-color:#13756a;color:#0f4f47}
+.ds-status[data-status="closing"]{background:#fff3e0;border-color:#b45309;color:#7c2d12}
+.ds-status[data-status="consult"]{background:#e3f1f5;border-color:#287798;color:#164e63}
+.ds-status[data-status="closed"]{background:#f1f3f2;border-color:#64748b;color:#334155}
+.ds-status[data-status="upcoming"]{background:#eef2ff;border-color:#4338ca;color:#312e81}
+.ds-status[data-status="checking"]{background:#fef9c3;border-color:#a16207;color:#713f12}
+.ds-status[data-status="unknown"]{background:#f8fafc;border-color:#94a3b8;color:#334155}
