@@ -198,21 +198,22 @@ const inventory = htmlFiles.map((file) => {
   const inbound = inboundMap.get(file) || [];
   const outbound = outboundMap.get(file) || [];
 
+  const isSystemExcluded = file.startsWith("google") || file === "404.html" || file === "municipality-updates.html";
+  const effectiveA11yIssues = file.startsWith("google") ? [] : d.a11yIssues;
+  const needsSitemapHtml = !inHtmlSitemap && !isSystemExcluded && file !== "sitemap.html";
+
   let priority = "P3";
-  let status = "確認済み";
+  let status = file.startsWith("google") ? "検査対象外" : "正常";
   if (d.editionFindings.length > 0 || d.brokenLinks.length > 0) {
     priority = "P0";
-    status = "要確認";
-  } else if (["index.html", "disaster.html", "kumamoto-support.html", "reconstruction-money.html"].includes(file)) {
-    priority = "P0";
-    status = "要確認";
-  } else if (!inHtmlSitemap && !file.startsWith("google") && file !== "404.html" && file !== "municipality-updates.html") {
+    status = "要確認（監視スナップショット検知）";
+  } else if (needsSitemapHtml) {
     priority = "P1";
-    status = "要確認";
-  } else if (d.a11yIssues.length > 0) {
+    status = "明確な不一致";
+  } else if (effectiveA11yIssues.length > 0) {
     priority = "P2";
     status = "要確認";
-  } else if (shortestClicks === null && !file.startsWith("google") && file !== "404.html") {
+  } else if (shortestClicks === null && !isSystemExcluded) {
     priority = "P2";
     status = "要確認";
   }
@@ -239,7 +240,7 @@ const inventory = htmlFiles.map((file) => {
     shortestClicksFromHome: shortestClicks,
     brokenLinks: d.brokenLinks,
     editionFindings: d.editionFindings,
-    a11yIssues: d.a11yIssues,
+    a11yIssues: effectiveA11yIssues,
     priority,
     verificationStatus: status,
   };
@@ -250,7 +251,7 @@ const summary = {
   totalHtmlFiles: inventory.length,
   inSitemapXmlCount: inventory.filter((p) => p.inSitemapXml).length,
   inSitemapHtmlCount: inventory.filter((p) => p.inSitemapHtml).length,
-  missingFromSitemapHtml: inventory.filter((p) => !p.inSitemapHtml && !p.file.startsWith("google") && p.file !== "404.html" && p.file !== "municipality-updates.html").map((p) => p.file),
+  missingFromSitemapHtml: inventory.filter((p) => !p.inSitemapHtml && !p.file.startsWith("google") && p.file !== "404.html" && p.file !== "municipality-updates.html" && p.file !== "sitemap.html").map((p) => p.file),
   withBrokenLinks: inventory.filter((p) => p.brokenLinks.length > 0).map((p) => ({ file: p.file, brokenLinks: p.brokenLinks })),
   withEditionFindings: inventory.filter((p) => p.editionFindings.length > 0).map((p) => ({ file: p.file, findings: p.editionFindings })),
   withA11yIssues: inventory.filter((p) => p.a11yIssues.length > 0).map((p) => ({ file: p.file, issues: p.a11yIssues })),

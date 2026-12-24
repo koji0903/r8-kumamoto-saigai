@@ -35,6 +35,7 @@ const specialImages = new Map([
   ["uto-jizokuka.html", "/assets/ogp/ogp-uto-jizokuka.png"],
   ["kumamoto-saishuppatsu.html", "/assets/ogp/ogp-kumamoto-saishuppatsu.png"],
   ["yatsushiro-rebuild.html", "/assets/ogp/ogp-yatsushiro-rebuild.png"],
+  ["my-recovery.html", "/assets/ogp/ogp-my-recovery.png"],
   ["yatsushiro-support.html", "/assets/ogp/ogp-yatsushiro-support.png"],
   ["404.html", "/assets/ogp/ogp-404.png"],
   ["index.html", "/assets/ogp/ogp-home.png"],
