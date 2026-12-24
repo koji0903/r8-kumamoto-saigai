@@ -4,6 +4,42 @@ window.HOME_TOPICS = {
   "officialCheckedAt": "12/24 12:51",
   "siteTopics": [
     {
+      "date": "2026-12-25",
+      "category": "熊本市",
+      "badge": "新設",
+      "title": "熊本市「くらし再建包括支援金」受付開始（12/24〜R9/3/31）",
+      "url": "kumamoto-support.html#money",
+      "targetPage": "kumamoto-support.html",
+      "description": "中規模半壊〜一部損壊世帯の住家修理費（一般最大15万円・重点最大20万円）と家財買替費（一般最大5万円・重点最大7万円）を支援。オンラインまたは特設窓口で申請。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "宇城市",
+      "badge": "募集",
+      "title": "宇城市掲載｜被災した中3向け給付型奨学金（月2万円×3年・1/29締切）",
+      "url": "uki-support.html#notice-unesco",
+      "targetPage": "uki-support.html",
+      "description": "日本ユネスコ協会連盟「災害子ども教育支援事業」。対象要件を満たす中学3年生へ月額2万円を3年間（計72万円）給付。申請期限は令和9年（2027年）1月29日（金）。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "八代市",
+      "badge": "更新",
+      "title": "八代市「被災者応援ガイド」を第12版（全62制度）へ更新",
+      "url": "yatsushiro-support.html",
+      "targetPage": "yatsushiro-support.html",
+      "description": "令和8年12月23日現在の公式第12版PDFに基づき全62制度へ更新。八代青年会議所の給水支援・軽トラック貸出、水質検査の上乗せ補助（1項目2,000円）を追加し、全PDFページリンクを照合済み。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "熊本市",
+      "badge": "訂正",
+      "title": "熊本市ガイドの緊急小口資金（特例終了）と無料入浴のリンク切れを修正",
+      "url": "kumamoto-support.html#money",
+      "targetPage": "kumamoto-support.html",
+      "description": "緊急小口資金の災害特例貸付が2026年10月30日で終了済みであることを明記し、通常貸付と区別。第10版で掲載終了した無料入浴サービスの404リンクを現行公式ページへ修正しました。"
+    },
+    {
       "date": "2026-12-24",
       "category": "宇土市",
       "badge": "募集",
@@ -56,42 +92,6 @@ window.HOME_TOPICS = {
       "url": "official-articles/index.html",
       "targetPage": "official-articles/index.html",
       "description": "市町村別の一覧から保存記事に進むリンクを修正し、仮設住宅やり災証明書などの案内先も更新しました。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "氷川町",
-      "badge": "更新",
-      "title": "公費・自費解体の申請先は氷川町役場2階の大会議室です",
-      "url": "hikawa-demolition.html",
-      "targetPage": "hikawa-demolition.html",
-      "description": "12月1日からの受付場所と地図、月曜から土曜の受付時間、公費解体書類を再提出する場合の案内を更新しました。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "氷川町",
-      "badge": "更新",
-      "title": "障害福祉サービス等の利用料免除は令和9年2月分まで延長",
-      "url": "hikawa-living-support.html",
-      "targetPage": "hikawa-living-support.html",
-      "description": "対象となる方は事業所に口頭で申告してください。町税・保険料の減免案内も追加しました。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "宇城市",
-      "badge": "更新",
-      "title": "医療費の免除期間と保育料・住民税・固定資産税の減免案内を更新",
-      "url": "uki-living-support.html",
-      "targetPage": "uki-living-support.html",
-      "description": "医療費は令和9年2月診療分まで。保育料や税の申請期限と必要な手続きを確認できます。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "宇城市",
-      "badge": "更新",
-      "title": "営農再開支援の申請締切を追加",
-      "url": "uki-einou-saikai.html",
-      "targetPage": "uki-einou-saikai.html",
-      "description": "ハード事業の第4回は令和9年1月29日、第5回は2月26日の各17時締切です。"
     }
   ],
   "municipalityUpdates": [

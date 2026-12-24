@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "description": "全支援制度で共通利用する受付状況の定義。色だけでなく文字ラベルを必ず併用する。",
+  "statuses": [
+    { "id": "open", "label": "受付中", "cssStatus": "open", "note": "現在申請・相談を受け付けている制度" },
+    { "id": "closing", "label": "まもなく締切", "cssStatus": "closing", "note": "申請期限が近い制度" },
+    { "id": "consult", "label": "事前相談が必要", "cssStatus": "consult", "note": "契約・着工・申込前に担当窓口への事前相談が必要な制度" },
+    { "id": "closed", "label": "受付終了", "cssStatus": "closed", "note": "募集・受付期間が終了した制度" },
+    { "id": "upcoming", "label": "受付開始前", "cssStatus": "upcoming", "note": "これから受付が始まる予定の制度" },
+    { "id": "checking", "label": "最新情報を確認中", "cssStatus": "checking", "note": "公式資料の更新・変更を検知し確認作業中の制度" },
+    { "id": "unknown", "label": "受付状況不明", "cssStatus": "unknown", "note": "一次情報で受付状況が確認できない制度（窓口へ要確認）" }
+  ]
+}
