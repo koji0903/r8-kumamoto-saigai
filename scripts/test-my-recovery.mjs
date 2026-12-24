@@ -152,6 +152,16 @@ const reloadedSelf = loadSavedState("self", fakeStorage);
 assert.equal(reloadedSelf.checklistNextDates["chk-repair"], "2027-01-15", "次の確認日は復元されること");
 assert.deepEqual(reloadedSelf.checklistNotes, {}, "自由記述メモは永続保存されないこと");
 
+// 22. 拡充制度（30制度/23期限）と熊本市公費・自費解体複数期限の整合検証
+assert.ok(programs.length >= 30, "確認済み専用ガイドを含む30制度以上が登録されていること");
+assert.ok(deadlines.length >= 23, "23件以上の期限データが登録されていること");
+const hikawaGenmenRes = matchPrograms({ municipality: "hikawa", needs: ["tax"] }, programs, deadlines, "2026-12-25T10:00:00+09:00");
+assert.ok(Object.values(hikawaGenmenRes.groups).flat().some((e) => e.program.programId === "hikawa-tax-genmen"), "氷川町の税・保険料減免が抽出されること");
+const kumaDemoDls = deadlines.filter((d) => d.programId === "kumamoto-public-demolition");
+assert.equal(kumaDemoDls.length, 2, "熊本市解体は自費償還と公費解体の2期限を持つこと");
+assert.equal(getNextActiveDeadline("kumamoto-public-demolition", deadlines, "2026-12-25T10:00:00+09:00").dl.date, "2027-03-31", "直近の自費解体償還期限が先に案内されること");
+assert.equal(getNextActiveDeadline("kumamoto-public-demolition", deadlines, "2027-04-01T10:00:00+09:00").dl.date, "2027-05-31", "自費償還期限経過後は公費解体期限へ自動切替すること");
+
 // レポートと実データの件数一致
 const qualityReport = JSON.parse(read("reports/my-recovery-coverage.json"));
 assert.equal(qualityReport.totalPrograms, programs.length, "coverageレポートの制度数が実データと一致すること");
