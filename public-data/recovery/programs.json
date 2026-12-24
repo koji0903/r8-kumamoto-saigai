@@ -72,7 +72,11 @@
           "guideUrl": "risai-certificate.html#uto",
           "guideLabel": "宇土市の窓口案内を見る",
           "officialUrl": "https://www.city.uto.lg.jp/article/view/1014/16416.html",
-          "officialLabel": "宇土市の公式情報を見る"
+          "officialLabel": "宇土市の公式情報を見る",
+          "certificateTypes": [
+            "り災証明書（住家）",
+            "被災証明書（非住家）"
+          ]
         },
         "uki": {
           "contactName": "宇城市役所（代表）",
@@ -80,7 +84,13 @@
           "guideUrl": "uki-support.html",
           "guideLabel": "宇城市の支援制度ガイドを見る",
           "officialUrl": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2624365",
-          "officialLabel": "宇城市の公式情報を見る"
+          "officialLabel": "宇城市の公式情報を見る",
+          "certificateTypes": [
+            "り災証明書（住家）",
+            "被災証明書（非住家）",
+            "罹災届出証明書"
+          ],
+          "receptionNote": "ウイングまつばせで受付中。2026年12月から窓口受付・2次調査とも平日のみ。"
         },
         "hikawa": {
           "contactName": "氷川町 支援窓口（ガイド参照）",
@@ -88,15 +98,24 @@
           "guideUrl": "hikawa-support.html",
           "guideLabel": "氷川町の支援制度ガイドを見る",
           "officialUrl": "https://www.town.hikawa.kumamoto.jp/",
-          "officialLabel": "氷川町公式ホームページを見る"
+          "officialLabel": "氷川町公式ホームページを見る",
+          "certificateTypes": [
+            "り災証明書",
+            "被災証明書"
+          ]
         },
         "yatsushiro": {
           "contactName": "八代市 市民税課（本庁舎2階）",
           "phone": "0965-33-4107",
           "guideUrl": "yatsushiro-support.html#deadlines",
           "guideLabel": "八代市の期限・案内を見る",
-          "officialUrl": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
-          "officialLabel": "八代市の公式情報を見る"
+          "officialUrl": "https://www.city.yatsushiro.lg.jp/kiji00326836/index.html",
+          "officialLabel": "八代市の証明書申請公式ページを見る",
+          "certificateTypes": [
+            "り災証明書（窓口1/29 16時・オンライン1/31 16時）",
+            "被災証明書（3/31 16時）",
+            "再発行（新規申請期限後も受付）"
+          ]
         },
         "kumamoto": {
           "contactName": "熊本市 健康福祉政策課",
@@ -104,7 +123,11 @@
           "guideUrl": "kumamoto-support.html#certificate",
           "guideLabel": "熊本市の案内を見る",
           "officialUrl": "https://www.city.kumamoto.jp/kiji0032451/index.html",
-          "officialLabel": "熊本市の公式手続きを見る"
+          "officialLabel": "熊本市の公式手続きを見る",
+          "certificateTypes": [
+            "り災証明書（住家）",
+            "被災証明書（非住家）"
+          ]
         }
       }
     },

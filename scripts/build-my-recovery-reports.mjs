@@ -102,20 +102,55 @@ const qualityMd = [
 fs.writeFileSync(path.join(ROOT, "reports/my-recovery-quality.md"), qualityMd, "utf8");
 
 // 既存ガイド掲載制度数との比較レポート（母数・対象範囲が異なるため単純合算の網羅率は出さない）
+// 既存ガイドHTMLから実際の制度カード見出しを抽出し、ナビ登録状況との個別対応表を作成
+function extractGuideHeadings(relPath) {
+  const full = path.join(ROOT, relPath);
+  if (!fs.existsSync(full)) return [];
+  const html = fs.readFileSync(full, "utf8");
+  const titles = [];
+  for (const m of html.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/gi)) {
+    const clean = m[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    if (clean && clean.length >= 4 && clean.length <= 60) titles.push(clean);
+  }
+  return [...new Set(titles)];
+}
+
+const norm = (s) => String(s || "").replace(/[（()）\s・：:【】]/g, "").toLowerCase();
+const navProgramsByMuni = (m) => programs.filter((p) => p.municipalityIds.includes(m));
+const matchNavProgram = (heading, m) => {
+  const nh = norm(heading);
+  return navProgramsByMuni(m).find((p) => {
+    const np = norm(p.name);
+    const nc = norm(p.citizenName);
+    return (np && (nh.includes(np.slice(0, 6)) || np.includes(nh.slice(0, 6)))) ||
+           (nc && (nh.includes(nc.slice(0, 6)) || nc.includes(nh.slice(0, 6))));
+  }) || null;
+};
+
 const guideComparisons = [
   { municipalityId: "uto", label: "宇土市", existingGuide: "uto-support.html", existingGuideCount: 72, note: "暮らしの支援ガイド72制度（ハンドブック69制度とは集計範囲が異なる）" },
   { municipalityId: "uki", label: "宇城市", existingGuide: "uki-support.html", existingGuideCount: null, note: "12月21日版PDFがHTTP 404で未取得のため母数は確認中" },
   { municipalityId: "hikawa", label: "氷川町", existingGuide: "hikawa-support.html", existingGuideCount: null, note: "暮らしの支援ガイドと対象範囲を個別に確認中" },
   { municipalityId: "yatsushiro", label: "八代市", existingGuide: "yatsushiro-support.html", existingGuideCount: 62, note: "被災者応援ガイドブック第12版（令和8年12月23日現在）62制度" },
   { municipalityId: "kumamoto", label: "熊本市", existingGuide: "kumamoto-support.html", existingGuideCount: null, note: "被災者支援メニュー第10版と照合中" },
-].map((row) => ({
-  ...row,
-  navTotal: matrix[row.municipalityId].total,
-  navCommon: matrix[row.municipalityId].common,
-  navDedicated: matrix[row.municipalityId].dedicated,
-  navOpenOrConsult: matrix[row.municipalityId].openOrConsult,
-  navClosed: matrix[row.municipalityId].closed,
-}));
+].map((row) => {
+  const headings = extractGuideHeadings(row.existingGuide);
+  const items = headings.map((h) => {
+    const hit = matchNavProgram(h, row.municipalityId);
+    return { title: h, status: hit ? "matched" : "unregistered", matchedProgramId: hit ? hit.programId : null };
+  });
+  return {
+    ...row,
+    navTotal: matrix[row.municipalityId].total,
+    navCommon: matrix[row.municipalityId].common,
+    navDedicated: matrix[row.municipalityId].dedicated,
+    navOpenOrConsult: matrix[row.municipalityId].openOrConsult,
+    navClosed: matrix[row.municipalityId].closed,
+    extractedHeadingCount: items.length,
+    matchedHeadingCount: items.filter((x) => x.status === "matched").length,
+    unregisteredSample: items.filter((x) => x.status === "unregistered").slice(0, 15).map((x) => x.title),
+  };
+});
 
 fs.writeFileSync(
   path.join(ROOT, "reports/my-recovery-program-coverage.json"),

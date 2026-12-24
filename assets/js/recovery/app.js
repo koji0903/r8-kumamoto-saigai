@@ -9,9 +9,16 @@ import {
   buildMonthGrid,
   toJstYmd,
   rankPriorityActions,
-  getChecklistKey,
   deadlineAppliesToMunicipality,
+  formatDeadlineTime,
+  getCautionTier,
 } from "./eligibility.js";
+import {
+  CHECKLIST_STATUSES,
+  getProgressKey,
+  calculateProgress,
+  isPostApplicationStatus,
+} from "./progress.js";
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -224,6 +231,21 @@ function renderGuide(moveFocus = false) {
   $("#mrSkipToResults")?.addEventListener("click", () => switchTab("results"));
 }
 
+function buildProgressRows(allEntries, muni) {
+  return allEntries.map((e) => {
+    const p = e.program;
+    const key = getProgressKey(muni, p.programId, p.checklistId || "item");
+    const hasClosingSoon = Boolean(e.nextDeadline && e.nextDeadline.ev.remainingDays !== null && e.nextDeadline.ev.remainingDays <= 30);
+    return {
+      key,
+      program: p,
+      entry: e,
+      hasClosingSoon,
+      completeOnApplied: false,
+    };
+  });
+}
+
 function renderProgramCard(entry) {
   const p = entry.program;
   const saved = state.savedProgramIds.includes(p.programId);
@@ -234,14 +256,22 @@ function renderProgramCard(entry) {
         : "県内共通制度")
     : `${p.municipalityIds.map(getMunicipalityLabel).join("・")}限定`;
 
+  const dlTime = entry.nextDeadline ? formatDeadlineTime(entry.nextDeadline.dl) : "";
   const dlText = entry.nextDeadline
-    ? `${entry.nextDeadline.dl.deadlineType}：${formatDateWithWeekday(entry.nextDeadline.dl.date)}${entry.nextDeadline.dl.round ? `（${entry.nextDeadline.dl.round}）` : ""} — ${entry.nextDeadline.ev.label}`
-    : (!eff.isOpenForNew
-        ? eff.label
-        : "この地域の申請期限は現在確認中です。自治体の公式情報をご確認ください。");
+    ? `${entry.nextDeadline.dl.deadlineType}：${formatDateWithWeekday(entry.nextDeadline.dl.date)}${dlTime ? ` ${dlTime}` : ""}${entry.nextDeadline.dl.round ? `（${entry.nextDeadline.dl.round}）` : ""} — ${entry.nextDeadline.ev.label}`
+    : (p.supportType === "相談"
+        ? "相談窓口（受付時間・相談方法をご確認ください）"
+        : !eff.isOpenForNew
+          ? eff.label
+          : "この地域の申請期限は現在確認中です。自治体の公式情報をご確認ください。");
+
+  const cautionTier = getCautionTier(p);
+  const cautionHtml = p.caution && cautionTier !== "none"
+    ? `<div class="mr-notice"${cautionTier === "critical" ? ' style="border-left-color:#a83c33;background:#fdf2f2;"' : ""}><strong>${cautionTier === "critical" ? "行動前に必ず確認：" : "申請準備の確認："}</strong>${esc(p.caution)}</div>`
+    : "";
 
   return `
-    <article class="mr-program-card${!eff.isOpenForNew ? " is-closed" : ""}">
+    <article class="mr-program-card${!eff.isOpenForNew && !eff.hasPostApplicationProcedures ? " is-closed" : ""}">
       <div class="mr-program-meta">
         ${statusBadge(eff.css, eff.label)}
         <span class="mr-type-badge">${esc(p.supportType)}</span>
@@ -257,6 +287,7 @@ function renderProgramCard(entry) {
         <div><dt>最初にすること</dt><dd>${esc(p.firstStep)}</dd></div>
         <div><dt>相談窓口</dt><dd>${esc(p.contactName)}${p.phone ? ` / <a href="tel:${p.phone.replace(/\D/g, "")}">${esc(p.phone)}</a>` : ""}</dd></div>
       </dl>
+      ${cautionHtml}
       ${entry.checks.length ? `<div class="mr-notice"><strong>確認したいこと：</strong>${esc(entry.checks.join(" "))}</div>` : ""}
       <div class="mr-nav-row" style="margin-top:.75rem;">
         <a class="mr-btn" href="${esc(p.guideUrl)}">${esc(p.guideLabel)}</a>
@@ -281,28 +312,14 @@ function renderResults() {
   const now = new Date();
   const muni = state.answers.municipality || "unknown";
   const { groups, totalUnique, contradictions } = matchPrograms(state.answers, data.programs, data.deadlines, now);
-  const first3 = rankPriorityActions(groups, state.answers, state.savedProgramIds);
+  const first3 = rankPriorityActions(groups, state.answers, state.savedProgramIds, state.checklistStatus);
   const allEntries = Object.values(groups).flat();
-  const closingSoonCount = allEntries.filter((e) => e.nextDeadline && e.nextDeadline.ev.remainingDays !== null && e.nextDeadline.ev.remainingDays <= 30).length;
-
-  // チェックリスト進捗の実算出（現在自治体キー優先）
-  const relevantIds = new Set(allEntries.map((e) => e.program.checklistId).filter(Boolean));
-  const activeChecks = data.checklist.items.filter((item) => item.always || relevantIds.has(item.id));
-  let chkDone = 0;
-  let chkWaiting = 0;
-  let chkRemain = 0;
-  for (const item of activeChecks) {
-    const k = getChecklistKey(item.id, muni);
-    const st = state.checklistStatus[k] || "未確認";
-    if (st === "今回は必要ない") continue;
-    if (st === "手続き完了" || (item.completeOnApplied && st === "申請済み")) chkDone++;
-    else if (st === "申請済み" || st === "結果待ち" || st === "相談中") chkWaiting++;
-    else chkRemain++;
-  }
-  const nextConfirmDate = Object.entries(state.checklistNextDates || {})
-    .filter(([k, v]) => k.startsWith(`${muni && muni !== "unknown" ? muni : "common"}::`) && v)
-    .map(([, v]) => v)
-    .sort()[0] || "";
+  const progressSummary = calculateProgress(buildProgressRows(allEntries, muni), state.checklistStatus, state.checklistNextDates);
+  const chkWaiting = progressSummary.consultingCount + progressSummary.preparingCount + progressSummary.appliedCount + progressSummary.waitingCount + progressSummary.actionNeededCount;
+  const chkDone = progressSummary.completedCount;
+  const chkRemain = progressSummary.unconfirmedCount;
+  const closingSoonCount = progressSummary.closingSoonCount;
+  const nextConfirmDate = progressSummary.nextConfirmDate;
   const [muniGuideHref, muniGuideLabel] = MUNI_GUIDE_LINKS[muni] || ["municipalities.html", "県内21市町村の総合ガイドを見る"];
 
   const sections = [
@@ -336,7 +353,24 @@ function renderResults() {
     ${first3.length ? `
       <section class="mr-card mr-first3" aria-label="まず最初に確認すること">
         <h2 style="margin-top:0;">まず、この${first3.length}つを確認しましょう</h2>
-        <ol>${first3.map((e) => `<li><strong>${esc(e.program.citizenName)}</strong>（${esc(e.priorityReason)}）— ${esc(e.program.firstStep)}${e.program.phone ? `（<a href="tel:${e.program.phone.replace(/\D/g, "")}">${esc(e.program.phone)}</a>）` : ""}</li>`).join("")}</ol>
+        <div style="display:grid;gap:.875rem;">
+          ${first3.map((e, i) => {
+            const p = e.program;
+            const isSaved = state.savedProgramIds.includes(p.programId);
+            return `
+              <div style="padding:.875rem;background:#fff;border:1px solid #b9d0ca;border-radius:.625rem;">
+                <div><strong>${i + 1}. ${esc(p.citizenName)}</strong> <span class="mr-type-badge" style="margin-left:.25rem;">${esc(e.priorityReason)}</span></div>
+                <p style="margin:.35rem 0 .5rem;">${esc(p.firstStep)}</p>
+                <div class="mr-nav-row" style="margin-top:.25rem;gap:.4rem;">
+                  ${p.phone ? `<a class="mr-btn" href="tel:${p.phone.replace(/\D/g, "")}">電話で相談する</a>` : ""}
+                  <a class="mr-btn is-secondary" href="${esc(p.guideUrl)}">必要書類・詳細を見る</a>
+                  <button type="button" class="mr-btn is-secondary" data-go-tab="calendar">期限をカレンダーで確認</button>
+                  <button type="button" class="mr-btn is-secondary" data-go-tab="checklist">申請状況を更新する</button>
+                  <button type="button" class="mr-btn is-secondary" data-save-prog="${esc(p.programId)}">${isSaved ? "シートから外す" : "相談用シートに追加"}</button>
+                </div>
+              </div>`;
+          }).join("")}
+        </div>
       </section>` : ""}
     ${sections.map(([k, title]) => groups[k].length ? `<section style="margin-bottom:2rem;"><h2>${esc(title)}（${groups[k].length}件）</h2>${groups[k].map(renderProgramCard).join("")}</section>` : "").join("")}
     <div class="mr-nav-row">
@@ -355,6 +389,9 @@ function renderResults() {
       persistIfAllowed();
       renderResults();
     });
+  });
+  host.querySelectorAll("[data-go-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => switchTab(btn.dataset.goTab));
   });
   $("#mrHomeEdit")?.addEventListener("click", () => { state.step = 1; switchTab("guide"); renderGuide(true); });
   $("#mrBackToGuide")?.addEventListener("click", () => { state.step = 1; switchTab("guide"); renderGuide(true); });
@@ -454,9 +491,19 @@ function renderCalendar() {
             <option value="1"${icsAlarmDays === 1 ? " selected" : ""}>前日</option>
           </select>
         </label>
-        <button type="button" class="mr-btn" id="mrDownloadIcs">選択した予定をICS保存</button>
+        <button type="button" class="mr-btn" id="mrDownloadIcs">選択した公式期限をICS保存</button>
+        <button type="button" class="mr-btn is-secondary" id="mrDownloadIcsAll">表示中の公式期限をまとめて保存</button>
       </div>
       <p class="mr-help" style="margin-top:-.25rem;font-size:.875rem;">※カレンダーアプリによって通知（アラーム）の扱いが異なる場合があります。登録後に期限が変更されても自動更新されません。</p>
+      ${(() => {
+        const myDates = Object.entries(state.checklistNextDates || {}).filter(([, v]) => Boolean(v));
+        if (!myDates.length) return "";
+        return `<div class="mr-notice" style="background:#edf6f3;border-left-color:#13756a;"><strong>ご自身で設定した確認日（${myDates.length}件・公式期限とは別管理）：</strong>${myDates.map(([k, v]) => {
+          const [, pid] = k.split("::");
+          const prog = data.programs.find((x) => x.programId === pid);
+          return `${esc(formatDateWithWeekday(v))}：${esc(prog?.citizenName || pid)}`;
+        }).join(" ／ ")}</div>`;
+      })()}
       <div class="mr-cal-toolbar" role="group" aria-label="期限の絞り込み">
         ${filters.map(([k, label]) => `<button type="button" class="mr-chip${calendarFilter === k ? " is-active" : ""}" data-cal-filter="${k}">${label}</button>`).join("")}
       </div>
@@ -493,12 +540,8 @@ function renderCalendar() {
     icsAlarmDays = Number(e.target.value) || 0;
   });
 
-  $("#mrDownloadIcs")?.addEventListener("click", () => {
-    const activeItems = filtered.filter((x) => x.ev.isActive).map((x) => x.dl);
-    const chosen = selectedIcsIds.size > 0
-      ? activeItems.filter((d) => selectedIcsIds.has(d.deadlineId))
-      : activeItems;
-    const ics = buildIcsCalendar(chosen, now, {
+  const saveIcs = (list) => {
+    const ics = buildIcsCalendar(list, now, {
       alarmDays: icsAlarmDays > 0 ? icsAlarmDays : null,
       municipalityId: calendarScope === "all" ? null : muni,
     });
@@ -508,6 +551,25 @@ function renderCalendar() {
     a.download = "yokatai-recovery-deadlines.ics";
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+
+  $("#mrDownloadIcs")?.addEventListener("click", () => {
+    const activeItems = filtered.filter((x) => x.ev.isActive).map((x) => x.dl);
+    const chosen = activeItems.filter((d) => selectedIcsIds.has(d.deadlineId));
+    if (chosen.length === 0) {
+      window.alert("ICSに保存する公式期限のチェックボックスを選んでください。表示中の全件を保存する場合は「表示中の公式期限をまとめて保存」を押してください。");
+      return;
+    }
+    saveIcs(chosen);
+  });
+
+  $("#mrDownloadIcsAll")?.addEventListener("click", () => {
+    const activeItems = filtered.filter((x) => x.ev.isActive).map((x) => x.dl);
+    if (activeItems.length === 0) {
+      window.alert("保存できる受付中の公式期限がありません。");
+      return;
+    }
+    saveIcs(activeItems);
   });
 }
 
@@ -518,65 +580,38 @@ function renderChecklist() {
   const muni = state.answers.municipality || "unknown";
   const { groups } = matchPrograms(state.answers, data.programs, data.deadlines, now);
   const allCandidates = Object.values(groups).flat();
-  const relevantIds = new Set(allCandidates.map((e) => e.program.checklistId).filter(Boolean));
-  const statuses = data.checklist.statuses;
-
-  // チェック項目ごとに関連期限を収集（対象自治体のみ）
-  const dlByChecklist = new Map();
-  for (const e of allCandidates) {
-    if (!e.program.checklistId || !e.nextDeadline) continue;
-    if (!dlByChecklist.has(e.program.checklistId)) dlByChecklist.set(e.program.checklistId, []);
-    dlByChecklist.get(e.program.checklistId).push(e.nextDeadline);
-  }
-
-  // 回答に関連する項目＋常時表示項目＋現在自治体で進捗が入っている項目
-  const active = data.checklist.items.filter((item) => {
-    const k = getChecklistKey(item.id, muni);
-    return item.always || relevantIds.has(item.id) || (state.checklistStatus[k] && state.checklistStatus[k] !== "未確認");
-  });
-
-  let completed = 0;
-  let waiting = 0;
-  let remaining = 0;
-  for (const item of active) {
-    const k = getChecklistKey(item.id, muni);
-    const st = state.checklistStatus[k] || "未確認";
-    if (st === "今回は必要ない") continue;
-    const isComplete = st === "手続き完了" || (item.completeOnApplied && st === "申請済み");
-    if (isComplete) completed++;
-    else if (st === "申請済み" || st === "結果待ち") waiting++;
-    else remaining++;
-  }
-  const denom = completed + waiting + remaining;
+  const rows = buildProgressRows(allCandidates, muni);
+  const summary = calculateProgress(rows, state.checklistStatus, state.checklistNextDates);
+  const legacyCount = Object.keys(state.legacyChecklistRecords || {}).length;
 
   host.innerHTML = `
     <div class="mr-card">
-      <h2 style="margin-top:0;">生活再建チェックリスト：${esc(getMunicipalityLabel(muni))}（確認対象：${denom}件）</h2>
-      <p class="mr-help">手続き完了：<strong>${completed}件</strong> ／ 申請・結果待ち：<strong>${waiting}件</strong> ／ これから確認：<strong>${remaining}件</strong>（進捗は地域ごとに分けて管理しています。メモはこの画面を閉じると消去されます）</p>
-      ${active.map((item) => {
-        const k = getChecklistKey(item.id, muni);
-        const cur = state.checklistStatus[k] || "未確認";
-        const nextDate = (state.checklistNextDates && state.checklistNextDates[k]) || "";
-        const note = (state.checklistNotes && state.checklistNotes[k]) || "";
-        const relDls = dlByChecklist.get(item.id) || [];
-        const dlSummary = relDls.length
-          ? `関連期限：${relDls.slice(0, 2).map((x) => `${formatDateWithWeekday(x.dl.date)}（${x.dl.deadlineType}）`).join(" ／ ")}`
-          : "";
+      <h2 style="margin-top:0;">手続き別チェックリスト：${esc(getMunicipalityLabel(muni))}（確認対象：${summary.targetCount}件）</h2>
+      <p class="mr-help">手続きの確認状況です（生活再建の達成度ではありません）。完了：<strong>${summary.completedCount}件</strong> ／ 相談・準備中：<strong>${summary.consultingCount + summary.preparingCount}件</strong> ／ 申請済み・結果待ち：<strong>${summary.appliedCount + summary.waitingCount + summary.actionNeededCount}件</strong> ／ これから確認：<strong>${summary.unconfirmedCount}件</strong>（各制度ごとに独立管理・メモは保存されません）</p>
+      ${legacyCount > 0 ? `<div class="mr-notice">以前の形式の進捗記録が <strong>${legacyCount}件</strong> 保存されています。誤った自動コピーを防ぐため別枠で保持していますので、必要に応じて各制度の状態を選び直してください。</div>` : ""}
+      ${rows.map(({ key, program: p, entry: e }) => {
+        const cur = state.checklistStatus[key] || "未確認";
+        const nextDate = (state.checklistNextDates && state.checklistNextDates[key]) || "";
+        const note = (state.checklistNotes && state.checklistNotes[key]) || "";
+        const dlTime = e.nextDeadline ? formatDeadlineTime(e.nextDeadline.dl) : "";
+        const dlSummary = e.nextDeadline
+          ? `次の期限：${formatDateWithWeekday(e.nextDeadline.dl.date)}${dlTime ? ` ${dlTime}` : ""}（${e.nextDeadline.dl.deadlineType}）`
+          : (e.effectiveStatus?.extraNote || "");
         return `
           <div class="mr-check-item">
             <div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center;">
               <div>
-                <strong>[${esc(item.category)}] ${esc(item.title)}</strong>
-                <div style="font-size:.9rem;color:#4d625b;">${esc(item.why)} / 窓口：${esc(item.where)}</div>
-                ${item.docs?.length ? `<div style="font-size:.875rem;color:#4d625b;">主な持ち物：${esc(item.docs.join("・"))}</div>` : ""}
+                <strong>${esc(p.citizenName)}</strong>
+                <div style="font-size:.9rem;color:#4d625b;">窓口：${esc(p.contactName)}${p.phone ? ` / <a href="tel:${p.phone.replace(/\D/g, "")}">${esc(p.phone)}</a>` : ""}</div>
+                ${p.documents?.length ? `<div style="font-size:.875rem;color:#4d625b;">主な書類：${esc(p.documents.join("・"))}</div>` : ""}
                 ${dlSummary ? `<div style="font-size:.875rem;color:#123f38;font-weight:700;">${esc(dlSummary)}</div>` : ""}
               </div>
-              <label>状態 <select data-chk="${esc(k)}">${statuses.map((s) => `<option value="${esc(s)}"${s === cur ? " selected" : ""}>${esc(s)}</option>`).join("")}</select></label>
+              <label>状態 <select data-chk="${esc(key)}">${CHECKLIST_STATUSES.map((s) => `<option value="${esc(s)}"${s === cur ? " selected" : ""}>${esc(s)}</option>`).join("")}</select></label>
             </div>
             <div class="mr-check-meta">
-              <label>次の確認日 <input type="date" data-chk-date="${esc(k)}" value="${esc(nextDate)}"></label>
+              <label>次の確認日 <input type="date" data-chk-date="${esc(key)}" value="${esc(nextDate)}"></label>
             </div>
-            <input type="text" class="mr-check-note" data-chk-note="${esc(k)}" value="${esc(note)}" placeholder="任意メモ（保存されません・例：担当者の名前や必要書類の控え）">
+            <input type="text" class="mr-check-note" data-chk-note="${esc(key)}" value="${esc(note)}" placeholder="任意メモ（保存されません・例：担当者の名前や必要書類の控え）">
           </div>`;
       }).join("")}
     </div>`;
@@ -609,17 +644,22 @@ function renderSummary() {
   const muni = state.answers.municipality || "unknown";
   const now = new Date();
   const { groups } = matchPrograms(state.answers, data.programs, data.deadlines, now);
-  const allCandidates = Object.values(groups).flat().filter((e) => e.effectiveStatus.isOpenForNew);
+  const allEntries = Object.values(groups).flat();
+  // 新規申請期限経過後でも、申請済みまたは申請後手続き（不足書類提出等）がある制度は選択候補に残す
+  const allCandidates = allEntries.filter((e) => {
+    const k = getProgressKey(muni, e.program.programId, e.program.checklistId || "item");
+    const st = state.checklistStatus[k] || "未確認";
+    return e.effectiveStatus.isOpenForNew || e.effectiveStatus.hasPostApplicationProcedures || isPostApplicationStatus(st);
+  });
   const candidateMap = new Map(allCandidates.map((e) => [e.program.programId, e]));
   const pickedEntries = state.savedProgramIds
     .map((id) => candidateMap.get(id))
     .filter(Boolean);
 
-  // 現在自治体の申請済み・結果待ち項目と必要書類候補を自動抽出
-  const prefix = `${muni && muni !== "unknown" ? muni : "common"}::`;
-  const waitingItems = data.checklist.items.filter((item) => {
-    const st = state.checklistStatus[getChecklistKey(item.id, muni)] || "未確認";
-    return st === "申請済み" || st === "結果待ち" || st === "相談中" || st === "書類準備中";
+  const rows = buildProgressRows(allEntries, muni);
+  const waitingRows = rows.filter((r) => {
+    const st = state.checklistStatus[r.key] || "未確認";
+    return st === "申請済み" || st === "追加書類提出待ち" || st === "結果待ち" || st === "相談中" || st === "書類準備中";
   });
   const docCandidates = [...new Set(pickedEntries.flatMap((e) => e.program.documents || []))];
 
@@ -634,7 +674,7 @@ function renderSummary() {
       ${summaryPreview ? "" : `
       <div class="mr-no-print" style="margin-bottom:1rem;padding:1rem;border:1px solid #b9d0ca;border-radius:.625rem;background:#f8faf8;">
         <strong>シートに載せる制度を選ぶ（${pickedEntries.length}件選択中）</strong>
-        <p class="mr-help" style="margin:.25rem 0 .5rem;">相談窓口や追加確認が必要な制度も含めて、必要なものだけ選べます。</p>
+        <p class="mr-help" style="margin:.25rem 0 .5rem;">相談窓口・追加確認・申請後手続き（不足書類提出等）が必要な制度も含めて選べます。</p>
         <div style="display:grid;gap:.35rem;max-height:14rem;overflow:auto;">
           ${allCandidates.map((e) => `<label style="display:flex;align-items:center;gap:.45rem;cursor:pointer;"><input type="checkbox" data-sum-pick="${esc(e.program.programId)}"${state.savedProgramIds.includes(e.program.programId) ? " checked" : ""}><span>${esc(e.program.citizenName)}（${esc(e.program.supportType)}）</span></label>`).join("")}
         </div>
@@ -643,14 +683,15 @@ function renderSummary() {
       <h3>確認したい制度（${pickedEntries.length}件）</h3>
       <ul>${pickedEntries.map((e) => {
         const p = e.program;
+        const t = e.nextDeadline ? formatDeadlineTime(e.nextDeadline.dl) : "";
         const dlText = e.nextDeadline
-          ? ` ／ ${e.nextDeadline.dl.deadlineType}：${formatDateWithWeekday(e.nextDeadline.dl.date)}`
-          : " ／ 期限：この地域の公式情報をご確認ください";
+          ? ` ／ ${e.nextDeadline.dl.deadlineType}：${formatDateWithWeekday(e.nextDeadline.dl.date)}${t ? ` ${t}` : ""}`
+          : (e.effectiveStatus?.extraNote ? ` ／ ${e.effectiveStatus.extraNote}` : " ／ 期限：この地域の公式情報をご確認ください");
         return `<li><strong>${esc(p.citizenName)}</strong>（${esc(p.supportType)}）— ${esc(p.contactName)}${p.phone ? ` ${esc(p.phone)}` : ""}${esc(dlText)}</li>`;
       }).join("") || "<li>まだ選択されていません。編集画面のチェックボックスまたは「わたしの支援制度」から選んでください。</li>"}</ul>
-      ${waitingItems.length ? `
-        <h3>相談中・準備中・申請済み・結果待ち（${waitingItems.length}件）</h3>
-        <ul>${waitingItems.map((it) => `<li><strong>${esc(it.title)}</strong>（${esc(state.checklistStatus[getChecklistKey(it.id, muni)] || "")}）</li>`).join("")}</ul>` : ""}
+      ${waitingRows.length ? `
+        <h3>相談中・準備中・申請済み・追加対応・結果待ち（${waitingRows.length}件）</h3>
+        <ul>${waitingRows.map((r) => `<li><strong>${esc(r.program.citizenName)}</strong>（${esc(state.checklistStatus[r.key] || "")}）</li>`).join("")}</ul>` : ""}
       ${docCandidates.length ? `
         <h3>準備・確認しておきたい書類の候補</h3>
         <ul>${docCandidates.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
