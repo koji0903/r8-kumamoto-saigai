@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-24T11:04:17.970Z",
-  "officialCheckedAt": "12/24 20:04",
+  "retrievedAt": "2026-12-24T16:04:41.651Z",
+  "officialCheckedAt": "12/25 01:04",
   "siteTopics": [
     {
       "date": "2026-12-24",
@@ -96,6 +96,46 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "令和9年4月1日から指定ごみ袋の料金等を一部改定します",
+      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032072/index.html",
+      "date": "2026-12-25",
+      "time": "00:00",
+      "category": "ごみ・生活",
+      "municipality": "西原村",
+      "archiveId": "nishihara-20261225-7f18fb0f",
+      "archiveUrl": "official-articles/nishihara-20261225-7f18fb0f.html"
+    },
+    {
+      "title": "令和8年熊本地震で被災した住宅用井戸の不具合解消に向けた原因調査・洗浄等を支援します",
+      "url": "https://www.city.kumamoto.jp/kiji00372691/index.html",
+      "date": "2026-12-25",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "熊本市",
+      "archiveId": "kumamoto-20261225-06f9c805",
+      "archiveUrl": "official-articles/kumamoto-20261225-06f9c805.html"
+    },
+    {
+      "title": "これまでの寄附状況",
+      "url": "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1099",
+      "date": "2026-12-25",
+      "time": null,
+      "category": "支援・制度",
+      "municipality": "御船町",
+      "archiveId": "mifune-20261225-b3c916de",
+      "archiveUrl": "official-articles/mifune-20261225-b3c916de.html"
+    },
+    {
+      "title": "予約制町営バスの運行再開について",
+      "url": "https://www.town.kosa.lg.jp/q/aview/51/13522.html",
+      "date": "2026-12-25",
+      "time": null,
+      "category": "交通",
+      "municipality": "甲佐町",
+      "archiveId": "kosa-20261225-d3547c4b",
+      "archiveUrl": "official-articles/kosa-20261225-d3547c4b.html"
+    },
+    {
       "title": "熊本県八代市",
       "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "date": "2026-12-24",
@@ -106,16 +146,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/yatsushiro-20261224-bad1de7e.html"
     },
     {
-      "title": "水道管の凍結による宅内漏水にご注意ください",
-      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0031548/index.html",
-      "date": "2026-12-24",
-      "time": "16:21",
-      "category": "ライフライン",
-      "municipality": "西原村",
-      "archiveId": "nishihara-20261224-9da1799b",
-      "archiveUrl": "official-articles/nishihara-20261224-9da1799b.html"
-    },
-    {
       "title": "2026年12月24日 令和8年熊本地震 関連情報 （12月24日16時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "date": "2026-12-24",
@@ -124,36 +154,6 @@ window.HOME_TOPICS = {
       "municipality": "宇城市",
       "archiveId": "uki-20261224-7912efae",
       "archiveUrl": "official-articles/uki-20261224-7912efae.html"
-    },
-    {
-      "title": "令和8年熊本地震に係る義援金の受付について",
-      "url": "https://www.town.mifune.kumamoto.jp/page9498.html",
-      "date": "2026-12-24",
-      "time": "10:03",
-      "category": "支援・制度",
-      "municipality": "御船町",
-      "archiveId": "mifune-20261224-7ae5fd6b",
-      "archiveUrl": "official-articles/mifune-20261224-7ae5fd6b.html"
-    },
-    {
-      "title": "くらし再建包括支援金について",
-      "url": "https://www.city.kumamoto.jp/kiji00374271/index.html",
-      "date": "2026-12-24",
-      "time": "00:00",
-      "category": "支援・制度",
-      "municipality": "熊本市",
-      "archiveId": "kumamoto-20261224-f55b3280",
-      "archiveUrl": "official-articles/kumamoto-20261224-f55b3280.html"
-    },
-    {
-      "title": "片付けごみ(公費解体申込者)の仮置場への持ち込みについて(令和8年12月23日更新)",
-      "url": "https://www.town.kosa.lg.jp/q/aview/184/13515.html",
-      "date": "2026-12-23",
-      "time": null,
-      "category": "ごみ・生活",
-      "municipality": "甲佐町",
-      "archiveId": "kosa-20261223-db1a8e61",
-      "archiveUrl": "official-articles/kosa-20261223-db1a8e61.html"
     },
     {
       "title": "令和8年熊本地震関連情報",

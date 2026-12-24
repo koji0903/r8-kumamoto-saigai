@@ -2327,5 +2327,37 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "西原村",
     "date": "2026-12-24",
     "retrievedAt": "2026-12-24T11:04:23.041Z"
+  },
+  "https://www.vill.nishihara.kumamoto.jp/kiji0032072/index.html": {
+    "id": "nishihara-20261225-7f18fb0f",
+    "htmlPath": "official-articles/nishihara-20261225-7f18fb0f.html",
+    "title": "令和9年4月1日から指定ごみ袋の料金等を一部改定します",
+    "municipality": "西原村",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-24T16:04:48.133Z"
+  },
+  "https://www.city.kumamoto.jp/kiji00372691/index.html": {
+    "id": "kumamoto-20261225-06f9c805",
+    "htmlPath": "official-articles/kumamoto-20261225-06f9c805.html",
+    "title": "令和8年熊本地震で被災した住宅用井戸の不具合解消に向けた原因調査・洗浄等を支援します",
+    "municipality": "熊本市",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-24T16:04:49.261Z"
+  },
+  "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1099": {
+    "id": "mifune-20261225-b3c916de",
+    "htmlPath": "official-articles/mifune-20261225-b3c916de.html",
+    "title": "これまでの寄附状況",
+    "municipality": "御船町",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-24T16:04:50.783Z"
+  },
+  "https://www.town.kosa.lg.jp/q/aview/51/13522.html": {
+    "id": "kosa-20261225-d3547c4b",
+    "htmlPath": "official-articles/kosa-20261225-d3547c4b.html",
+    "title": "予約制町営バスの運行再開について",
+    "municipality": "甲佐町",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-24T16:04:52.039Z"
   }
 };

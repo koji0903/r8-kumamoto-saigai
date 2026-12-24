@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-24T11:04:47.271Z",
+  "generatedAt": "2026-12-24T16:05:11.251Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-24T10:52:06.196Z",
-    "inputCount": 868,
-    "classifiedPageCount": 733,
-    "displayCandidateCount": 628,
+    "generatedAt": "2026-12-24T15:53:25.619Z",
+    "inputCount": 888,
+    "classifiedPageCount": 752,
+    "displayCandidateCount": 642,
     "deltaFromPrevious": {
-      "inputCount": 3,
-      "classifiedPageCount": 3,
-      "unclassifiedCount": 0
+      "inputCount": 20,
+      "classifiedPageCount": 19,
+      "unclassifiedCount": -1
     }
   },
   "freshness": {
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 5,
       "limitHours": 336
     }
   },
@@ -36,8 +36,8 @@
         "fallback": true
       },
       "municipality_yatsushiro": {
-        "classified": 149,
-        "displayCandidates": 121,
+        "classified": 148,
+        "displayCandidates": 119,
         "fallback": true
       },
       "municipality_minamata": {
@@ -81,8 +81,8 @@
         "fallback": true
       },
       "municipality_misato": {
-        "classified": 28,
-        "displayCandidates": 24,
+        "classified": 27,
+        "displayCandidates": 23,
         "fallback": true
       },
       "municipality_ozu": {
@@ -96,12 +96,12 @@
         "fallback": true
       },
       "municipality_nishihara": {
-        "classified": 11,
-        "displayCandidates": 11,
+        "classified": 12,
+        "displayCandidates": 12,
         "fallback": true
       },
       "municipality_mifune": {
-        "classified": 18,
+        "classified": 19,
         "displayCandidates": 11,
         "fallback": true
       },
@@ -116,8 +116,8 @@
         "fallback": true
       },
       "municipality_kosa": {
-        "classified": 32,
-        "displayCandidates": 26,
+        "classified": 51,
+        "displayCandidates": 42,
         "fallback": true
       },
       "municipality_hikawa": {
@@ -138,39 +138,39 @@
     },
     "categoryReport": {
       "home": {
-        "total": 181,
-        "high": 65,
-        "medium": 71,
-        "low": 45
+        "total": 187,
+        "high": 67,
+        "medium": 74,
+        "low": 46
       },
       "money": {
-        "total": 278,
-        "high": 58,
-        "medium": 84,
-        "low": 136
+        "total": 289,
+        "high": 60,
+        "medium": 86,
+        "low": 143
       },
       "documents": {
-        "total": 163,
-        "high": 44,
-        "medium": 31,
-        "low": 88
+        "total": 169,
+        "high": 45,
+        "medium": 32,
+        "low": 92
       },
       "health_care": {
-        "total": 65,
+        "total": 68,
         "high": 22,
-        "medium": 43,
+        "medium": 46,
         "low": 0
       },
       "family_education": {
-        "total": 77,
-        "high": 14,
+        "total": 79,
+        "high": 15,
         "medium": 32,
-        "low": 31
+        "low": 32
       },
       "work_business": {
-        "total": 79,
-        "high": 21,
-        "medium": 58,
+        "total": 84,
+        "high": 23,
+        "medium": 61,
         "low": 0
       },
       "agriculture_fishery": {
@@ -180,18 +180,18 @@
         "low": 0
       },
       "daily_life": {
-        "total": 213,
+        "total": 212,
         "high": 53,
-        "medium": 156,
+        "medium": 155,
         "low": 4
       }
     },
     "confidence": {
-      "high": 267,
-      "medium": 361,
-      "low": 105
+      "high": 274,
+      "medium": 368,
+      "low": 110
     },
-    "unclassifiedCount": 30,
+    "unclassifiedCount": 29,
     "excludedCount": 41,
     "overrideCount": 2
   },
@@ -293,7 +293,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yatsushiro",
-      "count": 2
+      "count": 3
     },
     {
       "code": "HTTP_404_CANDIDATE",

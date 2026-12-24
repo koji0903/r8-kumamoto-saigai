@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-24T10:52:06.196Z",
+  "generatedAt": "2026-12-24T15:53:25.619Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 868,
-  "displayCandidateCount": 628,
-  "classifiedPageCount": 733,
+  "inputCount": 888,
+  "displayCandidateCount": 642,
+  "classifiedPageCount": 752,
   "categoryReport": {
     "home": {
-      "total": 181,
-      "high": 65,
-      "medium": 71,
-      "low": 45
+      "total": 187,
+      "high": 67,
+      "medium": 74,
+      "low": 46
     },
     "money": {
-      "total": 278,
-      "high": 58,
-      "medium": 84,
-      "low": 136
+      "total": 289,
+      "high": 60,
+      "medium": 86,
+      "low": 143
     },
     "documents": {
-      "total": 163,
-      "high": 44,
-      "medium": 31,
-      "low": 88
+      "total": 169,
+      "high": 45,
+      "medium": 32,
+      "low": 92
     },
     "health_care": {
-      "total": 65,
+      "total": 68,
       "high": 22,
-      "medium": 43,
+      "medium": 46,
       "low": 0
     },
     "family_education": {
-      "total": 77,
-      "high": 14,
+      "total": 79,
+      "high": 15,
       "medium": 32,
-      "low": 31
+      "low": 32
     },
     "work_business": {
-      "total": 79,
-      "high": 21,
-      "medium": 58,
+      "total": 84,
+      "high": 23,
+      "medium": 61,
       "low": 0
     },
     "agriculture_fishery": {
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 213,
+      "total": 212,
       "high": 53,
-      "medium": 156,
+      "medium": 155,
       "low": 4
     }
   },
@@ -62,8 +62,8 @@
       "fallback": true
     },
     "municipality_yatsushiro": {
-      "classified": 149,
-      "displayCandidates": 121,
+      "classified": 148,
+      "displayCandidates": 119,
       "fallback": true
     },
     "municipality_minamata": {
@@ -107,8 +107,8 @@
       "fallback": true
     },
     "municipality_misato": {
-      "classified": 28,
-      "displayCandidates": 24,
+      "classified": 27,
+      "displayCandidates": 23,
       "fallback": true
     },
     "municipality_ozu": {
@@ -122,12 +122,12 @@
       "fallback": true
     },
     "municipality_nishihara": {
-      "classified": 11,
-      "displayCandidates": 11,
+      "classified": 12,
+      "displayCandidates": 12,
       "fallback": true
     },
     "municipality_mifune": {
-      "classified": 18,
+      "classified": 19,
       "displayCandidates": 11,
       "fallback": true
     },
@@ -142,8 +142,8 @@
       "fallback": true
     },
     "municipality_kosa": {
-      "classified": 32,
-      "displayCandidates": 26,
+      "classified": 51,
+      "displayCandidates": 42,
       "fallback": true
     },
     "municipality_hikawa": {
@@ -163,11 +163,11 @@
     }
   },
   "confidence": {
-    "high": 267,
-    "medium": 361,
-    "low": 105
+    "high": 274,
+    "medium": 368,
+    "low": 110
   },
-  "unclassifiedCount": 30,
+  "unclassifiedCount": 29,
   "unclassifiedItems": [
     {
       "municipalityName": "熊本市",
@@ -280,11 +280,6 @@
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2606668"
     },
     {
-      "municipalityName": "美里町",
-      "title": "令和8年熊本地震により被災された保護者の皆様へ",
-      "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/gakkokyoiku/1/4054.html"
-    },
-    {
       "municipalityName": "菊陽町",
       "title": "菊陽町熊本地震復旧・復興計画を策定しました",
       "url": "https://www.town.kikuyo.lg.jp/kiji0031204/index.html"
@@ -320,11 +315,11 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036941/index.html"
     }
   ],
-  "outOfScopeCount": 64,
+  "outOfScopeCount": 66,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 10,
-    "facility_notice": 10,
+    "facility_notice": 11,
     "assembly_petition": 1,
     "budget_notice": 3,
     "event_notice": 1,
@@ -335,7 +330,7 @@
     "weather_warning": 2,
     "mayor_message": 1,
     "press": 4,
-    "public_relations": 5,
+    "public_relations": 6,
     "cultural_property": 1
   },
   "outOfScopeItems": [
@@ -740,17 +735,31 @@
     },
     {
       "municipalityName": "甲佐町",
-      "title": "『広報こうさ』号外第2報(令和8年熊本地震関連情報)",
-      "url": "https://www.town.kosa.lg.jp/q/aview/255/13631.html",
+      "title": "「甲佐・乙女河原」(津志田河川自然公園)のご利用案内",
+      "url": "https://www.town.kosa.lg.jp/q/aview/102/425.html",
+      "ruleId": "facility_notice",
+      "ruleLabel": "公共施設の休止・再開・紹介"
+    },
+    {
+      "municipalityName": "甲佐町",
+      "title": "甲佐町フィットネスセンターの利用再開について",
+      "url": "https://www.town.kosa.lg.jp/q/aview/51/13541.html",
+      "ruleId": "facility_notice",
+      "ruleLabel": "公共施設の休止・再開・紹介"
+    },
+    {
+      "municipalityName": "甲佐町",
+      "title": "『広報こうさ』号外第1報(令和8年熊本地震関連情報)",
+      "url": "https://www.town.kosa.lg.jp/q/aview/255/13555.html",
       "ruleId": "public_relations",
       "ruleLabel": "広報紙・その配布"
     },
     {
       "municipalityName": "甲佐町",
-      "title": "「甲佐・乙女河原」(津志田河川自然公園)のご利用案内",
-      "url": "https://www.town.kosa.lg.jp/q/aview/102/425.html",
-      "ruleId": "facility_notice",
-      "ruleLabel": "公共施設の休止・再開・紹介"
+      "title": "『広報こうさ』号外第2報(令和8年熊本地震関連情報)",
+      "url": "https://www.town.kosa.lg.jp/q/aview/255/13631.html",
+      "ruleId": "public_relations",
+      "ruleLabel": "広報紙・その配布"
     },
     {
       "municipalityName": "氷川町",
@@ -813,7 +822,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yatsushiro",
-      "count": 2
+      "count": 3
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -942,5 +951,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 730
+  "previousClassifiedPageCount": 733
 }
