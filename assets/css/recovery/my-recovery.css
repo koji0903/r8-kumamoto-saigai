@@ -280,6 +280,8 @@
   border-radius: .5rem;
   font: inherit;
 }
+.mr-print-memo { display: none; }
+.mr-first3 { border-left: 6px solid var(--color-brand-primary, #13756a); background: #edf6f3; }
 @media (max-width: 720px) {
   .mr-mode-row, .mr-options, .mr-stats, .mr-dl { grid-template-columns: 1fr; }
   .mr-tabs { position: static; }
@@ -289,5 +291,5 @@
   body, .mr-page { background: #fff !important; color: #000 !important; font-size: 11pt; }
   .mr-shell { width: 100%; max-width: none; }
   .mr-card, .mr-program-card, .mr-check-item { border: 1px solid #333; box-shadow: none; break-inside: avoid; }
-  .mr-sheet-notes { min-height: 120px; border: 1px solid #333; }
+  .mr-print-memo { display: block; white-space: pre-wrap; min-height: 120px; padding: .75rem; border: 1px solid #333; }
 }

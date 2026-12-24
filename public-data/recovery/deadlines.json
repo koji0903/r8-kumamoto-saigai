@@ -1,135 +1,232 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "2.0.0",
   "deadlines": [
     {
-      "id": "dl-yatsushiro-temp-20261225",
-      "programId": "yatsushiro-temp-housing",
-      "municipalityId": "yatsushiro",
-      "title": "八代市 建設型応急住宅 新規募集締切（三楽町等4地区）",
+      "deadlineId": "dl-uki-einou-r3-20261225",
+      "programId": "uki-einou-saikai",
+      "municipalityId": "uki",
+      "round": "第3回",
+      "title": "宇城市 営農再開支援事業（ハード事業）第3回締切",
       "date": "2026-12-25",
-      "deadlineType": "募集期間",
+      "endAt": "2026-12-25T17:00:00+09:00",
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "yatsushiro-support.html#temporary"
+      "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2634814",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-yatsushiro-waste-20261228",
+      "deadlineId": "dl-uki-einou-r4-20270129",
+      "programId": "uki-einou-saikai",
+      "municipalityId": "uki",
+      "round": "第4回",
+      "title": "宇城市 営農再開支援事業（ハード事業）第4回締切",
+      "date": "2027-01-29",
+      "endAt": "2027-01-29T17:00:00+09:00",
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2634814",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "deadlineId": "dl-uki-einou-r5-20270226",
+      "programId": "uki-einou-saikai",
+      "municipalityId": "uki",
+      "round": "第5回",
+      "title": "宇城市 営農再開支援事業（ハード事業）第5回締切",
+      "date": "2027-02-26",
+      "endAt": "2027-02-26T17:00:00+09:00",
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2634814",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "deadlineId": "dl-uki-einou-r6-tbd",
+      "programId": "uki-einou-saikai",
+      "municipalityId": "uki",
+      "round": "第6回",
+      "title": "宇城市 営農再開支援事業（ハード事業）第6回（日程未定）",
+      "date": "",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "次回募集",
+      "officialStatus": "tbd",
+      "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2634814",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "deadlineId": "dl-yatsushiro-temp-20261225",
+      "programId": "yatsushiro-temp-housing",
+      "municipalityId": "yatsushiro",
+      "round": "4地区新規募集",
+      "title": "八代市 建設型応急住宅 新規募集締切（三楽町等4地区）",
+      "date": "2026-12-25",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "募集期間",
+      "officialStatus": "open",
+      "url": "yatsushiro-support.html#temporary",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "deadlineId": "dl-yatsushiro-waste-20261228",
       "programId": "yatsushiro-volunteer",
       "municipalityId": "yatsushiro",
       "title": "八代市 災害ごみの一般搬入期限（水処理センター西側・鏡支所）",
       "date": "2026-12-28",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "yatsushiro-support.html#waste"
+      "url": "yatsushiro-support.html#waste",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-yatsushiro-agri-survey-20261228",
+      "deadlineId": "dl-yatsushiro-agri-survey-20261228",
       "programId": "yatsushiro-agri-recovery",
       "municipalityId": "yatsushiro",
       "title": "八代市 農業用機械・施設等復旧支援 要望調査期限",
       "date": "2026-12-28",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "yatsushiro-support.html#deadlines"
+      "url": "yatsushiro-support.html#deadlines",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-uto-temp-4-20270108",
+      "deadlineId": "dl-uto-temp-4-20270108",
       "programId": "uto-temp-housing-4",
       "municipalityId": "uto",
+      "round": "第4回募集",
       "title": "宇土市 建設型応急住宅 第4回募集（必着）",
       "date": "2027-01-08",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "郵送必着",
       "officialStatus": "open",
-      "url": "temporary-housing.html#uto-application-4"
+      "url": "temporary-housing.html#uto-application-4",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-yatsushiro-vc-20270108",
+      "deadlineId": "dl-yatsushiro-vc-20270108",
       "programId": "yatsushiro-volunteer",
       "municipalityId": "yatsushiro",
       "title": "八代市 災害ボランティア新規支援依頼の受付期限",
       "date": "2027-01-08",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_needs_kigen.html"
+      "url": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_needs_kigen.html",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-uki-unesco-20270129",
+      "deadlineId": "dl-uki-unesco-20270129",
       "programId": "uki-unesco-scholarship",
       "municipalityId": "uki",
       "title": "宇城市掲載 災害子ども教育支援事業（給付型奨学金）申請期限",
       "date": "2027-01-29",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/sonota_kurashi/2667188"
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/sonota_kurashi/2667188",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-yatsushiro-risai-20270129",
+      "deadlineId": "dl-yatsushiro-risai-20270129",
       "programId": "common-risai-certificate",
       "municipalityId": "yatsushiro",
       "title": "八代市 り災証明書の窓口申請期限（オンラインは1月31日）",
       "date": "2027-01-29",
+      "endAt": "2027-01-29T16:00:00+09:00",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "yatsushiro-support.html#deadlines"
+      "url": "yatsushiro-support.html#deadlines",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-yatsushiro-agri-20270226",
+      "deadlineId": "dl-yatsushiro-agri-20270226",
       "programId": "yatsushiro-agri-recovery",
       "municipalityId": "yatsushiro",
       "title": "八代市 農業用機械・施設等復旧支援事業 申請期限（延長後）",
       "date": "2027-02-26",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327090/index.html"
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327090/index.html",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-kumamoto-kurashi-20270331",
+      "deadlineId": "dl-kumamoto-kurashi-20270331",
       "programId": "kumamoto-kurashi-saiken-grant",
       "municipalityId": "kumamoto",
       "title": "熊本市 くらし再建包括支援金 申請期限",
       "date": "2027-03-31",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "https://www.city.kumamoto.jp/kiji00374271/index.html"
+      "url": "https://www.city.kumamoto.jp/kiji00374271/index.html",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-uto-demolition-20270331",
+      "deadlineId": "dl-uto-demolition-20270331",
       "programId": "uto-public-demolition",
       "municipalityId": "uto",
       "title": "宇土市 公費解体 申請期限（延長後）",
       "date": "2027-03-31",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "open",
-      "url": "uto-demolition.html"
+      "url": "uto-demolition.html",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-uto-repair-20280127",
+      "deadlineId": "dl-uto-repair-20280127",
       "programId": "uto-emergency-repair",
       "municipalityId": "uto",
-      "title": "宇土市 住宅の応急修理 完了期限（延長後）",
+      "title": "宇土市 住宅の応急修理 工事完了期限（延長後）",
       "date": "2028-01-27",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "工事完了期限",
       "officialStatus": "open",
-      "url": "uto-repair.html"
+      "url": "uto-repair.html",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-yatsushiro-fp-20261223",
+      "deadlineId": "dl-yatsushiro-fp-20261223",
       "programId": "common-general-consultation",
       "municipalityId": "yatsushiro",
       "title": "八代市 くらしとお金の無料相談会（FP相談）",
       "date": "2026-12-23",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "相談会開催日",
       "officialStatus": "closed",
-      "url": "yatsushiro-support.html#updates"
+      "url": "yatsushiro-support.html#updates",
+      "verifiedAt": "2026-12-25"
     },
     {
-      "id": "dl-kumamoto-small-loan-20261030",
+      "deadlineId": "dl-kumamoto-small-loan-20261030",
       "programId": "kumamoto-emergency-small-loan-special",
       "municipalityId": "kumamoto",
       "title": "緊急小口資金 災害特例貸付（受付終了）",
       "date": "2026-10-30",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
       "deadlineType": "申請期限",
       "officialStatus": "closed",
-      "url": "kumamoto-support.html#money"
+      "url": "kumamoto-support.html#money",
+      "verifiedAt": "2026-12-25"
     }
   ]
 }

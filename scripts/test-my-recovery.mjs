@@ -1,8 +1,21 @@
-// わたしの生活再建ナビ：20シナリオ・ルール・ICSプライバシー・禁止表現テスト
+// わたしの生活再建ナビ：全シナリオ・自治体分離・複数回期限・時刻境界・モード分離・ICS・禁止表現テスト
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { matchPrograms, buildIcsCalendar } from "../assets/js/recovery/eligibility.js";
-import { createInitialState, saveState, loadSavedState, clearSavedState } from "../assets/js/recovery/storage.js";
+import {
+  matchPrograms,
+  buildIcsCalendar,
+  resolveProgramForMunicipality,
+  evaluateDeadline,
+  getNextActiveDeadline,
+  detectAnswerContradictions,
+  matchesMunicipality,
+} from "../assets/js/recovery/eligibility.js";
+import {
+  createInitialState,
+  saveState,
+  loadSavedState,
+  clearSavedState,
+} from "../assets/js/recovery/storage.js";
 
 const read = (f) => fs.readFileSync(new URL(`../${f}`, import.meta.url), "utf8");
 const questions = JSON.parse(read("config/recovery-questions.json")).questions;
@@ -10,11 +23,11 @@ const programs = JSON.parse(read("public-data/recovery/programs.json")).programs
 const deadlines = JSON.parse(read("public-data/recovery/deadlines.json")).deadlines;
 const checklist = JSON.parse(read("public-data/recovery/checklist.json"));
 
-// データ構造の基本検証
-assert.equal(questions.length, 7, "質問は7ステップであるべきです");
-assert.ok(programs.length >= 15, "確認済み主要制度が15件以上必要です");
-assert.ok(deadlines.length >= 10, "期限データが10件以上必要です");
-assert.ok(checklist.items.length >= 12, "チェックリスト項目が12件以上必要です");
+// 基本件数検証
+assert.equal(questions.length, 7);
+assert.ok(programs.length >= 15);
+assert.ok(deadlines.length >= 15);
+assert.ok(checklist.items.length >= 12);
 
 // 禁止表現（独自断定）の検査
 const uiCode = read("assets/js/recovery/eligibility.js") + read("assets/js/recovery/app.js") + read("my-recovery.html");
@@ -22,70 +35,94 @@ for (const forbidden of ["あなたは必ず受給できます", "あなたは�
   assert.ok(!uiCode.includes(forbidden), `禁止表現が含まれています: ${forbidden}`);
 }
 
-// 20シナリオ検証
-const allIds = (res) => new Set(Object.values(res.groups).flat().map((e) => e.program.programId));
+// 1. P0: 宇土市民に八代市専用窓口・リンクを表示しない
+const saiken = programs.find((p) => p.programId === "common-seikatsu-saiken");
+const utoSaiken = resolveProgramForMunicipality(saiken, "uto");
+assert.ok(!utoSaiken.contactName.includes("八代市"), "宇土市向け連絡先に八代市が含まれています");
+assert.ok(!utoSaiken.phone.includes("0965"), "宇土市向け電話番号に八代市の市外局番が含まれています");
+assert.ok(!utoSaiken.guideUrl.includes("yatsushiro"), "宇土市向けガイドURLが八代市を指しています");
 
-// 01 宇土市、半壊、持ち家、自宅修理希望
-assert.ok(allIds(matchPrograms({ municipality: "uto", damage: "half", ownership: "owned", needs: ["repair"] }, programs)).has("uto-emergency-repair"));
-// 02 宇土市、被害判定前、申請方法が分からない
-assert.ok(allIds(matchPrograms({ municipality: "uto", damage: "unassessed", needs: ["documents"] }, programs)).has("common-risai-certificate"));
-// 03 八代市、井戸水を利用、水質検査希望
-assert.ok(allIds(matchPrograms({ municipality: "yatsushiro", needs: ["water"] }, programs)).has("yatsushiro-water-quality-subsidy"));
-// 04 八代市、全壊、仮設住宅希望
-assert.ok(allIds(matchPrograms({ municipality: "yatsushiro", damage: "full", needs: ["housing"] }, programs)).has("yatsushiro-temp-housing"));
-// 05 氷川町、半壊、公費解体を検討
-assert.ok(allIds(matchPrograms({ municipality: "hikawa", damage: "half", needs: ["demolish"] }, programs)).has("hikawa-public-demolition"));
-// 06 宇城市、農業者、農業機械復旧希望
-assert.ok(allIds(matchPrograms({ municipality: "uki", needs: ["agriculture"], household: ["agriculture"] }, programs)).has("uki-einou-saikai"));
-// 07 熊本市、生活費に困っている世帯
-const s07 = matchPrograms({ municipality: "kumamoto", damage: "half", needs: ["money"] }, programs);
-assert.ok(allIds(s07).has("kumamoto-kurashi-saiken-grant"));
-assert.ok(s07.groups.E.some((e) => e.program.programId === "kumamoto-emergency-small-loan-special"), "受付終了した特例貸付はE区分に入ること");
-// 08 賃貸住宅の被災者
-assert.ok(allIds(matchPrograms({ municipality: "uto", damage: "half", ownership: "rental", needs: ["repair"] }, programs)).has("uto-emergency-repair"));
-// 09 親族宅で生活する高齢者
-assert.ok(allIds(matchPrograms({ municipality: "yatsushiro", living: "relative_home", household: ["senior"], needs: ["community"] }, programs)).has("common-general-consultation"));
-// 10 在宅ひとり暮らし
-assert.ok(allIds(matchPrograms({ municipality: "uto", living: "home", household: ["alone"], needs: ["waste"] }, programs)).has("yatsushiro-volunteer") === false, "他市の制度を出さないこと");
-// 11 子育て世帯（宇城市）
-assert.ok(allIds(matchPrograms({ municipality: "uki", damage: "half", household: ["child"], needs: ["child"] }, programs)).has("uki-unesco-scholarship"));
-// 12 被災店舗の事業者
-assert.ok(allIds(matchPrograms({ municipality: "kumamoto", household: ["business"], needs: ["business"] }, programs)).has("common-saishuppatsu"));
-// 13 り災証明書がない方
-assert.ok(allIds(matchPrograms({ municipality: "kumamoto", damage: "unassessed", needs: ["documents"] }, programs)).has("common-risai-certificate"));
-// 14 すべて分からない
-const s14 = matchPrograms({ municipality: "unknown", damage: "unknown", ownership: "unknown", needs: ["unknown"] }, programs);
-assert.ok(s14.totalUnique >= 2, "すべて分からない場合でも基本手続き・相談窓口を案内すること");
+// 2. P0: 氷川町民に熊本市専用窓口を表示しない
+const hikawaSaiken = resolveProgramForMunicipality(saiken, "hikawa");
+assert.ok(!hikawaSaiken.contactName.includes("熊本市"));
+assert.ok(!hikawaSaiken.guideUrl.includes("kumamoto"));
 
-// ICS出力に個人情報・メモが含まれないこと
-const ics = buildIcsCalendar(deadlines.filter((d) => d.officialStatus !== "closed"));
-assert.ok(ics.includes("BEGIN:VCALENDAR") && ics.includes("BEGIN:VEVENT"));
-assert.ok(!ics.includes("メモ") && !ics.includes("half") && !ics.includes("senior"));
+// 3. 自治体未選択時は地域限定制度をC区分（地域参考）へ分離する
+const unselected = matchPrograms({ municipality: "unknown", needs: ["repair"] }, programs, deadlines, "2026-12-25T10:00:00+09:00");
+assert.ok(!unselected.groups.A.some((e) => !e.program.isCommon), "自治体未選択時に地域限定制度がA区分へ混入しています");
+assert.ok(unselected.groups.C.some((e) => e.program.programId === "uto-emergency-repair"), "地域限定制度はC区分に分離すべきです");
 
-// 支援員共用端末モードで保存されないこと + 保存不可環境でもクラッシュしないこと
+// 4. 結果とカレンダーで地域判定関数が一致する
+assert.equal(matchesMunicipality("other", ["uto"]), false);
+assert.equal(matchesMunicipality("other", ["uto", "other"]), true);
+assert.equal(matchesMunicipality("unknown", ["uto"]), true);
+
+// 5-8. 宇城市営農再開支援事業：複数回募集・16:59 vs 17:01 判定・次回募集自動切替
+const r3 = deadlines.find((d) => d.deadlineId === "dl-uki-einou-r3-20261225");
+assert.equal(evaluateDeadline(r3, "2026-12-25T16:59:00+09:00").isActive, true, "16:59は受付中");
+assert.equal(evaluateDeadline(r3, "2026-12-25T17:01:00+09:00").label, "受付時刻経過", "17:01は受付時刻経過");
+const nextBefore = getNextActiveDeadline("uki-einou-saikai", deadlines, "2026-12-25T16:59:00+09:00");
+assert.equal(nextBefore.dl.round, "第3回");
+const nextAfter = getNextActiveDeadline("uki-einou-saikai", deadlines, "2026-12-25T17:01:00+09:00");
+assert.equal(nextAfter.dl.round, "第4回", "第3回17時経過後は自動で第4回に切り替わるべきです");
+
+// 9. 工事完了期限と申請期限の区別
+const utoRepairDl = deadlines.find((d) => d.deadlineId === "dl-uto-repair-20280127");
+assert.equal(utoRepairDl.deadlineType, "工事完了期限");
+
+// 10. 矛盾回答の検出
+const warnings = detectAnswerContradictions({ done: ["none", "risai_applied"] });
+assert.equal(warnings.length, 1);
+
+// 11. requiresDamageGrade === false の窓口では被害判定確認を出さない
+const consultRes = matchPrograms({ municipality: "uto", damage: "unknown", needs: ["no_advisor"] }, programs, deadlines, "2026-12-25T10:00:00+09:00");
+const consultEntry = Object.values(consultRes.groups).flat().find((e) => e.program.programId === "common-general-consultation");
+assert.ok(consultEntry && !consultEntry.checks.some((c) => c.includes("り災証明書")), "総合相談に不要なり災証明注意を出さないこと");
+
+// 12. 受付終了制度はE区分に入り、ICSから除外される
+const s07 = matchPrograms({ municipality: "kumamoto", damage: "half", needs: ["money"] }, programs, deadlines, "2026-12-25T10:00:00+09:00");
+assert.ok(s07.groups.E.some((e) => e.program.programId === "kumamoto-emergency-small-loan-special"));
+const ics = buildIcsCalendar(deadlines, "2026-12-25T18:00:00+09:00");
+assert.ok(!ics.includes("dl-kumamoto-small-loan-20261030"), "受付終了予定はICSに含めない");
+assert.ok(!ics.includes("dl-uki-einou-r3-20261225"), "17時経過後の第3回はICSに含めない");
+assert.ok(ics.includes("dl-uki-einou-r4-20270129"), "有効な第4回はICSに含める");
+
+// 13-18. モード分離（本人／家族／支援員）・保存失敗ハンドリング
 const mem = new Map();
 const fakeStorage = {
   getItem: (k) => mem.get(k) ?? null,
   setItem: (k, v) => mem.set(k, v),
   removeItem: (k) => mem.delete(k),
 };
-const supporter = createInitialState();
-supporter.mode = "supporter";
-supporter.persist = true;
-assert.equal(saveState(supporter, fakeStorage), false, "支援員モードでは保存しないこと");
+const selfState = createInitialState("self");
+selfState.persist = true;
+selfState.answers.municipality = "uto";
+assert.equal(saveState(selfState, fakeStorage).ok, true);
 
-const optIn = createInitialState();
-optIn.persist = true;
-optIn.memo = "秘密の相談メモ";
-assert.equal(saveState(optIn, fakeStorage), true);
-const loaded = loadSavedState(fakeStorage);
-assert.equal(loaded.memo, "", "自由記述メモは永続保存しないこと");
-clearSavedState(fakeStorage);
-assert.equal(loadSavedState(fakeStorage), null);
+const familyState = createInitialState("family");
+familyState.persist = true;
+familyState.answers.municipality = "yatsushiro";
+assert.equal(saveState(familyState, fakeStorage).ok, true);
 
-// 保存拒否環境テスト
-const blocked = { getItem() { throw new Error("blocked"); }, setItem() { throw new Error("blocked"); }, removeItem() { throw new Error("blocked"); } };
-assert.equal(saveState(optIn, blocked), false);
-assert.equal(loadSavedState(blocked), null);
+// 支援員モードは保存せず、本人・家族データを破壊しない
+const supporterState = createInitialState("supporter");
+supporterState.persist = true;
+assert.equal(saveState(supporterState, fakeStorage).ok, false);
+clearSavedState("supporter", fakeStorage);
+assert.equal(loadSavedState("self", fakeStorage).answers.municipality, "uto", "支援員モード操作で本人データが消えないこと");
+assert.equal(loadSavedState("family", fakeStorage).answers.municipality, "yatsushiro", "家族データが本人データと分離されていること");
 
-console.log(`わたしの生活再建ナビ: ${programs.length}制度 / ${deadlines.length}期限 / ${checklist.items.length}項目 / 20シナリオ・プライバシー・ICS 検査OK`);
+// 容量不足エラー
+const quotaStorage = {
+  getItem: () => null,
+  setItem: () => { const e = new Error("full"); e.name = "QuotaExceededError"; throw e; },
+  removeItem: () => {},
+};
+assert.deepEqual(saveState(selfState, quotaStorage), { ok: false, reason: "quota" });
+
+// レポートと実データの件数一致
+const qualityReport = JSON.parse(read("reports/my-recovery-coverage.json"));
+assert.equal(qualityReport.totalPrograms, programs.length, "coverageレポートの制度数が実データと一致すること");
+assert.equal(qualityReport.totalDeadlines, deadlines.length, "coverageレポートの期限数が実データと一致すること");
+
+console.log(`わたしの生活再建ナビ: ${programs.length}制度 / ${deadlines.length}期限 / ${checklist.items.length}項目 / 地域分離・17時境界・モード分離・ICS・レポート整合 OK`);

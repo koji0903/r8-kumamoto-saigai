@@ -5,6 +5,15 @@ window.HOME_TOPICS = {
   "siteTopics": [
     {
       "date": "2026-12-25",
+      "category": "わたしの生活再建ナビ",
+      "badge": "改善",
+      "title": "「わたしの生活再建ナビ」の地域分離・複数回締切・保存保護を強化",
+      "url": "my-recovery.html",
+      "targetPage": "my-recovery.html",
+      "description": "共通制度の相談窓口を自治体別に完全分離し、宇城市営農再開支援の第3〜6回募集（17時締切判定）に対応。本人・家族・支援員モードの保存分離、「まず確認する3つ」、個人別チェックリスト、A4長文印刷に対応しました。"
+    },
+    {
+      "date": "2026-12-25",
       "category": "新機能",
       "badge": "公開",
       "title": "「わたしの生活再建ナビ」を公開（質問・期限・相談用シート）",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "priority-support-summary.html#card-emergency-small-loan",
       "targetPage": "priority-support-summary.html",
       "description": "特例貸付は10月30日に終了しました。別制度の災害援護資金は、宇土市では2027年1月29日まで申請できます（要件あり）。"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "宇土市",
-      "badge": "更新",
-      "title": "住宅の応急修理と広報うと臨時号に復興支援室の現在の連絡先を掲載",
-      "url": "uto-bulletin.html#current-desk",
-      "targetPage": "uto-bulletin.html",
-      "description": "住まい相談と公費解体の直通番号、平日の受付時間、年末年始の閉庁日を掲載しました。8月の広報紙に載った当時の窓口と区別しています。"
     }
   ],
   "municipalityUpdates": [

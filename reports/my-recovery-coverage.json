@@ -1,14 +1,17 @@
 {
-  "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-25",
-  "totalPrograms": 17,
+  "schemaVersion": "2.0.0",
+  "generatedAt": "2026-12-24T22:10:15.486Z",
+  "totalQuestions": 7,
+  "totalPrograms": 18,
+  "totalDeadlines": 17,
+  "totalChecklistItems": 15,
   "coverageByMunicipality": {
-    "uto": 7,
-    "uki": 6,
-    "hikawa": 5,
-    "yatsushiro": 8,
-    "kumamoto": 6,
-    "other": 4
+    "uto": 8,
+    "uki": 7,
+    "hikawa": 6,
+    "yatsushiro": 10,
+    "kumamoto": 7,
+    "other": 5
   },
-  "note": "重点5市町＋県内共通制度の確認済み代表データを初期収録。未整備の他市町村は公式総合窓口（municipalities.html）へ誘導し、架空データは含めません。"
+  "note": "スクリプトによる実データ自動算出。架空データ・未確認制度は含みません。"
 }
