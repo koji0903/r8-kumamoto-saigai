@@ -4,6 +4,16 @@ window.HOME_TOPICS = {
   "officialCheckedAt": "12/25 03:02",
   "siteTopics": [
     {
+      "id": "my-recovery-v5-accuracy-fix-2026-12-25",
+      "date": "2026-12-25",
+      "category": "わたしの生活再建ナビ",
+      "badge": "重要修正",
+      "title": "わたしの生活再建ナビ：熊本市公費解体期限・宇土市り災証明窓口・自治体別期限判定を修正",
+      "url": "my-recovery.html",
+      "description": "熊本市公費解体の申請期限（2027年3月31日）と不足書類提出期限（2027年5月31日）を分離し、宇土市り災証明書申請窓口（0964-27-3314・#utoアンカー）・八代市災害ごみの独立制度化・自治体別期限の混入防止・ICS時刻出力を反映しました。",
+      "targetPage": "my-recovery.html"
+    },
+    {
       "date": "2026-12-25",
       "category": "わたしの生活再建ナビ",
       "badge": "改善",
@@ -83,15 +93,6 @@ window.HOME_TOPICS = {
       "url": "yatsushiro-support.html#architect-phone",
       "targetPage": "yatsushiro-support.html",
       "description": "2027年1月6日〜27日は月・水のみ（祝日を除く）。受付は9〜12時、13〜16時です。12月24日の八代市役所での対面相談会は別の制度です。"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "生活支援",
-      "badge": "訂正",
-      "title": "5市町比較の緊急小口資金特例貸付を「受付終了」に訂正",
-      "url": "priority-support-summary.html#card-emergency-small-loan",
-      "targetPage": "priority-support-summary.html",
-      "description": "特例貸付は10月30日に終了しました。別制度の災害援護資金は、宇土市では2027年1月29日まで申請できます（要件あり）。"
     }
   ],
   "municipalityUpdates": [

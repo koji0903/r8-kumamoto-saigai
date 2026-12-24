@@ -38,6 +38,7 @@
     { "id": "chk-business", "category": "I", "title": "事業者向け復旧補助金・融資相談を確認する", "why": "交付決定前の着手条件や公募期間の確認が必要です。", "where": "商工会議所・商工会・受付センター", "docs": ["被災証明書", "見積書"], "always": false },
     { "id": "chk-agri", "category": "I", "title": "農業用機械・施設の復旧支援を窓口へ相談する", "why": "要望調査と本申請で期限が異なる場合があります。", "where": "各市町村の営農再開窓口", "docs": ["被害写真", "見積書"], "always": false },
     { "id": "chk-volunteer", "category": "J", "title": "片付け・泥出しのボランティア依頼を確認する", "why": "自治体ごとに新規依頼の受付期限があります。", "where": "各市町村の災害ボランティアセンター", "docs": [], "always": false },
+    { "id": "chk-waste-yatsushiro", "category": "J", "title": "八代市の災害ごみ一般搬入の期限・分別を確認する", "why": "災害ごみの一般搬入はボランティア依頼とは別の手続きです。", "where": "水処理センター西側・鏡支所", "docs": ["本人確認書類等"], "always": false },
     { "id": "chk-general-consult", "category": "J", "title": "迷ったら総合相談窓口へ電話・相談する", "why": "制度の名前を知らなくても、状況に合わせて窓口を案内してもらえます。", "where": "各市町村の災害相談窓口", "docs": [], "always": true }
   ]
 }

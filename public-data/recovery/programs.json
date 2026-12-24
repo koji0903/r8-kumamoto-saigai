@@ -67,12 +67,12 @@
       "checklistId": "chk-risai",
       "byMunicipality": {
         "uto": {
-          "contactName": "宇土市 復興支援室・市民税窓口",
-          "phone": "0964-27-6647",
+          "contactName": "宇土市 り災証明書申請窓口（市役所庁舎1階会議室）",
+          "phone": "0964-27-3314",
           "guideUrl": "risai-certificate.html#uto",
-          "guideLabel": "宇土市の手続きガイドを見る",
-          "officialUrl": "https://www.city.uto.lg.jp/",
-          "officialLabel": "宇土市公式ホームページを見る"
+          "guideLabel": "宇土市の窓口案内を見る",
+          "officialUrl": "https://www.city.uto.lg.jp/article/view/1014/16416.html",
+          "officialLabel": "宇土市の公式情報を見る"
         },
         "uki": {
           "contactName": "宇城市役所（代表）",
@@ -1743,14 +1743,83 @@
         "登記事項証明書等",
         "（自費）解体前後の写真・領収書等"
       ],
-      "caution": "申請期限が公費解体（令和9年5月31日）と自費解体（令和9年3月31日）で異なります。",
+      "caution": "公費解体・自費解体ともに新規申請期限は2027年3月31日（事前予約制）です。不足書類の提出期限は公費解体2027年5月31日、自費解体2027年3月31日です。準半壊・一部損壊は対象外です。",
       "contactName": "熊本市 公費解体PT 予約専用ダイヤル（平日9:00〜17:00）",
       "phone": "096-328-2430",
       "officialUrl": "kumamoto-demolition.html",
       "officialLinkLabel": "よか隊ネットの熊本市解体ガイドを見る",
       "sourceLabel": "熊本市公式情報（kumamoto-demolition.html掲載）",
       "verifiedAt": "2026-12-25",
-      "checklistId": "chk-demolition"
+      "checklistId": "chk-demolition",
+      "procedures": [
+        {
+          "procedureId": "public-demolition-apply",
+          "label": "公費解体（新規申請）"
+        },
+        {
+          "procedureId": "public-demolition-docs",
+          "label": "公費解体（既申請者の不足書類提出）"
+        },
+        {
+          "procedureId": "self-demolition-apply",
+          "label": "自費解体費用償還（申請・必要書類提出）"
+        }
+      ],
+      "externalUrl": "https://www.city.kumamoto.jp/kiji00372403/index.html",
+      "externalLabel": "熊本市の公式情報を見る"
+    },
+    {
+      "programId": "yatsushiro-disaster-waste",
+      "name": "八代市 災害ごみの一般搬入",
+      "citizenName": "災害ごみの一般搬入（八代市）",
+      "municipalityIds": [
+        "yatsushiro"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": false,
+      "category": "daily",
+      "supportType": "手続き",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "minor",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "waste"
+      ],
+      "household": [],
+      "status": "open",
+      "priority": "high",
+      "amount": "無料（搬入先・分別ルール・期限あり）",
+      "summary": "八代市による災害ごみの一般搬入（水処理センター西側・鏡支所）の案内です。災害ボランティアの派遣依頼とは別の手続きです。",
+      "firstStep": "搬入先・分別区分・受付時間を八代市の案内ページで確認してから搬入してください。",
+      "documents": [
+        "本人確認書類等（公式案内で要確認）"
+      ],
+      "caution": "災害ボランティア新規支援依頼の期限（2027年1月8日）とは別手続きです。",
+      "contactName": "八代市 災害ごみ担当窓口（ガイド参照）",
+      "phone": "0965-33-4114",
+      "officialUrl": "yatsushiro-support.html#waste",
+      "officialLinkLabel": "よか隊ネットの八代市災害ごみ案内を見る",
+      "externalUrl": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
+      "externalLabel": "八代市の公式情報を見る",
+      "sourceLabel": "八代市 被災者応援ガイドブック第12版",
+      "verifiedAt": "2026-12-25",
+      "checklistId": "chk-waste-yatsushiro"
     }
   ]
 }

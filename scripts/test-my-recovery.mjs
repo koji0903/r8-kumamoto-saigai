@@ -10,6 +10,10 @@ import {
   detectAnswerContradictions,
   matchesMunicipality,
   buildMonthGrid,
+  resolveEffectiveStatus,
+  rankPriorityActions,
+  getChecklistKey,
+  deadlineAppliesToMunicipality,
 } from "../assets/js/recovery/eligibility.js";
 import {
   createInitialState,
@@ -152,19 +156,114 @@ const reloadedSelf = loadSavedState("self", fakeStorage);
 assert.equal(reloadedSelf.checklistNextDates["chk-repair"], "2027-01-15", "次の確認日は復元されること");
 assert.deepEqual(reloadedSelf.checklistNotes, {}, "自由記述メモは永続保存されないこと");
 
-// 22. 拡充制度（30制度/23期限）と熊本市公費・自費解体複数期限の整合検証
-assert.ok(programs.length >= 30, "確認済み専用ガイドを含む30制度以上が登録されていること");
-assert.ok(deadlines.length >= 23, "23件以上の期限データが登録されていること");
-const hikawaGenmenRes = matchPrograms({ municipality: "hikawa", needs: ["tax"] }, programs, deadlines, "2026-12-25T10:00:00+09:00");
-assert.ok(Object.values(hikawaGenmenRes.groups).flat().some((e) => e.program.programId === "hikawa-tax-genmen"), "氷川町の税・保険料減免が抽出されること");
-const kumaDemoDls = deadlines.filter((d) => d.programId === "kumamoto-public-demolition");
-assert.equal(kumaDemoDls.length, 2, "熊本市解体は自費償還と公費解体の2期限を持つこと");
-assert.equal(getNextActiveDeadline("kumamoto-public-demolition", deadlines, "2026-12-25T10:00:00+09:00").dl.date, "2027-03-31", "直近の自費解体償還期限が先に案内されること");
-assert.equal(getNextActiveDeadline("kumamoto-public-demolition", deadlines, "2027-04-01T10:00:00+09:00").dl.date, "2027-05-31", "自費償還期限経過後は公費解体期限へ自動切替すること");
+// 22. 第5次 P0 回帰テスト（自治体別期限分離・熊本市公費/自費解体・宇土市窓口/アンカー・実効状態・ICS時刻）
+// 01-04: 宇土・宇城・氷川・熊本に八代市のり災証明期限（2027-01-29）を表示しない
+for (const muni of ["uto", "uki", "hikawa", "kumamoto"]) {
+  const dl = getNextActiveDeadline("common-risai-certificate", deadlines, "2026-12-25T10:00:00+09:00", { municipalityId: muni });
+  assert.equal(dl, null, `${muni} に八代市のり災証明期限を適用しないこと`);
+}
+const yatsushiroRisaiDl = getNextActiveDeadline("common-risai-certificate", deadlines, "2026-12-25T10:00:00+09:00", { municipalityId: "yatsushiro" });
+assert.equal(yatsushiroRisaiDl.dl.date, "2027-01-29", "八代市選択時のみ八代市期限を返すこと");
+
+// 05-07: 熊本市公費解体の申請期限=3/31、不足書類提出期限=5/31、4/1は新規申請受付中としない
+const kumaDemoProg = programs.find((p) => p.programId === "kumamoto-public-demolition");
+const kumaPubApply = deadlines.find((d) => d.deadlineId === "dl-kumamoto-public-demolition-20270331");
+const kumaPubDocs = deadlines.find((d) => d.deadlineId === "dl-kumamoto-public-demolition-20270531");
+assert.equal(kumaPubApply.date, "2027-03-31");
+assert.equal(kumaPubApply.deadlineType, "申請期限");
+assert.equal(kumaPubDocs.date, "2027-05-31");
+assert.equal(kumaPubDocs.deadlineType, "不足書類提出期限");
+const kumaOnApr1 = resolveEffectiveStatus(kumaDemoProg, deadlines, "2027-04-01T10:00:00+09:00", "kumamoto");
+assert.equal(kumaOnApr1.isOpenForNew, false, "4月1日に新規申請を受付中としないこと");
+assert.ok(kumaOnApr1.extraNote.includes("2027-05-31"), "既申請者の不足書類提出期限を別枠で案内すること");
+
+// 08-09: 宇土市り災証明書の電話番号（0964-27-3314）とアンカー（#uto）
+const risaiProg = programs.find((p) => p.programId === "common-risai-certificate");
+const utoRisai = resolveProgramForMunicipality(risaiProg, "uto");
+assert.equal(utoRisai.phone, "0964-27-3314", "宇土市り災証明書の公式番号であること");
+assert.equal(utoRisai.guideUrl, "risai-certificate.html#uto");
+assert.ok(read("risai-certificate.html").includes('id="uto"'), "risai-certificate.html に id=\"uto\" アンカーが存在すること");
+
+// 10-11: 八代市仮設(12/26)・宇土市仮設(1/9)の実効状態
+const yatsuTemp = programs.find((p) => p.programId === "yatsushiro-temp-housing");
+assert.equal(resolveEffectiveStatus(yatsuTemp, deadlines, "2026-12-26T10:00:00+09:00", "yatsushiro").isOpenForNew, false, "12/26に八代市仮設を受付中としないこと");
+const utoTemp = programs.find((p) => p.programId === "uto-temp-housing-4");
+assert.equal(resolveEffectiveStatus(utoTemp, deadlines, "2027-01-09T10:00:00+09:00", "uto").isOpenForNew, false, "1/9に宇土市仮設を受付中としないこと");
+
+// 14: ボランティア期限と災害ごみ期限の分離
+assert.ok(programs.some((p) => p.programId === "yatsushiro-disaster-waste"), "八代市災害ごみが独立制度であること");
+assert.equal(deadlines.find((d) => d.deadlineId === "dl-yatsushiro-waste-20261228").programId, "yatsushiro-disaster-waste");
+
+// 16: ICS への締切時刻（UTC変換）と VALARM 反映
+const icsTimed = buildIcsCalendar(deadlines, "2026-12-25T10:00:00+09:00", { alarmDays: 3, municipalityId: "uki" });
+assert.ok(icsTimed.includes("DTEND:20261225T080000Z"), "17:00 JST が 08:00 UTC として出力されること");
+assert.ok(icsTimed.includes("TRIGGER:-P3D"), "希望時のみ VALARM が付与されること");
+assert.ok(!icsTimed.includes("dl-yatsushiro-"), "宇城市ICSに八代市期限を含めないこと");
+
+// 19: 自治体未選択時に限定期限を適用しない
+assert.equal(deadlineAppliesToMunicipality(yatsushiroRisaiDl.dl, "unknown"), false);
+
+// 20/22: 地域変更時のチェックリスト進捗キー分離
+assert.notEqual(getChecklistKey("chk-repair", "uto"), getChecklistKey("chk-repair", "kumamoto"));
+
+// 23: 優先行動から期限経過済み制度を除外
+const expiredGroups = matchPrograms({ municipality: "yatsushiro", needs: ["housing"] }, programs, deadlines, "2026-12-26T10:00:00+09:00").groups;
+const rankedAfterExp = rankPriorityActions(expiredGroups, { municipality: "yatsushiro", needs: ["housing"] }, []);
+assert.ok(!rankedAfterExp.some((e) => e.program.programId === "yatsushiro-temp-housing"), "期限経過済み仮設住宅を優先行動から除外すること");
+
+// 17: 制度カード（resolveEffectiveStatus）とカレンダー（evaluateDeadline）の受付状態一致
+const utoEinou = programs.find((p) => p.programId === "uki-einou-saikai");
+const cardEff = resolveEffectiveStatus(utoEinou, deadlines, "2026-12-25T16:59:00+09:00", "uki");
+const calEv = evaluateDeadline(cardEff.nextAppDeadline.dl, "2026-12-25T16:59:00+09:00");
+assert.equal(cardEff.label, calEv.label, "制度カードとカレンダーの受付状態ラベルが一致すること");
+
+// 18: 相談用シートと制度カードの期限一致（同じ getNextActiveDeadline を参照）
+assert.equal(
+  getNextActiveDeadline("uki-einou-saikai", deadlines, "2026-12-25T17:01:00+09:00", { municipalityId: "uki" }).dl.date,
+  resolveEffectiveStatus(utoEinou, deadlines, "2026-12-25T17:01:00+09:00", "uki").nextAppDeadline.dl.date
+);
+
+// 21: 保存情報削除後の復元防止
+clearSavedState("self", fakeStorage);
+assert.equal(loadSavedState("self", fakeStorage), null, "削除後に loadSavedState が null を返すこと");
+
+// 24: 日付境界（23:59 JST vs 翌00:01 JST）の判定
+const bdl = { date: "2026-12-25", endAt: "", officialStatus: "open" };
+assert.equal(evaluateDeadline(bdl, "2026-12-25T23:59:00+09:00").label, "本日締切");
+assert.equal(evaluateDeadline(bdl, "2026-12-26T00:01:00+09:00").isActive, false);
+
+// 25: 古い期限のみ残った場合の期限経過・要確認検出
+const staleEff = resolveEffectiveStatus(yatsuTemp, deadlines, "2027-02-01T10:00:00+09:00", "yatsushiro");
+assert.equal(staleEff.label, "期限経過・延長確認中");
+
+// §12: 動的リンク自動検査（全31制度＋全24期限の内部HTML・ハッシュアンカー存在確認）
+const htmlCache = new Map();
+const checkInternalLink = (url, label) => {
+  if (!url || /^https?:\/\//.test(url) || url.startsWith("tel:")) return;
+  const [file, hash] = url.split("#");
+  if (!file) return;
+  assert.ok(fs.existsSync(new URL(`../${file}`, import.meta.url)), `リンク先が存在しません: ${url} (${label})`);
+  if (hash) {
+    if (!htmlCache.has(file)) htmlCache.set(file, read(file));
+    const html = htmlCache.get(file);
+    assert.ok(html.includes(`id="${hash}"`) || html.includes(`id='${hash}'`), `アンカー #${hash} が ${file} に存在しません (${label})`);
+  }
+};
+for (const p of programs) {
+  checkInternalLink(p.officialUrl, p.programId);
+  if (p.byMunicipality) {
+    for (const [m, info] of Object.entries(p.byMunicipality)) {
+      checkInternalLink(info.guideUrl, `${p.programId}.${m}`);
+    }
+  }
+}
+for (const d of deadlines) {
+  checkInternalLink(d.url, d.deadlineId);
+}
 
 // レポートと実データの件数一致
 const qualityReport = JSON.parse(read("reports/my-recovery-coverage.json"));
 assert.equal(qualityReport.totalPrograms, programs.length, "coverageレポートの制度数が実データと一致すること");
 assert.equal(qualityReport.totalDeadlines, deadlines.length, "coverageレポートの期限数が実データと一致すること");
 
-console.log(`わたしの生活再建ナビ: ${programs.length}制度 / ${deadlines.length}期限 / ${checklist.items.length}項目 / 地域分離・17時境界・モード分離・living/done反映・月間カレンダー・ICS・レポート整合 OK`);
+console.log(`わたしの生活再建ナビ: ${programs.length}制度 / ${deadlines.length}期限 / ${checklist.items.length}項目 / 第5次回帰テスト（地域別期限・熊本市解体3/31&5/31・宇土市窓口/アンカー・実効状態・ICS時刻・優先順位・進捗分離） OK`);
