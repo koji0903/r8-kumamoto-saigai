@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T03:40:48.807Z",
+  "generatedAt": "2026-12-24T10:52:06.196Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 865,
-  "displayCandidateCount": 625,
-  "classifiedPageCount": 730,
+  "inputCount": 868,
+  "displayCandidateCount": 628,
+  "classifiedPageCount": 733,
   "categoryReport": {
     "home": {
       "total": 181,
@@ -13,9 +13,9 @@
       "low": 45
     },
     "money": {
-      "total": 277,
+      "total": 278,
       "high": 58,
-      "medium": 83,
+      "medium": 84,
       "low": 136
     },
     "documents": {
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 210,
-      "high": 52,
-      "medium": 154,
+      "total": 213,
+      "high": 53,
+      "medium": 156,
       "low": 4
     }
   },
@@ -62,8 +62,8 @@
       "fallback": true
     },
     "municipality_yatsushiro": {
-      "classified": 148,
-      "displayCandidates": 120,
+      "classified": 149,
+      "displayCandidates": 121,
       "fallback": true
     },
     "municipality_minamata": {
@@ -82,13 +82,13 @@
       "fallback": true
     },
     "municipality_uto": {
-      "classified": 59,
-      "displayCandidates": 55,
+      "classified": 60,
+      "displayCandidates": 56,
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 37,
-      "displayCandidates": 34,
+      "classified": 38,
+      "displayCandidates": 35,
       "fallback": true
     },
     "municipality_uki": {
@@ -122,8 +122,8 @@
       "fallback": true
     },
     "municipality_nishihara": {
-      "classified": 10,
-      "displayCandidates": 10,
+      "classified": 11,
+      "displayCandidates": 11,
       "fallback": true
     },
     "municipality_mifune": {
@@ -147,8 +147,8 @@
       "fallback": true
     },
     "municipality_hikawa": {
-      "classified": 58,
-      "displayCandidates": 48,
+      "classified": 57,
+      "displayCandidates": 47,
       "fallback": true
     },
     "municipality_ashikita": {
@@ -163,8 +163,8 @@
     }
   },
   "confidence": {
-    "high": 266,
-    "medium": 359,
+    "high": 267,
+    "medium": 361,
     "low": 105
   },
   "unclassifiedCount": 30,
@@ -628,14 +628,14 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月23日 【報道機関の皆さまへ】令和8年熊本地震の取材・撮影について",
+      "title": "2026年12月24日 【報道機関の皆さまへ】令和8年熊本地震の取材・撮影について",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2608181",
       "ruleId": "press",
       "ruleLabel": "報道機関向け"
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月24日 令和8年熊本地震 関連情報 （12月24日8時00分更新）",
+      "title": "2026年12月24日 令和8年熊本地震 関連情報 （12月24日16時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -691,7 +691,7 @@
     },
     {
       "municipalityName": "美里町",
-      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月17日9時更新）",
+      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月21日9時更新）",
       "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
@@ -938,9 +938,9 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 2
+      "count": 3
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 734
+  "previousClassifiedPageCount": 730
 }
