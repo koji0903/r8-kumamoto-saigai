@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-23T18:10:16.801Z",
-  "officialCheckedAt": "12/24 03:10",
+  "retrievedAt": "2026-12-24T03:51:33.914Z",
+  "officialCheckedAt": "12/24 12:51",
   "siteTopics": [
     {
       "date": "2026-12-23",
@@ -99,21 +99,41 @@ window.HOME_TOPICS = {
       "title": "熊本県八代市",
       "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "date": "2026-12-24",
-      "time": "00:00",
+      "time": "11:47",
       "category": "その他",
       "municipality": "八代市",
       "archiveId": "yatsushiro-20261224-bad1de7e",
       "archiveUrl": "official-articles/yatsushiro-20261224-bad1de7e.html"
     },
     {
-      "title": "仮置場を特別開場します。（罹災証明等の判定が半壊以上の方向け）",
-      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2663357",
+      "title": "令和8年熊本地震に係る義援金の受付について",
+      "url": "https://www.town.mifune.kumamoto.jp/page9498.html",
       "date": "2026-12-24",
-      "time": null,
-      "category": "住まい・証明",
+      "time": "10:03",
+      "category": "支援・制度",
+      "municipality": "御船町",
+      "archiveId": "mifune-20261224-7ae5fd6b",
+      "archiveUrl": "official-articles/mifune-20261224-7ae5fd6b.html"
+    },
+    {
+      "title": "くらし再建包括支援金について",
+      "url": "https://www.city.kumamoto.jp/kiji00374271/index.html",
+      "date": "2026-12-24",
+      "time": "08:42",
+      "category": "支援・制度",
+      "municipality": "熊本市",
+      "archiveId": "kumamoto-20261224-f55b3280",
+      "archiveUrl": "official-articles/kumamoto-20261224-f55b3280.html"
+    },
+    {
+      "title": "2026年12月24日 令和8年熊本地震 関連情報 （12月24日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-24",
+      "time": "08:00",
+      "category": "その他",
       "municipality": "宇城市",
-      "archiveId": "uki-20261224-b9c1796e",
-      "archiveUrl": "official-articles/uki-20261224-b9c1796e.html"
+      "archiveId": "uki-20261224-7912efae",
+      "archiveUrl": "official-articles/uki-20261224-7912efae.html"
     },
     {
       "title": "冬期通行止め（PDF：379.1キロバイト）",
@@ -124,16 +144,6 @@ window.HOME_TOPICS = {
       "municipality": "西原村",
       "archiveId": "nishihara-20261224-48911c09",
       "archiveUrl": "official-articles/nishihara-20261224-48911c09.html"
-    },
-    {
-      "title": "くらし再建包括支援金について",
-      "url": "https://www.city.kumamoto.jp/kiji00374271/index.html",
-      "date": "2026-12-23",
-      "time": "10:39",
-      "category": "支援・制度",
-      "municipality": "熊本市",
-      "archiveId": "kumamoto-20261223-f55b3280",
-      "archiveUrl": "official-articles/kumamoto-20261223-f55b3280.html"
     },
     {
       "title": "片付けごみ(公費解体申込者)の仮置場への持ち込みについて(令和8年12月23日更新)",
@@ -224,16 +234,6 @@ window.HOME_TOPICS = {
       "municipality": "美里町",
       "archiveId": "misato-20261218-dc942763",
       "archiveUrl": "official-articles/misato-20261218-dc942763.html"
-    },
-    {
-      "title": "要配慮者利用施設における避難確保計画の作成等について",
-      "url": "https://www.town.mifune.kumamoto.jp/page8998.html",
-      "date": "2026-12-17",
-      "time": "11:16",
-      "category": "避難・安全",
-      "municipality": "御船町",
-      "archiveId": "mifune-20261217-81bedd90",
-      "archiveUrl": "official-articles/mifune-20261217-81bedd90.html"
     },
     {
       "title": "「令和８年熊本地震」により住宅被害を受けた方へ（井戸等の応急修理制度）",
