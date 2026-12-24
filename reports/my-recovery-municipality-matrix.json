@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-24T22:10:15.486Z",
+  "municipalities": {
+    "uto": {
+      "total": 8,
+      "common": 5,
+      "dedicated": 3,
+      "openOrConsult": 7,
+      "closed": 1,
+      "checking": 0,
+      "programIds": [
+        "common-risai-certificate",
+        "common-seikatsu-saiken",
+        "uto-emergency-repair",
+        "uto-public-demolition",
+        "uto-temp-housing-4",
+        "kumamoto-emergency-small-loan-special",
+        "common-saishuppatsu",
+        "common-general-consultation"
+      ]
+    },
+    "uki": {
+      "total": 7,
+      "common": 5,
+      "dedicated": 2,
+      "openOrConsult": 6,
+      "closed": 1,
+      "checking": 0,
+      "programIds": [
+        "common-risai-certificate",
+        "common-seikatsu-saiken",
+        "uki-einou-saikai",
+        "uki-unesco-scholarship",
+        "kumamoto-emergency-small-loan-special",
+        "common-saishuppatsu",
+        "common-general-consultation"
+      ]
+    },
+    "hikawa": {
+      "total": 6,
+      "common": 5,
+      "dedicated": 1,
+      "openOrConsult": 5,
+      "closed": 1,
+      "checking": 0,
+      "programIds": [
+        "common-risai-certificate",
+        "common-seikatsu-saiken",
+        "hikawa-public-demolition",
+        "kumamoto-emergency-small-loan-special",
+        "common-saishuppatsu",
+        "common-general-consultation"
+      ]
+    },
+    "yatsushiro": {
+      "total": 10,
+      "common": 5,
+      "dedicated": 5,
+      "openOrConsult": 9,
+      "closed": 1,
+      "checking": 0,
+      "programIds": [
+        "common-risai-certificate",
+        "common-seikatsu-saiken",
+        "yatsushiro-jc-water-supply",
+        "yatsushiro-water-quality-subsidy",
+        "yatsushiro-temp-housing",
+        "yatsushiro-volunteer",
+        "yatsushiro-agri-recovery",
+        "kumamoto-emergency-small-loan-special",
+        "common-saishuppatsu",
+        "common-general-consultation"
+      ]
+    },
+    "kumamoto": {
+      "total": 7,
+      "common": 5,
+      "dedicated": 2,
+      "openOrConsult": 6,
+      "closed": 1,
+      "checking": 0,
+      "programIds": [
+        "common-risai-certificate",
+        "common-seikatsu-saiken",
+        "kumamoto-kurashi-saiken-grant",
+        "kumamoto-emergency-repair",
+        "kumamoto-emergency-small-loan-special",
+        "common-saishuppatsu",
+        "common-general-consultation"
+      ]
+    },
+    "other": {
+      "total": 5,
+      "common": 5,
+      "dedicated": 0,
+      "openOrConsult": 4,
+      "closed": 1,
+      "checking": 0,
+      "programIds": [
+        "common-risai-certificate",
+        "common-seikatsu-saiken",
+        "kumamoto-emergency-small-loan-special",
+        "common-saishuppatsu",
+        "common-general-consultation"
+      ]
+    }
+  }
+}
