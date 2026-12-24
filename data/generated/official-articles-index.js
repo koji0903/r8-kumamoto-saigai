@@ -2350,7 +2350,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "これまでの寄附状況",
     "municipality": "御船町",
     "date": "2026-12-25",
-    "retrievedAt": "2026-12-24T16:04:50.783Z"
+    "retrievedAt": "2026-12-24T18:02:20.114Z"
   },
   "https://www.town.kosa.lg.jp/q/aview/51/13522.html": {
     "id": "kosa-20261225-d3547c4b",
