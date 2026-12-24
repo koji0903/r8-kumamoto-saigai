@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-23T16:04:43+09:00",
+  "generatedAt": "2026-12-24T16:18:37+09:00",
   "summary": {
     "targetCount": 4,
-    "findingCount": 2,
-    "newFindingCount": 0
+    "findingCount": 4,
+    "newFindingCount": 2
   },
   "targets": {
     "yatsushiro-guidebook": {
@@ -15,11 +15,20 @@
       "sourceClaim": "第１１版",
       "sourceUrl": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
       "documentUrl": "https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_163341_up_oheqbe0a.pdf",
-      "documentStatus": 200,
-      "documentLength": 2193043,
+      "documentStatus": 404,
+      "documentLength": 1195,
       "sourceStatus": 200,
-      "checkedAt": "2026-12-23T16:04:34+09:00",
-      "findings": []
+      "checkedAt": "2026-12-24T16:18:30+09:00",
+      "findings": [
+        {
+          "kind": "document-gone",
+          "detail": "[404] https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_163341_up_oheqbe0a.pdf"
+        },
+        {
+          "kind": "edition-bumped",
+          "detail": "公式ページのリンク名に「第１１版」が見当たりません。公式に出ている版・基準日: （早見表）被災者支援に関する各種制度（12月23日現在）（PDF：640.8キロバイト） / 令和８年熊本地震【被災者応援ガイドブック第１２版】～生活再建に向けた支援制度のご案内～（１２月２３日現在）（PDF：2.26メガバイト）"
+        }
+      ]
     },
     "uki-seido-gaiyo": {
       "municipality": "宇城市",
@@ -32,7 +41,7 @@
       "documentStatus": 404,
       "documentLength": 2273803,
       "sourceStatus": 200,
-      "checkedAt": "2026-12-23T16:04:37+09:00",
+      "checkedAt": "2026-12-24T16:18:33+09:00",
       "findings": [
         {
           "kind": "document-gone",
@@ -55,7 +64,7 @@
       "documentStatus": 200,
       "documentLength": 7820158,
       "sourceStatus": 200,
-      "checkedAt": "2026-12-23T16:04:40+09:00",
+      "checkedAt": "2026-12-24T16:18:35+09:00",
       "findings": []
     },
     "uto-handbook": {
@@ -69,7 +78,7 @@
       "documentStatus": 200,
       "documentLength": 1436971,
       "sourceStatus": 200,
-      "checkedAt": "2026-12-23T16:04:43+09:00",
+      "checkedAt": "2026-12-24T16:18:37+09:00",
       "findings": []
     }
   }
