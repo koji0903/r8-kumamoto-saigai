@@ -24,6 +24,8 @@ export function createInitialState(mode = "self") {
     },
     savedProgramIds: [],
     checklistStatus: {},
+    checklistNextDates: {}, // 次の確認日（YYYY-MM-DD）のみ保存可
+    checklistNotes: {}, // 任意メモ（セッション内のみ保持・永続保存しない）
     memo: "", // セッション内のみ保持（永続保存しない）
     updatedAt: null,
   };
@@ -46,6 +48,8 @@ export function loadSavedState(mode = "self", storage = typeof localStorage !== 
       answers: { ...base.answers, ...(parsed.answers || {}) },
       savedProgramIds: Array.isArray(parsed.savedProgramIds) ? parsed.savedProgramIds : [],
       checklistStatus: parsed.checklistStatus && typeof parsed.checklistStatus === "object" ? parsed.checklistStatus : {},
+      checklistNextDates: parsed.checklistNextDates && typeof parsed.checklistNextDates === "object" ? parsed.checklistNextDates : {},
+      checklistNotes: {}, // 自由記述メモは永続保存しない
       memo: "", // メモは永続保存しない
       updatedAt: parsed.updatedAt || null,
     };
@@ -68,6 +72,7 @@ export function saveState(state, storage = typeof localStorage !== "undefined" ?
       answers: state.answers,
       savedProgramIds: state.savedProgramIds,
       checklistStatus: state.checklistStatus,
+      checklistNextDates: state.checklistNextDates || {},
       updatedAt: new Date().toISOString(),
     };
     storage.setItem(key, JSON.stringify(payload));

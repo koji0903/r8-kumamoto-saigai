@@ -9,6 +9,7 @@ import {
   getNextActiveDeadline,
   detectAnswerContradictions,
   matchesMunicipality,
+  buildMonthGrid,
 } from "../assets/js/recovery/eligibility.js";
 import {
   createInitialState,
@@ -120,9 +121,40 @@ const quotaStorage = {
 };
 assert.deepEqual(saveState(selfState, quotaStorage), { ok: false, reason: "quota" });
 
+// 19. 具体的な困りごとラベル・living・done の抽出反映と矛盾検知強化
+const livingTest = matchPrograms(
+  { municipality: "uto", damage: "half", ownership: "owned", living: "temp_rental", needs: ["repair"], done: ["repair_consulted", "risai_received"] },
+  programs,
+  deadlines,
+  "2026-12-25T10:00:00+09:00"
+);
+const repairEntry = Object.values(livingTest.groups).flat().find((e) => e.program.programId === "uto-emergency-repair");
+assert.ok(repairEntry, "宇土市の住宅応急修理が含まれること");
+assert.ok(repairEntry.reasons.some((r) => r.includes("住宅を修理したい")), "具体的な困りごとラベルが理由に含まれること");
+assert.ok(repairEntry.checks.some((c) => c.includes("仮設住宅")), "みなし仮設居住時の併用注意が出ること");
+assert.ok(repairEntry.checks.some((c) => c.includes("相談済み")), "repair_consulted の補足が出ること");
+assert.ok(livingTest.groups.D.some((e) => e.program.programId === "common-risai-certificate"), "り災証明受取済みはD区分へ整理されること");
+
+assert.equal(detectAnswerContradictions({ done: ["risai_received"], damage: "unassessed" }).length, 1, "り災受取済み×未判定の矛盾を検知すること");
+
+// 20. startDate による受付開始前判定と月間カレンダーグリッド検証
+assert.equal(evaluateDeadline({ date: "2027-02-26", startDate: "2027-01-10", officialStatus: "open" }, "2026-12-25T10:00:00+09:00").label, "受付開始前");
+const dec2026 = buildMonthGrid(2026, 12);
+assert.equal(dec2026.length % 7, 0);
+assert.equal(dec2026[2].ymd, "2026-12-01", "2026年12月1日は火曜日（index 2）");
+assert.equal(dec2026.filter(Boolean).length, 31, "2026年12月は31日");
+
+// 21. checklistNextDates は保存され、checklistNotes は永続保存されない
+selfState.checklistNextDates = { "chk-repair": "2027-01-15" };
+selfState.checklistNotes = { "chk-repair": "秘密のメモ" };
+assert.equal(saveState(selfState, fakeStorage).ok, true);
+const reloadedSelf = loadSavedState("self", fakeStorage);
+assert.equal(reloadedSelf.checklistNextDates["chk-repair"], "2027-01-15", "次の確認日は復元されること");
+assert.deepEqual(reloadedSelf.checklistNotes, {}, "自由記述メモは永続保存されないこと");
+
 // レポートと実データの件数一致
 const qualityReport = JSON.parse(read("reports/my-recovery-coverage.json"));
 assert.equal(qualityReport.totalPrograms, programs.length, "coverageレポートの制度数が実データと一致すること");
 assert.equal(qualityReport.totalDeadlines, deadlines.length, "coverageレポートの期限数が実データと一致すること");
 
-console.log(`わたしの生活再建ナビ: ${programs.length}制度 / ${deadlines.length}期限 / ${checklist.items.length}項目 / 地域分離・17時境界・モード分離・ICS・レポート整合 OK`);
+console.log(`わたしの生活再建ナビ: ${programs.length}制度 / ${deadlines.length}期限 / ${checklist.items.length}項目 / 地域分離・17時境界・モード分離・living/done反映・月間カレンダー・ICS・レポート整合 OK`);
