@@ -24,3 +24,13 @@ assert.ok(html.includes(progress.source), '団地別進捗の出典がありま�
 assert.ok(!html.includes('仮設施設整備支援事業'), '仮設店舗の募集が住宅の一覧に混入しています');
 
 console.log('仮設住宅・みなし仮設ガイド テスト OK');
+
+const application = /<article class="uto-application" id="uto-application-4">[\s\S]*?<\/article>/g;
+const cards = html.split('id="applications"')[1].split('</section>')[0].match(application);
+assert.equal(cards?.length, 1);
+assert.deepEqual(fs.readFileSync('uto-housing.html', 'utf8').match(application), cards);
+for (const term of ['浦田仮設団地1戸', '高柳仮設団地4戸', '2027年1月8日（金）必着',
+  '12月28日（月）', '1月4日（月）〜8日（金）', '宇土市役所2階 都市整備課', 'tel:0964273332',
+  '優先順位', '入居申請書（PDF）', '募集要項（PDF）', '/1007/16820.html']) {
+  assert.ok(cards[0].includes(term), term);
+}
