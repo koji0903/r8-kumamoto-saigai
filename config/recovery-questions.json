@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "municipality",
+      "step": 1,
+      "title": "被災した地域はどちらですか？",
+      "help": "現在お住まいの地域と異なる場合は、被害を受けた建物・暮らしがあった地域を選んでください。制度によっては現住所が窓口になる場合があります。",
+      "type": "single",
+      "required": false,
+      "options": [
+        { "value": "uto", "label": "宇土市" },
+        { "value": "uki", "label": "宇城市" },
+        { "value": "hikawa", "label": "氷川町" },
+        { "value": "yatsushiro", "label": "八代市" },
+        { "value": "kumamoto", "label": "熊本市" },
+        { "value": "other", "label": "その他の対象市町村" },
+        { "value": "unknown", "label": "分からない・回答しない" }
+      ]
+    },
+    {
+      "id": "damage",
+      "step": 2,
+      "title": "住まいの被害状況（り災証明書の判定）を教えてください",
+      "help": "自己判断は不要です。り災証明書に書かれた判定を選んでください。まだ手元にない場合は「まだ被害認定を受けていない」または「分からない」を選んでください。",
+      "type": "single",
+      "required": false,
+      "options": [
+        { "value": "full", "label": "全壊" },
+        { "value": "large", "label": "大規模半壊" },
+        { "value": "middle", "label": "中規模半壊" },
+        { "value": "half", "label": "半壊" },
+        { "value": "semi", "label": "準半壊" },
+        { "value": "minor", "label": "準半壊に至らない（一部損壊）" },
+        { "value": "unassessed", "label": "まだ被害認定を受けていない" },
+        { "value": "applying", "label": "申請中・調査待ち" },
+        { "value": "unknown", "label": "分からない・回答しない" }
+      ]
+    },
+    {
+      "id": "ownership",
+      "step": 3,
+      "title": "お住まいの所有状況はどれに近いですか？",
+      "help": "賃貸にお住まいの方でも利用できる支援制度があります。",
+      "type": "single",
+      "required": false,
+      "options": [
+        { "value": "owned", "label": "持ち家" },
+        { "value": "rental", "label": "賃貸住宅" },
+        { "value": "public", "label": "公営住宅" },
+        { "value": "relative", "label": "親族等の住宅" },
+        { "value": "other", "label": "その他" },
+        { "value": "unknown", "label": "分からない・回答しない" }
+      ]
+    },
+    {
+      "id": "living",
+      "step": 4,
+      "title": "現在どこで生活されていますか？",
+      "help": "在宅で生活されている方も、支援制度や相談窓口をご利用いただける場合があります。",
+      "type": "single",
+      "required": false,
+      "options": [
+        { "value": "home", "label": "被災した自宅（在宅）" },
+        { "value": "temp_prefab", "label": "建設型仮設住宅" },
+        { "value": "temp_rental", "label": "みなし仮設住宅" },
+        { "value": "private_rental", "label": "民間賃貸住宅" },
+        { "value": "relative_home", "label": "親族・知人宅" },
+        { "value": "shelter", "label": "避難所" },
+        { "value": "other", "label": "その他・分からない" }
+      ]
+    },
+    {
+      "id": "needs",
+      "step": 5,
+      "title": "現在困っていることを選んでください（複数選択できます）",
+      "help": "当てはまるものをいくつでも選べます。分からないときは「何から始めればよいか分からない」を選んでください。",
+      "type": "multi",
+      "required": false,
+      "options": [
+        { "value": "repair", "label": "住宅を修理したい" },
+        { "value": "demolish", "label": "住宅を解体したい" },
+        { "value": "housing", "label": "住む場所を探したい" },
+        { "value": "money", "label": "生活費が不足している" },
+        { "value": "tax", "label": "税金・保険料の支払いが難しい" },
+        { "value": "goods", "label": "家具・家電・生活用品が必要" },
+        { "value": "waste", "label": "災害ごみ・片付け" },
+        { "value": "water", "label": "水道・井戸・生活用水" },
+        { "value": "documents", "label": "り災証明書・申請手続き" },
+        { "value": "health", "label": "健康・医療" },
+        { "value": "care", "label": "高齢者・介護" },
+        { "value": "child", "label": "子育て・学校" },
+        { "value": "work", "label": "仕事・雇用" },
+        { "value": "business", "label": "事業再開" },
+        { "value": "agriculture", "label": "農業・漁業" },
+        { "value": "community", "label": "人とのつながり・移動・買い物" },
+        { "value": "no_advisor", "label": "相談できる相手がいない" },
+        { "value": "unknown", "label": "何から始めればよいか分からない" }
+      ]
+    },
+    {
+      "id": "household",
+      "step": 6,
+      "title": "世帯の状況について（任意回答）",
+      "help": "氏名・住所・生年月日・具体的な病名や収入額は入力不要です。",
+      "type": "multi",
+      "required": false,
+      "options": [
+        { "value": "child", "label": "子どもがいる" },
+        { "value": "senior", "label": "高齢の家族がいる" },
+        { "value": "care_needed", "label": "介護や生活上の配慮が必要な方がいる" },
+        { "value": "alone", "label": "ひとり暮らし" },
+        { "value": "business", "label": "事業を営んでいる" },
+        { "value": "agriculture", "label": "農業・漁業を営んでいる" },
+        { "value": "prefer_not", "label": "回答しない" }
+      ]
+    },
+    {
+      "id": "done",
+      "step": 7,
+      "title": "既に済ませた手続きがあれば選んでください（複数選択可）",
+      "help": "あとで確認すべきことを絞り込むために使います。まだ何もしていなくても問題ありません。",
+      "type": "multi",
+      "required": false,
+      "options": [
+        { "value": "risai_applied", "label": "り災証明書の申請" },
+        { "value": "risai_received", "label": "り災証明書の受取り" },
+        { "value": "repair_consulted", "label": "住宅修理の相談" },
+        { "value": "demolish_consulted", "label": "解体の相談" },
+        { "value": "temp_consulted", "label": "仮設住宅の相談" },
+        { "value": "insurance_contacted", "label": "保険会社への連絡" },
+        { "value": "grant_consulted", "label": "支援金の相談・申請" },
+        { "value": "desk_consulted", "label": "行政窓口への相談" },
+        { "value": "none", "label": "まだ何もしていない" },
+        { "value": "unknown", "label": "分からない" }
+      ]
+    }
+  ]
+}

@@ -32,7 +32,10 @@
 
 ## 4. ディレクトリ構成
 
-- ルート直下: 公開HTML（84ファイル・URL維持のため原則移動しない）、共通CSS/JS（`design-system.css`, `org-site.css`, `org-site.js` 等）
+- ルート直下: 公開HTML（84ファイル・URL維持のため原則移動しない）、共通基盤CSS/JS（`styles.css`, `design-system.css`, `org-site.css`, `org-site.js`, `site-search.css/js` 等）
+- `assets/ogp/`: ページ専用OGP画像（87枚）
+- `assets/css/municipalities/`, `assets/js/municipalities/`: 自治体別CSS（28件）・JS（26件）
+- `assets/css/pages/`, `assets/js/pages/`: `reconstruction*` ページ別CSS（13件）・JS（11件）
 - `config/`: ページマスタ（`pages.json`）、受付状況定義（`reception-statuses.json`）、サイト局面（`site-phase.json`）、ナビ設定等
 - `sources/`: 手動管理する一次資料・更新情報（`site-topics.json`, `guide-edition-watch.json`, `living-support-coverage-targets.json`, `priority-support-matrix.json` 等）
 - `data/generated/`: 自動収集・ビルド生成データ

@@ -5,6 +5,24 @@ window.HOME_TOPICS = {
   "siteTopics": [
     {
       "date": "2026-12-25",
+      "category": "新機能",
+      "badge": "公開",
+      "title": "「わたしの生活再建ナビ」を公開（質問・期限・相談用シート）",
+      "url": "my-recovery.html",
+      "targetPage": "my-recovery.html",
+      "description": "かんたんな質問に答えるだけで、関連する支援制度、申請期限カレンダー（ICS対応）、チェックリスト、A4印刷できる相談用シートを整理できます。会員登録・サーバー送信なし。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "サイト改善",
+      "badge": "改善",
+      "title": "第2次品質改善：八代市第12版の横断整合・市町村数表記・文字サイズ改善",
+      "url": "yatsushiro-support.html",
+      "targetPage": "yatsushiro-support.html",
+      "description": "八代市ガイド・暮らしの支援ガイド・SEO説明文の「全62制度・第12版」統一、終了済み相談会の表示修正、新規3制度のカード形式統一、共通メニューの「県内21市町村／全11社協」訂正、宇城市の市民向け案内改善を実施しました。"
+    },
+    {
+      "date": "2026-12-25",
       "category": "熊本市",
       "badge": "新設",
       "title": "熊本市「くらし再建包括支援金」受付開始（12/24〜R9/3/31）",
@@ -74,24 +92,6 @@ window.HOME_TOPICS = {
       "url": "uto-bulletin.html#current-desk",
       "targetPage": "uto-bulletin.html",
       "description": "住まい相談と公費解体の直通番号、平日の受付時間、年末年始の閉庁日を掲載しました。8月の広報紙に載った当時の窓口と区別しています。"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "宇土市",
-      "badge": "更新",
-      "title": "5市町比較ガイドの宇土市復興支援室の窓口案内を更新",
-      "url": "priority-support-summary.html#contacts-title",
-      "targetPage": "priority-support-summary.html",
-      "description": "市役所1階の受付時間は平日9時〜12時・13時〜16時です。住まい相談と公費解体の直通番号、12月29日〜1月3日の閉庁日を掲載しました。"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "サイト更新",
-      "badge": "改善",
-      "title": "自治体の公式発表アーカイブから保存記事を開けるようにしました",
-      "url": "official-articles/index.html",
-      "targetPage": "official-articles/index.html",
-      "description": "市町村別の一覧から保存記事に進むリンクを修正し、仮設住宅やり災証明書などの案内先も更新しました。"
     }
   ],
   "municipalityUpdates": [
