@@ -9,8 +9,8 @@ with open('yatsushiro-support.html', 'r', encoding='utf-8') as f:
 
 # 1. Update Head / Meta / OGP
 html = html.replace('第7版全54制度', '第8版全58制度')
-html = html.replace('yatsushiro-support.css?v=20260921-1', 'yatsushiro-support.css?v=20261009-1')
-html = html.replace('yatsushiro-support.js?v=20260921-1', 'yatsushiro-support.js?v=20261009-1')
+html = html.replace('assets/css/municipalities/yatsushiro-support.css?v=20260921-1', 'assets/css/municipalities/yatsushiro-support.css?v=20261009-1')
+html = html.replace('assets/js/municipalities/yatsushiro-support.js?v=20260921-1', 'assets/js/municipalities/yatsushiro-support.js?v=20261009-1')
 
 # 2. Update Hero & Lead
 html = html.replace(

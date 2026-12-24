@@ -17,7 +17,7 @@ const current = page.match(/<aside [^>]*id="current-desk"[^>]*>[\s\S]*?<\/aside>
 assert.ok(current?.includes("総務部 復興支援室"));
 assert.deepEqual([...current.matchAll(/href="tel:(\d+)"/g)].map(m => m[1]), ["0964276647", "0964276697"]);
 const html = page.replace(current, "");
-const bulletinCss = read("uto-bulletin.css");
+const bulletinCss = read("assets/css/municipalities/uto-bulletin.css");
 const text = html.replace(/<script\b[\s\S]*?<\/script>/gi, " ").replace(/<style\b[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
 
@@ -152,7 +152,7 @@ assert.match(bulletinCss, /\.bulletin-card\{border-color:var\(--tone-edge\);bord
   "カードの左に章の色の帯が必要です");
 
 // ---- 残り日数は、日付を書き換えずに足したものであること ------------------------
-const script = read("uto-bulletin.js");
+const script = read("assets/js/municipalities/uto-bulletin.js");
 for (const [date] of data.deadlines.map(item => [item.date])) {
   assert.ok(html.includes(`data-deadline="${date}"`), `期限 ${date} に残り日数の目印がありません`);
 }

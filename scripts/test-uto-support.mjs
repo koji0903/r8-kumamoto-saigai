@@ -91,10 +91,10 @@ const iconSvgMatches = html.match(/class="uto-card-icon"/g) || [];
 assert.equal(iconSvgMatches.length, expectedCardCount, `主要${expectedCardCount}制度にSVGイラストアイコンがありません（現在: ${iconSvgMatches.length}個）`);
 
 // スクリプトとCSSの読み込み
-assert.ok(html.includes('src="uto-support.js'), 'uto-support.jsが読み込まれていません');
-assert.ok(html.includes('href="uto-support.css'), 'uto-support.cssが読み込まれていません');
-assert.ok(fs.existsSync('uto-support.css'), 'uto-support.cssが存在しません');
-assert.ok(fs.existsSync('uto-support.js'), 'uto-support.jsが存在しません');
+assert.ok(html.includes('src="assets/js/municipalities/uto-support.js'), 'uto-support.jsが読み込まれていません');
+assert.ok(html.includes('href="assets/css/municipalities/uto-support.css'), 'uto-support.cssが読み込まれていません');
+assert.ok(fs.existsSync('assets/css/municipalities/uto-support.css'), 'uto-support.cssが存在しません');
+assert.ok(fs.existsSync('assets/js/municipalities/uto-support.js'), 'uto-support.jsが存在しません');
 
 // 市民目線改善UI要素・最新情報の検証
 assert.ok(html.includes('id="utoSupQuickTags"'), 'クイックタグコンテナがありません');

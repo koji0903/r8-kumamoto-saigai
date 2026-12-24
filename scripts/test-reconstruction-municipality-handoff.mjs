@@ -5,7 +5,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 
-const source = fs.readFileSync(new URL("../reconstruction.js", import.meta.url), "utf8");
+const source = fs.readFileSync(new URL("../assets/js/pages/reconstruction.js", import.meta.url), "utf8");
 
 // 1) 8つの困りごとすべてに、自治体別の公式情報ナビへの入口があること
 const topicIds = ["housing", "money", "paperwork", "health", "family", "work", "primary", "daily"];

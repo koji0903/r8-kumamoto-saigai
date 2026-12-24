@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
-const html=fs.readFileSync("reconstruction-family.html","utf8"),css=fs.readFileSync("reconstruction-family.css","utf8")+fs.readFileSync("reconstruction-health-care.css","utf8"),js=fs.readFileSync("reconstruction-family.js","utf8"),data=JSON.parse(fs.readFileSync("public-data/reconstruction/municipality-official-navigation.json","utf8"));
+const html=fs.readFileSync("reconstruction-family.html","utf8"),css=fs.readFileSync("assets/css/pages/reconstruction-family.css","utf8")+fs.readFileSync("assets/css/pages/reconstruction-health-care.css","utf8"),js=fs.readFileSync("assets/js/pages/reconstruction-family.js","utf8"),data=JSON.parse(fs.readFileSync("public-data/reconstruction/municipality-official-navigation.json","utf8"));
 for(const text of ["学校・登校のことを確認したい","保育園・こども園などを確認したい","学用品や子どもの生活で困っている","子育て・家族の支援を確認したい","妊娠中・乳幼児のことで確認したい","どこへ相談すればよいか分からない","自治体・公的機関の公式情報","NPO・民間団体等による支援","暮らし全体の困りごとを整理する","相談を受けている方へ"])assert.ok(html.includes(text),`${text} が必要`);
 for(const text of ["<noscript>","data-municipality-select","aria-live=","aria-pressed=","type=\"button\""])assert.ok(html.includes(text),`${text} が必要`);
 for(const forbidden of ["localStorage","sessionStorage","document.cookie","gtag(","dataLayer.push","fetch(","<input"])assert.ok(!js.includes(forbidden)&&!html.includes(forbidden),`${forbidden} で家族情報を取得・保存・送信しない`);

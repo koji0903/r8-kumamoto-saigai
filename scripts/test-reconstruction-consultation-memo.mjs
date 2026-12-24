@@ -3,7 +3,7 @@ import fs from "node:fs";
 import vm from "node:vm";
 
 const read=file=>fs.readFileSync(file,"utf8");
-const code=read("reconstruction-consultation-memo.js"),css=read("reconstruction-consultation-memo.css"),controls=read("reconstruction-consultation-memo-controls.css"),main=read("reconstruction.js"),actions=read("reconstruction-action-nav.js");
+const code=read("assets/js/pages/reconstruction-consultation-memo.js"),css=read("assets/css/pages/reconstruction-consultation-memo.css"),controls=read("assets/css/pages/reconstruction-consultation-memo-controls.css"),main=read("assets/js/pages/reconstruction.js"),actions=read("assets/js/pages/reconstruction-action-nav.js");
 const municipalities=[
   {municipalityId:"municipality_uto",municipalityName:"宇土市",officialUrl:"https://www.city.uto.lg.jp/",updates:[{displayTitle:"宇土市の住まい支援",officialTitle:"宇土市の住まい支援",url:"https://www.city.uto.lg.jp/very/long/official/information/url/for/printing",categories:["home"],classification:[{category:"home",confidence:"high"}],disasterRelevance:"direct",publishedAt:"2026-08-12"}]},
   {municipalityId:"municipality_yatsushiro",municipalityName:"八代市",officialUrl:"https://www.city.yatsushiro.lg.jp/",updates:[]}

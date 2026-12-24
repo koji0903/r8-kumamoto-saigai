@@ -4,7 +4,7 @@ import fs from "node:fs";
 
 const read = file => fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
 const html = read("uki-consultation.html");
-const css = read("uki-consultation.css");
+const css = read("assets/css/municipalities/uki-consultation.css");
 const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
 // 1. 公式ページおよび添付資料（PDF 7点）リンクの検査

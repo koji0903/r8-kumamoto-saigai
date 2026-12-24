@@ -110,12 +110,12 @@ const archiveCanonical = `${SITE}/official-articles/`;
 assert.match(archiveHtml, /name="robots" content="index,follow,max-image-preview:large"/, `${archivePage}: index指定がありません`);
 assert.ok(archiveHtml.includes(`rel="canonical" href="${archiveCanonical}"`), `${archivePage}: canonical がありません`);
 assert.ok(archiveHtml.includes(`property="og:url" content="${archiveCanonical}"`), `${archivePage}: og:url がcanonicalと一致しません`);
-assert.ok(archiveHtml.includes(`property="og:image" content="${SITE}/ogp-official-articles.png"`), `${archivePage}: 専用OGP画像がありません`);
-assert.deepEqual(pngSize("ogp-official-articles.png"), { width: 1200, height: 630 }, "公式記事アーカイブのOGP画像は1200x630にしてください");
+assert.ok(archiveHtml.includes(`property="og:image" content="${SITE}/assets/ogp/ogp-official-articles.png"`), `${archivePage}: 専用OGP画像がありません`);
+assert.deepEqual(pngSize("assets/ogp/ogp-official-articles.png"), { width: 1200, height: 630 }, "公式記事アーカイブのOGP画像は1200x630にしてください");
 const archiveJsonLd = JSON.parse(archiveHtml.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] || "{}");
 const archiveCollection = archiveJsonLd["@graph"]?.find(item => item["@type"] === "CollectionPage");
 assert.equal(archiveCollection?.url, archiveCanonical, `${archivePage}: CollectionPage.url がcanonicalと一致しません`);
-assert.equal(archiveCollection?.primaryImageOfPage?.url, `${SITE}/ogp-official-articles.png`, `${archivePage}: CollectionPageの画像がOGPと一致しません`);
+assert.equal(archiveCollection?.primaryImageOfPage?.url, `${SITE}/assets/ogp/ogp-official-articles.png`, `${archivePage}: CollectionPageの画像がOGPと一致しません`);
 
 // ---- ページ専用の画像 --------------------------------------------------------
 // 力を入れたページが共通画像に戻ると、貼られたときに中身が伝わらない。
@@ -140,7 +140,8 @@ assert.equal(new Set(dedicatedHashes).size, dedicatedHashes.length, "ファイ�
 for (const page of DEDICATED) {
   if (page === "uto-waste.html") continue; // これだけ手作りの画像
   assert.ok(generator.includes(`file="${page}"`), `tools/build-ogp-images.py に ${page} がありません`);
-  assert.ok(generator.includes(`out="${used.get(page)}"`), `tools/build-ogp-images.py の出力名が ${used.get(page)} と一致しません`);
+  const baseName = path.basename(used.get(page));
+  assert.ok(generator.includes(`out="${baseName}"`), `tools/build-ogp-images.py の出力名が ${baseName} と一致しません`);
 }
 
 const shared = [...used.values()].filter(file => ["ogp-disaster.png", "ogp-organization.png"].includes(file)).length;

@@ -4,8 +4,8 @@ import fs from "node:fs";
 
 const read = file => fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
 const html = read("yatsushiro-safetynet4.html");
-const js = read("yatsushiro-safetynet4.js");
-const css = read("yatsushiro-safetynet4.css");
+const js = read("assets/js/municipalities/yatsushiro-safetynet4.js");
+const css = read("assets/css/municipalities/yatsushiro-safetynet4.css");
 const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
 // 1. 公式ページおよび添付様式・資料リンクの検査

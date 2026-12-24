@@ -905,7 +905,9 @@ def build(page: dict) -> Path:
 
     # RGB変換して保存
     final_image = image.convert("RGB")
-    path = ROOT / page["out"]
+    out_dir = ROOT / "assets" / "ogp"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    path = out_dir / page["out"]
     final_image.save(path, "PNG", optimize=True)
     return path
 

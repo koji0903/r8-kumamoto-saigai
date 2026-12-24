@@ -8,7 +8,7 @@ import fs from "node:fs";
 
 const data = JSON.parse(fs.readFileSync(new URL("../data/reconstruction/professional-support.json", import.meta.url), "utf8"));
 const nav = fs.readFileSync(new URL("../municipality-official-nav.js", import.meta.url), "utf8");
-const css = fs.readFileSync(new URL("../reconstruction-action-nav.css", import.meta.url), "utf8");
+const css = fs.readFileSync(new URL("../assets/css/pages/reconstruction-action-nav.css", import.meta.url), "utf8");
 const searchIndex = JSON.parse(fs.readFileSync(new URL("../public-data/reconstruction/official-search-index.json", import.meta.url), "utf8"));
 const officialNav = JSON.parse(fs.readFileSync(new URL("../public-data/reconstruction/municipality-official-navigation.json", import.meta.url), "utf8"));
 

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import {build} from "./build-municipality-reconstruction-nav.mjs";
 
 const read=file=>fs.readFileSync(file,"utf8");
-const html=read("reconstruction.html"),code=read("reconstruction.js"),css=read("reconstruction.css"),official=read("reconstruction-official.html"),nav=read("municipality-official-nav.js");
+const html=read("reconstruction.html"),code=read("assets/js/pages/reconstruction.js"),css=read("assets/css/pages/reconstruction.css"),official=read("reconstruction-official.html"),nav=read("municipality-official-nav.js");
 const relations=JSON.parse(read("config/reconstruction-category-relations.json"));
 const groups=relations.confirmationGroups;
 for(const [a,b] of [["home","money"],["health_care","daily_life"],["work_business","money"],["family_education","money"],["agriculture_fishery","work_business"]])assert.ok(groups.some(group=>group.categories.includes(a)&&group.categories.includes(b)),`${a}+${b} の確認まとまり`);

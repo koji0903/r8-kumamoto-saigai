@@ -5,7 +5,7 @@ import fs from "node:fs";
 const read = file => fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
 const data = JSON.parse(read("data/reconstruction/hikawa-demolition.json"));
 const html = read("hikawa-demolition.html");
-const js = read("hikawa-demolition.js");
+const js = read("assets/js/municipalities/hikawa-demolition.js");
 const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 const shown = `${html}\n${js}`;
 

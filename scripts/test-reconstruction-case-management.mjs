@@ -16,7 +16,7 @@ const money=fs.readFileSync("reconstruction-money.html","utf8");
 assert.doesNotMatch(money,/href="uto-housing\.html"/);
 const official=fs.readFileSync("reconstruction-official.html","utf8");
 assert.match(official,/data-category-relations/);assert.match(official,/reconstruction-category-relations\.js/);
-const organizer=fs.readFileSync("reconstruction.js","utf8");
+const organizer=fs.readFileSync("assets/js/pages/reconstruction.js","utf8");
 assert.match(organizer,/表示順に優先順位の意味はありません/);
 assert.match(fs.readFileSync("reconstruction.html","utf8"),/選んだ内容は保存・送信されません/);
 assert.doesNotMatch(organizer,/gtag\(|dataLayer|localStorage|sessionStorage/);

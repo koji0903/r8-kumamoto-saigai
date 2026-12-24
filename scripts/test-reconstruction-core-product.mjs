@@ -3,7 +3,7 @@ import fs from "node:fs";
 
 const read=file=>fs.readFileSync(file,"utf8");
 const top=read("reconstruction.html");
-const logic=read("reconstruction.js");
+const logic=read("assets/js/pages/reconstruction.js");
 const official=read("municipality-official-nav.js");
 const definition=read("docs/reconstruction-core-product.md");
 

@@ -2,9 +2,9 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 
 const read=file=>fs.readFileSync(file,"utf8");
-const top=read("index.html"),rebuild=read("reconstruction.html"),logic=read("reconstruction.js");
+const top=read("index.html"),rebuild=read("reconstruction.html"),logic=read("assets/js/pages/reconstruction.js");
 const official=read("municipality-official-nav.js"),housing=read("uto-housing.html");
-const memo=read("reconstruction-consultation-memo.js"),supporters=read("supporters.html");
+const memo=read("assets/js/pages/reconstruction-consultation-memo.js"),supporters=read("supporters.html");
 const data=JSON.parse(read("public-data/reconstruction/municipality-official-navigation.json"));
 const municipality=id=>data.municipalities.find(item=>item.municipalityId===id);
 const visibleFor=(record,category)=>(record.updates||[]).filter(update=>(update.categories||[]).includes(category)&&(update.classification||[]).some(item=>item.category===category&&item.confidence!=="low"));
@@ -27,7 +27,7 @@ const utoDaily=visibleFor(uto,"daily_life");
 assert.ok(utoDaily.some(item=>/給水|断水|水道/.test(item.displayTitle)),"宇土市の給水・水道情報");
 assert.ok(utoDaily.filter(item=>/給水|断水|水道/.test(item.displayTitle)).every(item=>item.publishedAt),"時点表示用の日付");
 assert.doesNotMatch(official,/現在も有効|現在有効/);
-const healthLogic=read("reconstruction-health-care.js");
+const healthLogic=read("assets/js/pages/reconstruction-health-care.js");
 assert.match(healthLogic,/心理状態の入力や診断は行わず/);
 assert.doesNotMatch(healthLogic,/緊急度(?:を)?判定|診断結果/);
 
@@ -64,7 +64,7 @@ for(const file of fs.readdirSync(".").filter(name=>/^reconstruction.*\.js$/.test
 }
 assert.match(rebuild,/<noscript>[\s\S]*困りごとを選ぶ[\s\S]*市町村の公的窓口/);
 assert.match(read("reconstruction-official.html"),/<noscript>[\s\S]*市町村の公式情報一覧[\s\S]*暮らしの8カテゴリ/);
-assert.match(read("reconstruction-consultation-memo.css"),/@page/);
-assert.match(read("reconstruction-consultation-memo.css"),/@media print/);
+assert.match(read("assets/css/pages/reconstruction-consultation-memo.css"),/@page/);
+assert.match(read("assets/css/pages/reconstruction-consultation-memo.css"),/@media print/);
 
 console.log("最終シナリオ監査: A宇土市 / B宇城市5課題 / C支援者 / 公式情報 / fallback / privacy / noscript / print OK");

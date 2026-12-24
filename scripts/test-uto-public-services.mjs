@@ -16,8 +16,8 @@ assert.ok(html.includes("<!DOCTYPE html>"), "DOCTYPEがありません");
 assert.ok(html.includes("宇土市 公的施設・市民サービス マップ＆総合ガイド"), "タイトルが正しく設定されていません");
 assert.ok(html.includes("vendor/leaflet/leaflet.js"), "Leaflet JSが読み込まれていません");
 assert.ok(html.includes("vendor/leaflet/leaflet.css"), "Leaflet CSSが読み込まれていません");
-assert.ok(html.includes("uto-public-services.js"), "専用スクリプトが読み込まれていません");
-assert.ok(html.includes("uto-public-services.css"), "専用スタイルシートが読み込まれていません");
+assert.ok(html.includes("assets/js/municipalities/uto-public-services.js"), "専用スクリプトが読み込まれていません");
+assert.ok(html.includes("assets/css/municipalities/uto-public-services.css"), "専用スタイルシートが読み込まれていません");
 assert.ok(html.includes('id="publicServicesMap"'), "マップ表示コンテナがありません");
 assert.ok(html.includes('id="facilityCardsContainer"'), "施設カードコンテナがありません");
 assert.ok(html.includes('id="serviceSearchInput"'), "検索入力欄がありません");
@@ -38,8 +38,8 @@ assert.ok(html.includes('id="btnScrollToFacilities"'), "施設一覧スクロー
 assert.ok(html.includes("<noscript>"), "noscriptフォールバックがありません");
 
 // 2. CSSファイルの検証
-const cssPath = path.join(root, "uto-public-services.css");
-assert.ok(fs.existsSync(cssPath), "uto-public-services.css が存在しません");
+const cssPath = path.join(root, "assets/css/municipalities/uto-public-services.css");
+assert.ok(fs.existsSync(cssPath), "assets/css/municipalities/uto-public-services.css が存在しません");
 const css = fs.readFileSync(cssPath, "utf8");
 assert.ok(css.includes("#publicServicesMap"), "地図コンテナのスタイルがありません");
 assert.ok(css.includes(".uto-service-card"), "施設カードのスタイルがありません");
@@ -51,8 +51,8 @@ assert.ok(css.includes(".uto-compact-table"), "コンパクトテーブルのス
 assert.ok(css.includes(".map-fs-exit-btn"), "全画面解除フローティングボタンのスタイルがありません");
 
 // 3. JSファイルの検証とデータ構造の検査
-const jsPath = path.join(root, "uto-public-services.js");
-assert.ok(fs.existsSync(jsPath), "uto-public-services.js が存在しません");
+const jsPath = path.join(root, "assets/js/municipalities/uto-public-services.js");
+assert.ok(fs.existsSync(jsPath), "assets/js/municipalities/uto-public-services.js が存在しません");
 const jsContent = fs.readFileSync(jsPath, "utf8");
 assert.ok(jsContent.includes("window.focusFacilityCard"), "focusFacilityCard 関数が定義されていません");
 assert.ok(jsContent.includes("window.toggleMapFullscreen"), "toggleMapFullscreen 関数が定義されていません");
@@ -260,7 +260,7 @@ assert.equal(stLib2.isOpen, false, "図書館が月曜祝日の翌日火曜に�
 assert.ok(stLib2.text.includes("振替"));
 
 // 5. OGP画像の存在とサイズ検査
-const ogpPath = path.join(root, "ogp-uto-public-services.png");
+const ogpPath = path.join(root, "assets/ogp/ogp-uto-public-services.png");
 assert.ok(fs.existsSync(ogpPath), "ogp-uto-public-services.png が存在しません");
 const ogpStat = fs.statSync(ogpPath);
 assert.ok(ogpStat.size > 50000, "OGP画像のファイルサイズが小さすぎます");

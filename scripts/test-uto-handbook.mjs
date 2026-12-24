@@ -8,17 +8,17 @@ const exists = file => fs.existsSync(new URL(`../${file}`, import.meta.url));
 
 for (const file of [
   "uto-handbook.html",
-  "uto-handbook.css",
-  "uto-handbook.js",
-  "ogp-uto-handbook.png",
+  "assets/css/municipalities/uto-handbook.css",
+  "assets/js/municipalities/uto-handbook.js",
+  "assets/ogp/ogp-uto-handbook.png",
   "sources/official/uto/uto-handbook.txt"
 ]) {
   assert.ok(exists(file), `${file} が存在しません`);
 }
 
 const html = read("uto-handbook.html");
-const css = read("uto-handbook.css");
-const js = read("uto-handbook.js");
+const css = read("assets/css/municipalities/uto-handbook.css");
+const js = read("assets/js/municipalities/uto-handbook.js");
 const sourceText = read("sources/official/uto/uto-handbook.txt");
 const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 

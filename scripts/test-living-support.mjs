@@ -53,10 +53,10 @@ console.log('宇城市・氷川町・八代市・熊本市 暮らしの支援・
 
   assert.ok(html.includes('class="uto-sup-hero-inner"'), '宇城市：ヒーロー内の幅制限がありません');
   assert.ok(html.includes('class="uto-sup-shell"'), '宇城市：本文エリアの幅制限（uto-sup-shell）がありません');
-  assert.ok(html.includes('src="uki-living-support.js'), '宇城市：JS読み込みがありません');
-  assert.ok(html.includes('href="uki-living-support.css'), '宇城市：CSS読み込みがありません');
-  assert.ok(fs.existsSync('uki-living-support.css'), '宇城市：CSSファイルがありません');
-  assert.ok(fs.existsSync('uki-living-support.js'), '宇城市：JSファイルがありません');
+  assert.ok(html.includes('src="assets/js/municipalities/uki-living-support.js'), '宇城市：JS読み込みがありません');
+  assert.ok(html.includes('href="assets/css/municipalities/uki-living-support.css'), '宇城市：CSS読み込みがありません');
+  assert.ok(fs.existsSync('assets/css/municipalities/uki-living-support.css'), '宇城市：CSSファイルがありません');
+  assert.ok(fs.existsSync('assets/js/municipalities/uki-living-support.js'), '宇城市：JSファイルがありません');
   console.log('宇城市 テスト OK');
 }
 
@@ -101,10 +101,10 @@ console.log('宇城市・氷川町・八代市・熊本市 暮らしの支援・
 
   assert.ok(html.includes('class="uto-sup-hero-inner"'), '氷川町：ヒーロー内の幅制限がありません');
   assert.ok(html.includes('class="uto-sup-shell"'), '氷川町：本文エリアの幅制限（uto-sup-shell）がありません');
-  assert.ok(html.includes('src="hikawa-living-support.js'), '氷川町：JS読み込みがありません');
-  assert.ok(html.includes('href="hikawa-living-support.css'), '氷川町：CSS読み込みがありません');
-  assert.ok(fs.existsSync('hikawa-living-support.css'), '氷川町：CSSファイルがありません');
-  assert.ok(fs.existsSync('hikawa-living-support.js'), '氷川町：JSファイルがありません');
+  assert.ok(html.includes('src="assets/js/municipalities/hikawa-living-support.js'), '氷川町：JS読み込みがありません');
+  assert.ok(html.includes('href="assets/css/municipalities/hikawa-living-support.css'), '氷川町：CSS読み込みがありません');
+  assert.ok(fs.existsSync('assets/css/municipalities/hikawa-living-support.css'), '氷川町：CSSファイルがありません');
+  assert.ok(fs.existsSync('assets/js/municipalities/hikawa-living-support.js'), '氷川町：JSファイルがありません');
   console.log('氷川町 テスト OK');
 }
 
@@ -152,10 +152,10 @@ console.log('宇城市・氷川町・八代市・熊本市 暮らしの支援・
 
   assert.ok(html.includes('class="uto-sup-hero-inner"'), '八代市：ヒーロー内の幅制限がありません');
   assert.ok(html.includes('class="uto-sup-shell"'), '八代市：本文エリアの幅制限（uto-sup-shell）がありません');
-  assert.ok(html.includes('src="yatsushiro-living-support.js'), '八代市：JS読み込みがありません');
-  assert.ok(html.includes('href="yatsushiro-living-support.css'), '八代市：CSS読み込みがありません');
-  assert.ok(fs.existsSync('yatsushiro-living-support.css'), '八代市：CSSファイルがありません');
-  assert.ok(fs.existsSync('yatsushiro-living-support.js'), '八代市：JSファイルがありません');
+  assert.ok(html.includes('src="assets/js/municipalities/yatsushiro-living-support.js'), '八代市：JS読み込みがありません');
+  assert.ok(html.includes('href="assets/css/municipalities/yatsushiro-living-support.css'), '八代市：CSS読み込みがありません');
+  assert.ok(fs.existsSync('assets/css/municipalities/yatsushiro-living-support.css'), '八代市：CSSファイルがありません');
+  assert.ok(fs.existsSync('assets/js/municipalities/yatsushiro-living-support.js'), '八代市：JSファイルがありません');
   console.log('八代市 テスト OK');
 }
 
@@ -197,10 +197,10 @@ console.log('宇城市・氷川町・八代市・熊本市 暮らしの支援・
 
   assert.ok(html.includes('class="uto-sup-hero-inner"'), '熊本市：ヒーロー内の幅制限がありません');
   assert.ok(html.includes('class="uto-sup-shell"'), '熊本市：本文エリアの幅制限（uto-sup-shell）がありません');
-  assert.ok(html.includes('src="kumamoto-living-support.js'), '熊本市：JS読み込みがありません');
-  assert.ok(html.includes('href="kumamoto-living-support.css'), '熊本市：CSS読み込みがありません');
-  assert.ok(fs.existsSync('kumamoto-living-support.css'), '熊本市：CSSファイルがありません');
-  assert.ok(fs.existsSync('kumamoto-living-support.js'), '熊本市：JSファイルがありません');
+  assert.ok(html.includes('src="assets/js/municipalities/kumamoto-living-support.js'), '熊本市：JS読み込みがありません');
+  assert.ok(html.includes('href="assets/css/municipalities/kumamoto-living-support.css'), '熊本市：CSS読み込みがありません');
+  assert.ok(fs.existsSync('assets/css/municipalities/kumamoto-living-support.css'), '熊本市：CSSファイルがありません');
+  assert.ok(fs.existsSync('assets/js/municipalities/kumamoto-living-support.js'), '熊本市：JSファイルがありません');
   console.log('熊本市 テスト OK');
 }
 

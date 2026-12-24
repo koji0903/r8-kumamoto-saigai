@@ -7,7 +7,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const htmlPath = path.join(root, "priority-support-summary.html");
 const cssPath = path.join(root, "priority-support-summary.css");
 const jsPath = path.join(root, "priority-support-summary.js");
-const ogpPath = path.join(root, "ogp-priority-support.png");
+const ogpPath = path.join(root, "assets/ogp/ogp-priority-support.png");
 
 // 1. ファイル実体の存在確認
 assert.ok(fs.existsSync(htmlPath), "priority-support-summary.html が存在しません");
@@ -21,7 +21,7 @@ const html = fs.readFileSync(htmlPath, "utf8");
 assert.match(html, /<title>.*熊本市・宇土市・宇城市・氷川町・八代市.*災害支援制度のまとめ・比較.*<\/title>/, "適切なtitleがありません");
 assert.match(html, /<meta\s+name="description"\s+content="[^"]+">/, "descriptionがありません");
 assert.match(html, /<link\s+rel="canonical"\s+href="https:\/\/www\.yokatainet\.jp\/priority-support-summary\.html">/, "canonicalが正しくありません");
-assert.match(html, /<meta\s+property="og:image"\s+content="https:\/\/www\.yokatainet\.jp\/ogp-priority-support\.png">/, "OGP画像指定が一致しません");
+assert.match(html, /<meta\s+property="og:image"\s+content="https:\/\/www\.yokatainet\.jp\/assets\/ogp\/ogp-priority-support\.png">/, "OGP画像指定が一致しません");
 
 // 3. 5自治体の網羅確認
 const MUNICIPALITIES = ["熊本市", "宇土市", "宇城市", "氷川町", "八代市"];

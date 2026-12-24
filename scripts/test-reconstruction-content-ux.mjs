@@ -11,10 +11,10 @@ for(const file of pages){
   assert.doesNotMatch(html,/>\s*(こちら|詳しく見る|詳細|もっと見る)\s*</,`${file}: 曖昧CTA`);
   assert.doesNotMatch(html,/利用できる可能性/,`${file}: 半確定の対象表現`);
 }
-const scripts=["reconstruction.js","reconstruction-money.js","municipality-official-nav.js","reconstruction-category-relations.js"].map(file=>fs.readFileSync(file,"utf8")).join("\n");
+const scripts=["assets/js/pages/reconstruction.js","assets/js/pages/reconstruction-money.js","municipality-official-nav.js","assets/js/pages/reconstruction-category-relations.js"].map(file=>fs.readFileSync(file,"utf8")).join("\n");
 assert.doesNotMatch(scripts,/利用できる可能性/);
 assert.match(scripts,/制度や支援がないという意味ではありません/);
-const css=["reconstruction.css","reconstruction-money.css","reconstruction-documents.css","reconstruction-health-care.css","municipality-nav.css","reconstruction-readability.css"].map(file=>fs.readFileSync(file,"utf8")).join("\n");
+const css=["assets/css/pages/reconstruction.css","assets/css/pages/reconstruction-money.css","assets/css/pages/reconstruction-documents.css","assets/css/pages/reconstruction-health-care.css","municipality-nav.css","assets/css/pages/reconstruction-readability.css"].map(file=>fs.readFileSync(file,"utf8")).join("\n");
 assert.doesNotMatch(css,/font-size:(12|13)px/);
 assert.match(css,/min-height:(48|5[0-9]|[6-9][0-9])px/);
 for(const width of [320,375,390,430])assert.ok(css.includes("max-width:560px")||css.includes("max-width: 560px"),`${width}px mobile rule`);

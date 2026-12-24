@@ -54,7 +54,7 @@ for old,new in replacements.items():
 
 PAGE.write_text(html, encoding="utf-8")
 
-js_path = Path("yatsushiro-support.js")
+js_path = Path("assets/js/municipalities/yatsushiro-support.js")
 js = js_path.read_text(encoding="utf-8")
 js = js.replace('完了報告期限は10月27日', '申込期限は11月30日、完了報告期限は12月27日')
 js = js.replace('この結果は第8版に基づく初期確認です。', 'この結果は第10版に基づく初期確認です。')

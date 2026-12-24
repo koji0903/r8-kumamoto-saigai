@@ -8,9 +8,9 @@ const exists = file => fs.existsSync(new URL(`../${file}`, import.meta.url));
 // ---- ファイル存在確認 --------------------------------------------------------
 for (const file of [
   "uki-einou-saikai.html",
-  "uki-einou-saikai.css",
-  "uki-einou-saikai.js",
-  "ogp-uki-einou-saikai.png",
+  "assets/css/municipalities/uki-einou-saikai.css",
+  "assets/js/municipalities/uki-einou-saikai.js",
+  "assets/ogp/ogp-uki-einou-saikai.png",
   "sources/official/subsidy/uki-einou-saikai.txt",
   "sources/official/subsidy/uki-einou-saikai-checklist.txt"
 ]) {
@@ -19,7 +19,7 @@ for (const file of [
 
 const html = read("uki-einou-saikai.html");
 const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
-const js = read("uki-einou-saikai.js");
+const js = read("assets/js/municipalities/uki-einou-saikai.js");
 
 // ---- 基本メタ ---------------------------------------------------------------
 assert.match(html, /<title>[^<]*営農再開支援事業[^<]*<\/title>/, "適切なタイトルが設定されていません");

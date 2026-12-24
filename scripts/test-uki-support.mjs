@@ -3,10 +3,10 @@ import fs from "node:fs";
 
 const read = file => fs.readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
 const html = read("uki-support.html");
-const css = read("uki-support.css");
+const css = read("assets/css/municipalities/uki-support.css");
 const app = read("app.js");
 const reconstruction = read("reconstruction.html");
-const reconstructionJs = read("reconstruction.js");
+const reconstructionJs = read("assets/js/pages/reconstruction.js");
 const orgSiteJs = read("org-site.js");
 const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 

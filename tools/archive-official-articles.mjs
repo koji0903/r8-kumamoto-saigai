@@ -467,7 +467,7 @@ function renderArchiveIndexHtml(articles) {
         publisher: { "@id": `${SITE_ORIGIN}/#organization` },
         primaryImageOfPage: {
           "@type": "ImageObject",
-          url: `${SITE_ORIGIN}/ogp-official-articles.png`,
+          url: `${SITE_ORIGIN}/assets/ogp/ogp-official-articles.png`,
           width: 1200,
           height: 630
         },
@@ -501,8 +501,8 @@ function renderArchiveIndexHtml(articles) {
   <meta property="og:title" content="${ARCHIVE_TITLE.split("｜")[0]}">
   <meta property="og:description" content="${ARCHIVE_DESCRIPTION}">
   <meta property="og:url" content="${ARCHIVE_URL}">
-  <meta property="og:image" content="${SITE_ORIGIN}/ogp-official-articles.png">
-  <meta property="og:image:secure_url" content="${SITE_ORIGIN}/ogp-official-articles.png">
+  <meta property="og:image" content="${SITE_ORIGIN}/assets/ogp/ogp-official-articles.png">
+  <meta property="og:image:secure_url" content="${SITE_ORIGIN}/assets/ogp/ogp-official-articles.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -510,7 +510,7 @@ function renderArchiveIndexHtml(articles) {
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${ARCHIVE_TITLE.split("｜")[0]}">
   <meta name="twitter:description" content="${ARCHIVE_DESCRIPTION}">
-  <meta name="twitter:image" content="${SITE_ORIGIN}/ogp-official-articles.png">
+  <meta name="twitter:image" content="${SITE_ORIGIN}/assets/ogp/ogp-official-articles.png">
   <script type="application/ld+json">${JSON.stringify(archiveGraph)}</script>
   <link rel="icon" href="../favicon.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
