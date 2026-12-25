@@ -252,6 +252,18 @@ assert.match(html.match(/id="card-repair"[\s\S]*?<\/article>/)?.[0] || "", /住�
     assert.equal(cell("medical-exemption", key).lastDay, "2027-02-28", `医療・介護の窓口負担免除（${key}）は2027年2月末まで`);
   }
   assert.doesNotMatch(matrixData.programs.find(p => p.id === "medical-exemption").lead, /11月末/);
+  // 氷川町の入浴：竜北福祉センターは14〜21時（町公式 kiji0036780）。年末年始の休館と開放日（kiji0036182、12月22日更新）
+  assert.match(cell("hotel-bath", "hikawa").desc, /12月31日〜1月3日/);
+  {
+    const hikawa = fs.readFileSync(path.join(root, "hikawa-support.html"), "utf8");
+    const bath = hikawa.match(/<article id="bath">[\s\S]*?<\/article>/)?.[0] || "";
+    assert.ok(bath.includes("<strong>14:00〜21:00</strong>") && bath.includes("12月31日〜1月3日休館") && bath.includes("kiji0036182"), "氷川町ガイド：竜北福祉センターのお風呂の時間と年末年始");
+    assert.ok(hikawa.includes("宮原福祉センター 地図↗</a>のお風呂") && hikawa.includes("12月29日〜1月3日休館"), "氷川町ガイド：宮原福祉センターのお風呂");
+    // 災害関係の窓口は役場2階（町の支援制度一覧 第3弾・1月の窓口カレンダー）。旧会場の竜翔センター（体育センター）を案内しない
+    assert.doesNotMatch(hikawa, /竜翔センター2階|竜北体育センター|島地651/, "氷川町ガイド：災害関係の窓口は氷川町役場2階です");
+    const desk = hikawa.match(/<p class="hk-service-lead" id="desk-schedule">[\s\S]*?<\/p>/)?.[0] || "";
+    assert.ok(desk.includes("1月5日（火）から") && desk.includes("役場2階"), "氷川町ガイド：年明けの窓口開設日");
+  }
   // 八代市の建設型は第5次募集（12/25締切）の後も、4団地の随時募集（市公式 kiji00327540、12月17日更新）が続く。
   // 第5次の締切を最終日にすると、12/26に「受付終了」と誤表示される。
   const yatsuHousing = cell("const-housing", "yatsushiro");
