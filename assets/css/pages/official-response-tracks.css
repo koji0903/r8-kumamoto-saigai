@@ -56,6 +56,9 @@
 .tracks-sources{margin-bottom:16px}
 .tracks-sources p{margin:0 0 5px;font-size:12px;color:#5a6560}
 .tracks-sources a{color:#e45e35;font-weight:700;text-decoration:none}
+/* 出典の節目名は文字を濃色にし、レーンの色は丸印で示す（黄系のレーン色は文字色だとコントラスト不足） */
+.tracks-sources .tracks-source-label{color:#17231f}
+.tracks-sources .tracks-source-label::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.35em;border-radius:50%;background:var(--track-color,#5a6560);vertical-align:.02em}
 
 @media(max-width:1000px){.tracks-summary{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){
@@ -116,3 +119,6 @@
   color: #ffffff;
   border-color: #1b6357;
 }
+
+/* 発信のない分野の表示も読める濃さにする */
+.tracks-lane.is-none .tracks-lane-name,.tracks-lane-empty{color:#6b7671}

@@ -83,7 +83,7 @@
 /* ---- ヒーローの要点カード ---- */
 .demolition-keyfacts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 12px;
   max-width: 960px;
   margin: 28px 0 0;
@@ -130,6 +130,7 @@
 
 /* ---- 期限変更・当日締切などの重要更新 ---- */
 .demolition-current-alert {
+  width: min(calc(100% - (var(--site-gutter,20px) * 2)), 1180px);
   max-width: 1180px;
   margin: 24px auto 0;
   padding: 18px 22px;
@@ -172,6 +173,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 12px 20px;
+  width: min(calc(100% - (var(--site-gutter,20px) * 2)), 1180px);
   max-width: 1180px;
   margin: 18px auto 0;
   padding: 16px 22px;
@@ -231,7 +233,7 @@
 /* ---- 3つの約束 / 準備事項 ---- */
 .demolition-promises {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 18px;
   max-width: 1180px;
   margin: 0 auto;
@@ -320,7 +322,7 @@
 /* ---- 書類リスト・カード ---- */
 .docs-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 16px;
   max-width: 1180px;
   margin: 0 auto;
@@ -375,7 +377,7 @@
 /* ---- 総合ダッシュボード専用コンポーネント ---- */
 .dashboard-metrics {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 16px;
   max-width: 1180px;
   margin: 0 auto 30px;
@@ -488,7 +490,7 @@
 /* 重要条項解説グリッド */
 .clause-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
   gap: 20px;
   max-width: 1180px;
   margin: 0 auto;
@@ -555,7 +557,7 @@
 /* 自治体ガイドカード一覧 */
 .municipality-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 20px;
   max-width: 1180px;
   margin: 0 auto;
@@ -658,7 +660,7 @@
 
 .resource-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 16px;
   max-width: 1180px;
   margin: 0 auto;
@@ -742,7 +744,7 @@
 /* ---- スマホ画面（幅640px以下）のレイアウト＆改行最適化 ---- */
 @media (max-width: 640px) {
   .demolition-current-alert {
-    margin: 18px 14px 0;
+    margin: 18px auto 0;
     padding: 16px;
   }
 
@@ -928,7 +930,7 @@
 
 .demolition-updates-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 14px;
 }
 
@@ -1051,6 +1053,8 @@
   .demolition-table td:nth-child(5)::before { content: "受付窓口　"; }
   .demolition-table td:nth-child(6)::before { content: "電話　"; }
   .demolition-table td { font-size: 1rem; }
+  /* 列見出しを data-label で持つ表（gienkin.html など）は、その見出しを表示する */
+  .demolition-table td[data-label]::before { content: attr(data-label) "　"; color: #4a5c56; font-size: .875rem; font-weight: 700; }
 }
-#due-now { max-width: 1180px; width: calc(100% - 32px); }
+#due-now { max-width: 1180px; width: calc(100% - (var(--site-gutter,20px) * 2)); }
 .due-info a { display:inline-block; padding: 6px 0; }

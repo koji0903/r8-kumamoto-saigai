@@ -29,7 +29,7 @@
 
 .municipality-return{display:inline-flex;margin-left:12px;padding:13px 16px;border:2px solid var(--my-green);border-radius:12px;color:var(--my-green);font-weight:900;text-decoration:none}
 @media(max-width:560px){.municipality-return{width:100%;justify-content:center;margin:10px 0 0;text-align:center}}
-.cross-category{margin-bottom:72px;padding:34px;border:2px solid var(--my-line,#bed5cf);border-radius:22px;background:#f4faf8}.cross-category header{max-width:760px}.cross-category header p{font-size:16px;line-height:1.7}.cross-category header h2{font-size:clamp(27px,3vw,40px)}.cross-category>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}.cross-category>div a{display:grid;gap:7px;padding:20px;border:2px solid #bed5cf;border-radius:15px;background:#fff;color:#173f39;text-decoration:none}.cross-category>div b{font-size:19px}.cross-category>div span{font-size:15px;line-height:1.6}.cross-category-organizer{display:inline-flex;margin-top:22px;padding:14px 18px;border-radius:12px;background:#145e54;color:#fff;font-weight:900;text-decoration:none}@media(max-width:700px){.cross-category{width:calc(100% - 20px);padding:24px 16px}.cross-category>div{grid-template-columns:1fr}}
+.cross-category{margin-bottom:72px;padding:34px;border:2px solid var(--my-line,#bed5cf);border-radius:22px;background:#f4faf8}.cross-category header{max-width:760px}.cross-category header p{font-size:16px;line-height:1.7}.cross-category header h2{font-size:clamp(27px,3vw,40px)}.cross-category>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}.cross-category>div a{display:grid;gap:7px;padding:20px;border:2px solid #bed5cf;border-radius:15px;background:#fff;color:#173f39;text-decoration:none}.cross-category>div b{font-size:19px}.cross-category>div span{font-size:15px;line-height:1.6}.cross-category-organizer{display:inline-flex;margin-top:22px;padding:14px 18px;border-radius:12px;background:#145e54;color:#fff;font-weight:900;text-decoration:none}@media(max-width:700px){.cross-category{width:calc(100% - (var(--site-gutter,16px) * 2));padding:24px 16px}.cross-category>div{grid-template-columns:1fr}}
 
 /* 専門家による無料相談（士業団体・専門家） */
 .professional-support{margin-top:28px;border:1px solid #d9ded8;border-left:4px solid #6577a6;border-radius:12px;background:#fbfaf7;padding:22px 24px}
@@ -45,7 +45,7 @@
 .professional-operator{color:#5a6560!important;font-size:14px!important}
 .professional-fee{margin:10px 0 6px;font-size:15px!important;color:#35534c;font-weight:700}
 .professional-caution{font-size:14px!important;color:#8a5a2b;background:#fdf6ec;border-radius:6px;padding:10px 12px;margin:10px 0}
-.professional-contacts{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.professional-contacts{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
 .professional-contacts li{display:grid;align-content:start;gap:5px;background:#fff;border:1.5px solid #dce5e2;border-radius:10px;padding:14px 16px;font-size:14px;line-height:1.7;box-shadow:2px 3px 0 #edf3f1}
 .professional-contacts b{display:block;font-size:15px;margin-bottom:2px;color:var(--my-text)}
 .professional-contacts span{display:block;color:#4f635e;font-size:14px}

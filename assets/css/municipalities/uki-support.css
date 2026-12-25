@@ -38,3 +38,18 @@
 @media(max-width:980px){.uki-support-page .hk-sources>.hk-shell{grid-template-columns:1fr;gap:30px}}
 @media(max-width:760px){.uki-support-page .hk-sources{padding:52px 0 64px}.uki-guide-map{padding:32px 0}.uki-guide-map nav{grid-template-columns:1fr}.uki-guide-map nav a{min-height:0}}
 @media print{.uki-support-page .hk-hero{background:#fff!important;color:#111!important}.uki-table-scroll,.uki-money-table{overflow:visible}.uki-damage-table,.uki-money-table table{min-width:0;font-size:8pt}.uki-damage-cards{grid-template-columns:repeat(3,1fr)}.uki-status-list{grid-template-columns:repeat(2,1fr)}.uki-all-menus{grid-template-columns:repeat(2,1fr)}.uki-detail-stack>article{break-inside:avoid;box-shadow:none}}
+
+/* 白背景のセクションでは見出しラベルを濃い色にする */
+.uki-guide-map .hk-kicker,.uki-support-page .hk-sources .hk-kicker{color:#137569}
+/* 制度別の連絡先（濃色セクション）を、氷川町ガイドの連絡先カードと同じ見た目にそろえる */
+.hk-contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.hk-contact-grid article{display:flex;flex-direction:column;padding:20px;border:1px solid #4d7e76;border-radius:12px;background:#1a4e46;color:#fff}
+.hk-contact-grid b{font-size:18px;line-height:1.5}
+.hk-contact-grid span{margin:6px 0 14px;color:#c9dfda;font-size:13px;line-height:1.6}
+.hk-contact-grid a{margin-top:auto;padding-top:4px;color:#f5d06f;font-size:19px;font-weight:900;text-decoration:none}
+.hk-contact-grid a:hover,.hk-contact-grid a:focus-visible{text-decoration:underline}
+@media(max-width:800px){.hk-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.hk-contact-grid{grid-template-columns:1fr}}
+@media print{.hk-contact-grid article{border-color:#777;background:#fff;color:#000}.hk-contact-grid span,.hk-contact-grid a{color:#000}}
+/* 緑の塗りつぶしにした内部リンク（公費解体ガイド）は、公式リンク共通の青い文字色にせず白にする */
+.uki-official-link.uki-internal-button{padding:6px 12px;border-radius:8px;color:#fff!important;text-decoration:none}

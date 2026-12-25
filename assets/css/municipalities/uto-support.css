@@ -27,7 +27,7 @@
 .uto-sup-hero-inner {
   max-width: 1040px;
   margin: 0 auto;
-  padding: 0 16px;
+  padding: 0 var(--site-gutter,16px);
 }
 .uto-sup-hero-inner .breadcrumb-nav {
   margin-bottom: 20px;
@@ -105,7 +105,7 @@
 .uto-sup-shell {
   max-width: 1040px;
   margin: 0 auto;
-  padding: 28px 16px 64px;
+  padding: 28px var(--site-gutter,16px) 64px;
 }
 
 /* ハイライト情報バナー（平時×震災連携） */
@@ -143,7 +143,7 @@
 }
 .uto-sup-banner-points {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 12px;
   list-style: none;
   padding: 0;
@@ -658,7 +658,7 @@
 }
 .uto-sup-contact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 16px;
 }
 .uto-sup-contact-item {
@@ -929,7 +929,7 @@
 }
 .uto-sim-filter-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 20px;
   padding: 22px;
   background: #f8fafc;

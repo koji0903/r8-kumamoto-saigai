@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-25T20:47:33.782Z",
+  "widths": [
+    320,
+    375,
+    768,
+    1280
+  ],
+  "gutter": {
+    "mobile": 16,
+    "tablet": 20,
+    "content": 1180
+  },
+  "summary": {
+    "pageCount": 84,
+    "tightEdgePageCount": 0,
+    "clippedPageCount": 1,
+    "lowContrastPageCount": 3
+  },
+  "problems": [
+    {
+      "page": "affected.html",
+      "widths": [
+        {
+          "width": 320,
+          "expectedGutter": 16,
+          "tightEdges": [],
+          "clipped": [],
+          "lowContrast": [
+            {
+              "element": "div.need-grid > a.illustration-card > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "01"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "expectedGutter": 16,
+          "tightEdges": [],
+          "clipped": [],
+          "lowContrast": [
+            {
+              "element": "div.need-grid > a.illustration-card > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "01"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "expectedGutter": 20,
+          "tightEdges": [],
+          "clipped": [],
+          "lowContrast": [
+            {
+              "element": "div.need-grid > a.illustration-card > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "01"
+            }
+          ]
+        },
+        {
+          "width": 1280,
+          "expectedGutter": 50,
+          "tightEdges": [],
+          "clipped": [],
+          "lowContrast": [
+            {
+              "element": "div.need-grid > a.illustration-card > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "official-timeline.html",
+      "widths": [
+        {
+          "width": 768,
+          "expectedGutter": 20,
+          "tightEdges": [],
+          "clipped": [
+            {
+              "element": "div.timeline-bar > span.timeline-seg > b",
+              "by": "div.timeline-bar",
+              "over": 9,
+              "text": "暮らし・移動"
+            }
+          ],
+          "lowContrast": [
+            {
+              "element": "div.timeline-bar > span.timeline-seg > b",
+              "ratio": 2.47,
+              "color": "rgb(255, 255, 255)",
+              "text": "お金・支払い"
+            }
+          ]
+        },
+        {
+          "width": 1280,
+          "expectedGutter": 50,
+          "tightEdges": [],
+          "clipped": [],
+          "lowContrast": [
+            {
+              "element": "div.timeline-bar > span.timeline-seg > b",
+              "ratio": 2.47,
+              "color": "rgb(255, 255, 255)",
+              "text": "お金・支払い"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "supporters.html",
+      "widths": [
+        {
+          "width": 320,
+          "expectedGutter": 16,
+          "tightEdges": [],
+          "clipped": [],
+          "lowContrast": [
+            {
+              "element": "div.need-grid.supporter-needs > a > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "VC"
+            },
+            {
+              "element": "div.need-grid.supporter-needs > a.illustration-card.site-stagger-item > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "01"
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "expectedGutter": 16,
+          "tightEdges": [],
+          "clipped": [],
+          "lowContrast": [
+            {
+              "element": "div.need-grid.supporter-needs > a.illustration-card > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "VC"
+            },
+            {
+              "element": "div.need-grid.supporter-needs > a.illustration-card.site-stagger-item > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "01"
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "expectedGutter": 20,
+          "tightEdges": [],
+          "clipped": [],
+          "lowContrast": [
+            {
+              "element": "div.need-grid.supporter-needs > a > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "VC"
+            },
+            {
+              "element": "div.need-grid.supporter-needs > a.illustration-card.site-stagger-item > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "01"
+            }
+          ]
+        },
+        {
+          "width": 1280,
+          "expectedGutter": 50,
+          "tightEdges": [],
+          "clipped": [],
+          "lowContrast": [
+            {
+              "element": "div.need-grid.supporter-needs > a.illustration-card > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "VC"
+            },
+            {
+              "element": "div.need-grid.supporter-needs > a.illustration-card.site-stagger-item > span",
+              "ratio": 2.47,
+              "color": "rgb(145, 170, 164)",
+              "text": "01"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

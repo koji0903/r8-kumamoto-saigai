@@ -1,6 +1,6 @@
 /* 水の復旧と、統計に表れない水の問題 */
 .water-hero p{max-width:780px}
-.water-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;max-width:1180px;margin:0 auto;background:#e0e4de;border:1px solid #e0e4de;border-radius:6px;overflow:hidden}
+.water-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;width:min(calc(100% - (var(--site-gutter,20px) * 2)),1180px);max-width:1180px;margin:0 auto;background:#e0e4de;border:1px solid #e0e4de;border-radius:6px;overflow:hidden}
 .water-summary-item{background:#fff;padding:18px 20px}
 .water-summary-item span{display:block;font-size:11.5px;color:#6b7671;margin-bottom:4px}
 .water-summary-item b{font-size:27px;font-weight:800;line-height:1.2}
@@ -54,7 +54,7 @@
   .water-invisible,.water-publications{grid-template-columns:1fr}
 }
 @media(max-width:700px){
-  .water-summary{margin:0 16px}
+  .water-summary{margin:0 auto}
   .water-row{grid-template-columns:1fr auto;gap:4px 12px}
   .water-chart{grid-column:1/-1;order:3;height:44px}
   .water-row-state{text-align:right}
@@ -78,6 +78,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
+  width: min(calc(100% - (var(--site-gutter,20px) * 2)), 1180px);
   max-width: 1180px;
   margin: 20px auto 32px;
 }
@@ -122,6 +123,6 @@
 @media (max-width: 700px) {
   .water-key-aspects {
     grid-template-columns: 1fr;
-    margin: 16px 16px 24px;
+    margin: 16px auto 24px;
   }
 }

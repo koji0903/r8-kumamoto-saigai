@@ -59,7 +59,22 @@
       });
     }
   }
-  if(path!=='index.html'&&!document.querySelector('.breadcrumb, .breadcrumb-nav, .site-breadcrumb')){
+  // ページ固有のパンくず（ヒーロー内・ページ上部の独自デザイン）は、位置・見た目・左端が他ページとそろわず、
+  // スマホでは縦書きのように崩れたり、共通パンくずと二重に出たりしていた。
+  // その階層（リンク先と名前）をそのまま使って共通パンくずを作り、元のパンくずは隠す（JSが動かないときは元のまま表示）。
+  const localTrail=path!=='index.html'&&!document.querySelector('.site-breadcrumb')?document.querySelector('main .breadcrumb-nav, main .summary-breadcrumb, main .search-breadcrumb'):null;
+  if(localTrail){
+    const links=[...localTrail.querySelectorAll('a[href]')].map(a=>[a.getAttribute('href'),a.textContent.trim()]).filter(([,label])=>label);
+    const current=(localTrail.querySelector('[aria-current]')||[...localTrail.querySelectorAll('span,li')].filter(el=>!el.querySelector('a')&&el.textContent.trim()&&!/^[>›＞]$/.test(el.textContent.trim())).pop())?.textContent.trim();
+    if(links.length&&current){
+      const crumbs=[...links,['',current]];
+      const breadcrumb=`<nav class="site-breadcrumb" aria-label="パンくずリスト"><ol>${crumbs.map(([href,label],index)=>`<li>${href&&index<crumbs.length-1?`<a href="${href}">${label}</a>`:`<span aria-current="page">${label}</span>`}</li>`).join('')}</ol></nav>`;
+      (document.querySelector('.org-context-bar')||header)?.insertAdjacentHTML('afterend',breadcrumb);
+      localTrail.hidden=true;
+      localTrail.style.display='none';
+    }
+  }
+  if(path!=='index.html'&&!document.querySelector('.breadcrumb, .breadcrumb-nav, .site-breadcrumb, .summary-breadcrumb, .search-breadcrumb')){
     // 災害関連ページ（パンくずに「令和8年熊本地震」を挟む対象）。
     // 以前は同じ内容を手書きの配列で持っていたが、メニュー構成の見直しで定義だけが消え、
     // ここが未定義参照になって全ページのパンくずが出なくなっていた。

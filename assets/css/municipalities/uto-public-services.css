@@ -15,7 +15,7 @@
 .uto-services-hero {
   background: linear-gradient(135deg, #0f4c81 0%, #1e3a8a 60%, #172554 100%);
   color: #ffffff;
-  padding: 48px 20px 42px;
+  padding: 48px var(--site-gutter,20px) 42px;
   border-bottom: 4px solid #38bdf8;
 }
 
@@ -138,7 +138,7 @@
   flex-wrap: wrap;
   gap: 16px;
   font-size: 0.875rem;
-  color: #94a3b8;
+  color: #d5dde8;
   border-top: 1px solid rgba(255, 255, 255, 0.15);
   padding-top: 14px;
 }
@@ -153,7 +153,7 @@
 .uto-services-shell {
   max-width: 1180px;
   margin: -24px auto 0;
-  padding: 0 20px;
+  padding: 0 var(--site-gutter,20px);
   position: relative;
   z-index: 10;
 }
@@ -170,7 +170,7 @@
 
 .summary-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 16px;
 }
 
@@ -1425,7 +1425,7 @@
 
 .nav-links-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 12px;
 }
 
@@ -1479,7 +1479,7 @@
   margin-bottom: 5px;
   padding: 2px 8px;
   background: #b45309;
-  color: #ffffff;
+  color: #ffffff !important; /* .nav-link-card-biz span の茶色指定（!important）に負けて、橙地に茶色の文字になっていた */
   border-radius: 999px;
   font-size: 0.72rem;
   font-weight: 900;
@@ -1763,7 +1763,7 @@
 @media (max-width: 768px) {
   /* ヒーローセクション */
   .uto-services-hero {
-    padding: 32px 14px 28px;
+    padding: 32px var(--site-gutter,16px) 28px;
   }
 
   .uto-services-hero h1 {
@@ -1785,7 +1785,7 @@
 
   /* コンテナシェル */
   .uto-services-shell {
-    padding: 0 10px;
+    padding: 0 var(--site-gutter,16px);
     margin-top: -16px;
   }
 
