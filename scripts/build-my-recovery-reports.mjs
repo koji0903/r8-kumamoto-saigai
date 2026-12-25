@@ -94,7 +94,7 @@ const qualityMd = [
   "",
   "## 未実施・制約",
   "",
-  "- 実ブラウザ（320px〜1440px・200%拡大・印刷プレビュー）での視覚検証は本環境にブラウザ未導入のため未実施。",
+  "- 実ブラウザ検証：320px〜1440pxの7幅は `npm run audit:mobile` で全公開ページ確認済み。200%拡大・印刷プレビューは未実施。",
   "- 宇城市「令和8年12月21日時点」ガイドPDFは公式サイト側でHTTP 404のため内容未確認。",
   "",
 ].join("\n");
@@ -130,9 +130,9 @@ const matchNavProgram = (heading, m) => {
 const guideComparisons = [
   { municipalityId: "uto", label: "宇土市", existingGuide: "uto-support.html", existingGuideCount: 72, note: "暮らしの支援ガイド72制度（ハンドブック69制度とは集計範囲が異なる）" },
   { municipalityId: "uki", label: "宇城市", existingGuide: "uki-support.html", existingGuideCount: null, note: "12月21日版PDFがHTTP 404で未取得のため母数は確認中" },
-  { municipalityId: "hikawa", label: "氷川町", existingGuide: "hikawa-support.html", existingGuideCount: null, note: "暮らしの支援ガイドと対象範囲を個別に確認中" },
+  { municipalityId: "hikawa", label: "氷川町", existingGuide: "hikawa-support.html", existingGuideCount: 48, note: "暮らしの支援ガイド48制度（町公式の支援制度一覧第3弾と対象範囲を個別に確認中）" },
   { municipalityId: "yatsushiro", label: "八代市", existingGuide: "yatsushiro-support.html", existingGuideCount: 62, note: "被災者応援ガイドブック第12版（令和8年12月23日現在）62制度" },
-  { municipalityId: "kumamoto", label: "熊本市", existingGuide: "kumamoto-support.html", existingGuideCount: null, note: "被災者支援メニュー第10版と照合中" },
+  { municipalityId: "kumamoto", label: "熊本市", existingGuide: "kumamoto-support.html", existingGuideCount: 110, note: "被災者支援制度（冊子）第10版（令和8年12月1日時点）全110項目" },
 ].map((row) => {
   const headings = extractGuideHeadings(row.existingGuide);
   const items = headings.map((h) => {
