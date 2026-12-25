@@ -158,8 +158,9 @@ assert.equal(deadlineState(null), 'unknown');
   items.reverse();
   refreshDeadlines(root, new Date('2026-12-26T00:00:00+09:00'));
   assert.deepEqual([...new Set(cards.filter(c => !c.hidden).map(c => c.due))],
-    ['2026-12-28','2027-02-26','2027-02-28']);
-  refreshDeadlines(root, new Date('2027-06-01T00:00:00+09:00'));
+    ['2026-12-28','2027-02-26','2027-03-31']); // 八代市の自費解体の契約期限は2026年12月25日に2/28→8/31へ延長
+  // すべての期限が過ぎた後（最も遅い八代市の自費解体 2027-09-30 の翌日）は空表示になる
+  refreshDeadlines(root, new Date('2027-10-01T00:00:00+09:00'));
   assert.ok(cards.every(c => c.hidden));
   assert.equal(empty.hidden, false);
 }

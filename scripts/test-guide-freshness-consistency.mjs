@@ -52,6 +52,21 @@ assert.ok(ukiDem && ukiDem.procedures.public.deadline === "2027-03-31", "宇城�
 const utoDemHtml = stripTags(read("uto-demolition.html"));
 assert.ok(utoDemHtml.includes("11月27日"), "uto-demolition.html に自費解体契約期限（11月27日）がありません");
 assert.ok(utoDemHtml.includes("平日のみ受付"), "uto-demolition.html に平日のみ受付記載がありません");
+// 八代市：2026年12月25日に申請期限を延長（公費 R9.6.30・自費 R9.9.30・自費の契約 R9.8.31）。市の公費解体ページ・チラシ第2版
+const yatsuDem = demolitionJson.municipalities.find((m) => m.id === "yatsushiro");
+assert.equal(yatsuDem?.procedures.public.deadline, "2027-06-30", "八代市の公費解体期限（R9.6.30）が比較表にありません");
+assert.equal(yatsuDem?.procedures.refund.deadline, "2027-09-30", "八代市の自費解体期限（R9.9.30）が比較表にありません");
+assert.equal(yatsuDem?.procedures.contract.deadline, "2027-08-31", "八代市の自費解体の契約期限（R9.8.31）が比較表にありません");
+const yatsuDemHtml = stripTags(read("yatsushiro-demolition.html"));
+for (const text of ["令和9年6月30日", "令和9年9月30日", "令和9年8月31日", "港町299番地", "様式第4号", "様式第9号"]) {
+  assert.ok(yatsuDemHtml.includes(text), `yatsushiro-demolition.html に「${text}」がありません`);
+}
+for (const stale of ["R9/3/31まで", "R9.3.31", "令和9年2月28日", "新港町1丁目1番地", "9:00〜16:30"]) {
+  assert.ok(!yatsuDemHtml.includes(stale), `yatsushiro-demolition.html に延長前・旧情報「${stale}」が残っています`);
+}
+const yatsuSupportHtml = stripTags(read("yatsushiro-support.html"));
+assert.ok(!yatsuSupportHtml.includes("令和9年2月28日（予定）") && !yatsuSupportHtml.includes("申請期限: 令和9年3月31日。"), "yatsushiro-support.html に解体の旧期限が残っています");
+assert.ok(yatsuSupportHtml.includes("2026年12月25日に延長"), "yatsushiro-support.html に解体期限の延長がありません");
 const ukiDemHtml = stripTags(read("uki-demolition.html"));
 assert.ok(ukiDemHtml.includes("85番地"), "uki-demolition.html に宇城市役所番地85がありません");
 assert.ok(ukiDemHtml.includes("様式第10号") || ukiDemHtml.includes("様式10号"), "uki-demolition.html に様式第10号の記載がありません");
