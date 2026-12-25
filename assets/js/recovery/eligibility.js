@@ -66,7 +66,7 @@ export function getLivingLabel(livingId) {
   return LIVING_LABELS[livingId] || "未選択";
 }
 
-import { getProgressKey, isCompletedOrSkippedStatus, isPostApplicationStatus } from "./progress.js";
+import { getProgressKey, isCompletedOrSkippedStatus, isPostApplicationStatus, normalizeStatus } from "./progress.js";
 import {
   APPLICATION_DEADLINE_TYPES,
   DOCS_OR_COMPLETION_TYPES,
@@ -133,8 +133,18 @@ export function getCautionTier(program) {
 
 /** 固定 status と現在時刻（JST）の期限データを統合して実効状態を返す（申請方法別・次回未定・申請後手続き対応） */
 export function resolveEffectiveStatus(program, deadlines = [], now = new Date(), municipalityId = "") {
+  const baseFlags = {
+    canApplyNew: false,
+    canConsult: program.supportType === "相談" || program.status === "consult",
+    canSubmitAdditionalDocuments: false,
+    canRequestReissue: false,
+    hasActiveApplicationDeadline: false,
+    hasActivePostApplicationDeadline: false,
+  };
+
   if (program.status === "closed") {
     return {
+      ...baseFlags,
       css: "closed",
       label: "受付終了",
       isOpenForNew: false,
@@ -147,6 +157,7 @@ export function resolveEffectiveStatus(program, deadlines = [], now = new Date()
   }
   if (program.status === "checking") {
     return {
+      ...baseFlags,
       css: "checking",
       label: "最新情報を確認中",
       isOpenForNew: false,
@@ -180,14 +191,26 @@ export function resolveEffectiveStatus(program, deadlines = [], now = new Date()
 
   const nextOther = activeOther[0] || null;
   const hasPostApplicationProcedures = activeOther.length > 0;
+  const canRequestReissue = ongoingDls.some((d) => /再発行/.test(`${d.applicationStage || ""}${d.round || ""}${d.title || ""}`));
+  const flags = {
+    canApplyNew: activeApp.length > 0,
+    canConsult: program.supportType === "相談" || program.status === "consult" || ongoingDls.length > 0,
+    canSubmitAdditionalDocuments: activeOther.some((x) => x.dl.deadlineType === "不足書類提出期限"),
+    canRequestReissue,
+    hasActiveApplicationDeadline: activeApp.length > 0,
+    hasActivePostApplicationDeadline: hasPostApplicationProcedures,
+  };
+
   const extraNoteParts = [];
   if (expiredApp.length > 0 && activeApp.length > 0) {
     const exp = expiredApp[expiredApp.length - 1].dl;
     const nxt = activeApp[0].dl;
     const nxtTime = formatDeadlineTime(nxt);
     extraNoteParts.push(`${exp.round || exp.title}の期限は経過しましたが、${nxt.round || nxt.applicationMethod || nxt.title}は ${nxt.date}${nxtTime ? ` ${nxtTime}` : ""} まで受け付けています。`);
+  } else if (expiredApp.length > 0 && activeApp.length === 0 && canRequestReissue) {
+    extraNoteParts.push("新規申請の期限は経過しましたが、証明書の再発行については引き続き窓口へご相談できます。");
   }
-  if (ongoingDls.length > 0) {
+  if (ongoingDls.length > 0 && activeApp.length > 0) {
     extraNoteParts.push(`${ongoingDls.map((d) => d.round || d.title).join("・")}は新規申請期限後も引き続き相談できます。`);
   }
   if (nextOther) {
@@ -197,21 +220,32 @@ export function resolveEffectiveStatus(program, deadlines = [], now = new Date()
 
   const availableProcedures = [
     ...activeApp.map((x) => ({ type: "application", dl: x.dl, ev: x.ev })),
-    ...ongoingDls.map((d) => ({ type: "ongoing", dl: d, ev: { css: "open", label: "随時受付", isActive: true, remainingDays: null } })),
+    ...ongoingDls.map((d) => ({ type: canRequestReissue ? "reissue" : "ongoing", dl: d, ev: { css: "open", label: canRequestReissue ? "再発行可能" : "随時受付", isActive: true, remainingDays: null } })),
   ];
 
   // 新規申請系の期限が登録されており、有効なものがある場合
   if (activeApp.length > 0) {
     const next = activeApp[0];
     if (program.status === "consult" && next.ev.css === "open") {
-      return { css: "consult", label: "事前相談が必要", isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: next, nextOtherDeadline: nextOther, extraNote };
+      return { ...flags, css: "consult", label: "事前相談が必要", isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: next, nextOtherDeadline: nextOther, extraNote };
     }
-    return { css: next.ev.css, label: next.ev.label, isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: next, nextOtherDeadline: nextOther, extraNote };
+    return { ...flags, css: next.ev.css, label: next.ev.label, isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: next, nextOtherDeadline: nextOther, extraNote };
   }
 
-  // 新規申請はすべて経過したが、随時受付（再発行等）が残っている場合
+  // 新規申請はすべて経過したが、再発行・随時受付のみ残っている場合（新規申請可能とは扱わない！）
   if (ongoingDls.length > 0) {
-    return { css: "open", label: "一部受付中（再発行等）", isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote };
+    return {
+      ...flags,
+      canApplyNew: false,
+      css: "upcoming",
+      label: canRequestReissue ? "再発行のみ受付" : "一部受付中",
+      isOpenForNew: false,
+      hasPostApplicationProcedures,
+      availableProcedures,
+      nextAppDeadline: null,
+      nextOtherDeadline: nextOther,
+      extraNote,
+    };
   }
 
   // 過去の募集回が経過し、次回募集が「未定」として登録されている場合
@@ -222,6 +256,7 @@ export function resolveEffectiveStatus(program, deadlines = [], now = new Date()
       ? `${lastRound}の受付期限は経過しました。${nextRound}の申請期限は現在未定です。`
       : `${nextRound}の申請期限は現在未定です。`;
     return {
+      ...flags,
       css: "upcoming",
       label: "次回未定",
       isOpenForNew: false,
@@ -236,46 +271,92 @@ export function resolveEffectiveStatus(program, deadlines = [], now = new Date()
 
   // 新規申請系の期限が登録されているが、すべて経過・終了している場合
   if (evaluatedApp.length > 0) {
-    return { css: "checking", label: "期限経過・延長確認中", isOpenForNew: false, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote };
+    return { ...flags, css: "checking", label: "期限経過・延長確認中", isOpenForNew: false, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote };
   }
 
   // この地域向けの期限が未登録の場合（制度の性質に応じて表示）
   if (program.supportType === "相談") {
-    return { css: "open", label: "相談窓口", isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote, deadlineMissing: true };
+    return { ...flags, canApplyNew: false, css: "open", label: "相談窓口", isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote, deadlineMissing: true };
   }
   if (program.status === "consult") {
-    return { css: "consult", label: "事前相談が必要", isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote, deadlineMissing: true };
+    return { ...flags, css: "consult", label: "事前相談が必要", isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote, deadlineMissing: true };
   }
-  return { css: "unknown", label: "期限未確認", isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote, deadlineMissing: true };
+  return { ...flags, css: "unknown", label: "期限未確認", isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: null, nextOtherDeadline: nextOther, extraNote, deadlineMissing: true };
 }
 
-/** 説明可能な優先順位で「まず確認すること」を最大3件選ぶ（全制度の進捗参照・本日締切・申請後対応） */
+/** 利用者の進捗状態に応じて「次に行うこと」とボタン名称を動的に返す */
+export function resolveNextAction(entry, progressStatus = "未確認") {
+  const st = normalizeStatus(progressStatus);
+  const p = entry.program;
+  const eff = entry.effectiveStatus || {};
+
+  if (st === "手続き完了") {
+    return { text: "完了記録を確認する", buttonLabel: "完了記録を見る", deadline: null };
+  }
+  if (st === "追加書類提出待ち") {
+    const dl = eff.nextOtherDeadline || eff.nextAppDeadline;
+    return {
+      text: "不足書類の提出期限と提出先を確認する",
+      buttonLabel: "不足書類を確認する",
+      deadline: dl,
+    };
+  }
+  if (st === "申請済み") {
+    if (eff.nextOtherDeadline) {
+      return { text: "申請後に必要な追加書類・完了期限を確認する", buttonLabel: "追加書類を確認する", deadline: eff.nextOtherDeadline };
+    }
+    return { text: "担当窓口と申請後の確認事項を見る", buttonLabel: "申請状況を確認する", deadline: null };
+  }
+  if (st === "結果待ち") {
+    return { text: "担当窓口と申請後の確認事項を見る", buttonLabel: "窓口を確認する", deadline: eff.nextOtherDeadline || null };
+  }
+  if (eff.canRequestReissue && !eff.canApplyNew) {
+    return { text: "証明書の再発行・紛失時の手続きを担当窓口で確認する", buttonLabel: "再発行の案内を見る", deadline: null };
+  }
+  if (p.status === "consult") {
+    return { text: "事前予約と申請に必要な書類を確認する", buttonLabel: "必要書類・詳細を見る", deadline: eff.nextAppDeadline || null };
+  }
+  return { text: p.firstStep, buttonLabel: "必要書類・詳細を見る", deadline: eff.nextAppDeadline || null };
+}
+
+/** 説明可能な優先順位で「まず確認すること」を最大3件選ぶ（地域未選択の限定参考を除外・申請後期限を優先比較） */
 export function rankPriorityActions(groups, answers = {}, savedIds = [], progressStatusMap = {}) {
   const muni = answers.municipality || "unknown";
   const doneSet = new Set(Array.isArray(answers.done) ? answers.done : []);
   const savedSet = new Set(savedIds);
   const candidates = [...groups.A, ...groups.B, ...groups.C, ...groups.D, ...groups.F].filter((e) => {
+    // 地域未選択時は、特定自治体限定の参考制度を優先行動に絶対に入れない
+    if (e.isLocalReference) return false;
     const progKey = getProgressKey(muni, e.program.programId, e.program.checklistId || "item");
-    const st = progressStatusMap[progKey] || "未確認";
+    const st = normalizeStatus(progressStatusMap[progKey] || "未確認");
     if (isCompletedOrSkippedStatus(st)) return false;
     if (e.program.programId === "common-risai-certificate" && doneSet.has("risai_received")) return false;
-    // 申請済みで申請後手続き（不足書類提出等）がある場合は新規締切後でも優先行動に残す
+    // 申請済み・追加書類提出待ちで申請後手続きがある場合は新規締切後でも優先行動に残す
     if (isPostApplicationStatus(st) && (e.effectiveStatus.hasPostApplicationProcedures || st === "追加書類提出待ち")) return true;
     return e.effectiveStatus.isOpenForNew;
   });
 
-  const reasonFor = (e) => {
+  const actionInfo = (e) => {
     const progKey = getProgressKey(muni, e.program.programId, e.program.checklistId || "item");
-    const st = progressStatusMap[progKey] || "未確認";
-    if (st === "追加書類提出待ち" || (isPostApplicationStatus(st) && e.effectiveStatus.hasPostApplicationProcedures)) {
-      return "不足書類の提出など申請後の対応が必要";
-    }
-    if (e.nextDeadline && e.nextDeadline.ev.remainingDays === 0) {
-      const t = formatDeadlineTime(e.nextDeadline.dl);
+    const st = normalizeStatus(progressStatusMap[progKey] || "未確認");
+    const nextAct = resolveNextAction(e, st);
+    const activeDl = nextAct.deadline || e.nextDeadline;
+    const rem = activeDl?.ev?.remainingDays ?? null;
+    return { st, nextAct, activeDl, rem };
+  };
+
+  const reasonFor = (e, info) => {
+    if (info.rem === 0) {
+      const t = formatDeadlineTime(info.activeDl?.dl);
       return t ? `本日締切（${t}）` : "本日締切";
     }
-    if (e.nextDeadline && e.nextDeadline.ev.remainingDays !== null && e.nextDeadline.ev.remainingDays <= 30) {
-      return `締切まであと${e.nextDeadline.ev.remainingDays}日`;
+    if (info.st === "追加書類提出待ち" || (isPostApplicationStatus(info.st) && e.effectiveStatus.hasPostApplicationProcedures)) {
+      return info.rem !== null && info.rem <= 30
+        ? `不足書類の提出まであと${info.rem}日`
+        : "不足書類の提出など申請後の対応が必要";
+    }
+    if (info.rem !== null && info.rem <= 30) {
+      return `締切まであと${info.rem}日`;
     }
     if (e.program.status === "consult") return "契約・工事前の確認が必要";
     if (e.program.programId === "common-risai-certificate") return "他の申請に必要な証明書";
@@ -284,12 +365,17 @@ export function rankPriorityActions(groups, answers = {}, savedIds = [], progres
   };
 
   candidates.sort((a, b) => {
-    const remA = a.nextDeadline?.ev?.remainingDays ?? 9999;
-    const remB = b.nextDeadline?.ev?.remainingDays ?? 9999;
+    const ia = actionInfo(a);
+    const ib = actionInfo(b);
+    const remA = ia.rem ?? 9999;
+    const remB = ib.rem ?? 9999;
     const urgentA = remA <= 30 ? 0 : 1;
     const urgentB = remB <= 30 ? 0 : 1;
     if (urgentA !== urgentB) return urgentA - urgentB;
     if (remA !== remB) return remA - remB;
+    const postA = ia.st === "追加書類提出待ち" ? 0 : 1;
+    const postB = ib.st === "追加書類提出待ち" ? 0 : 1;
+    if (postA !== postB) return postA - postB;
     const preA = a.program.programId === "common-risai-certificate" ? 0 : 1;
     const preB = b.program.programId === "common-risai-certificate" ? 0 : 1;
     if (preA !== preB) return preA - preB;
@@ -301,7 +387,10 @@ export function rankPriorityActions(groups, answers = {}, savedIds = [], progres
     return savA - savB;
   });
 
-  return candidates.slice(0, 3).map((e) => ({ ...e, priorityReason: reasonFor(e) }));
+  return candidates.slice(0, 3).map((e) => {
+    const info = actionInfo(e);
+    return { ...e, priorityReason: reasonFor(e, info), nextAction: info.nextAct };
+  });
 }
 
 /** 互換用ラッパー（旧2要素キー） */
@@ -420,7 +509,7 @@ export function matchPrograms(answers, programs, deadlines = [], now = new Date(
       checks.push(effectiveStatus.extraNote);
     }
 
-    const entry = { program: p, reasons, checks, nextDeadline: nextDl, effectiveStatus };
+    const entry = { program: p, reasons, checks, nextDeadline: nextDl, effectiveStatus, isLocalReference: isUnselectedLocal };
 
     if (!effectiveStatus.isOpenForNew && (p.status === "closed" || effectiveStatus.css === "closed")) {
       groups.E.push(entry);

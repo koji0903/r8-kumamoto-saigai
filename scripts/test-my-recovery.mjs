@@ -16,11 +16,14 @@ import {
   deadlineAppliesToMunicipality,
   formatDeadlineTime,
   getCautionTier,
+  resolveNextAction,
 } from "../assets/js/recovery/eligibility.js";
 import {
   getProgressKey,
   migrateChecklistRecords,
   calculateProgress,
+  normalizeStatus,
+  CHECKLIST_STATUSES,
 } from "../assets/js/recovery/progress.js";
 import {
   createInitialState,
@@ -337,6 +340,74 @@ assert.equal(saveState({ ...supInit, persist: true }, fakeStorage).ok, false);
 for (const guideHtml of ["uto-support.html", "uki-support.html", "hikawa-support.html", "yatsushiro-support.html", "kumamoto-support.html", "municipalities.html"]) {
   assert.ok(fs.existsSync(new URL(`../${guideHtml}`, import.meta.url)), `代替導線が存在すること: ${guideHtml}`);
 }
+
+// === 第7次回帰テスト ===
+// 01-03: 地域未選択時に特定自治体限定制度を優先行動に絶対に入れない
+const unknownMuniRes = matchPrograms({ municipality: "unknown", damage: "half", ownership: "owned", needs: ["water"] }, programs, deadlines, "2026-12-25T10:00:00+09:00");
+const unknownPrio = rankPriorityActions(unknownMuniRes.groups, { municipality: "unknown" }, [], {});
+assert.ok(!unknownPrio.some((e) => !e.program.isCommon), "地域未選択時に宇土市・熊本市等の限定制度を優先行動に入れないこと");
+assert.ok(unknownMuniRes.groups.C.some((e) => e.isLocalReference), "地域限定参考フラグが付与されること");
+
+// 04-05: localStorage プロパティ取得自体が SecurityError の環境でも例外を投げない
+const origDesc = Object.getOwnPropertyDescriptor(globalThis, "localStorage");
+let storageAccessed = false;
+Object.defineProperty(globalThis, "localStorage", {
+  configurable: true,
+  get() {
+    storageAccessed = true;
+    const e = new Error("blocked");
+    e.name = "SecurityError";
+    throw e;
+  },
+});
+try {
+  assert.equal(loadSavedState("self"), null, "SecurityError時にnullを返すこと");
+  assert.equal(saveState({ ...createInitialState("self"), persist: true }).ok, false, "SecurityError時にok:falseを返すこと");
+  storageAccessed = false;
+  assert.equal(saveState({ ...createInitialState("supporter"), persist: true }).ok, false);
+  assert.equal(storageAccessed, false, "支援員モードではストレージ取得自体を行わないこと");
+} finally {
+  if (origDesc) Object.defineProperty(globalThis, "localStorage", origDesc);
+  else delete globalThis.localStorage;
+}
+
+// 08-09: 八代市証明書 2027-04-01 は再発行のみ受付（新規申請不可）
+const yApr1 = resolveEffectiveStatus(risaiProg, deadlines, "2027-04-01T10:00:00+09:00", "yatsushiro");
+assert.equal(yApr1.isOpenForNew, false, "4/1に再発行のみを新規申請可能扱いしないこと");
+assert.equal(yApr1.canApplyNew, false);
+assert.equal(yApr1.canRequestReissue, true);
+assert.equal(yApr1.label, "再発行のみ受付");
+
+// 10-12: 熊本市公費解体の状況別 nextAction と 2027-05-30 の最優先表示
+const kumaMay30Groups = matchPrograms({ municipality: "kumamoto", needs: ["demolish", "documents"] }, programs, deadlines, "2027-05-30T10:00:00+09:00").groups;
+const kumaMay30Ranked = rankPriorityActions(kumaMay30Groups, { municipality: "kumamoto" }, [], { [kumaProgKey]: "追加書類提出待ち" });
+assert.equal(kumaMay30Ranked[0].program.programId, "kumamoto-public-demolition", "5/30に追加書類提出待ちの公費解体が最優先に来ること");
+assert.ok(kumaMay30Ranked[0].nextAction.text.includes("不足書類"), "状況に応じた不足書類の行動案内が出ること");
+const kumaEntryDone = { program: kumaDemoProg, effectiveStatus: yApr1 };
+assert.ok(resolveNextAction(kumaEntryDone, "手続き完了").text.includes("完了記録"));
+
+// 13-17: 進捗集計バグ修正（A: 不要+期限30日以内, B: 完了+期限30日以内, C: 確認済み+期限なし）
+const sumBugFix = calculateProgress(
+  [
+    { key: "kA", hasClosingSoon: true },
+    { key: "kB", hasClosingSoon: true },
+    { key: "kC", hasClosingSoon: false },
+  ],
+  { kA: "今回は必要ない", kB: "手続き完了", kC: "確認済み" },
+  { kA: "2026-12-28", kB: "2026-12-29", kC: "2026-12-01" },
+  "2026-12-25"
+);
+assert.equal(sumBugFix.targetCount, 2);
+assert.equal(sumBugFix.completedCount, 1);
+assert.equal(sumBugFix.reviewedCount, 1);
+assert.equal(sumBugFix.unconfirmedCount, 0);
+assert.equal(sumBugFix.closingSoonCount, 0, "不要・完了は締切件数から除外されること");
+assert.equal(sumBugFix.nextConfirmDate, "", "過去日は次回確認日に含めないこと");
+assert.equal(sumBugFix.overdueConfirmCount, 1);
+
+// 18: 状態マスタ統一（「確認した」→「確認済み」）
+assert.equal(normalizeStatus("確認した"), "確認済み");
+assert.deepEqual(CHECKLIST_STATUSES, checklist.statuses, "progress.js と checklist.json の状態マスタが完全一致すること");
 
 // §12: 動的リンク自動検査（全31制度＋全24期限の内部HTML・ハッシュアンカー存在確認）
 const htmlCache = new Map();

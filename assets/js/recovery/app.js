@@ -18,6 +18,7 @@ import {
   getProgressKey,
   calculateProgress,
   isPostApplicationStatus,
+  normalizeStatus,
 } from "./progress.js";
 
 const $ = (sel) => document.querySelector(sel);
@@ -314,13 +315,14 @@ function renderResults() {
   const { groups, totalUnique, contradictions } = matchPrograms(state.answers, data.programs, data.deadlines, now);
   const first3 = rankPriorityActions(groups, state.answers, state.savedProgramIds, state.checklistStatus);
   const allEntries = Object.values(groups).flat();
-  const progressSummary = calculateProgress(buildProgressRows(allEntries, muni), state.checklistStatus, state.checklistNextDates);
+  const progressSummary = calculateProgress(buildProgressRows(allEntries, muni), state.checklistStatus, state.checklistNextDates, now);
   const chkWaiting = progressSummary.consultingCount + progressSummary.preparingCount + progressSummary.appliedCount + progressSummary.waitingCount + progressSummary.actionNeededCount;
   const chkDone = progressSummary.completedCount;
   const chkRemain = progressSummary.unconfirmedCount;
   const closingSoonCount = progressSummary.closingSoonCount;
   const nextConfirmDate = progressSummary.nextConfirmDate;
   const [muniGuideHref, muniGuideLabel] = MUNI_GUIDE_LINKS[muni] || ["municipalities.html", "県内21市町村の総合ガイドを見る"];
+  const isUnselectedMuni = !muni || muni === "unknown";
 
   const sections = [
     ["A", "早めに確認してほしい制度"],
@@ -346,8 +348,9 @@ function renderResults() {
         <div class="mr-stat"><strong>${chkWaiting}</strong><span>相談中・申請中</span></div>
         <div class="mr-stat"><strong>${chkDone}</strong><span>手続き完了</span></div>
       </div>
-      <p class="mr-help" style="margin-bottom:0;">これから確認：<strong>${chkRemain}件</strong> ／ 次回の確認日：<strong>${esc(nextConfirmDate ? formatDateWithWeekday(nextConfirmDate) : "未設定")}</strong></p>
+      <p class="mr-help" style="margin-bottom:0;">確認済み：<strong>${progressSummary.reviewedCount}件</strong> ／ これから確認：<strong>${chkRemain}件</strong> ／ 次回の確認日：<strong>${esc(nextConfirmDate ? formatDateWithWeekday(nextConfirmDate) : "未設定")}</strong>${closingSoonCount === 0 ? "（現在、登録された情報の中に期限が迫っている手続きはありません）" : ""}</p>
     </section>
+    ${isUnselectedMuni ? `<div class="mr-notice"><strong>まず被災した地域を選択してください：</strong>地域が未選択のため、特定自治体の限定制度は優先行動から除外し「地域別参考」に表示しています。<button type="button" class="mr-btn is-secondary" id="mrSelectMuniBtn" style="margin-left:.5rem;">地域を選ぶ</button></div>` : ""}
     <div class="mr-notice">このナビでは、確認済みの主な支援制度をご案内しています。ほかにも利用できる制度がある場合があります。最終的な対象可否・支給決定は各制度の担当機関が行います。<br><a href="${esc(muniGuideHref)}"><strong>${esc(muniGuideLabel)} →</strong></a></div>
     ${contradictions.length ? `<div class="mr-notice"><strong>回答内容の確認：</strong>${esc(contradictions.join(" "))}</div>` : ""}
     ${first3.length ? `
@@ -357,13 +360,14 @@ function renderResults() {
           ${first3.map((e, i) => {
             const p = e.program;
             const isSaved = state.savedProgramIds.includes(p.programId);
+            const act = e.nextAction || { text: p.firstStep, buttonLabel: "必要書類・詳細を見る" };
             return `
               <div style="padding:.875rem;background:#fff;border:1px solid #b9d0ca;border-radius:.625rem;">
                 <div><strong>${i + 1}. ${esc(p.citizenName)}</strong> <span class="mr-type-badge" style="margin-left:.25rem;">${esc(e.priorityReason)}</span></div>
-                <p style="margin:.35rem 0 .5rem;">${esc(p.firstStep)}</p>
+                <p style="margin:.35rem 0 .5rem;">${esc(act.text)}</p>
                 <div class="mr-nav-row" style="margin-top:.25rem;gap:.4rem;">
                   ${p.phone ? `<a class="mr-btn" href="tel:${p.phone.replace(/\D/g, "")}">電話で相談する</a>` : ""}
-                  <a class="mr-btn is-secondary" href="${esc(p.guideUrl)}">必要書類・詳細を見る</a>
+                  <a class="mr-btn is-secondary" href="${esc(p.guideUrl)}">${esc(act.buttonLabel)}</a>
                   <button type="button" class="mr-btn is-secondary" data-go-tab="calendar">期限をカレンダーで確認</button>
                   <button type="button" class="mr-btn is-secondary" data-go-tab="checklist">申請状況を更新する</button>
                   <button type="button" class="mr-btn is-secondary" data-save-prog="${esc(p.programId)}">${isSaved ? "シートから外す" : "相談用シートに追加"}</button>
@@ -393,6 +397,7 @@ function renderResults() {
   host.querySelectorAll("[data-go-tab]").forEach((btn) => {
     btn.addEventListener("click", () => switchTab(btn.dataset.goTab));
   });
+  $("#mrSelectMuniBtn")?.addEventListener("click", () => { state.step = 1; switchTab("guide"); renderGuide(true); });
   $("#mrHomeEdit")?.addEventListener("click", () => { state.step = 1; switchTab("guide"); renderGuide(true); });
   $("#mrBackToGuide")?.addEventListener("click", () => { state.step = 1; switchTab("guide"); renderGuide(true); });
   $("#mrGoChecklist")?.addEventListener("click", () => switchTab("checklist"));
@@ -581,14 +586,29 @@ function renderChecklist() {
   const { groups } = matchPrograms(state.answers, data.programs, data.deadlines, now);
   const allCandidates = Object.values(groups).flat();
   const rows = buildProgressRows(allCandidates, muni);
-  const summary = calculateProgress(rows, state.checklistStatus, state.checklistNextDates);
-  const legacyCount = Object.keys(state.legacyChecklistRecords || {}).length;
+  const summary = calculateProgress(rows, state.checklistStatus, state.checklistNextDates, now);
+  const legacyEntries = Object.entries(state.legacyChecklistRecords || {});
+  const legacyHtml = legacyEntries.length > 0 ? `
+    <div class="mr-notice">
+      <strong>以前の形式の進捗記録が ${legacyEntries.length}件 あります</strong>（誤った自動コピーを防ぐため別枠で保持しています）。引き継ぎたい制度を選んで移行できます。
+      <div style="display:grid;gap:.5rem;margin-top:.5rem;">
+        ${legacyEntries.map(([oldKey, rec]) => `
+          <div style="display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;">
+            <span>旧記録 <code>${esc(oldKey)}</code>：${esc(normalizeStatus(rec.status || "未確認"))}${rec.nextDate ? `（確認日 ${esc(rec.nextDate)}）` : ""}</span>
+            <select data-legacy-target="${esc(oldKey)}" style="min-height:2.5rem;">
+              <option value="">移行先の制度を選択</option>
+              ${rows.map((r) => `<option value="${esc(r.key)}">${esc(r.program.citizenName)}</option>`).join("")}
+            </select>
+            <button type="button" class="mr-btn is-secondary" data-legacy-apply="${esc(oldKey)}">この制度へ引き継ぐ</button>
+          </div>`).join("")}
+      </div>
+    </div>` : "";
 
   host.innerHTML = `
     <div class="mr-card">
       <h2 style="margin-top:0;">手続き別チェックリスト：${esc(getMunicipalityLabel(muni))}（確認対象：${summary.targetCount}件）</h2>
-      <p class="mr-help">手続きの確認状況です（生活再建の達成度ではありません）。完了：<strong>${summary.completedCount}件</strong> ／ 相談・準備中：<strong>${summary.consultingCount + summary.preparingCount}件</strong> ／ 申請済み・結果待ち：<strong>${summary.appliedCount + summary.waitingCount + summary.actionNeededCount}件</strong> ／ これから確認：<strong>${summary.unconfirmedCount}件</strong>（各制度ごとに独立管理・メモは保存されません）</p>
-      ${legacyCount > 0 ? `<div class="mr-notice">以前の形式の進捗記録が <strong>${legacyCount}件</strong> 保存されています。誤った自動コピーを防ぐため別枠で保持していますので、必要に応じて各制度の状態を選び直してください。</div>` : ""}
+      <p class="mr-help">手続きの確認状況です（生活再建の達成度ではありません）。完了：<strong>${summary.completedCount}件</strong> ／ 確認済み：<strong>${summary.reviewedCount}件</strong> ／ 相談・準備中：<strong>${summary.consultingCount + summary.preparingCount}件</strong> ／ 申請済み・結果待ち：<strong>${summary.appliedCount + summary.waitingCount + summary.actionNeededCount}件</strong> ／ 未確認：<strong>${summary.unconfirmedCount}件</strong>（各制度ごとに独立管理・メモは保存されません）</p>
+      ${legacyHtml}
       ${rows.map(({ key, program: p, entry: e }) => {
         const cur = state.checklistStatus[key] || "未確認";
         const nextDate = (state.checklistNextDates && state.checklistNextDates[key]) || "";
@@ -615,6 +635,21 @@ function renderChecklist() {
           </div>`;
       }).join("")}
     </div>`;
+
+  host.querySelectorAll("[data-legacy-apply]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const oldKey = btn.dataset.legacyApply;
+      const sel = host.querySelector(`[data-legacy-target="${oldKey}"]`);
+      const targetKey = sel ? sel.value : "";
+      if (!targetKey) { window.alert("移行先の制度を選択してください。"); return; }
+      const rec = state.legacyChecklistRecords[oldKey];
+      if (rec?.status) state.checklistStatus[targetKey] = normalizeStatus(rec.status);
+      if (rec?.nextDate) state.checklistNextDates[targetKey] = rec.nextDate;
+      delete state.legacyChecklistRecords[oldKey];
+      persistIfAllowed();
+      renderChecklist();
+    });
+  });
 
   host.querySelectorAll("[data-chk]").forEach((sel) => {
     sel.addEventListener("change", () => {
