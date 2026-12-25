@@ -1,31 +1,58 @@
-// わたしの生活再建ナビ：制度別チェックリスト進捗管理・安全な旧データ移行・共通集計モジュール
+// わたしの生活再建ナビ：制度別チェックリスト進捗管理・状態マスタ正本・安全な旧データ移行・共通集計モジュール
 // 進捗キー形式: `${municipalityId}::${programId}::${checklistItemId}`
-// これにより同じ自治体内の複数制度（例：給水支援／水質検査／井戸修理）が同一進捗を共有しない。
 
-export const CHECKLIST_STATUSES = [
-  "未確認",
-  "確認済み",
-  "相談中",
-  "書類準備中",
-  "申請済み",
-  "追加書類提出待ち",
-  "結果待ち",
-  "手続き完了",
-  "今回は必要ない",
-  "あとで確認",
+export const PROGRESS_STATES = [
+  { id: "unchecked", label: "未確認" },
+  { id: "reviewed", label: "確認済み" },
+  { id: "consulting", label: "相談中" },
+  { id: "preparing", label: "書類準備中" },
+  { id: "applied", label: "申請済み" },
+  { id: "additional_documents", label: "追加書類提出待ち" },
+  { id: "waiting", label: "結果待ち" },
+  { id: "completed", label: "手続き完了" },
+  { id: "skipped", label: "今回は必要ない" },
+  { id: "later", label: "あとで確認" },
 ];
 
-/** 制度単位の進捗キーを生成 */
-export function getProgressKey(muniId, programId, checklistItemId) {
+export const CHECKLIST_STATUSES = PROGRESS_STATES.map((s) => s.label);
+
+const STATUS_ALIASES = new Map([
+  ["確認した", "確認済み"],
+  ["unchecked", "未確認"],
+  ["reviewed", "確認済み"],
+  ["consulting", "相談中"],
+  ["preparing", "書類準備中"],
+  ["applied", "申請済み"],
+  ["additional_documents", "追加書類提出待ち"],
+  ["waiting", "結果待ち"],
+  ["completed", "手続き完了"],
+  ["skipped", "今回は必要ない"],
+  ["later", "あとで確認"],
+]);
+
+const VALID_LABELS = new Set(CHECKLIST_STATUSES);
+
+/** 旧表記（「確認した」等）や内部IDを正本の日本語ラベルへ安全に正規化する */
+export function normalizeStatus(raw) {
+  if (!raw || typeof raw !== "string") return "未確認";
+  if (STATUS_ALIASES.has(raw)) return STATUS_ALIASES.get(raw);
+  if (VALID_LABELS.has(raw)) return raw;
+  return "未確認";
+}
+
+/** 制度単位の進捗キーを生成（procedureId を渡す場合は4要素キーも対応） */
+export function getProgressKey(muniId, programId, checklistItemId, procedureId = "") {
   const m = muniId && muniId !== "unknown" ? muniId : "common";
   const p = programId || "general";
   const c = checklistItemId || "item";
-  return `${m}::${p}::${c}`;
+  return procedureId ? `${m}::${p}::${c}::${procedureId}` : `${m}::${p}::${c}`;
 }
 
-/** 3要素キーかどうかを判定 */
+/** 新形式キー（3要素または4要素）かどうかを判定 */
 export function isV3ProgressKey(key) {
-  return typeof key === "string" && key.split("::").length === 3;
+  if (typeof key !== "string") return false;
+  const parts = key.split("::");
+  return parts.length === 3 || parts.length === 4;
 }
 
 /**
@@ -38,10 +65,11 @@ export function migrateChecklistRecords(rawStatus = {}, rawNextDates = {}, exist
   const legacyChecklistRecords = { ...(existingLegacy && typeof existingLegacy === "object" ? existingLegacy : {}) };
 
   for (const [k, v] of Object.entries(rawStatus || {})) {
+    const normalized = normalizeStatus(v);
     if (isV3ProgressKey(k)) {
-      checklistStatus[k] = v;
-    } else if (v && v !== "未確認") {
-      legacyChecklistRecords[k] = { ...(legacyChecklistRecords[k] || {}), status: v };
+      checklistStatus[k] = normalized;
+    } else if (v && normalized !== "未確認") {
+      legacyChecklistRecords[k] = { ...(legacyChecklistRecords[k] || {}), status: normalized };
     }
   }
   for (const [k, v] of Object.entries(rawNextDates || {})) {
@@ -55,27 +83,42 @@ export function migrateChecklistRecords(rawStatus = {}, rawNextDates = {}, exist
   return { checklistStatus, checklistNextDates, legacyChecklistRecords };
 }
 
-/** ステータスが完了・不要扱い（優先行動から外す対象）か */
+/** ステータスが完了・不要扱い（優先行動・締切件数・確認日から外す対象）か */
 export function isCompletedOrSkippedStatus(status) {
-  return status === "手続き完了" || status === "今回は必要ない";
+  const n = normalizeStatus(status);
+  return n === "手続き完了" || n === "今回は必要ない";
 }
 
 /** ステータスが申請済み以降（申請後支援を表示すべき対象）か */
 export function isPostApplicationStatus(status) {
-  return status === "申請済み" || status === "追加書類提出待ち" || status === "結果待ち" || status === "手続き完了";
+  const n = normalizeStatus(status);
+  return n === "申請済み" || n === "追加書類提出待ち" || n === "結果待ち" || n === "手続き完了";
+}
+
+function getTodayJstYmd(now = new Date()) {
+  if (typeof now === "string" && /^\d{4}-\d{2}-\d{2}$/.test(now)) return now;
+  const date = now instanceof Date ? now : new Date(now);
+  const parts = new Intl.DateTimeFormat("ja-JP", {
+    timeZone: "Asia/Tokyo",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).formatToParts(date);
+  const get = (t) => parts.find((p) => p.type === t)?.value;
+  return `${get("year")}-${get("month")}-${get("day")}`;
 }
 
 /**
  * ホーム・チェックリスト・相談用シート・印刷プレビューで完全共通利用する進捗集計。
- * @param {Array<{key:string, completeOnApplied?:boolean, hasClosingSoon?:boolean}>} rows
- * @param {Record<string,string>} statusMap
- * @param {Record<string,string>} nextDatesMap
+ * 完了済み・不要の項目は締切件数および次回確認日から確実に除外し、過去日は次回確認日にしない。
  */
-export function calculateProgress(rows, statusMap = {}, nextDatesMap = {}) {
+export function calculateProgress(rows, statusMap = {}, nextDatesMap = {}, now = new Date()) {
+  const todayYmd = getTodayJstYmd(now);
   const summary = {
     totalRows: 0,
     targetCount: 0,
     completedCount: 0,
+    reviewedCount: 0,
     consultingCount: 0,
     preparingCount: 0,
     appliedCount: 0,
@@ -85,41 +128,46 @@ export function calculateProgress(rows, statusMap = {}, nextDatesMap = {}) {
     skippedCount: 0,
     closingSoonCount: 0,
     nextConfirmDate: "",
+    overdueConfirmCount: 0,
   };
 
-  const confirmDates = [];
+  const futureConfirmDates = [];
 
   for (const row of rows) {
     summary.totalRows++;
-    const st = statusMap[row.key] || "未確認";
-    const dt = nextDatesMap[row.key] || "";
-    if (dt) confirmDates.push(dt);
-    if (row.hasClosingSoon) summary.closingSoonCount++;
+    const st = normalizeStatus(statusMap[row.key] || "未確認");
 
+    // 今回は必要ない：母数・締切件数・確認日からすべて除外
     if (st === "今回は必要ない") {
       summary.skippedCount++;
       continue;
     }
 
     summary.targetCount++;
-    if (st === "手続き完了" || (row.completeOnApplied && st === "申請済み")) {
+    const isComplete = st === "手続き完了" || (row.completeOnApplied && st === "申請済み");
+    if (isComplete) {
       summary.completedCount++;
-    } else if (st === "相談中") {
-      summary.consultingCount++;
-    } else if (st === "書類準備中") {
-      summary.preparingCount++;
-    } else if (st === "申請済み") {
-      summary.appliedCount++;
-    } else if (st === "追加書類提出待ち") {
-      summary.actionNeededCount++;
-    } else if (st === "結果待ち") {
-      summary.waitingCount++;
-    } else {
-      summary.unconfirmedCount++;
+      continue; // 完了済み：締切件数・確認日候補から除外
     }
+
+    // 未完了・不要でない対象のみ締切件数と次回確認日を集計
+    if (row.hasClosingSoon) summary.closingSoonCount++;
+    const dt = nextDatesMap[row.key] || "";
+    if (dt && /^\d{4}-\d{2}-\d{2}$/.test(dt)) {
+      if (dt < todayYmd) summary.overdueConfirmCount++;
+      else futureConfirmDates.push(dt);
+    }
+
+    if (st === "確認済み") summary.reviewedCount++;
+    else if (st === "相談中") summary.consultingCount++;
+    else if (st === "書類準備中") summary.preparingCount++;
+    else if (st === "申請済み") summary.appliedCount++;
+    else if (st === "追加書類提出待ち") summary.actionNeededCount++;
+    else if (st === "結果待ち") summary.waitingCount++;
+    else summary.unconfirmedCount++;
   }
 
-  confirmDates.sort();
-  summary.nextConfirmDate = confirmDates[0] || "";
+  futureConfirmDates.sort();
+  summary.nextConfirmDate = futureConfirmDates[0] || "";
   return summary;
 }

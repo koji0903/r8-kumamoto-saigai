@@ -7,6 +7,15 @@ window.HOME_TOPICS = {
       "date": "2026-12-25",
       "category": "わたしの生活再建ナビ",
       "badge": "重要修正",
+      "title": "わたしの生活再建ナビ：地域未選択時の誤案内防止・保存拒否環境対応・状況別行動案内に改善",
+      "url": "my-recovery.html",
+      "targetPage": "my-recovery.html",
+      "description": "地域未選択時に限定制度が優先行動へ出る不具合、localStorageアクセス拒否時の例外、八代市証明書の再発行のみ受付判定、進捗集計の完了・不要・確認済み・過去日除外、旧記録の手動移行UIを修正しました。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "わたしの生活再建ナビ",
+      "badge": "重要修正",
       "title": "わたしの生活再建ナビ：八代市証明書の申請方法別期限・申請後支援・制度別進捗管理に対応",
       "url": "my-recovery.html",
       "targetPage": "my-recovery.html",
@@ -84,15 +93,6 @@ window.HOME_TOPICS = {
       "url": "kumamoto-support.html#money",
       "targetPage": "kumamoto-support.html",
       "description": "緊急小口資金の災害特例貸付が2026年10月30日で終了済みであることを明記し、通常貸付と区別。第10版で掲載終了した無料入浴サービスの404リンクを現行公式ページへ修正しました。"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "宇土市",
-      "badge": "募集",
-      "title": "宇土市の建設型応急住宅、第4回募集は1月8日必着",
-      "url": "temporary-housing.html#uto-application-4",
-      "targetPage": "temporary-housing.html",
-      "description": "浦田1戸・高柳4戸の計5戸。年内は12月28日まで、年始は1月4日から8日まで。申請書と必要書類を市役所2階の都市整備課へ持参してください。"
     }
   ],
   "municipalityUpdates": [

@@ -1,6 +1,6 @@
 // わたしの生活再建ナビ：プライバシー優先・モード分離型保存管理
-// ・本人モード（self）と家族モード（family）は別キーで保存し、混ざらないようにする
-// ・支援員モード（supporter）は完全にメモリ内のみで動作し、既存の本人・家族保存データを絶対に削除・変更しない
+// ・localStorage プロパティ取得自体が SecurityError になる環境でも例外を投げない
+// ・支援員モード（supporter）および persist=false ではストレージへ一切アクセスしない
 // ・自由記述メモは永続保存しない
 
 import { migrateChecklistRecords } from "./progress.js";
@@ -9,6 +9,20 @@ export const STORAGE_KEYS = {
   self: "yokatai_my_recovery_self_v2",
   family: "yokatai_my_recovery_family_v2",
 };
+
+const HAS_EXPLICIT = Symbol("no-explicit-storage");
+
+/** localStorage アクセス自体を try/catch で保護する共通ヘルパー */
+export function resolveStorage(explicitStorage = HAS_EXPLICIT) {
+  if (explicitStorage !== HAS_EXPLICIT) return explicitStorage || null;
+  try {
+    if (typeof window !== "undefined" && window.localStorage) return window.localStorage;
+    if (typeof localStorage !== "undefined") return localStorage;
+    return null;
+  } catch {
+    return null;
+  }
+}
 
 export function createInitialState(mode = "self") {
   return {
@@ -35,10 +49,12 @@ export function createInitialState(mode = "self") {
   };
 }
 
-export function loadSavedState(mode = "self", storage = typeof localStorage !== "undefined" ? localStorage : null) {
-  if (mode === "supporter" || !storage) return null;
+export function loadSavedState(mode = "self", explicitStorage = HAS_EXPLICIT) {
+  if (mode === "supporter") return null;
   const key = STORAGE_KEYS[mode];
   if (!key) return null;
+  const storage = resolveStorage(explicitStorage);
+  if (!storage) return null;
   try {
     const raw = storage.getItem(key);
     if (!raw) return null;
@@ -69,13 +85,14 @@ export function loadSavedState(mode = "self", storage = typeof localStorage !== 
   }
 }
 
-export function saveState(state, storage = typeof localStorage !== "undefined" ? localStorage : null) {
+export function saveState(state, explicitStorage = HAS_EXPLICIT) {
   if (!state || state.mode === "supporter" || !state.persist) {
     return { ok: false, reason: "disabled" };
   }
-  if (!storage) return { ok: false, reason: "unavailable" };
   const key = STORAGE_KEYS[state.mode];
   if (!key) return { ok: false, reason: "invalid-mode" };
+  const storage = resolveStorage(explicitStorage);
+  if (!storage) return { ok: false, reason: "unavailable" };
   try {
     const payload = {
       schemaVersion: 3,
@@ -95,13 +112,16 @@ export function saveState(state, storage = typeof localStorage !== "undefined" ?
   }
 }
 
-export function clearSavedState(mode = "self", storage = typeof localStorage !== "undefined" ? localStorage : null) {
-  if (mode === "supporter" || !storage) return;
+export function clearSavedState(mode = "self", explicitStorage = HAS_EXPLICIT) {
+  if (mode === "supporter") return { ok: false, reason: "disabled" };
   const key = STORAGE_KEYS[mode];
-  if (!key) return;
+  if (!key) return { ok: false, reason: "invalid-mode" };
+  const storage = resolveStorage(explicitStorage);
+  if (!storage) return { ok: false, reason: "unavailable" };
   try {
     storage.removeItem(key);
+    return { ok: true };
   } catch {
-    // プライベートブラウジング等で拒否されても正常終了
+    return { ok: false, reason: "blocked" };
   }
 }
