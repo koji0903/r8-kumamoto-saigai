@@ -242,6 +242,16 @@ assert.match(html.match(/id="card-repair"[\s\S]*?<\/article>/)?.[0] || "", /住�
   assert.equal(cell("well-septic", "uto").lastDay, "2027-07-27");
   assert.equal(cell("disaster-loan", "uki").lastDay, "2027-02-01");
   assert.equal(cell("medical-exemption", "uki").lastDay, "2027-02-28");
+  // 八代市の建設型は第5次募集（12/25締切）の後も、4団地の随時募集（市公式 kiji00327540、12月17日更新）が続く。
+  // 第5次の締切を最終日にすると、12/26に「受付終了」と誤表示される。
+  const yatsuHousing = cell("const-housing", "yatsushiro");
+  assert.equal(yatsuHousing.lastDay, undefined, "八代市の建設型は随時募集中のため最終日を設定しない");
+  assert.ok(yatsuHousing.desc.includes("随時募集") && yatsuHousing.link.includes("kiji00327540"), "八代市の建設型：随時募集の案内");
+  for (const file of ["temporary-housing.html", "yatsushiro-support.html"]) {
+    const page = fs.readFileSync(path.join(root, file), "utf8");
+    assert.ok(page.includes("kiji00327540") && page.includes("随時募集"), `${file}: 八代市の建設型の随時募集`);
+    assert.ok(!page.includes("kiji00327522"), `${file}: 削除済みの第5次募集ページ（404）へのリンクが残っています`);
+  }
 }
 
 console.log("5市町 災害支援制度まとめ・比較ページ検査（5市町・全20制度・5ステータス・特設リンク・SEO・窓口・精査データ整合性・受付終了表示・電話相談の入口・年末年始の休み・最終日の翌日に受付終了）: すべて合格");
