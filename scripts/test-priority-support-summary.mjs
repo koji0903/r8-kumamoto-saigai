@@ -265,6 +265,10 @@ assert.match(html.match(/id="card-repair"[\s\S]*?<\/article>/)?.[0] || "", /住�
     assert.ok(hikawa.includes("すぱーく竜北 北側駐車場") && hikawa.includes("JA吉野選果場 北側駐車場"), "氷川町ガイド：現在の応急給水栓の場所");
     assert.doesNotMatch(hikawa, /竜北野菜集荷所|最終受付は終了15分前|使用料の減免等は検討中/, "氷川町ガイド：終了・変更された発災直後の案内が残っています");
     assert.ok(hikawa.includes("12月17日で終了しました") && hikawa.includes("受付 10:00〜16:00（水・日・祝を除く）"), "氷川町ガイド：中学校の入浴終了と軽トラ貸出の受付時間");
+    // 発災直後の支援（学校での物資配布・母子避難所など）は、過去の支援状況の記録として残す（削除しない）
+    for (const record of ["母子避難所", "一時保育", "ペットと入れる避難所", "竜北西部小学校", "発災直後に町が行った支援の記録"]) {
+      assert.ok(hikawa.includes(record), `氷川町ガイド：発災直後の支援の記録（${record}）が消えています`);
+    }
     const desk = hikawa.match(/<p class="hk-service-lead" id="desk-schedule">[\s\S]*?<\/p>/)?.[0] || "";
     assert.ok(desk.includes("1月5日（火）から") && desk.includes("役場2階"), "氷川町ガイド：年明けの窓口開設日");
   }

@@ -1,12 +1,12 @@
 # よか隊ネット熊本公式サイト 全ページ品質監査レポート
 
-- 生成日時: 2026-12-24T21:53:39.177Z
+- 生成日時: 2026-12-25T16:19:04.376Z
 - ルート直下HTML総数: **85件**
 - sitemap.xml 掲載数: **82件**
 - sitemap.html 掲載数: **82件**
 - サイトマップHTML未掲載の公開ページ: **0件**
-- リンク切れ検出ページ: **1件**
-- 公式資料版差異・PDF404検出ページ: **2件**
+- リンク切れ検出ページ: **0件**
+- 公式資料版差異・PDF404検出ページ: **1件**
 - 静的アクセシビリティ課題検出ページ: **0件**
 - ホームから到達不能（静的＋共通メニュー）: **0件**
 
@@ -14,9 +14,7 @@
 
 | ファイル | 自治体 | 優先度 | 検出内容 |
 |---|---|---|---|
-| kumamoto-living-support.html | 熊本市 | P0 | リンク切れ: https://www.city.kumamoto.jp/kiji00372200/index.html |
-| uki-support.html | 宇城市 | P0 | document-gone: [404] https://www.city.uki.kumamoto.jp/resource.php?e=cff674c1324dd97934a6b9673ad2855338b3d94eb7afdb1b382456f0545d11ef7c615902eccb54c0199afa4ee04400f3 / edition-bumped: 公式ページのリンク名に「各種制度の概要（令和8年12月14日時点）」が見当たりません。公式に出ている版・基準日: 令和8年熊本地震被災者支援に関する各種制度の概要（令和8年12月21日時点） / 令和８年熊本地震被災者支援制度等一覧（令和8年12月21日時点） |
-| yatsushiro-support.html | 八代市 | P0 | document-gone: [404] https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_163341_up_oheqbe0a.pdf / edition-bumped: 公式ページのリンク名に「第１１版」が見当たりません。公式に出ている版・基準日: （早見表）被災者支援に関する各種制度（12月23日現在）（PDF：640.8キロバイト） / 令和８年熊本地震【被災者応援ガイドブック第１２版】～生活再建に向けた支援制度のご案内～（１２月２３日現在）（PDF：2.26メガバイト） |
+| uki-support.html | 宇城市 | P0 | document-gone: [404] https://www.city.uki.kumamoto.jp/resource.php?e=83481ba4fc6d6d2ba6eb69f5a7a462bfaa656f95e0c5f3e6b6432d9967bf629ebc1be22eab085dc4d4732916ac85c408 / edition-bumped: 公式ページのリンク名に「各種制度の概要（令和8年12月14日時点）」が見当たりません。公式に出ている版・基準日: 令和8年熊本地震被災者支援に関する各種制度の概要（令和8年12月21日時点） / 令和８年熊本地震被災者支援制度等一覧（令和8年12月21日時点） |
 
 ## 2. sitemap.html 未掲載の公開ページ
 
@@ -26,13 +24,13 @@
 
 - なし
 
-## 4. 監視キュー未解決トリアージ（計165件 → 実ソース7件）
+## 4. 監視キュー未解決トリアージ（計168件 → 実ソース7件）
 
 | 件数 | リスク | sourceId | 資料名 |
 |---:|:---:|---|---|
-| 80 | low | `source_uto_support_application_index_r8_earthquake` | 支援・申請 |
-| 39 | high | `source_uto_housing_consultation_desk_r8_earthquake` | 令和8年熊本地震被害に関する「すまいの相談窓口」の開設について |
-| 28 | high | `source_uto_emergency_housing_repair_page_r8_earthquake` | 災害救助法に基づく被災住宅の応急修理制度について |
+| 81 | low | `source_uto_support_application_index_r8_earthquake` | 支援・申請 |
+| 40 | high | `source_uto_housing_consultation_desk_r8_earthquake` | 令和8年熊本地震被害に関する「すまいの相談窓口」の開設について |
+| 29 | high | `source_uto_emergency_housing_repair_page_r8_earthquake` | 災害救助法に基づく被災住宅の応急修理制度について |
 | 8 | high | `source_kumamoto_emergency_housing_repair_page` | 【令和8年熊本地震】被災した住宅の応急修理について |
 | 8 | low | `source_cabinet_notifications_r8_kumamoto_earthquake` | 内閣府防災担当からの各都道府県等への通知等 |
 | 1 | high | `source_hikawa_support_programs_20260820` | 令和8年熊本地震で被災された方に対する支援制度について（氷川町） |
@@ -68,7 +66,7 @@
 | join.html | よか隊ネットについて | 熊本県全域・複数自治体 | 1 | ○ | ○ | ○ | P3 | 正常 |
 | kashima-safetynet4.html | 地域から探す | 嘉島町 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | kumamoto-demolition.html | 地域から探す | 熊本市 | 2 | ○ | ○ | ○ | P3 | 正常 |
-| kumamoto-living-support.html | 地域から探す | 熊本市 | 2 | ○ | ○ | ○ | P0 | 要確認（監視スナップショット検知） |
+| kumamoto-living-support.html | 地域から探す | 熊本市 | 1 | ○ | ○ | ○ | P3 | 正常 |
 | kumamoto-saishuppatsu.html | 地域から探す | 熊本市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | kumamoto-support.html | 地域から探す | 熊本市 | 1 | ○ | ○ | ○ | P3 | 正常 |
 | meetings.html | 活動・記録を見る | 熊本県全域・複数自治体 | 1 | ○ | ○ | ○ | P3 | 正常 |
@@ -102,13 +100,13 @@
 | uki-consultation.html | 地域から探す | 宇城市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | uki-demolition.html | 地域から探す | 宇城市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | uki-einou-saikai.html | 地域から探す | 宇城市 | 2 | ○ | ○ | ○ | P3 | 正常 |
-| uki-living-support.html | 地域から探す | 宇城市 | 2 | ○ | ○ | ○ | P3 | 正常 |
+| uki-living-support.html | 地域から探す | 宇城市 | 1 | ○ | ○ | ○ | P3 | 正常 |
 | uki-public-services.html | 地域から探す | 宇城市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | uki-support.html | 地域から探す | 宇城市 | 1 | ○ | ○ | ○ | P0 | 要確認（監視スナップショット検知） |
-| uto-bulletin.html | 地域から探す | 宇土市 | 1 | ○ | ○ | ○ | P3 | 正常 |
+| uto-bulletin.html | 地域から探す | 宇土市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | uto-demolition.html | 地域から探す | 宇土市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | uto-fukko-hq.html | 地域から探す | 宇土市 | 2 | ○ | ○ | ○ | P3 | 正常 |
-| uto-handbook.html | 地域から探す | 宇土市 | 2 | ○ | ○ | ○ | P3 | 正常 |
+| uto-handbook.html | 地域から探す | 宇土市 | 1 | ○ | ○ | ○ | P3 | 正常 |
 | uto-hazard-map.html | 地域から探す | 宇土市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | uto-housing.html | 地域から探す | 宇土市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | uto-interest-subsidy.html | 地域から探す | 宇土市 | 2 | ○ | ○ | ○ | P3 | 正常 |
@@ -119,11 +117,11 @@
 | uto-support.html | 地域から探す | 宇土市 | 1 | ○ | ○ | ○ | P3 | 正常 |
 | uto-waste.html | 地域から探す | 宇土市 | 1 | ○ | ○ | ○ | P3 | 正常 |
 | volunteer-centers.html | 支援・協力したい | 熊本県全域・複数自治体 | 1 | ○ | ○ | ○ | P3 | 正常 |
-| yatsushiro-demolition.html | 地域から探す | 八代市 | 2 | ○ | ○ | ○ | P3 | 正常 |
+| yatsushiro-demolition.html | 地域から探す | 八代市 | 1 | ○ | ○ | ○ | P3 | 正常 |
 | yatsushiro-living-support.html | 地域から探す | 八代市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | yatsushiro-loan.html | 地域から探す | 八代市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | yatsushiro-public-services.html | 地域から探す | 八代市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | yatsushiro-rebuild.html | 地域から探す | 八代市 | 2 | ○ | ○ | ○ | P3 | 正常 |
 | yatsushiro-safetynet4.html | 地域から探す | 八代市 | 2 | ○ | ○ | ○ | P3 | 正常 |
-| yatsushiro-support.html | 地域から探す | 八代市 | 1 | ○ | ○ | ○ | P0 | 要確認（監視スナップショット検知） |
-| yatsushiro-well-repair.html | 地域から探す | 八代市 | 2 | ○ | ○ | ○ | P3 | 正常 |
+| yatsushiro-support.html | 地域から探す | 八代市 | 1 | ○ | ○ | ○ | P3 | 正常 |
+| yatsushiro-well-repair.html | 地域から探す | 八代市 | 1 | ○ | ○ | ○ | P3 | 正常 |

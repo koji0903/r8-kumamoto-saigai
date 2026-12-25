@@ -143,6 +143,34 @@ assert.ok(!yatsushiroLivingHtml.includes("全58制度の対象・金額・期限
 const kumamotoSupportHtml = stripTags(read("kumamoto-support.html"));
 assert.ok(kumamotoSupportHtml.includes("令和9年（2027年）3月31日"), "kumamoto-support.html にり災証明書延長期限（令和9年3月31日）がありません");
 assert.ok(kumamotoSupportHtml.includes("令和9年（2027年）5月31日"), "kumamoto-support.html に災害援護資金延長期限（令和9年5月31日）がありません");
+{
+  // 第10版（令和8年12月1日時点）の目次は7章・110項目。旧版（第6版・95項目）の件数やページ番号を残さない。
+  const raw = read("kumamoto-support.html");
+  assert.ok(!/全95|95制度|95支援|<strong>95<\/strong>|<strong>145<\/strong>/.test(raw), "kumamoto-support.html に第6版の件数（95項目・145ページ）が残っています");
+  assert.ok(raw.includes("全110項目") && raw.includes("<strong>110</strong>"), "kumamoto-support.html に第10版の項目数（110項目）がありません");
+  const catalog = raw.match(/<div class="kms-catalog-grid">[\s\S]*?<\/div>\s*<aside class="kms-ended">/)?.[0] || "";
+  const counts = [...catalog.matchAll(/<header><span>(\d\d)<\/span><div><small>(\d+)項目<\/small>/g)].map(m => Number(m[2]));
+  assert.deepEqual(counts, [4, 6, 16, 24, 45, 11, 4], "kumamoto-support.html の支援メニュー地図の章別件数が第10版の目次と一致しません");
+  // 冊子のページへのリンクは公式PDFを指す（案内ページに #page= を付けても該当ページは開かない）。
+  // ページ番号は第10版の印字ページ＋6（表紙・目次）＝PDFのページ。
+  const pdf = "https://www.city.kumamoto.jp/kiji00372110/3_72110_up_o12iqerb.pdf";
+  assert.ok(!raw.includes("kiji00372110/#page="), "kumamoto-support.html に案内ページへの #page= リンクが残っています");
+  for (const [page, label] of [[13, "公式PDF p.7〜16"], [23, "公式PDF p.17〜39"], [46, "公式PDF p.40〜66"], [73, "公式PDF p.67〜130"], [137, "公式PDF p.131〜145"], [152, "公式PDF p.146〜150"], [20, "PDF p.14〜16"]]) {
+    assert.ok(raw.includes(`href="${pdf}#page=${page}" target="_blank" rel="noopener">${label} ↗`), `kumamoto-support.html: ${label} のリンクが第10版のPDF ${page}ページを指していません`);
+  }
+  // 第10版 2-3-2 災害義援金（p.10）。住家被害は一部損壊まで対象（末尾対応表）
+  const gien = raw.match(/<section id="gienkin">[\s\S]*?<\/section>/)?.[0] || "";
+  assert.ok(gien.includes("全壊112万円") && gien.includes("一部損壊5万6千円") && gien.includes("096-328-2342"), "kumamoto-support.html に災害義援金の配分額と専用ダイヤルがありません");
+  // 12月28日の期限は老朽空家の除却補助（第10版 p.32〜33）。自宅敷地内の応急住宅（p.27）には期限の記載がない
+  const onsite = raw.match(/<h4>自宅敷地内の建設型応急住宅<\/h4>[\s\S]*?<\/section>/)?.[0] || "";
+  assert.ok(onsite && !onsite.includes("12月28日") && onsite.includes("096-328-2438"), "kumamoto-support.html: 自宅敷地内の応急住宅に別制度の期限が書かれています");
+  assert.ok((raw.match(/<section id="akiya-jokyaku">[\s\S]*?<\/section>/)?.[0] || "").includes("12月28日"), "kumamoto-support.html に老朽空家の除却補助の期限がありません");
+  // 対象候補の判定ツールも第10版に合わせる（り災証明書の期限は令和9年3月31日まで延長、緊急修理は11/27で受付終了）
+  const judge = read("assets/js/municipalities/kumamoto-support.js");
+  assert.ok(!judge.includes("第6版") && judge.includes("第10版冊子"), "熊本市の判定ツールが第6版のままです");
+  assert.ok(!/窓口は10月30日|2026年9月30日の完了期限/.test(judge), "熊本市の判定ツールに第6版の期限が残っています");
+  assert.ok(judge.includes("令和9年（2027年）3月31日") && judge.includes("災害義援金") && judge.includes("'closed','住宅の緊急修理'"), "熊本市の判定ツールに第10版の期限・義援金・緊急修理の受付終了がありません");
+}
 
 const risaiHtml = read("risai-certificate.html");
 assert.ok(risaiHtml.includes("https://www.town.kumamoto-nishiki.lg.jp/"), "risai-certificate.html に錦町の現行公式ドメインがありません");

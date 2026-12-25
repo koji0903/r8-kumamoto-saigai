@@ -1,32 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "summary": {
-    "generatedAt": "2026-12-24T21:53:39.177Z",
+    "generatedAt": "2026-12-25T16:19:04.376Z",
     "totalHtmlFiles": 85,
     "inSitemapXmlCount": 82,
     "inSitemapHtmlCount": 82,
     "missingFromSitemapHtml": [],
-    "withBrokenLinks": [
-      {
-        "file": "kumamoto-living-support.html",
-        "brokenLinks": [
-          "https://www.city.kumamoto.jp/kiji00372200/index.html"
-        ]
-      }
-    ],
+    "withBrokenLinks": [],
     "withEditionFindings": [
       {
         "file": "uki-support.html",
         "findings": [
-          "document-gone: [404] https://www.city.uki.kumamoto.jp/resource.php?e=cff674c1324dd97934a6b9673ad2855338b3d94eb7afdb1b382456f0545d11ef7c615902eccb54c0199afa4ee04400f3",
+          "document-gone: [404] https://www.city.uki.kumamoto.jp/resource.php?e=83481ba4fc6d6d2ba6eb69f5a7a462bfaa656f95e0c5f3e6b6432d9967bf629ebc1be22eab085dc4d4732916ac85c408",
           "edition-bumped: 公式ページのリンク名に「各種制度の概要（令和8年12月14日時点）」が見当たりません。公式に出ている版・基準日: 令和8年熊本地震被災者支援に関する各種制度の概要（令和8年12月21日時点） / 令和８年熊本地震被災者支援制度等一覧（令和8年12月21日時点）"
-        ]
-      },
-      {
-        "file": "yatsushiro-support.html",
-        "findings": [
-          "document-gone: [404] https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_163341_up_oheqbe0a.pdf",
-          "edition-bumped: 公式ページのリンク名に「第１１版」が見当たりません。公式に出ている版・基準日: （早見表）被災者支援に関する各種制度（12月23日現在）（PDF：640.8キロバイト） / 令和８年熊本地震【被災者応援ガイドブック第１２版】～生活再建に向けた支援制度のご案内～（１２月２３日現在）（PDF：2.26メガバイト）"
         ]
       }
     ],
@@ -156,7 +142,7 @@
         "demolition.html",
         "disaster-laws.html"
       ],
-      "outboundCount": 15,
+      "outboundCount": 16,
       "shortestClicksFromHome": 1,
       "brokenLinks": [],
       "editionFindings": [],
@@ -608,13 +594,13 @@
       "category": "地域から探す",
       "sourceFile": "hikawa-support.html",
       "generator": "手動編集 + tools/build-seo.mjs",
-      "lastReviewedAt": "2026-12-25",
+      "lastReviewedAt": "2026-12-26",
       "officialLinkCount": 2,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
       "inGlobalMenu": true,
-      "inboundCount": 9,
+      "inboundCount": 10,
       "inboundSample": [
         "gienkin.html",
         "hikawa-demolition.html",
@@ -732,7 +718,7 @@
       "category": "トップ",
       "sourceFile": "index.html",
       "generator": "tools/build-home-topics.mjs + tools/build-seo.mjs",
-      "lastReviewedAt": "2026-12-25",
+      "lastReviewedAt": "2026-12-26",
       "officialLinkCount": 15,
       "inSitemapXml": true,
       "inSitemapHtml": true,
@@ -746,7 +732,7 @@
         "affected.html",
         "alert-channels.html"
       ],
-      "outboundCount": 29,
+      "outboundCount": 33,
       "shortestClicksFromHome": 0,
       "brokenLinks": [],
       "editionFindings": [],
@@ -855,26 +841,26 @@
       "category": "地域から探す",
       "sourceFile": "kumamoto-living-support.html",
       "generator": "手動編集 + tools/build-seo.mjs",
-      "lastReviewedAt": "2026-12-25",
-      "officialLinkCount": 108,
+      "lastReviewedAt": "2026-12-26",
+      "officialLinkCount": 107,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
       "inGlobalMenu": false,
-      "inboundCount": 2,
+      "inboundCount": 4,
       "inboundSample": [
         "disaster.html",
+        "index.html",
+        "priority-support-summary.html",
         "sitemap.html"
       ],
       "outboundCount": 3,
-      "shortestClicksFromHome": 2,
-      "brokenLinks": [
-        "https://www.city.kumamoto.jp/kiji00372200/index.html"
-      ],
+      "shortestClicksFromHome": 1,
+      "brokenLinks": [],
       "editionFindings": [],
       "a11yIssues": [],
-      "priority": "P0",
-      "verificationStatus": "要確認（監視スナップショット検知）"
+      "priority": "P3",
+      "verificationStatus": "正常"
     },
     {
       "file": "kumamoto-saishuppatsu.html",
@@ -911,15 +897,15 @@
     {
       "file": "kumamoto-support.html",
       "url": "https://www.yokatainet.jp/kumamoto-support.html",
-      "title": "熊本市 被災者支援制度ガイド（全95制度の判定別・困りごと別一覧）｜よか隊ネット熊本",
+      "title": "熊本市 被災者支援制度ガイド（第10版・全110項目の判定別・困りごと別一覧）｜よか隊ネット熊本",
       "purpose": "熊本市が発行する「令和8年熊本地震 被災者支援制度（冊子）」第10版（令和8年12月1日時点・全164ページ）を困りごと別に整理した総合ガイドです。り災証明書の住家被害判定区分から対象となる支援制度、支給額・上限、延長された申請期限、新設の",
       "audience": "被災された方・ご家族・市民・支援者",
       "municipality": "熊本市",
       "category": "地域から探す",
       "sourceFile": "kumamoto-support.html",
       "generator": "手動編集 + tools/build-seo.mjs",
-      "lastReviewedAt": "2026-12-25",
-      "officialLinkCount": 32,
+      "lastReviewedAt": "2026-12-26",
+      "officialLinkCount": 34,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
@@ -988,7 +974,7 @@
       "inSitemapHtml": true,
       "inSearchIndex": true,
       "inGlobalMenu": true,
-      "inboundCount": 72,
+      "inboundCount": 73,
       "inboundSample": [
         "about.html",
         "affected.html",
@@ -1234,21 +1220,21 @@
       "category": "支援を受けたい",
       "sourceFile": "priority-support-summary.html",
       "generator": "tools/build-priority-support.mjs",
-      "lastReviewedAt": "2026-12-25",
-      "officialLinkCount": 20,
+      "lastReviewedAt": "2026-12-26",
+      "officialLinkCount": 24,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
       "inGlobalMenu": false,
-      "inboundCount": 10,
+      "inboundCount": 12,
       "inboundSample": [
+        "affected.html",
         "hikawa-support.html",
         "index.html",
         "kumamoto-support.html",
-        "municipality-support-compare.html",
-        "my-recovery.html"
+        "municipality-support-compare.html"
       ],
-      "outboundCount": 17,
+      "outboundCount": 21,
       "shortestClicksFromHome": 1,
       "brokenLinks": [],
       "editionFindings": [],
@@ -1583,7 +1569,7 @@
       "sourceFile": "risai-certificate.html",
       "generator": "tools/build-risai-certificate.mjs",
       "lastReviewedAt": "2026-12-25",
-      "officialLinkCount": 72,
+      "officialLinkCount": 73,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
@@ -1738,7 +1724,7 @@
       "sourceFile": "temporary-housing.html",
       "generator": "tools/build-temporary-housing.mjs",
       "lastReviewedAt": "2026-12-25",
-      "officialLinkCount": 55,
+      "officialLinkCount": 58,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
@@ -1751,7 +1737,7 @@
         "guide.html",
         "hikawa-support.html"
       ],
-      "outboundCount": 6,
+      "outboundCount": 7,
       "shortestClicksFromHome": 1,
       "brokenLinks": [],
       "editionFindings": [],
@@ -1929,16 +1915,16 @@
       "inSitemapHtml": true,
       "inSearchIndex": true,
       "inGlobalMenu": false,
-      "inboundCount": 5,
+      "inboundCount": 6,
       "inboundSample": [
         "disaster.html",
+        "index.html",
         "sitemap.html",
         "uki-einou-saikai.html",
-        "uki-public-services.html",
-        "uki-support.html"
+        "uki-public-services.html"
       ],
       "outboundCount": 5,
-      "shortestClicksFromHome": 2,
+      "shortestClicksFromHome": 1,
       "brokenLinks": [],
       "editionFindings": [],
       "a11yIssues": [],
@@ -1987,8 +1973,8 @@
       "category": "地域から探す",
       "sourceFile": "uki-support.html",
       "generator": "手動編集 + tools/build-seo.mjs",
-      "lastReviewedAt": "2026-12-25",
-      "officialLinkCount": 15,
+      "lastReviewedAt": "2026-12-26",
+      "officialLinkCount": 16,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
@@ -2005,7 +1991,7 @@
       "shortestClicksFromHome": 1,
       "brokenLinks": [],
       "editionFindings": [
-        "document-gone: [404] https://www.city.uki.kumamoto.jp/resource.php?e=cff674c1324dd97934a6b9673ad2855338b3d94eb7afdb1b382456f0545d11ef7c615902eccb54c0199afa4ee04400f3",
+        "document-gone: [404] https://www.city.uki.kumamoto.jp/resource.php?e=83481ba4fc6d6d2ba6eb69f5a7a462bfaa656f95e0c5f3e6b6432d9967bf629ebc1be22eab085dc4d4732916ac85c408",
         "edition-bumped: 公式ページのリンク名に「各種制度の概要（令和8年12月14日時点）」が見当たりません。公式に出ている版・基準日: 令和8年熊本地震被災者支援に関する各種制度の概要（令和8年12月21日時点） / 令和８年熊本地震被災者支援制度等一覧（令和8年12月21日時点）"
       ],
       "a11yIssues": [],
@@ -2023,21 +2009,21 @@
       "sourceFile": "uto-bulletin.html",
       "generator": "手動編集 + tools/build-seo.mjs",
       "lastReviewedAt": "2026-12-25",
-      "officialLinkCount": 31,
+      "officialLinkCount": 33,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
       "inGlobalMenu": false,
-      "inboundCount": 6,
+      "inboundCount": 5,
       "inboundSample": [
         "disaster.html",
-        "index.html",
         "sitemap.html",
         "uto-housing.html",
-        "uto-public-services.html"
+        "uto-public-services.html",
+        "uto-waste.html"
       ],
       "outboundCount": 13,
-      "shortestClicksFromHome": 1,
+      "shortestClicksFromHome": 2,
       "brokenLinks": [],
       "editionFindings": [],
       "a11yIssues": [],
@@ -2116,19 +2102,21 @@
       "category": "地域から探す",
       "sourceFile": "uto-handbook.html",
       "generator": "手動編集 + tools/build-seo.mjs",
-      "lastReviewedAt": "2026-12-25",
+      "lastReviewedAt": "2026-12-26",
       "officialLinkCount": 13,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
       "inGlobalMenu": false,
-      "inboundCount": 2,
+      "inboundCount": 4,
       "inboundSample": [
         "disaster.html",
+        "index.html",
+        "priority-support-summary.html",
         "sitemap.html"
       ],
       "outboundCount": 7,
-      "shortestClicksFromHome": 2,
+      "shortestClicksFromHome": 1,
       "brokenLinks": [],
       "editionFindings": [],
       "a11yIssues": [],
@@ -2175,7 +2163,7 @@
       "sourceFile": "uto-housing.html",
       "generator": "手動編集 + tools/build-seo.mjs",
       "lastReviewedAt": "2026-12-25",
-      "officialLinkCount": 10,
+      "officialLinkCount": 13,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
@@ -2302,7 +2290,7 @@
       "sourceFile": "uto-repair.html",
       "generator": "手動編集 + tools/build-seo.mjs",
       "lastReviewedAt": "2026-12-25",
-      "officialLinkCount": 8,
+      "officialLinkCount": 10,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
@@ -2465,14 +2453,16 @@
       "inSitemapHtml": true,
       "inSearchIndex": true,
       "inGlobalMenu": false,
-      "inboundCount": 3,
+      "inboundCount": 5,
       "inboundSample": [
         "demolition.html",
+        "index.html",
+        "priority-support-summary.html",
         "sitemap.html",
         "yatsushiro-support.html"
       ],
       "outboundCount": 10,
-      "shortestClicksFromHome": 2,
+      "shortestClicksFromHome": 1,
       "brokenLinks": [],
       "editionFindings": [],
       "a11yIssues": [],
@@ -2649,29 +2639,26 @@
       "sourceFile": "yatsushiro-support.html",
       "generator": "手動編集 + tools/build-seo.mjs",
       "lastReviewedAt": "2026-12-25",
-      "officialLinkCount": 10,
+      "officialLinkCount": 12,
       "inSitemapXml": true,
       "inSitemapHtml": true,
       "inSearchIndex": true,
       "inGlobalMenu": true,
-      "inboundCount": 11,
+      "inboundCount": 10,
       "inboundSample": [
         "hq-yatsushiro.html",
-        "index.html",
         "priority-support-summary.html",
         "sitemap.html",
-        "temporary-housing.html"
+        "temporary-housing.html",
+        "yatsushiro-demolition.html"
       ],
       "outboundCount": 10,
       "shortestClicksFromHome": 1,
       "brokenLinks": [],
-      "editionFindings": [
-        "document-gone: [404] https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_163341_up_oheqbe0a.pdf",
-        "edition-bumped: 公式ページのリンク名に「第１１版」が見当たりません。公式に出ている版・基準日: （早見表）被災者支援に関する各種制度（12月23日現在）（PDF：640.8キロバイト） / 令和８年熊本地震【被災者応援ガイドブック第１２版】～生活再建に向けた支援制度のご案内～（１２月２３日現在）（PDF：2.26メガバイト）"
-      ],
+      "editionFindings": [],
       "a11yIssues": [],
-      "priority": "P0",
-      "verificationStatus": "要確認（監視スナップショット検知）"
+      "priority": "P3",
+      "verificationStatus": "正常"
     },
     {
       "file": "yatsushiro-well-repair.html",
@@ -2689,14 +2676,15 @@
       "inSitemapHtml": true,
       "inSearchIndex": true,
       "inGlobalMenu": false,
-      "inboundCount": 3,
+      "inboundCount": 4,
       "inboundSample": [
+        "index.html",
         "sitemap.html",
         "yatsushiro-public-services.html",
         "yatsushiro-support.html"
       ],
       "outboundCount": 9,
-      "shortestClicksFromHome": 2,
+      "shortestClicksFromHome": 1,
       "brokenLinks": [],
       "editionFindings": [],
       "a11yIssues": [],

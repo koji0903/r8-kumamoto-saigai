@@ -48,6 +48,15 @@ for (const target of config.targets) {
   }
 }
 
+// 資料のページを指すリンク（#page=）が、資料PDFではなく掲載元の案内ページを指していないこと。
+// HTMLページに #page= を付けても該当ページは開かず、版を上げたときの張り直し漏れにも気づけない。
+for (const target of config.targets) {
+  const html = read(target.page);
+  const articleBases = new Set([target.sourceUrl, target.sourceUrl.replace(/index\.html$/, "")]);
+  const stale = [...html.matchAll(/href="([^"#]+)#page=\d+"/g)].map(m => m[1]).filter(base => articleBases.has(base));
+  assert.equal(stale.length, 0, `${target.id}: ${target.page} に案内ページへの #page= リンクが${stale.length}件あります（資料PDF ${target.documentUrl} を指してください）`);
+}
+
 // 版を追うべき主要ガイドが設定から漏れていないこと
 for (const page of ["yatsushiro-support.html", "uki-support.html", "kumamoto-support.html", "uto-handbook.html"]) {
   assert.ok(config.targets.some(target => target.page === page), `${page} が版の監視対象に入っていません`);
