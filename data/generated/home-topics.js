@@ -5,6 +5,24 @@ window.HOME_TOPICS = {
   "siteTopics": [
     {
       "date": "2026-12-25",
+      "category": "熊本市",
+      "badge": "新制度・3/31まで",
+      "title": "熊本市 暮らしの支援ガイド：くらし再建包括支援金（12月24日受付開始）を追加",
+      "url": "kumamoto-living-support.html#sec-disaster",
+      "targetPage": "kumamoto-living-support.html",
+      "description": "中規模半壊・半壊・準半壊・一部損壊の世帯の住家修理費（上限3万〜20万円）と家財の買替費（上限5万〜7万円）を支援する熊本市の新制度です。申請は令和9年3月31日まで、オンラインまたは特設窓口で受け付けています。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "宇城市",
+      "badge": "給付型奨学金・1/29締切",
+      "title": "宇城市 暮らしの支援ガイド：災害子ども教育支援事業（奨学金支援）を追加",
+      "url": "uki-living-support.html#sec-disaster",
+      "targetPage": "uki-living-support.html",
+      "description": "日本ユネスコ協会連盟が、熊本地震で被災した世帯の中学3年生（高校進学希望）に月額2万円を3年間給付します（返還不要）。申請期限は令和9年1月29日で、申請先は同連盟です。"
+    },
+    {
+      "date": "2026-12-25",
       "category": "氷川町",
       "badge": "訂正",
       "title": "氷川町：建設型応急住宅の2次募集は12月18日（必着）で締切済み（受付中の表示を訂正）",
@@ -74,24 +92,6 @@ window.HOME_TOPICS = {
       "url": "priority-support-summary.html#card-emergency-small-loan",
       "targetPage": "priority-support-summary.html",
       "description": "特例貸付は10月30日に終了しました。別制度の災害援護資金は、宇土市では2027年1月29日まで申請できます（要件あり）。"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "宇土市",
-      "badge": "更新",
-      "title": "住宅の応急修理と広報うと臨時号に復興支援室の現在の連絡先を掲載",
-      "url": "uto-bulletin.html#current-desk",
-      "targetPage": "uto-bulletin.html",
-      "description": "住まい相談と公費解体の直通番号、平日の受付時間、年末年始の閉庁日を掲載しました。8月の広報紙に載った当時の窓口と区別しています。"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "サイト更新",
-      "badge": "改善",
-      "title": "自治体の公式発表アーカイブから保存記事を開けるようにしました",
-      "url": "official-articles/index.html",
-      "targetPage": "official-articles/index.html",
-      "description": "市町村別の一覧から保存記事に進むリンクを修正し、仮設住宅やり災証明書などの案内先も更新しました。"
     }
   ],
   "municipalityUpdates": [
