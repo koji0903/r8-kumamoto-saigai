@@ -111,4 +111,20 @@ for (const page of pages) {
   }
 }
 
+// ---- フッターの自治体別ガイド：リンク名と行き先ページの名前を一致させる -------------
+// 各市町には「被災者支援制度ガイド」と「暮らしの支援ガイド」の別ページがある。
+// フッターで被災者支援制度ガイドを「暮らしの支援ガイド」と呼んでいたため、名前で探す人が別のページに着いていた。
+{
+  const footer = read("org-site.js").match(/<nav class="org-footer-sitemap"[\s\S]*?<\/nav>/)?.[0];
+  assert.ok(footer, "org-site.js にフッターのサイトマップがありません");
+  let checked = 0;
+  for (const [, href, label] of footer.matchAll(/<a href="([a-z-]+\.html)">([^<]*(?:暮らしの支援|被災者支援制度|被災者応援)[^<]*)<\/a>/g)) {
+    const title = read(href).match(/<title>([^<]*)<\/title>/)?.[1] || "";
+    const kind = label.match(/暮らしの支援|被災者支援制度|被災者応援/)[0];
+    assert.ok(title.includes(kind), `フッター「${label}」の行き先 ${href} のページ名（${title}）に「${kind}」がありません`);
+    checked++;
+  }
+  assert.ok(checked >= 5, "フッターの自治体別ガイドが見つかりません");
+}
+
 console.log(`導線: 静的メニュー${staticNavs.size}ページ / 読み解きの帯${CARRIERS.length}ページ / メガメニュー掲載・現在地・到達性 OK`);

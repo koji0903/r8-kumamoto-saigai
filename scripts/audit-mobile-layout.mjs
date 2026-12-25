@@ -15,113 +15,33 @@
 // 表示に影響する Web フォントだけは通す。
 //
 // 結果は reports/mobile-layout-audit.json に保存する。Chrome が必要なので preflight には含めない。
-import { spawn } from "node:child_process";
-import { createServer } from "node:http";
-import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { openBrowser, sleep } from "./headless-browser.mjs";
 
 const ROOT = process.cwd();
 const WIDTHS = [320, 375, 390, 430, 768, 1024, 1440];
-const ALLOWED_EXTERNAL = /^https:\/\/(?:fonts\.googleapis\.com|fonts\.gstatic\.com)\//;
 // Vercel Functions（api/）は手元の静的サーバーでは動かないので、読み込み失敗として数えない
 const SERVER_ONLY = /^\/api\//;
 const SETTLE_MS = 350;
 const LOAD_TIMEOUT_MS = 20000;
-
-const chromeCandidates = [
-  process.env.CHROME_PATH,
-  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
-  "/usr/bin/google-chrome",
-  "/usr/bin/google-chrome-stable",
-  "/usr/bin/chromium",
-  "/usr/bin/chromium-browser",
-].filter(Boolean);
-const chromePath = chromeCandidates.find(candidate => existsSync(candidate));
-if (!chromePath) {
-  console.error("Chrome が見つかりません。CHROME_PATH で場所を指定してください。");
-  process.exit(2);
-}
 
 const requested = process.argv.slice(2).filter(arg => arg.endsWith(".html"));
 const pages = (requested.length ? requested : readdirSync(ROOT).filter(name => name.endsWith(".html")))
   .filter(name => !/^google[0-9a-f]+\.html$/.test(name))
   .sort();
 
-// ---- 静的サーバー（vercel.json の cleanUrls 等は使っていないので素直に配る） ----
-const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".mjs": "text/javascript",
-  ".json": "application/json", ".png": "image/png", ".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
-  ".svg": "image/svg+xml", ".ico": "image/x-icon", ".pdf": "application/pdf", ".woff2": "font/woff2", ".txt": "text/plain" };
-const server = createServer((request, response) => {
-  const url = new URL(request.url, "http://localhost");
-  let file = path.join(ROOT, decodeURIComponent(url.pathname));
-  if (!file.startsWith(ROOT)) { response.writeHead(403).end(); return; }
-  if (existsSync(file) && statSync(file).isDirectory()) file = path.join(file, "index.html");
-  if (!existsSync(file)) { response.writeHead(404).end("not found"); return; }
-  response.writeHead(200, { "content-type": TYPES[path.extname(file)] || "application/octet-stream" });
-  response.end(readFileSync(file));
-});
-await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
-const origin = `http://127.0.0.1:${server.address().port}`;
-
-// ---- Chrome 起動と CDP 接続 ----
-const profile = mkdtempSync(path.join(tmpdir(), "mobile-audit-"));
-const chrome = spawn(chromePath, [
-  "--headless=new", "--disable-gpu", "--no-first-run", "--no-default-browser-check",
-  "--hide-scrollbars", "--mute-audio", `--user-data-dir=${profile}`, "--remote-debugging-port=0", "about:blank",
-], { stdio: ["ignore", "ignore", "pipe"] });
-const wsUrl = await new Promise((resolve, reject) => {
-  let buffer = "";
-  const timer = setTimeout(() => reject(new Error("Chrome の起動を確認できません")), 15000);
-  chrome.stderr.on("data", chunk => {
-    buffer += chunk;
-    const match = buffer.match(/DevTools listening on (ws:\/\/\S+)/);
-    if (match) { clearTimeout(timer); resolve(match[1]); }
-  });
-  chrome.on("exit", code => reject(new Error(`Chrome が終了しました (${code})`)));
-});
-
-const browser = new WebSocket(wsUrl);
-await new Promise((resolve, reject) => { browser.onopen = resolve; browser.onerror = reject; });
-let nextId = 1;
-const pending = new Map();
-const listeners = new Set();
-browser.onmessage = event => {
-  const message = JSON.parse(event.data);
-  if (message.id && pending.has(message.id)) {
-    const { resolve, reject } = pending.get(message.id);
-    pending.delete(message.id);
-    message.error ? reject(new Error(message.error.message)) : resolve(message.result);
-  } else if (message.method) {
-    for (const listener of listeners) listener(message);
-  }
-};
-const send = (method, params = {}, sessionId) => new Promise((resolve, reject) => {
-  const id = nextId++;
-  pending.set(id, { resolve, reject });
-  browser.send(JSON.stringify({ id, method, params, sessionId }));
-});
-
-const { targetId } = await send("Target.createTarget", { url: "about:blank" });
-const { sessionId } = await send("Target.attachToTarget", { targetId, flatten: true });
-const call = (method, params) => send(method, params, sessionId);
-await call("Page.enable");
-await call("Runtime.enable");
-await call("Log.enable");
-await call("Network.enable");
-await call("Fetch.enable", { patterns: [{ urlPattern: "*" }] });
+let browser;
+try {
+  browser = await openBrowser({ root: ROOT, loadTimeoutMs: LOAD_TIMEOUT_MS });
+} catch (error) {
+  console.error(error.message);
+  process.exit(2);
+}
+const { origin } = browser;
 
 let current = null; // 現在のページで集めている問題
-listeners.add(message => {
-  if (message.sessionId !== sessionId) return;
-  const { method, params } = message;
-  if (method === "Fetch.requestPaused") {
-    const url = params.request.url;
-    const allowed = url.startsWith(origin) || url.startsWith("data:") || ALLOWED_EXTERNAL.test(url);
-    if (allowed) call("Fetch.continueRequest", { requestId: params.requestId }).catch(() => {});
-    else call("Fetch.failRequest", { requestId: params.requestId, errorReason: "BlockedByClient" }).catch(() => {});
-    return;
-  }
+browser.onEvent((method, params) => {
   if (!current) return;
   if (method === "Runtime.exceptionThrown") {
     const detail = params.exceptionDetails;
@@ -138,20 +58,6 @@ listeners.add(message => {
     if (url.startsWith(origin) && status >= 400 && !url.endsWith("/favicon.ico") && !SERVER_ONLY.test(url.slice(origin.length))) current.failedRequests.push(`${status} ${url.replace(origin, "")}`);
   }
 });
-
-const loadPage = async url => {
-  const loaded = new Promise(resolve => {
-    const timer = setTimeout(() => { listeners.delete(onLoad); resolve(false); }, LOAD_TIMEOUT_MS);
-    const onLoad = message => {
-      if (message.sessionId === sessionId && message.method === "Page.loadEventFired") {
-        clearTimeout(timer); listeners.delete(onLoad); resolve(true);
-      }
-    };
-    listeners.add(onLoad);
-  });
-  await call("Page.navigate", { url });
-  return loaded;
-};
 
 // はみ出し要素：右端が画面幅を超え、かつ横スクロール可能/クリップする祖先の内側にないもの
 const MEASURE = `(() => {
@@ -211,14 +117,13 @@ const results = [];
 const startedAt = new Date();
 for (const [index, page] of pages.entries()) {
   current = { page, errors: [], failedRequests: [], widths: [] };
-  await call("Emulation.setDeviceMetricsOverride", { width: WIDTHS[0], height: 800, deviceScaleFactor: 1, mobile: true });
-  const ok = await loadPage(`${origin}/${page}`);
+  await browser.setViewport(WIDTHS[0]);
+  const ok = await browser.loadPage(`${origin}/${page}`);
   if (!ok) current.errors.push(`読み込みが ${LOAD_TIMEOUT_MS / 1000} 秒以内に完了しませんでした`);
   for (const width of WIDTHS) {
-    await call("Emulation.setDeviceMetricsOverride", { width, height: width < 768 ? 800 : 900, deviceScaleFactor: 1, mobile: width < 768 });
-    await new Promise(resolve => setTimeout(resolve, SETTLE_MS));
-    const { result } = await call("Runtime.evaluate", { expression: MEASURE, returnByValue: true });
-    const measured = result.value;
+    await browser.setViewport(width);
+    await sleep(SETTLE_MS);
+    const measured = await browser.evaluate(MEASURE);
     if (measured.pageWidth > measured.vw + 1) current.widths.push({ width, pageWidth: measured.pageWidth, offenders: measured.offenders });
   }
   current.errors = [...new Set(current.errors)];
@@ -229,12 +134,7 @@ for (const [index, page] of pages.entries()) {
 }
 current = null;
 
-browser.close();
-const exited = new Promise(resolve => chrome.once("exit", resolve));
-chrome.kill();
-await Promise.race([exited, new Promise(resolve => setTimeout(resolve, 5000))]);
-server.close();
-rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+await browser.close();
 
 const problems = results.filter(result => result.widths.length || result.errors.length || result.failedRequests.length);
 const report = {

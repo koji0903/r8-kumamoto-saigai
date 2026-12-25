@@ -1,0 +1,373 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-25T08:33:35.740Z",
+  "viewport": 375,
+  "pageCount": 83,
+  "unreachablePages": [],
+  "dialogs": [],
+  "summary": {
+    "scenarioCount": 12,
+    "okCount": 12
+  },
+  "results": [
+    {
+      "id": "elderly-phone",
+      "persona": "スマートフォンの操作に不慣れな75歳の方",
+      "goal": "電話で相談できる窓口の番号にたどり着く",
+      "ok": true,
+      "reached": "priority-support-summary.html",
+      "taps": 1,
+      "maxTaps": 1,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "priority-support-summary.html",
+          "text": "📞 電話で相談したい（市町の総合相談窓口の電話番号）",
+          "hash": "#contacts",
+          "hiddenInMenu": false,
+          "screensDown": 2,
+          "taps": 1
+        }
+      ],
+      "telCount": 6,
+      "telSamples": [
+        "096-328-2111（0963282111）",
+        "0964-27-6647（0964276647）",
+        "0964-27-6697（0964276697）"
+      ],
+      "readability": [
+        {
+          "page": "index.html",
+          "textNodes": 63,
+          "smallText": 5,
+          "targets": 35,
+          "smallTargets": 0,
+          "baseFontSize": 16
+        },
+        {
+          "page": "priority-support-summary.html#contacts",
+          "textNodes": 37,
+          "smallText": 0,
+          "targets": 18,
+          "smallTargets": 0,
+          "baseFontSize": 16
+        }
+      ],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "uto-half-destroyed",
+      "persona": "自宅が半壊した宇土市民",
+      "goal": "宇土市の住宅の応急修理の対象・申請先を知る",
+      "ok": true,
+      "reached": "uto-repair.html",
+      "taps": 2,
+      "maxTaps": 3,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "my-recovery.html",
+          "text": "質問に答えて支援を探す わたしの生活再建ナビ（期限・相談シート）",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 1,
+          "taps": 1
+        },
+        {
+          "from": "my-recovery.html",
+          "to": "uto-repair.html",
+          "text": "住宅の応急修理ガイド",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 3,
+          "taps": 1
+        }
+      ],
+      "telCount": 4,
+      "telSamples": [
+        "復興支援室 0964-27-6647（0964276647）",
+        "0964-27-6647（0964276647）",
+        "0964-27-6697（0964276697）"
+      ],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "temporary-housing-family",
+      "persona": "仮設住宅を探す家族",
+      "goal": "仮設住宅・みなし仮設の募集状況と申込先を知る",
+      "ok": true,
+      "reached": "temporary-housing.html",
+      "taps": 1,
+      "maxTaps": 2,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "temporary-housing.html",
+          "text": "仮設住宅・住まいを探したい",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 2,
+          "taps": 1
+        }
+      ],
+      "telCount": 3,
+      "telSamples": [
+        "0964-27-3332（0964273332）",
+        "0965-33-4122（0965334122）",
+        "096-333-2547（0963332547）"
+      ],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "yatsushiro-demolition",
+      "persona": "公費解体を検討している八代市民",
+      "goal": "八代市の公費解体の対象・申請窓口を知る",
+      "ok": true,
+      "reached": "yatsushiro-demolition.html",
+      "taps": 3,
+      "maxTaps": 3,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "demolition.html",
+          "text": "家を解体したい・片付けたい",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 2,
+          "taps": 1
+        },
+        {
+          "from": "demolition.html",
+          "to": "yatsushiro-demolition.html",
+          "text": "八代市 解体ガイドを見る →",
+          "hash": "",
+          "hiddenInMenu": true,
+          "screensDown": null,
+          "taps": 2
+        }
+      ],
+      "telCount": 2,
+      "telSamples": [
+        "0965-37-7550（0965377550）"
+      ],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "uki-support-money",
+      "persona": "支援金の対象を知りたい宇城市民",
+      "goal": "宇城市の被災者生活再建支援金の対象・窓口を知る",
+      "ok": true,
+      "reached": "uki-support.html",
+      "taps": 2,
+      "maxTaps": 3,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "reconstruction-search.html",
+          "text": "キーワードから探す 公式発表・制度名を横断検索",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 2,
+          "taps": 1
+        },
+        {
+          "from": "reconstruction-search.html",
+          "to": "uki-support.html",
+          "text": "宇城市 被災者支援制度ガイド",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 3,
+          "taps": 1
+        }
+      ],
+      "telCount": 34,
+      "telSamples": [
+        "0964-27-8002（0964278002）",
+        "0964-32-1798（0964321798）",
+        "社会福祉課 0964-32-1387（0964321387）"
+      ],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "childcare-hardship",
+      "persona": "経済的に困っている子育て世帯",
+      "goal": "子育て・学用品・生活費の支援を探す",
+      "ok": true,
+      "reached": "reconstruction-family.html",
+      "taps": 1,
+      "maxTaps": 2,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "reconstruction-family.html",
+          "text": "子育てや学校について相談したい",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 2,
+          "taps": 1
+        }
+      ],
+      "telCount": 0,
+      "telSamples": [],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "farmer-restart",
+      "persona": "農業を再開したい農家",
+      "goal": "農地・農業施設・機械の復旧支援を探す",
+      "ok": true,
+      "reached": "reconstruction-agriculture-fishery.html",
+      "taps": 1,
+      "maxTaps": 2,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "reconstruction-agriculture-fishery.html",
+          "text": "農業や漁業を再開したい",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 3,
+          "taps": 1
+        }
+      ],
+      "telCount": 0,
+      "telSamples": [],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "shop-owner",
+      "persona": "被災した店舗の経営者",
+      "goal": "事業再開の補助金・融資と相談先を探す",
+      "ok": true,
+      "reached": "reconstruction-work-business.html",
+      "taps": 1,
+      "maxTaps": 2,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "reconstruction-work-business.html",
+          "text": "仕事や事業を再開したい",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 2,
+          "taps": 1
+        }
+      ],
+      "telCount": 6,
+      "telSamples": [
+        "0964-22-5555（0964225555）",
+        "050-5541-7171（05055417171）",
+        "商工会議所 0965-32-6191（0965326191）"
+      ],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "outside-volunteer",
+      "persona": "被災地外から支援したいボランティア",
+      "goal": "ボランティアセンターの募集対象・受付方法を知る",
+      "ok": true,
+      "reached": "volunteer-centers.html",
+      "taps": 1,
+      "maxTaps": 2,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "volunteer-centers.html",
+          "text": "ボランティアに相談したい",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 3,
+          "taps": 1
+        }
+      ],
+      "telCount": 0,
+      "telSamples": [],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "welfare-worker",
+      "persona": "支援制度を案内する福祉関係者",
+      "goal": "主要5市町の制度と窓口を横断して比較する",
+      "ok": true,
+      "reached": "priority-support-summary.html",
+      "taps": 1,
+      "maxTaps": 3,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "priority-support-summary.html",
+          "text": "📞 電話で相談したい（市町の総合相談窓口の電話番号）",
+          "hash": "#contacts",
+          "hiddenInMenu": false,
+          "screensDown": 2,
+          "taps": 1
+        }
+      ],
+      "telCount": 6,
+      "telSamples": [
+        "096-328-2111（0963282111）",
+        "0964-27-6647（0964276647）",
+        "0964-27-6697（0964276697）"
+      ],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "remote-family",
+      "persona": "遠方に住む被災者の家族",
+      "goal": "家族の住む市町村の支援・窓口と、本人に代わってできることを知る",
+      "ok": true,
+      "reached": "municipalities.html",
+      "taps": 1,
+      "maxTaps": 2,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "municipalities.html",
+          "text": "お住まいの地域から探す 県内21市町村の支援・窓口",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 2,
+          "taps": 1
+        }
+      ],
+      "telCount": 0,
+      "telSamples": [],
+      "issues": [],
+      "notes": []
+    },
+    {
+      "id": "unsure-what-to-ask",
+      "persona": "何を相談すればよいか分からない方",
+      "goal": "質問に答えるだけで、使える制度と相談先の候補を得る",
+      "ok": true,
+      "reached": "my-recovery.html",
+      "taps": 1,
+      "maxTaps": 1,
+      "route": [
+        {
+          "from": "index.html",
+          "to": "my-recovery.html",
+          "text": "質問に答えて支援を探す わたしの生活再建ナビ（期限・相談シート）",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 1,
+          "taps": 1
+        }
+      ],
+      "telCount": 0,
+      "telSamples": [],
+      "issues": [],
+      "notes": []
+    }
+  ]
+}

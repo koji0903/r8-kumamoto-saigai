@@ -1279,7 +1279,7 @@ html[data-site-phase="reconstruction"] .home-current-actions a[href="disaster.ht
   margin: 0 0 6px;
 }
 .direct-card p {
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   color: #5a6662;
   line-height: 1.45;
   margin: 0 0 12px;
@@ -1289,6 +1289,32 @@ html[data-site-phase="reconstruction"] .home-current-actions a[href="disaster.ht
   font-size: 0.82rem;
   font-weight: 700;
   color: #1b6357;
+}
+/* 電話で相談したい方への入口（被災された方へページ） */
+.direct-call {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  margin-top: 14px;
+  padding: 12px 18px;
+  border: 2px solid #1b6357;
+  border-radius: 10px;
+  background: #eef7f3;
+  color: #12463d;
+  font-size: 1.0625rem;
+  font-weight: 800;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.direct-call:hover {
+  text-decoration: underline;
+}
+.direct-call small {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #36524b;
 }
 
 @media (max-width: 960px) {

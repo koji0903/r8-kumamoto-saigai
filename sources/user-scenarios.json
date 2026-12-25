@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "1.0.0",
+  "description": "実際の利用者像ごとの到達確認（scripts/audit-scenarios.mjs）。トップページ（index.html）からスマートフォン幅で目的のページに到達できるか、何回タップするか、到達先に電話番号・公式ページ・必要な記載があるか、途中で別の自治体のページを通らないかを確認する。",
+  "viewport": 375,
+  "startPage": "index.html",
+  "fields": {
+    "targets": "到達できればよいページ（いずれか）",
+    "municipality": "対象自治体。経路上に別の自治体専用ページ（uto-・uki-・hikawa-・yatsushiro-・kumamoto-・kashima- など）が出たら誤誘導として記録する",
+    "maxTaps": "トップページからのタップ回数の上限（メニューを開く操作も1回と数える）",
+    "telPattern": "到達先に必要な電話リンク（tel: の数字に対する正規表現）",
+    "officialHost": "到達先に必要な公式サイトへのリンク（ホスト名）",
+    "mustText": "到達先の本文に必要な記載（正規表現）",
+    "mustNotText": "到達先の本文にあってはならない記載（正規表現）。受付終了した制度が受付中に見える表記など",
+    "anchor": "到達先に必要なページ内の位置（id）。経路の最後のリンクがこの位置を直接指しているかも確かめる",
+    "readability": "経路上のページの文字の小ささ・押しにくいリンクを「注意」として記録する"
+  },
+  "scenarios": [
+    {
+      "id": "elderly-phone",
+      "persona": "スマートフォンの操作に不慣れな75歳の方",
+      "goal": "電話で相談できる窓口の番号にたどり着く",
+      "municipality": null,
+      "targets": ["priority-support-summary.html"],
+      "anchor": "contacts",
+      "maxTaps": 1,
+      "telPattern": "^0\\d{9,10}$",
+      "readability": true
+    },
+    {
+      "id": "uto-half-destroyed",
+      "persona": "自宅が半壊した宇土市民",
+      "goal": "宇土市の住宅の応急修理の対象・申請先を知る",
+      "municipality": "uto",
+      "targets": ["uto-repair.html"],
+      "maxTaps": 3,
+      "telPattern": "^0964",
+      "officialHost": "www.city.uto.lg.jp",
+      "mustText": ["半壊", "応急修理"]
+    },
+    {
+      "id": "temporary-housing-family",
+      "persona": "仮設住宅を探す家族",
+      "goal": "仮設住宅・みなし仮設の募集状況と申込先を知る",
+      "municipality": null,
+      "targets": ["temporary-housing.html"],
+      "maxTaps": 2,
+      "telPattern": "^0\\d{9}$",
+      "mustText": ["みなし仮設", "建設型"],
+      "mustNotText": ["氷川町[^。]{0,30}追加募集中"]
+    },
+    {
+      "id": "yatsushiro-demolition",
+      "persona": "公費解体を検討している八代市民",
+      "goal": "八代市の公費解体の対象・申請窓口を知る",
+      "municipality": "yatsushiro",
+      "targets": ["yatsushiro-demolition.html"],
+      "maxTaps": 3,
+      "telPattern": "^0965",
+      "officialHost": "www.city.yatsushiro.lg.jp",
+      "mustText": ["公費解体", "半壊"]
+    },
+    {
+      "id": "uki-support-money",
+      "persona": "支援金の対象を知りたい宇城市民",
+      "goal": "宇城市の被災者生活再建支援金の対象・窓口を知る",
+      "municipality": "uki",
+      "targets": ["uki-support.html"],
+      "maxTaps": 3,
+      "telPattern": "^0964",
+      "officialHost": "www.city.uki.kumamoto.jp",
+      "mustText": ["生活再建支援金"]
+    },
+    {
+      "id": "childcare-hardship",
+      "persona": "経済的に困っている子育て世帯",
+      "goal": "子育て・学用品・生活費の支援を探す",
+      "municipality": null,
+      "targets": ["reconstruction-family.html"],
+      "maxTaps": 2,
+      "mustText": ["就学援助"]
+    },
+    {
+      "id": "farmer-restart",
+      "persona": "農業を再開したい農家",
+      "goal": "農地・農業施設・機械の復旧支援を探す",
+      "municipality": null,
+      "targets": ["reconstruction-agriculture-fishery.html"],
+      "maxTaps": 2,
+      "mustText": ["農地", "共済"]
+    },
+    {
+      "id": "shop-owner",
+      "persona": "被災した店舗の経営者",
+      "goal": "事業再開の補助金・融資と相談先を探す",
+      "municipality": null,
+      "targets": ["reconstruction-work-business.html"],
+      "maxTaps": 2,
+      "telPattern": "^0\\d{9,10}$",
+      "mustText": ["融資", "補助"]
+    },
+    {
+      "id": "outside-volunteer",
+      "persona": "被災地外から支援したいボランティア",
+      "goal": "ボランティアセンターの募集対象・受付方法を知る",
+      "municipality": null,
+      "targets": ["volunteer-centers.html"],
+      "maxTaps": 2,
+      "mustText": ["募集"]
+    },
+    {
+      "id": "welfare-worker",
+      "persona": "支援制度を案内する福祉関係者",
+      "goal": "主要5市町の制度と窓口を横断して比較する",
+      "municipality": null,
+      "targets": ["priority-support-summary.html", "municipality-support-compare.html"],
+      "maxTaps": 3,
+      "telPattern": "^0\\d{9,10}$"
+    },
+    {
+      "id": "remote-family",
+      "persona": "遠方に住む被災者の家族",
+      "goal": "家族の住む市町村の支援・窓口と、本人に代わってできることを知る",
+      "municipality": null,
+      "targets": ["municipalities.html", "affected.html"],
+      "maxTaps": 2
+    },
+    {
+      "id": "unsure-what-to-ask",
+      "persona": "何を相談すればよいか分からない方",
+      "goal": "質問に答えるだけで、使える制度と相談先の候補を得る",
+      "municipality": null,
+      "targets": ["my-recovery.html"],
+      "maxTaps": 1
+    }
+  ]
+}

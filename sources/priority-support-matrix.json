@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-25",
   "municipalities": [
     {
       "key": "kumamoto",
@@ -230,41 +230,41 @@
       "categoryId": "cat-housing",
       "name": "建設型仮設住宅",
       "subName": "プレハブ・木造仮設団地",
-      "lead": "自治体が用地を確保して建設するプレハブ仮設団地、または自宅敷地内に設置する仮設住宅です（最長2年）。",
+      "lead": "自治体が用地を確保して建設するプレハブ仮設団地、または自宅敷地内に設置する仮設住宅です（最長2年）。募集の有無と締切は市町ごとに異なります。",
       "points": [
         "費用負担：家賃無料（光熱水費等は自己負担）",
         "対象：全壊等で居住できる住宅がない世帯"
       ],
       "data": {
         "kumamoto": {
-          "status": "active",
-          "desc": "3団地50戸整備（2次募集14戸・10/17入居）。",
-          "link": "temporary-housing.html",
-          "linkText": "整備状況 →"
+          "status": "closed",
+          "desc": "申込受付は終了（被災者支援メニュー第10版で受付・掲載終了）。",
+          "link": "kumamoto-support.html#housing",
+          "linkText": "熊本市ガイド →"
         },
         "uto": {
           "status": "active",
-          "desc": "3団地90戸整備（浦田町17戸は10/16鍵引渡し）。",
-          "link": "temporary-housing.html",
-          "linkText": "整備状況 →"
+          "desc": "第4回募集（浦田1戸・高柳4戸の計5戸）は2027年1月8日（金）必着。都市整備課 0964-27-3332。",
+          "link": "temporary-housing.html#uto-application-4",
+          "linkText": "募集の詳細 →"
         },
         "uki": {
-          "status": "active",
-          "desc": "5団地237戸整備（3団地50戸完成・入居済）。",
-          "link": "temporary-housing.html",
-          "linkText": "整備状況 →"
+          "status": "closed",
+          "desc": "受付は2026年11月30日で終了（ムービングハウスの相談受付も同日終了）。みなし仮設を案内。",
+          "link": "uki-support.html#temporary-housing",
+          "linkText": "宇城市ガイド →"
         },
         "hikawa": {
-          "status": "active",
-          "desc": "6団地154戸整備（4団地75戸完成・入居済）。",
-          "link": "temporary-housing.html",
-          "linkText": "整備状況 →"
+          "status": "closed",
+          "desc": "2次募集は2026年12月18日（必着）で締切。",
+          "link": "hikawa-support.html#housing",
+          "linkText": "氷川町ガイド →"
         },
         "yatsushiro": {
           "status": "active",
-          "desc": "9団地302戸整備（毘舎丸・鏡町35戸完成・入居）。",
-          "link": "temporary-housing.html",
-          "linkText": "整備状況 →"
+          "desc": "第5次募集（三楽町・鏡町の4地区）は12月25日（金）まで。住宅課 0965-33-4122。",
+          "link": "yatsushiro-support.html#temporary",
+          "linkText": "八代市ガイド →"
         }
       }
     },
@@ -316,39 +316,39 @@
       "categoryId": "cat-housing",
       "name": "住家の緊急修理",
       "subName": "ブルーシート展張等 上限5.6万円",
-      "lead": "雨水侵入など被害拡大を防ぐための応急処置費用を自治体が負担（上限約5万6,400円）。",
+      "lead": "雨水侵入など被害拡大を防ぐための応急処置費用を自治体が負担（上限約5万6,400円）。5市町とも新規の申込受付は終了しています。",
       "points": [
         "上限額：56,400円（自治体直接払いまたは施工支援）",
         "内容：屋根のブルーシート展張、開口部ふさぎ等の緊急応急処置"
       ],
       "data": {
         "kumamoto": {
-          "status": "active",
-          "desc": "上限5万6,400円。雨漏り防止処置。",
+          "status": "closed",
+          "desc": "2026年11月27日で受付終了（被災者支援メニュー第10版で掲載終了）。",
           "link": "kumamoto-support.html#housing",
           "linkText": "熊本市ガイド →"
         },
         "uto": {
-          "status": "active",
-          "desc": "ブルーシート配布・応急処置相談。",
-          "link": "uto-housing.html",
-          "linkText": "宇土市住まいガイド →"
+          "status": "closed",
+          "desc": "修理完了・完了報告書等の提出期限は2026年11月27日（再延長なし）。",
+          "link": "uto-handbook.html#p-kinkyu-shuri",
+          "linkText": "宇土市ハンドブック →"
         },
         "uki": {
-          "status": "active",
-          "desc": "雨水侵入防止緊急処置対応。建築課。",
-          "link": "uki-support.html",
+          "status": "closed",
+          "desc": "申込は2026年12月15日で締切。完了報告（修理業者が提出）は12月26日まで。",
+          "link": "uki-support.html#emergency-repair",
           "linkText": "宇城市ガイド →"
         },
         "hikawa": {
-          "status": "active",
-          "desc": "建設課応急処置・シート対応。",
-          "link": "hikawa-support.html",
+          "status": "closed",
+          "desc": "2026年9月27日で受付終了。",
+          "link": "hikawa-support.html#housing",
           "linkText": "氷川町ガイド →"
         },
         "yatsushiro": {
-          "status": "active",
-          "desc": "上限5万6,400円。9月27日完了報告期限。",
+          "status": "closed",
+          "desc": "申込は2026年11月30日で終了。完了報告（修理業者が提出）は12月27日まで。",
           "link": "yatsushiro-support.html#deadlines",
           "linkText": "八代市ガイド →"
         }
@@ -716,9 +716,9 @@
       "data": {
         "kumamoto": {
           "status": "active",
-          "desc": "環境工場・仮置場受入。戸別収集相談あり。",
-          "link": "kumamoto-support.html#life",
-          "linkText": "熊本市ガイド →"
+          "desc": "市処理施設への持込み時の処理手数料を減免。ごみゼロコール（096-328-2359）で無料回収。災害ごみ・がれき特別収集は10月31日で終了。",
+          "link": "kumamoto-living-support.html",
+          "linkText": "熊本市 暮らしの支援ガイド →"
         },
         "uto": {
           "status": "guide",
@@ -760,7 +760,7 @@
       "data": {
         "kumamoto": {
           "status": "active",
-          "desc": "住宅用井戸被災者への飲用水確保支援受付中。",
+          "desc": "井戸の応急修理・原因調査は12月25日まで（被災者支援メニュー第10版）。",
           "link": "https://www.city.kumamoto.jp/kiji00372691/index.html",
           "linkText": "熊本市公式 ↗"
         },
@@ -784,7 +784,7 @@
         },
         "yatsushiro": {
           "status": "active",
-          "desc": "井戸調査無料・修理最大75.7万／浄化槽補助あり。",
+          "desc": "原因調査の申込は11月30日で終了。井戸の修理・掘り直し（最大75.7万円）は継続。浄化槽補助あり。",
           "link": "https://www.city.yatsushiro.lg.jp/kiji00327047/index.html",
           "linkText": "八代市公式 ↗"
         }
@@ -802,8 +802,8 @@
       ],
       "data": {
         "kumamoto": {
-          "status": "active",
-          "desc": "二次避難宿泊施設受付・公衆浴場支援。",
+          "status": "closed",
+          "desc": "宿泊支援は9月25日で終了。無料入浴支援も被災者支援メニュー第10版で受付・掲載終了。",
           "link": "kumamoto-support.html#life",
           "linkText": "熊本市ガイド →"
         },

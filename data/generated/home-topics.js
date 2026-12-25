@@ -5,6 +5,15 @@ window.HOME_TOPICS = {
   "siteTopics": [
     {
       "date": "2026-12-25",
+      "category": "重点5市町",
+      "badge": "受付状況を訂正",
+      "title": "5市町比較：住家の緊急修理・建設型仮設住宅などの「受付中」表示を訂正",
+      "url": "priority-support-summary.html#card-emergency-repair",
+      "targetPage": "priority-support-summary.html",
+      "description": "住家の緊急修理は5市町とも申込受付を終えていました。建設型仮設住宅は熊本市・宇城市・氷川町で受付を終了しており、受付中は宇土市（第4回募集・1月8日必着）と八代市（第5次募集・12月25日まで）です。熊本市の宿泊支援・無料入浴支援の終了もあわせて反映しました。"
+    },
+    {
+      "date": "2026-12-25",
       "category": "熊本市",
       "badge": "新制度・3/31まで",
       "title": "熊本市 暮らしの支援ガイド：くらし再建包括支援金（12月24日受付開始）を追加",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "temporary-housing.html#uto-application-4",
       "targetPage": "temporary-housing.html",
       "description": "浦田1戸・高柳4戸の計5戸。年内は12月28日まで、年始は1月4日から8日まで。申請書と必要書類を市役所2階の都市整備課へ持参してください。"
-    },
-    {
-      "date": "2026-12-21",
-      "category": "生活支援",
-      "badge": "訂正",
-      "title": "5市町比較の緊急小口資金特例貸付を「受付終了」に訂正",
-      "url": "priority-support-summary.html#card-emergency-small-loan",
-      "targetPage": "priority-support-summary.html",
-      "description": "特例貸付は10月30日に終了しました。別制度の災害援護資金は、宇土市では2027年1月29日まで申請できます（要件あり）。"
     }
   ],
   "municipalityUpdates": [
