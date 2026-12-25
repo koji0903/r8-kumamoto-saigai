@@ -5,6 +5,24 @@ window.HOME_TOPICS = {
   "siteTopics": [
     {
       "date": "2026-12-25",
+      "category": "氷川町",
+      "badge": "訂正",
+      "title": "氷川町：建設型応急住宅の2次募集は12月18日（必着）で締切済み（受付中の表示を訂正）",
+      "url": "hikawa-support.html",
+      "targetPage": "hikawa-support.html",
+      "description": "下宮・南鹿野・鏡わかあゆ・立石・高野道北・高野道南・博物館ネットワークセンター仮設団地の2次募集は12月18日（必着）で締め切られました。「追加募集中」と表示していた箇所と、仮設住宅ガイドの締切日（12月4日）を訂正し、町の入居時期の予定（12月11日時点）を掲載しました。"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "八代市",
+      "badge": "期限・業者一覧",
+      "title": "八代市 井戸の応急修理：工事完了期限（令和9年7月27日）と12月23日現在の業者一覧（37業者）を反映",
+      "url": "yatsushiro-well-repair.html",
+      "targetPage": "yatsushiro-well-repair.html",
+      "description": "井戸の応急修理の工事完了期限が発災から1年以内の令和9年7月27日まで延長されたことを掲載し、掘り直し工事が可能な業者一覧を12月23日現在版（37業者）に差し替えました（旧PDFは削除済み）。八代市奨学資金のカードにも令和9年度の募集と災害時の返還猶予を追記しています。"
+    },
+    {
+      "date": "2026-12-25",
       "category": "宇城市",
       "badge": "年末年始の受付休み",
       "title": "宇城市：被災者サポートダイヤルの受付時間と年末年始の休み（12月29日〜1月3日）を掲載",
@@ -74,24 +92,6 @@ window.HOME_TOPICS = {
       "url": "official-articles/index.html",
       "targetPage": "official-articles/index.html",
       "description": "市町村別の一覧から保存記事に進むリンクを修正し、仮設住宅やり災証明書などの案内先も更新しました。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "氷川町",
-      "badge": "更新",
-      "title": "公費・自費解体の申請先は氷川町役場2階の大会議室です",
-      "url": "hikawa-demolition.html",
-      "targetPage": "hikawa-demolition.html",
-      "description": "12月1日からの受付場所と地図、月曜から土曜の受付時間、公費解体書類を再提出する場合の案内を更新しました。"
-    },
-    {
-      "date": "2026-12-20",
-      "category": "氷川町",
-      "badge": "更新",
-      "title": "障害福祉サービス等の利用料免除は令和9年2月分まで延長",
-      "url": "hikawa-living-support.html",
-      "targetPage": "hikawa-living-support.html",
-      "description": "対象となる方は事業所に口頭で申告してください。町税・保険料の減免案内も追加しました。"
     }
   ],
   "municipalityUpdates": [

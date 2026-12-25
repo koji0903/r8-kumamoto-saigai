@@ -157,6 +157,13 @@ for (const page of [
 
 console.log(`ガイドページ横断最新性・整合性テスト OK（監視台帳 ${watchConfig.targets.length}件・参照基準バー37ページ網羅・横断チェック完了）`);
 
+// 氷川町の建設型応急住宅 2次募集は12/18必着で締切（町の12/11案内）。受付中に見せない
+const hikawaSupportHtml = stripTags(read("hikawa-support.html"));
+assert.ok(hikawaSupportHtml.includes("2次募集は、12月18日（金）必着で締め切られました"), "hikawa-support.html に建設型応急住宅2次募集の締切（12/18）がありません");
+assert.ok(!hikawaSupportHtml.includes("追加募集が行われています") && !hikawaSupportHtml.includes("追加募集中"), "hikawa-support.html に締切済みの建設型応急住宅募集が受付中に見える表記が残っています");
+assert.ok(!read("temporary-housing.html").includes("第2次募集は12月4日で終了"), "temporary-housing.html に氷川町2次募集の誤った締切日（12/4）が残っています");
+// 八代市が12月23日現在版へ差し替えた井戸業者一覧の旧PDF（404）
+assert.ok(!read("yatsushiro-well-repair.html").includes("161523_up_1227hdh6.pdf"), "yatsushiro-well-repair.html に削除済みの業者一覧PDFへのリンクがあります");
 for (const page of ["uki-support.html", "uki-living-support.html"]) {
   assert.ok(!read(page).includes("resource.php?e=cff674c1324"), page + " に旧PDFへの直リンクがあります");
 }
@@ -168,7 +175,7 @@ for (const [page, claims] of Object.entries({
   "hikawa-living-support.html": ["kiji0036802", "kiji0036918", "令和9年2月サービス利用分"],
   "yatsushiro-living-support.html": ["kiji00327518", "1井戸につき年2回"],
   "uki-einou-saikai.html": ["令和9年1月29日", "令和9年2月26日", "第6回の締切は未定"],
-  "yatsushiro-well-repair.html": ["令和9年1月4日以降は平日のみ"],
+  "yatsushiro-well-repair.html": ["令和9年1月4日以降は平日のみ", "令和9年7月27日まで", "161523_up_02x5ozr5.pdf", "対応業者一覧（12月23日現在）"],
   "kumamoto-support.html": ["令和9年3月31日まで申出書が不要"]
 })) {
   for (const claim of claims) assert.ok(read(page).includes(claim), page + " の案内を確認してください " + claim);
