@@ -54,6 +54,16 @@ if (nav && Array.isArray(nav.municipalities)) {
 }
 
 // 2. HTMLの生成ロジック
+// lastDay（受付の最終日）がある「受付中」の欄は、翌日（日本時間）からブラウザ側で「受付終了」に切り替える
+// （assets/js/pages/priority-support-closing.mjs）。生成物は日付で変わらないため --check が日をまたいでも安定する。
+function lastDayAttr(mData) {
+  if (!mData.lastDay) return "";
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(mData.lastDay) || mData.status !== "active") {
+    throw new Error(`lastDay は「受付中（active）」の欄に YYYY-MM-DD で指定してください: ${mData.lastDay}`);
+  }
+  return ` data-last-day="${mData.lastDay}"`;
+}
+
 function renderStatusBadge(status) {
   switch (status) {
     case "guide":
@@ -93,7 +103,7 @@ function generateMatrixTbody(matrix) {
         const mData = prog.data[muni.key] || { status: "na", desc: "情報なし" };
         const badge = renderStatusBadge(mData.status);
         const linkHtml = mData.link ? `<a href="${mData.link}">${mData.linkText || "詳細 →"}</a>` : "";
-        lines.push(`                <td class="cell-muni col-${muni.key}">`);
+        lines.push(`                <td class="cell-muni col-${muni.key}"${lastDayAttr(mData)}>`);
         lines.push(`                  ${badge}`);
         lines.push(`                  <p class="cell-desc">${mData.desc}${linkHtml ? " " + linkHtml : ""}</p>`);
         lines.push(`                </td>`);
@@ -162,7 +172,7 @@ function generateDetailsSection(matrix) {
           ? `<div class="muni-links"><a href="${mData.link}"${isHighlight ? ' class="primary-btn"' : ""}>${mData.linkText || "詳細を見る →"}</a></div>`
           : "";
 
-        lines.push(`              <div class="${colClass}" data-muni="${muni.key}">`);
+        lines.push(`              <div class="${colClass}" data-muni="${muni.key}"${lastDayAttr(mData)}>`);
         lines.push(`                <h5>${muni.name}</h5>`);
         lines.push(`                ${badge}`);
         lines.push(`                <p>${mData.desc}</p>`);

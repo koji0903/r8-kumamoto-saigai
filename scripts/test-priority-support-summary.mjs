@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { closeExpiredCells, isPastLastDay } from "../assets/js/pages/priority-support-closing.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const htmlPath = path.join(root, "priority-support-summary.html");
@@ -187,6 +188,44 @@ for (const file of ["priority-support-summary.html", "hikawa-support.html", "hik
   assert.doesNotMatch(fs.readFileSync(path.join(root, file), "utf8"), /href="tel:0120091110"/, `${file} に受付を終えた災害専用フリーダイヤル（0120-091-110）への電話リンクが残っています`);
 }
 assert.doesNotMatch(fs.readFileSync(path.join(root, "hikawa-living-support.html"), "utf8"), /0120-091-110/, "氷川町の公費解体の予約番号は 050-6887-2407／050-6887-3391 です");
+// 11. 受付の最終日（lastDay）。翌日（日本時間）から表示を「受付終了」に切り替える
+const lastDayCells = [];
+for (const program of matrixData.programs) {
+  for (const [key, cell] of Object.entries(program.data)) {
+    if (!cell.lastDay) continue;
+    lastDayCells.push({ program: program.id, key, ...cell });
+    assert.match(cell.lastDay, /^\d{4}-\d{2}-\d{2}$/, `${program.id}（${key}）の lastDay`);
+    assert.equal(cell.status, "active", `${program.id}（${key}）: lastDay は受付中の欄にだけ付けます`);
+    const [year, month, day] = cell.lastDay.split("-").map(Number);
+    const lastOfMonth = new Date(Date.UTC(year, month, 0)).getUTCDate() === day;
+    assert.ok(cell.desc.includes(`${month}月${day}日`) || (lastOfMonth && cell.desc.includes(`${month}月利用分`)),
+      `${program.id}（${key}）: 説明文に最終日（${month}月${day}日）が書かれていません: ${cell.desc}`);
+    const rowHtml = html.match(new RegExp(`<tr data-program="${program.id}">[\\s\\S]*?</tr>`))?.[0] || "";
+    assert.match(rowHtml, new RegExp(`class="cell-muni col-${key}" data-last-day="${cell.lastDay}"`), `${program.id}（${key}）の表に data-last-day がありません`);
+    const cardHtml = html.match(new RegExp(`id="card-${program.id}"[\\s\\S]*?</article>`))?.[0] || "";
+    assert.match(cardHtml, new RegExp(`data-muni="${key}" data-last-day="${cell.lastDay}"`), `${program.id}（${key}）の詳細カードに data-last-day がありません`);
+  }
+}
+assert.ok(lastDayCells.length >= 5, "受付の最終日が付いた欄が少なすぎます");
+assert.match(html, /<script type="module" src="assets\/js\/pages\/priority-support-closing\.mjs/, "最終日を過ぎた欄を切り替えるスクリプトが読み込まれていません");
+assert.equal(isPastLastDay("2026-12-25", new Date("2026-12-25T23:59:59+09:00")), false);
+assert.equal(isPastLastDay("2026-12-25", new Date("2026-12-26T00:00:00+09:00")), true);
+{
+  const fakeCells = lastDayCells.map(cell => {
+    const badge = { className: "status-badge status-active", textContent: "公式で受付中" };
+    return { cell, badge, el: { dataset: { lastDay: cell.lastDay }, querySelector: () => badge } };
+  });
+  const root = { querySelectorAll: () => fakeCells.map(c => c.el) };
+  closeExpiredCells(root, new Date("2026-12-25T23:59:00+09:00"));
+  assert.ok(fakeCells.every(c => c.badge.textContent === "公式で受付中"), "最終日のうちは受付中のまま");
+  closeExpiredCells(root, new Date("2026-12-26T00:00:00+09:00"));
+  for (const c of fakeCells) {
+    const expected = c.cell.lastDay <= "2026-12-25" ? "受付終了" : "公式で受付中";
+    assert.equal(c.badge.textContent, expected, `${c.cell.program}（${c.cell.key}）`);
+  }
+  assert.equal(fakeCells.find(c => c.cell.program === "well-septic" && c.cell.key === "kumamoto").badge.className, "status-badge status-closed");
+}
+
 // 「家を直したい」は応急修理の説明へ、「仮設住宅」は仮設住宅のページへ（修理希望者を仮設住宅ページへ誘導しない）
 const index = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const needs = index.match(/<div id="citizen-needs-list"[\s\S]*?<\/div>/)?.[0];
@@ -195,4 +234,4 @@ assert.match(needs, /<a href="priority-support-summary\.html#card-repair">家を
 assert.match(needs, /<a href="temporary-housing\.html">仮設住宅・住まいを探したい<\/a>/);
 assert.match(html.match(/id="card-repair"[\s\S]*?<\/article>/)?.[0] || "", /住宅の応急修理/);
 
-console.log("5市町 災害支援制度まとめ・比較ページ検査（5市町・全20制度・5ステータス・特設リンク・SEO・窓口・精査データ整合性・受付終了表示・電話相談の入口・年末年始の休み）: すべて合格");
+console.log("5市町 災害支援制度まとめ・比較ページ検査（5市町・全20制度・5ステータス・特設リンク・SEO・窓口・精査データ整合性・受付終了表示・電話相談の入口・年末年始の休み・最終日の翌日に受付終了）: すべて合格");
