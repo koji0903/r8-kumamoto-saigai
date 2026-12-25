@@ -234,3 +234,13 @@ for (const label of ['住まいの相談は市役所1階へ', '条件を減ら�
   const guidance = html.slice(index, index + 500);
   assert.ok(guidance.includes('平日9:00〜12:00／13:00〜16:00') && guidance.includes('市役所は12月29日〜1月3日閉庁'), label);
 }
+
+// 無料入浴は令和9年1月から市の「無料入浴証明書」が必須（市公式 1307/16397、12月9日更新）。
+// 本人確認書類だけで使えるという案内を残すと、1月に施設で断られる。
+{
+  const card = html.match(/<article class="uh-card" id="p-nyuyoku"[\s\S]*?<\/article>/)?.[0] || "";
+  assert.ok(card.includes("無料入浴証明書") && card.includes("福祉課") && card.includes("/1307/16397.html"), "無料入浴カードに1月からの証明書の案内が必要です");
+  assert.doesNotMatch(card, /本人確認書類を持参/, "無料入浴カードに旧運用（本人確認書類のみ）が残っています");
+  const bulletinDesk = read("uto-bulletin.html").match(/<aside [^>]*id="current-desk"[\s\S]*?<\/aside>/)?.[0] || "";
+  assert.ok(bulletinDesk.includes("無料入浴証明書"), "災害臨時号の現行案内に無料入浴証明書の補足が必要です");
+}

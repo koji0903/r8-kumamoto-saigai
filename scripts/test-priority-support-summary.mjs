@@ -198,7 +198,7 @@ for (const program of matrixData.programs) {
     assert.equal(cell.status, "active", `${program.id}（${key}）: lastDay は受付中の欄にだけ付けます`);
     const [year, month, day] = cell.lastDay.split("-").map(Number);
     const lastOfMonth = new Date(Date.UTC(year, month, 0)).getUTCDate() === day;
-    assert.ok(cell.desc.includes(`${month}月${day}日`) || (lastOfMonth && cell.desc.includes(`${month}月利用分`)),
+    assert.ok(cell.desc.includes(`${month}月${day}日`) || (lastOfMonth && (cell.desc.includes(`${month}月利用分`) || cell.desc.includes(`${month}月診療分`))),
       `${program.id}（${key}）: 説明文に最終日（${month}月${day}日）が書かれていません: ${cell.desc}`);
     const rowHtml = html.match(new RegExp(`<tr data-program="${program.id}">[\\s\\S]*?</tr>`))?.[0] || "";
     assert.match(rowHtml, new RegExp(`class="cell-muni col-${key}" data-last-day="${cell.lastDay}"`), `${program.id}（${key}）の表に data-last-day がありません`);
@@ -233,5 +233,15 @@ assert.ok(needs);
 assert.match(needs, /<a href="priority-support-summary\.html#card-repair">家を直したい（住宅の応急修理）<\/a>/);
 assert.match(needs, /<a href="temporary-housing\.html">仮設住宅・住まいを探したい<\/a>/);
 assert.match(html.match(/id="card-repair"[\s\S]*?<\/article>/)?.[0] || "", /住宅の応急修理/);
+
+// 宇土市・宇城市の精査（2026-12-25、市公式の個別記事と照合）
+{
+  const cell = (id, key) => matrixData.programs.find(p => p.id === id).data[key];
+  assert.ok(cell("hotel-bath", "uto").desc.includes("無料入浴証明書"), "宇土市の入浴支援：1月からの無料入浴証明書");
+  assert.equal(cell("well-septic", "uto").link, "https://www.city.uto.lg.jp/article/view/1307/16958.html");
+  assert.equal(cell("well-septic", "uto").lastDay, "2027-07-27");
+  assert.equal(cell("disaster-loan", "uki").lastDay, "2027-02-01");
+  assert.equal(cell("medical-exemption", "uki").lastDay, "2027-02-28");
+}
 
 console.log("5市町 災害支援制度まとめ・比較ページ検査（5市町・全20制度・5ステータス・特設リンク・SEO・窓口・精査データ整合性・受付終了表示・電話相談の入口・年末年始の休み・最終日の翌日に受付終了）: すべて合格");
