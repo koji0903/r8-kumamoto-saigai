@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-25T08:33:35.740Z",
+  "generatedAt": "2026-12-25T09:24:59.966Z",
   "viewport": 375,
   "pageCount": 83,
   "unreachablePages": [],
@@ -29,11 +29,11 @@
           "taps": 1
         }
       ],
-      "telCount": 6,
+      "telCount": 7,
       "telSamples": [
         "096-328-2111（0963282111）",
-        "0964-27-6647（0964276647）",
-        "0964-27-6697（0964276697）"
+        "096-328-2340（0963282340）",
+        "0964-27-6647（0964276647）"
       ],
       "readability": [
         {
@@ -46,9 +46,9 @@
         },
         {
           "page": "priority-support-summary.html#contacts",
-          "textNodes": 37,
+          "textNodes": 44,
           "smallText": 0,
-          "targets": 18,
+          "targets": 21,
           "smallTargets": 0,
           "baseFontSize": 16
         }
@@ -127,22 +127,13 @@
       "goal": "八代市の公費解体の対象・申請窓口を知る",
       "ok": true,
       "reached": "yatsushiro-demolition.html",
-      "taps": 3,
+      "taps": 2,
       "maxTaps": 3,
       "route": [
         {
           "from": "index.html",
-          "to": "demolition.html",
-          "text": "家を解体したい・片付けたい",
-          "hash": "",
-          "hiddenInMenu": false,
-          "screensDown": 2,
-          "taps": 1
-        },
-        {
-          "from": "demolition.html",
           "to": "yatsushiro-demolition.html",
-          "text": "八代市 解体ガイドを見る →",
+          "text": "八代市 公費解体・自費解体の申請期限を延長（公費 6月30日・自費 9月30日） →",
           "hash": "",
           "hiddenInMenu": true,
           "screensDown": null,
@@ -312,11 +303,11 @@
           "taps": 1
         }
       ],
-      "telCount": 6,
+      "telCount": 7,
       "telSamples": [
         "096-328-2111（0963282111）",
-        "0964-27-6647（0964276647）",
-        "0964-27-6697（0964276697）"
+        "096-328-2340（0963282340）",
+        "0964-27-6647（0964276647）"
       ],
       "issues": [],
       "notes": []
