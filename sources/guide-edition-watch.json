@@ -17,10 +17,10 @@
       "document": "被災者支援に関する各種制度の概要",
       "page": "uki-support.html",
       "sourceUrl": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2624365",
-      "documentUrl": "https://www.city.uki.kumamoto.jp/resource.php?e=cff674c1324dd97934a6b9673ad2855338b3d94eb7afdb1b382456f0545d11ef7c615902eccb54c0199afa4ee04400f3",
+      "documentUrl": "https://www.city.uki.kumamoto.jp/resource.php?e=83481ba4fc6d6d2ba6eb69f5a7a462bfaa656f95e0c5f3e6b6432d9967bf629ebc1be22eab085dc4d4732916ac85c408",
       "pageClaim": "令和8年12月14日現在",
       "sourceClaim": "各種制度の概要（令和8年12月14日時点）",
-      "note": "URLが変わる場合がある。2026年12月25日確認時点で公式ページは「令和8年12月21日時点」を掲載しているが、PDF直リンク（resource.php）はHTTP 404を返しており内容未照合。本文は12月14日時点の照合済み内容を維持し、要確認として管理している。"
+      "note": "URLが変わる場合がある。公式ページは2026年12月21日に「令和8年12月21日時点」の概要・制度等一覧の2点へ差し替えたが、2026年12月25日にcurl・通常のブラウザ（Chrome）の両方で確認したところ、2点ともHTTP 404（本文「Not found」）で内容未照合。documentUrl は12月21日時点の概要PDFのリンクに切り替え、閲覧できるようになったら document-gone が解消して気づけるようにしている。sourceClaim は意図的に12月14日時点のままにし、ページ本文（12月14日現在版）との未照合を edition-bumped として継続管理する。照合後に pageClaim・sourceClaim・scripts/test-guide-freshness-consistency.mjs の期待値を更新すること。"
     },
     {
       "id": "kumamoto-shienmenu",
