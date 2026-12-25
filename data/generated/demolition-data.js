@@ -4,8 +4,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-25T16:07:11.317Z",
-    "officialCheckedAt": "12/26 01:07"
+    "retrievedAt": "2026-12-25T18:02:12.418Z",
+    "officialCheckedAt": "12/26 03:02"
   },
   "alerts": [
     "kashima",
