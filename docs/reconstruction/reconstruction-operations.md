@@ -8,7 +8,7 @@
 | B 自治体公式ナビ | 21市町村×8カテゴリ | 3時間ごとに全件再分類 | 公式ドメイン、現災害、schema検証通過後に自動反映 |
 | C 厳密制度 | 金額、対象条件、期限、申請等 | source変更時 | hash変更を `needs_review` / `ACTION_REQUIRED` とし、人手確認まで承認状態を引き継がない |
 
-自治体ページを168枠ずつ巡回しません。通常は `docs/reconstruction-operations-status.md` の WARNING / ACTION_REQUIRED、未分類、low confidence、リンク異常、source変更だけを確認します。
+自治体ページを168枠ずつ巡回しません。通常は `docs/reconstruction/reconstruction-operations-status.md` の WARNING / ACTION_REQUIRED、未分類、low confidence、リンク異常、source変更だけを確認します。
 
 ## 状態の意味
 
@@ -28,7 +28,7 @@
 
 ## 日次確認（5分以内）
 
-1. `docs/reconstruction-operations-status.md` の状態を見る。
+1. `docs/reconstruction/reconstruction-operations-status.md` の状態を見る。
 2. ACTION_REQUIREDがあれば該当source・リンク・検証エラーを確認する。
 3. WARNINGがあれば初回404、redirect、未分類、low、鮮度を見る。
 4. GitHub Actions「公式災害情報の定期更新」の最終成功時刻を見る。

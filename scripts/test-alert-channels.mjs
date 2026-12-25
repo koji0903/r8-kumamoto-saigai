@@ -12,7 +12,7 @@ const read = file => fs.readFileSync(new URL(`../${file}`, import.meta.url), "ut
 const data = JSON.parse(read("public-data/reconstruction/alert-channels.json"));
 const source = JSON.parse(read("data/reconstruction/municipality-alert-channels.json"));
 const html = read("alert-channels.html");
-const code = read("alert-channels.js");
+const code = read("assets/js/pages/alert-channels.js");
 const master = JSON.parse(read("data/reconstruction/municipalities.json"));
 
 // ---- 取れないものを取れるように見せない -------------------------------------

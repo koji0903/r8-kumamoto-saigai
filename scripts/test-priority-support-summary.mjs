@@ -5,8 +5,8 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const htmlPath = path.join(root, "priority-support-summary.html");
-const cssPath = path.join(root, "priority-support-summary.css");
-const jsPath = path.join(root, "priority-support-summary.js");
+const cssPath = path.join(root, "assets/css/pages/priority-support-summary.css");
+const jsPath = path.join(root, "assets/js/pages/priority-support-summary.js");
 const ogpPath = path.join(root, "assets/ogp/ogp-priority-support.png");
 
 // 1. ファイル実体の存在確認

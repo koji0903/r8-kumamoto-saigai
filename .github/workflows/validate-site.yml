@@ -46,7 +46,7 @@ jobs:
             tools/build-hq-damage.py \
             tools/build-municipality-hq.py \
             tools/build-ogp-images.py \
-            tools/map_all_programs.py \
+            tools/legacy/yatsushiro-guidebook/map_all_programs.py \
             tools/uto_hq.py
           python - <<'PY'
           import pymupdf

@@ -171,8 +171,8 @@ for (const municipality of data.municipalities) {
 // 同じ言葉の説明が2か所にあると必ず食い違う。
 const glossary = read("data/glossary-data.js");
 assert.ok(glossary.includes("window.GLOSSARY"), "用語データが共有の形になっていません");
-assert.ok(read("terms.js").includes("window.GLOSSARY"), "用語集ページが共有データを読んでいません");
-assert.ok(!/const terms=\[\n\{id:/.test(read("terms.js")), "用語集ページに用語が直接書かれたままです");
+assert.ok(read("assets/js/pages/terms.js").includes("window.GLOSSARY"), "用語集ページが共有データを読んでいません");
+assert.ok(!/const terms=\[\n\{id:/.test(read("assets/js/pages/terms.js")), "用語集ページに用語が直接書かれたままです");
 for (const page of [...data.municipalities.map(item => item.page), "terms.html"]) {
   assert.ok(read(page).includes("data/glossary-data.js"), `${page} が用語データを読み込んでいません`);
 }

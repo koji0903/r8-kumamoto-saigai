@@ -145,7 +145,7 @@ A=自治体個別公式情報あり、B=国・県等の広域情報のみ、C=�
 - verified source変更: 7件
 - needs_review entity: 0件
 - 未解決source変更: 165件（ACTION_REQUIRED 76件）
-- review queue: `docs/reconstruction-source-review-queue.md`（高リスク順）
+- review queue: `docs/reconstruction/reconstruction-source-review-queue.md`（高リスク順）
 - refreshは自治体別errorsを保持し、空データ・fallback欠落・非公式URLをfailureにする。
 - 1自治体失敗時も既存データを空上書きしない設計を維持。生成は一時ファイルからrenameし、検証不合格時は公開しない。
 - 厳密sourceは連続失敗回数を永続化し、単発404/timeoutはWARNING、継続404はACTION_REQUIREDとする。

@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """第10版の構造化カタログと重要変更を公開ページへ反映する。"""
+import sys as _legacy_sys
+if "--legacy-ok" not in _legacy_sys.argv:
+    _legacy_sys.exit("このスクリプトは過去の版の反映に使った記録用です。現行の yatsushiro-support.html を古い版で上書きするため、通常は実行しないでください（tools/legacy/README.md 参照）。")
 from pathlib import Path
 
 PAGE = Path("yatsushiro-support.html")
@@ -26,7 +29,7 @@ html = html[:insert_at] + updates + html[insert_at:]
 deadlines = '''<section class="ys-deadlines" id="deadlines"><div class="ys-shell"><header><p class="ys-kicker">DEADLINES</p><h2>第10版で確認できる主な期限</h2><p>2026年11月18日現在の公式PDF記載です。締切前でも受付状況を担当窓口へ確認してください。</p></header><div class="ys-deadline-grid"><article class="urgent"><time datetime="2026-11-26">11月26日</time><h3>商店街にぎわい創出事業</h3><p>被災商店街等のイベント等を上限100万円で補助。</p></article><article class="urgent"><time datetime="2026-11-30">11月30日</time><h3>住家の緊急修理・井戸原因調査・日弁連相談</h3><p>緊急修理の申込、被災井戸の原因調査、日弁連無料電話相談の期限です。</p></article><article><time datetime="2026-12-10">12月10日・24日</time><h3>建築士による被災住宅相談会</h3><p>市役所1階で9〜12時、13〜16時。事前申込不要・当日先着順。</p></article><article class="urgent"><time datetime="2026-12-15">12月15日</time><h3>持続化補助金 第2次公募</h3><p>直接被害上限200万円、間接被害上限100万円。早めに商工会議所・商工会へ相談してください。</p></article><article><time datetime="2026-12-25">12月25日</time><h3>建築士の無料電話・現地相談</h3><p>平日9〜12時、13〜16時。050-8882-5924。</p></article><article class="urgent"><time datetime="2026-12-27">12月27日</time><h3>住家の緊急修理 完了報告</h3><p>修理業者から工事完了報告書、施工前後写真、請求書を提出。</p></article><article><time datetime="2026-12-28">12月28日</time><h3>農業用機械・施設等復旧支援</h3><p>要望調査の受付期限。営農再開ワンストップ相談窓口へ提出。</p></article><article><time datetime="2027-01-29">1月29日・31日</time><h3>り災・被災証明</h3><p>り災証明の窓口は1月29日16時、オンラインは1月31日16時。被災証明の窓口は3月31日まで。</p></article><article><time datetime="2027-02-01">2027年2月1日</time><h3>災害援護資金</h3><p>所得要件のある貸付。上限150万〜350万円。</p><a href="yatsushiro-loan.html">貸付ガイド・診断 →</a></article><article><time datetime="2027-02-28">2027年2月利用分まで</time><h3>医療・介護等利用料の免除</h3><p>食費・居住費等は対象外。利用先窓口で該当する旨を申告します。</p></article><article><time datetime="2027-03-31">2027年3月31日</time><h3>レンタカー・税減免・解体等</h3><p>制度ごとに要件と申請先が異なります。各制度カードで確認してください。</p></article></div></div></section>'''
 html = replace_between(html, '<section class="ys-deadlines"', '<section class="ys-key"', deadlines)
 
-catalog = Path("tools/generated_catalog.html").read_text(encoding="utf-8")
+catalog = Path("tools/legacy/yatsushiro-guidebook/generated_catalog.html").read_text(encoding="utf-8")
 html = replace_between(html, '<div class="ys-catalog-grid" id="ysCatalog">', '<p id="ysNoResult"', catalog + '<p id="ysNoResult"')
 
 replacements = {

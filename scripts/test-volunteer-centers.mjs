@@ -11,8 +11,8 @@ import { mergeVolunteerCenterHistory } from "../tools/volunteer-center-history.m
 const data = JSON.parse(fs.readFileSync(new URL("../sources/official/volunteer-centers/volunteer-center-updates.json", import.meta.url), "utf8"));
 const generated = fs.readFileSync(new URL("../data/generated/volunteer-center-updates.js", import.meta.url), "utf8");
 const html = fs.readFileSync(new URL("../volunteer-centers.html", import.meta.url), "utf8");
-const code = fs.readFileSync(new URL("../volunteer-centers.js", import.meta.url), "utf8");
-const css = fs.readFileSync(new URL("../volunteer-centers.css", import.meta.url), "utf8");
+const code = fs.readFileSync(new URL("../assets/js/pages/volunteer-centers.js", import.meta.url), "utf8");
+const css = fs.readFileSync(new URL("../assets/css/pages/volunteer-centers.css", import.meta.url), "utf8");
 const collector = fs.readFileSync(new URL("../tools/fetch-volunteer-centers.mjs", import.meta.url), "utf8");
 
 // 外部サイトが一時的に0件を返しても、前回の検証済み履歴を失わない。

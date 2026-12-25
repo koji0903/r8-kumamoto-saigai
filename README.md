@@ -54,11 +54,14 @@
 │       ├── hq-index.js        本部会議の資料カタログ
 │       └── shelters-data.js   開設中避難所データ
 ├── app.js                共通描画ロジック（全ページで読み込み）
-├── minutes.js            議事録ビューア専用
 ├── hq.js                 県公式データの描画（自治体別・トップ・公的情報）
-├── shelters.js           避難所マップ専用
-├── terms.js / guide.js   用語集 / ガイド専用
-├── styles.css            全ページ共通スタイル
+├── styles.css            全ページ共通スタイル（部品CSSは assets/css/base/ から @import）
+├── assets/
+│   ├── css/pages/, js/pages/   1ページ専用のCSS/JS（minutes.js 議事録ビューア、shelters.js 避難所マップ、
+│   │                           terms.js / guide.js 用語集・ガイド など）
+│   ├── css/municipalities/, js/municipalities/  自治体別ページのCSS/JS
+│   └── ogp/                    ページ専用OGP画像
+│   ※ 配置ルールは docs/SITE_ARCHITECTURE.md「ファイル配置ルール」（scripts/test-file-layout.mjs で検査）
 │
 ├── tools/
 │   ├── fetch-hq.mjs              県の本部会議ページ → 資料PDFとカタログの取得
@@ -443,7 +446,7 @@ favicon は `favicon.png`（32px）と `apple-touch-icon.png`（180px）です�
 ## 既知の制約と運用上の注意
 
 - **JavaScript が必要です。** 統計・一覧・地図はすべてクライアント側で描画します。JS が無効な環境では各ページの `noscript` から公式サイトへ誘導する構成になっています。
-- **`data/report-data.js` に構文エラーがあると全ページのJSが止まります。** 更新後は必ずブラウザのコンソールを確認してください（`app.js` は読み込み失敗時にページ上部へ警告を出します）。`data/minutes-data.js` の構文エラーは議事録ビューアだけを止め、他ページには波及しません（`minutes.js` が独立して try で囲んでいます）。文法チェックだけなら次のコマンドでできます。
+- **`data/report-data.js` に構文エラーがあると全ページのJSが止まります。** 更新後は必ずブラウザのコンソールを確認してください（`app.js` は読み込み失敗時にページ上部へ警告を出します）。`data/minutes-data.js` の構文エラーは議事録ビューアだけを止め、他ページには波及しません（`assets/js/pages/minutes.js` が独立して try で囲んでいます）。文法チェックだけなら次のコマンドでできます。
 
 ```bash
 node -e "global.window={};require('./data/minutes-data.js');console.log(window.MINUTES_DATA.meetings.length+'回')"

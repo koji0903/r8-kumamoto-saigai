@@ -3,8 +3,8 @@ import fs from "node:fs";
 
 const read=file=>fs.readFileSync(new URL(`../${file}`,import.meta.url),"utf8");
 const html=read("municipality-support-compare.html");
-const css=read("municipality-support-compare.css");
-const js=read("municipality-support-compare.js");
+const css=read("assets/css/pages/municipality-support-compare.css");
+const js=read("assets/js/pages/municipality-support-compare.js");
 const reconstruction=read("reconstruction.html");
 const data=JSON.parse(read("public-data/reconstruction/municipality-official-navigation.json"));
 

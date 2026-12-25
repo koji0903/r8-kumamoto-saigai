@@ -20,10 +20,10 @@ const css = file => read(file).replace(/\/\*[\s\S]*?\*\//g, "");
 // ---- 1. 中身の詰まった一覧は、幅に応じて列数を変えること --------------------
 // 決め打ちの列数に戻すと、その幅でまた文字が潰れる。
 const FLEXIBLE = [
-  ["home-redesign.css", ".visual-category-nav"],
+  ["assets/css/base/home-redesign.css", ".visual-category-nav"],
   ["municipality-categories.css", ".feed-category-overview>div"],
-  ["navigation-enhancements.css", ".feed-period-nav>div"],
-  ["timeline-redesign.css", ".modern-site .actions"],
+  ["assets/css/base/navigation-enhancements.css", ".feed-period-nav>div"],
+  ["assets/css/base/timeline-redesign.css", ".modern-site .actions"],
   ["assets/css/municipalities/uto-waste.css", ".accepted-list"],
   ["assets/css/municipalities/uto-waste.css", ".waste-filter"],
   ["org-site.css", ".page-municipality-updates .feed-filter-control fieldset div"],
@@ -66,8 +66,8 @@ assert.match(orgSiteCss,/\.page-supporters \.page-local-nav\+\.audience-alert\{[
 // 1カラムのモバイルで grid-column:2 を残すと、存在しない2列目が作られて
 // 逆に文字が潰れる（実際にこれで壊した）。
 for (const [file, selector] of [
-  ["official-response-tracks.css", ".tracks-detail-block li>*:not(.tracks-detail-day)"],
-  ["volunteer-centers.css", ".vc-updates>a>.vc-update-from"]
+  ["assets/css/pages/official-response-tracks.css", ".tracks-detail-block li>*:not(.tracks-detail-day)"],
+  ["assets/css/pages/volunteer-centers.css", ".vc-updates>a>.vc-update-from"]
 ]) {
   const source = css(file);
   const line = source.split("\n").find(text => text.includes(`${selector}{grid-column:2}`));
@@ -94,12 +94,12 @@ for (const selector of [".supporter-needs", ".need-grid", ".section-links", ".co
 // ---- 5. 重ねて出すパネルは、閉じられること ------------------------------------
 // 避難所の詳細は画面に重ねて出す。ヘッダーより後ろに置くと×ボタンがヘッダーの
 // 下に隠れ、クリックがヘッダーに吸われて開いたら閉じられなくなる。
-const shelterJs = read("shelters.js");
+const shelterJs = read("assets/js/pages/shelters.js");
 // 同じセレクタの指定が複数ファイルに散っているので、宣言されている中で
 // 一番大きい値（実際に効く値）どうしを比べる。
 const zOf = selector => {
   const escaped = selector.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const values = ["styles.css", "org-site.css", "global-modern.css"]
+  const values = ["styles.css", "org-site.css", "assets/css/base/global-modern.css"]
     .flatMap(file => [...css(file).matchAll(new RegExp(`${escaped}\\{[^}]*z-index:(\\d+)`, "g"))])
     .map(match => Number(match[1]));
   return values.length ? Math.max(...values) : null;
@@ -127,12 +127,12 @@ for (const axis of ["width", "height"]) {
 // チェックマークや番号は position:absolute で置き、本文側は padding で場所を
 // 空けている。あとから padding を一括指定で上書きすると、その余白が消えて印が
 // 文字に重なる（「この日に進んだ対応」の1文字目がチェックの下に隠れていた）。
-const timelineCss = css("timeline-redesign.css");
+const timelineCss = css("assets/css/base/timeline-redesign.css");
 const marker = timelineCss.match(/\.page-timeline \.actions li:before\{[^}]*\}/);
 assert.ok(marker, "timeline-redesign.css: 印の定義が見つかりません");
 const markerLeft = Number(marker[0].match(/left:(\d+)px/)[1]);
 const markerWidth = Number(marker[0].match(/width:(\d+)px/)[1]);
-for (const file of ["timeline-redesign.css", "org-site.css"]) {
+for (const file of ["assets/css/base/timeline-redesign.css", "org-site.css"]) {
   for (const block of css(file).matchAll(/\.page-timeline \.actions li\{([^}]*)\}/g)) {
     const padding = block[1].match(/(?:^|;)padding:([^;]+)/)?.[1];
     if (!padding) continue;
@@ -170,8 +170,8 @@ assert.doesNotMatch(categoriesCss, /button\[aria-pressed="true"\] b\{color:var\(
 // ---- 8. 変更した資産のキャッシュバスター --------------------------------------
 // @import で読むCSSは HTML の ?v= では更新されない。
 const styles = read("styles.css");
-for (const name of ["home-redesign.css", "timeline-redesign.css", "navigation-enhancements.css"]) {
-  assert.match(styles, new RegExp(`@import url\\("${name.replace(".", "\\.")}\\?v=[0-9a-z-]+"\\);`),
+for (const name of ["assets/css/base/home-redesign.css", "assets/css/base/timeline-redesign.css", "assets/css/base/navigation-enhancements.css"]) {
+  assert.match(styles, new RegExp(`@import url\\("${name.replaceAll(".", "\\.")}\\?v=[0-9a-z-]+"\\);`),
     `styles.css: ${name} の @import に版が必要です`);
 }
 

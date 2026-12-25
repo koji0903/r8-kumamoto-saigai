@@ -4,7 +4,7 @@ import pymupdf as fitz
 import json
 import re
 
-doc = fitz.open("tools/yatsushiro_v8.pdf")
+doc = fitz.open("tools/legacy/yatsushiro-guidebook/yatsushiro_v8.pdf")
 
 # 目次（PDF 3〜6）から正式な制度リストを作成
 toc_raw = []
@@ -123,7 +123,7 @@ for prog in programs_meta:
     
     prog["raw_text"] = raw_text
 
-with open("tools/programs_v8_raw.json", "w", encoding="utf-8") as f:
+with open("tools/legacy/yatsushiro-guidebook/programs_v8_raw.json", "w", encoding="utf-8") as f:
     json.dump(programs_meta, f, ensure_ascii=False, indent=2)
 
-print("Saved tools/programs_v8_raw.json")
+print("Saved tools/legacy/yatsushiro-guidebook/programs_v8_raw.json")

@@ -270,12 +270,12 @@ jobs:
             reports/reconstruction-source-state.json \
             reports/reconstruction-source-review-queue.json \
             reports/reconstruction-operations-status.json \
-            docs/reconstruction-source-review-queue.md \
-            docs/reconstruction-operations-status.md \
-            docs/reconstruction-information-quality-status.md \
-            docs/reconstruction-contact-document-status.md \
-            docs/reconstruction-eligibility-status.md \
-            docs/reconstruction-amount-benefit-status.md
+            docs/reconstruction/reconstruction-source-review-queue.md \
+            docs/reconstruction/reconstruction-operations-status.md \
+            docs/reconstruction/reconstruction-information-quality-status.md \
+            docs/reconstruction/reconstruction-contact-document-status.md \
+            docs/reconstruction/reconstruction-eligibility-status.md \
+            docs/reconstruction/reconstruction-amount-benefit-status.md
           # 生成スクリプトが更新した追跡済みファイルを取りこぼさない。
           # 未ステージ差分が残ると後続のgit rebaseが必ず失敗する。
           git add -u
@@ -297,7 +297,7 @@ jobs:
               generated_only=true
               while IFS= read -r conflict; do
                 case "${conflict}" in
-                  index.html|sitemap.xml|priority-support-summary.html|official-articles/index.html|public-data/site-search-index.json|data/generated/*.js|public-data/reconstruction/*.json|reports/*.json|docs/reconstruction-*-status.md|sources/priority-support-matrix.json)
+                  index.html|sitemap.xml|priority-support-summary.html|official-articles/index.html|public-data/site-search-index.json|data/generated/*.js|public-data/reconstruction/*.json|reports/*.json|docs/reconstruction/reconstruction-*-status.md|sources/priority-support-matrix.json)
                     ;;
                   *)
                     generated_only=false

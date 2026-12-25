@@ -4,7 +4,7 @@ import json
 import re
 import unicodedata
 
-with open("tools/yatsushiro_v10_programs.json", "r", encoding="utf-8") as f:
+with open("tools/legacy/yatsushiro-guidebook/yatsushiro_v10_programs.json", "r", encoding="utf-8") as f:
     programs = json.load(f)
 
 PDF_BASE = "https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_162529_up_cabdrsb4.pdf"
@@ -283,7 +283,7 @@ full_catalog_html = f'''<div class="ys-catalog-grid" id="ysCatalog">
 {"\n".join(articles)}
 </div>'''
 
-with open("tools/generated_catalog.html", "w", encoding="utf-8") as f:
+with open("tools/legacy/yatsushiro-guidebook/generated_catalog.html", "w", encoding="utf-8") as f:
     f.write(full_catalog_html)
 
 print("直感的概要説明リッチカタログ再生成完了（全59件）")

@@ -17,7 +17,7 @@ assert.deepEqual(classify({title:"市長メッセージ",url:"https://example.jp
 const nav=JSON.parse(fs.readFileSync("public-data/reconstruction/municipality-official-navigation.json","utf8"));
 assert.equal(nav.municipalities.length,21);
 assert.ok(nav.municipalities.every(item=>item.officialUrl));
-const index=fs.readFileSync("index.html","utf8"),css=fs.readFileSync("org-site.css","utf8"),workflow=fs.readFileSync(".github/workflows/refresh-official-data.yml","utf8"),operations=fs.readFileSync("docs/reconstruction-operations.md","utf8");
+const index=fs.readFileSync("index.html","utf8"),css=fs.readFileSync("org-site.css","utf8"),workflow=fs.readFileSync(".github/workflows/refresh-official-data.yml","utf8"),operations=fs.readFileSync("docs/reconstruction/reconstruction-operations.md","utf8");
 assert.match(index,/site-phase\.js/);
 for(const phase of ["emergency","transition","reconstruction"])assert.match(css,new RegExp(phase));
 assert.doesNotMatch(css,/display\s*:\s*none[^}]*data-site-phase/);

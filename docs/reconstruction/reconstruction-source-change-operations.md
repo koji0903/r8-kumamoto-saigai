@@ -36,7 +36,7 @@
 
 ## review queue（日次確認）
 
-`docs/reconstruction-source-review-queue.md` を開き、未解決件数と `ACTION_REQUIRED` を確認します。高リスク順でsource、claimType、影響entity、原文リンクが並びます。機械的な `impactAssessment` は `UNKNOWN` または `POTENTIALLY_RELEVANT` であり、意味変更の判定ではありません。
+`docs/reconstruction/reconstruction-source-review-queue.md` を開き、未解決件数と `ACTION_REQUIRED` を確認します。高リスク順でsource、claimType、影響entity、原文リンクが並びます。機械的な `impactAssessment` は `UNKNOWN` または `POTENTIALLY_RELEVANT` であり、意味変更の判定ではありません。
 
 ## レビュー・承認・公開復帰
 

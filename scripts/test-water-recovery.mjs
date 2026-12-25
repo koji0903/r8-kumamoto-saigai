@@ -8,8 +8,8 @@ import { spawnSync } from "node:child_process";
 
 const data = JSON.parse(fs.readFileSync(new URL("../public-data/reconstruction/water-recovery.json", import.meta.url), "utf8"));
 const html = fs.readFileSync(new URL("../official-water-recovery.html", import.meta.url), "utf8");
-const code = fs.readFileSync(new URL("../official-water-recovery.js", import.meta.url), "utf8");
-const css = fs.readFileSync(new URL("../official-water-recovery.css", import.meta.url), "utf8");
+const code = fs.readFileSync(new URL("../assets/js/pages/official-water-recovery.js", import.meta.url), "utf8");
+const css = fs.readFileSync(new URL("../assets/css/pages/official-water-recovery.css", import.meta.url), "utf8");
 
 // 実測値が主役であること
 assert.ok(data.measured?.length >= 5, "断水の実測値が不足しています");
