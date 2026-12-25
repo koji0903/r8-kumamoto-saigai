@@ -125,12 +125,15 @@ const MUNI_KEYS = {
   "八代市": "yatsushiro"
 };
 
-// 井戸支援は全5市町で公式受付中であること（八代市は原因調査が終了し、修理・掘り直しの支援が継続）
+// 井戸支援：熊本市は令和8年12月25日で申込終了（市公式 kiji00372691、延長なし）。
+// ほかの4市町は公式受付中（八代市は原因調査が終了し、修理・掘り直しの支援が継続）
 const wellProg = matrixData.programs.find(p => p.id === "well-septic");
 assert.ok(wellProg, "well-septic が存在しません");
 for (const [name, key] of Object.entries(MUNI_KEYS)) {
-  assert.equal(wellProg.data[key]?.status, "active", `well-septic の ${name} は受付中 (active) である必要があります`);
+  const expected = key === "kumamoto" ? "closed" : "active";
+  assert.equal(wellProg.data[key]?.status, expected, `well-septic の ${name} は ${expected} である必要があります`);
 }
+assert.match(wellProg.data.kumamoto.desc, /12月25日で終了/);
 
 // 八代市・宇土市の税減免は受付中であること
 const taxProg = matrixData.programs.find(p => p.id === "tax-reduction");
@@ -211,7 +214,9 @@ assert.match(html, /<script type="module" src="assets\/js\/pages\/priority-suppo
 assert.equal(isPastLastDay("2026-12-25", new Date("2026-12-25T23:59:59+09:00")), false);
 assert.equal(isPastLastDay("2026-12-25", new Date("2026-12-26T00:00:00+09:00")), true);
 {
-  const fakeCells = lastDayCells.map(cell => {
+  // 実データの最終日が過ぎて「受付終了」へ書き換わっても境界を確かめられるよう、架空の欄を1つ加える
+  const sample = { program: "sample", key: "sample", lastDay: "2026-12-25" };
+  const fakeCells = [...lastDayCells, sample].map(cell => {
     const badge = { className: "status-badge status-active", textContent: "公式で受付中" };
     return { cell, badge, el: { dataset: { lastDay: cell.lastDay }, querySelector: () => badge } };
   });
@@ -223,7 +228,7 @@ assert.equal(isPastLastDay("2026-12-25", new Date("2026-12-26T00:00:00+09:00")),
     const expected = c.cell.lastDay <= "2026-12-25" ? "受付終了" : "公式で受付中";
     assert.equal(c.badge.textContent, expected, `${c.cell.program}（${c.cell.key}）`);
   }
-  assert.equal(fakeCells.find(c => c.cell.program === "well-septic" && c.cell.key === "kumamoto").badge.className, "status-badge status-closed");
+  assert.equal(fakeCells.find(c => c.cell === sample).badge.className, "status-badge status-closed");
 }
 
 // 「家を直したい」は応急修理の説明へ、「仮設住宅」は仮設住宅のページへ（修理希望者を仮設住宅ページへ誘導しない）
