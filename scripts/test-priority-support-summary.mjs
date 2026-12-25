@@ -268,6 +268,17 @@ assert.match(html.match(/id="card-repair"[\s\S]*?<\/article>/)?.[0] || "", /住�
     const desk = hikawa.match(/<p class="hk-service-lead" id="desk-schedule">[\s\S]*?<\/p>/)?.[0] || "";
     assert.ok(desk.includes("1月5日（火）から") && desk.includes("役場2階"), "氷川町ガイド：年明けの窓口開設日");
   }
+  // 熊本市：年末年始の休み（kiji00372110）と、第10版で終了した制度・生活必需品の期限（第10版 p.40〜41・p.63〜64）
+  {
+    const kms = fs.readFileSync(path.join(root, "kumamoto-support.html"), "utf8");
+    assert.ok(kms.includes('id="year-end"') && kms.includes("令和8年12月29日〜令和9年1月3日"), "熊本市ガイド：年末年始の窓口の休み");
+    assert.doesNotMatch(kms, /無料入浴・乳児沐浴・宿泊|ストーマ用品・スポットクーラー|生活必需品・教科書・学用品/, "熊本市ガイド：第10版で終了した制度がメニュー地図に残っています");
+    const kls = fs.readFileSync(path.join(root, "kumamoto-living-support.html"), "utf8");
+    const necessities = kls.match(/<article class="uto-card"[^>]*>(?:(?!<\/article>)[\s\S])*?<h3>被服・寝具その他生活必需品の支給<\/h3>[\s\S]*?<\/article>/)?.[0] || "";
+    assert.ok(necessities.includes("令和8年12月31日（木）") && necessities.includes("12月28日（月）まで"), "熊本市暮らしガイド：生活必需品の期限と年末の窓口");
+    const cooler = kls.match(/<article class="uto-card"[^>]*>(?:(?!<\/article>)[\s\S])*?<h3>生活必需品（スポットクーラー）の貸与<\/h3>[\s\S]*?<\/article>/)?.[0] || "";
+    assert.ok(cooler.includes("受付終了"), "熊本市暮らしガイド：スポットクーラーの貸与は第10版で終了");
+  }
   // 八代市の建設型は第5次募集（12/25締切）の後も、4団地の随時募集（市公式 kiji00327540、12月17日更新）が続く。
   // 第5次の締切を最終日にすると、12/26に「受付終了」と誤表示される。
   const yatsuHousing = cell("const-housing", "yatsushiro");
