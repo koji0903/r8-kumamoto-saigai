@@ -95,7 +95,10 @@ assert.ok(utoInterestHtml.includes("2月26日"), "uto-interest-subsidy.html に�
 const ukiSupportHtml = stripTags(read("uki-support.html"));
 assert.ok(ukiSupportHtml.includes("11月25日で終了") && ukiSupportHtml.includes("原本"), "uki-support.html に災害ごみ一般受入の終了（11/25）・証明書原本の記載がありません");
 assert.ok(ukiSupportHtml.includes("12月21日(月)・22日(火)・23日(水)・25日(金)"), "uki-support.html に仮置場 特別開場の搬入日がありません");
-assert.ok(ukiSupportHtml.includes("搬入許可証の申請は12月24日(木)まで") && ukiSupportHtml.includes("本庁新館"), "uki-support.html に搬入許可証の申請期限・受付場所がありません");
+// 申請期限（12/24）を過ぎたので「終了しました」と表示する（受付中に見せない）
+assert.ok(ukiSupportHtml.includes("搬入許可証の申請は12月24日(木)で終了しました") && ukiSupportHtml.includes("本庁新館"), "uki-support.html に搬入許可証の申請期限（12/24終了）・受付場所がありません");
+assert.ok(!ukiSupportHtml.includes("搬入許可証の申請は12月24日(木)まで"), "uki-support.html に締切後の搬入許可証申請が受付中に見える表記が残っています");
+assert.ok(ukiSupportHtml.includes("年末年始 12月29日(火)〜1月3日(日)は休み") && ukiSupportHtml.includes("0964-27-8002"), "uki-support.html に被災者サポートダイヤルの年末年始休み（12/29〜1/3）がありません");
 assert.ok(!ukiSupportHtml.includes("稲川グラウンド（小川町）：11月25日まで受入"), "uki-support.html に特別開場前の旧表記（稲川グラウンド11/25まで受入）が残っています");
 assert.ok(ukiSupportHtml.includes("令和8年11月30日（月）をもって終了") && ukiSupportHtml.includes("ムービングハウス"), "uki-support.html に建設型応急住宅の受付終了（11/30）の案内がありません");
 assert.ok(ukiSupportHtml.includes("賃貸型応急住宅"), "uki-support.html に建設型終了後の代替（賃貸型応急住宅）の案内がありません");
