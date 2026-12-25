@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T18:02:46.224Z",
+  "generatedAt": "2026-12-25T03:32:39.080Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-24T17:49:35.876Z",
-    "inputCount": 888,
-    "classifiedPageCount": 752,
-    "displayCandidateCount": 642,
+    "generatedAt": "2026-12-25T03:21:13.845Z",
+    "inputCount": 886,
+    "classifiedPageCount": 750,
+    "displayCandidateCount": 640,
     "deltaFromPrevious": {
-      "inputCount": 0,
-      "classifiedPageCount": 0,
+      "inputCount": -2,
+      "classifiedPageCount": -2,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 7,
+      "ageHours": 16,
       "limitHours": 336
     }
   },
@@ -61,8 +61,8 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 38,
-        "displayCandidates": 35,
+        "classified": 37,
+        "displayCandidates": 34,
         "fallback": true
       },
       "municipality_uki": {
@@ -81,8 +81,8 @@
         "fallback": true
       },
       "municipality_misato": {
-        "classified": 27,
-        "displayCandidates": 23,
+        "classified": 26,
+        "displayCandidates": 22,
         "fallback": true
       },
       "municipality_ozu": {
@@ -96,13 +96,13 @@
         "fallback": true
       },
       "municipality_nishihara": {
-        "classified": 12,
-        "displayCandidates": 12,
+        "classified": 13,
+        "displayCandidates": 13,
         "fallback": true
       },
       "municipality_mifune": {
-        "classified": 19,
-        "displayCandidates": 11,
+        "classified": 18,
+        "displayCandidates": 10,
         "fallback": true
       },
       "municipality_kashima": {
@@ -138,9 +138,9 @@
     },
     "categoryReport": {
       "home": {
-        "total": 187,
+        "total": 186,
         "high": 67,
-        "medium": 74,
+        "medium": 73,
         "low": 46
       },
       "money": {
@@ -162,9 +162,9 @@
         "low": 0
       },
       "family_education": {
-        "total": 79,
+        "total": 78,
         "high": 15,
-        "medium": 32,
+        "medium": 31,
         "low": 32
       },
       "work_business": {
@@ -174,21 +174,21 @@
         "low": 0
       },
       "agriculture_fishery": {
-        "total": 20,
+        "total": 21,
         "high": 4,
-        "medium": 16,
+        "medium": 17,
         "low": 0
       },
       "daily_life": {
-        "total": 212,
-        "high": 53,
+        "total": 211,
+        "high": 52,
         "medium": 155,
         "low": 4
       }
     },
     "confidence": {
-      "high": 274,
-      "medium": 368,
+      "high": 273,
+      "medium": 367,
       "low": 110
     },
     "unclassifiedCount": 29,
@@ -418,7 +418,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_hikawa",
-      "count": 3
+      "count": 2
     }
   ],
   "strictSources": {
