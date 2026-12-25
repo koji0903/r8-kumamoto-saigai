@@ -12,6 +12,7 @@
     "monitor:living-support": "node scripts/monitor-living-support-coverage.mjs",
     "monitor:guides": "node scripts/monitor-guide-official-sources.mjs",
     "monitor:editions": "node scripts/monitor-guide-editions.mjs",
-    "audit:mobile": "node scripts/audit-mobile-layout.mjs"
+    "audit:mobile": "node scripts/audit-mobile-layout.mjs",
+    "audit:scenarios": "node scripts/audit-scenarios.mjs"
   }
 }

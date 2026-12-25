@@ -196,6 +196,12 @@ console.log('宇城市・氷川町・八代市・熊本市 暮らしの支援・
   assert.ok(html.includes('くらし再建包括支援金') && html.includes('令和9年3月31日（水）'), '熊本市：くらし再建包括支援金と申請期限がありません');
   assert.ok(html.includes('おでかけICカード'), '熊本市：おでかけICカードがありません');
   assert.ok(html.includes('kumamoto-support.html'), '熊本市：被災者支援制度ガイドへの導線がありません');
+  // 第10版で終了した制度を、利用できる制度のように見せない（バッジ・タグに受付終了）
+  for (const [title, badge] of [['被災者のための無料入浴サービス', '受付終了（第10版で掲載終了）'], ['被災者への宿泊支援事業', '受付終了（9/25）']]) {
+    const card = html.match(new RegExp(`<article class="uto-card"(?:(?!</article>)[\\s\\S])*<h3>${title}</h3>[\\s\\S]*?</article>`))?.[0];
+    assert.ok(card, `熊本市：${title} のカードがありません`);
+    assert.ok(card.includes(`<span class="uto-badge-feature">${badge}</span>`) && card.includes('#受付終了'), `熊本市：${title} に受付終了の表示がありません`);
+  }
 
   assert.ok(html.includes('class="uto-sup-hero-inner"'), '熊本市：ヒーロー内の幅制限がありません');
   assert.ok(html.includes('class="uto-sup-shell"'), '熊本市：本文エリアの幅制限（uto-sup-shell）がありません');

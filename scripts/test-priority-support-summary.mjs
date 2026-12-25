@@ -124,7 +124,7 @@ const MUNI_KEYS = {
   "八代市": "yatsushiro"
 };
 
-// 井戸支援は全5市町で公式受付中であること
+// 井戸支援は全5市町で公式受付中であること（八代市は原因調査が終了し、修理・掘り直しの支援が継続）
 const wellProg = matrixData.programs.find(p => p.id === "well-septic");
 assert.ok(wellProg, "well-septic が存在しません");
 for (const [name, key] of Object.entries(MUNI_KEYS)) {
@@ -137,4 +137,45 @@ assert.ok(taxProg, "tax-reduction が存在しません");
 assert.equal(taxProg.data["yatsushiro"]?.status, "active", "八代市の税減免は受付中 (active) である必要があります");
 assert.equal(taxProg.data["uto"]?.status, "active", "宇土市の税減免は受付中 (active) である必要があります");
 
-console.log("5市町 災害支援制度まとめ・比較ページ検査（5市町・全20制度・5ステータス・特設リンク・SEO・窓口・精査データ整合性）: すべて合格");
+
+// 9. 受付を終えた制度を「公式で受付中」と表示しない（2026年12月25日 各市町ガイドと照合）
+//    各市町の特設ガイド（公式資料の版・基準日を明記）に終了・締切が書かれている制度
+const statusOf = (id, key) => matrixData.programs.find(p => p.id === id)?.data[key]?.status;
+for (const key of Object.values(MUNI_KEYS)) {
+  assert.equal(statusOf("emergency-repair", key), "closed", `住家の緊急修理（${key}）は5市町とも申込受付を終了しています`);
+}
+const emergencyRepairRow = html.match(/<tr data-program="emergency-repair">[\s\S]*?<\/tr>/)?.[0];
+assert.ok(emergencyRepairRow);
+assert.doesNotMatch(emergencyRepairRow, /公式で受付中/, "住家の緊急修理の行に「公式で受付中」が残っています");
+assert.equal(statusOf("const-housing", "kumamoto"), "closed", "熊本市の建設型応急住宅は第10版で受付終了");
+assert.equal(statusOf("const-housing", "uki"), "closed", "宇城市の建設型応急住宅は11月30日で受付終了");
+assert.equal(statusOf("const-housing", "hikawa"), "closed", "氷川町の建設型応急住宅2次募集は12月18日で締切");
+assert.equal(statusOf("hotel-bath", "kumamoto"), "closed", "熊本市の宿泊支援（9/25終了）・無料入浴支援（第10版で終了）");
+// 受付中の欄に終了の記載だけがある状態（データの更新漏れ）を防ぐ。続いている部分があれば「継続」「まで」等を併記する
+for (const program of matrixData.programs) {
+  for (const [key, cell] of Object.entries(program.data)) {
+    if (!["active", "guide"].includes(cell.status)) continue;
+    if (/受付終了|で終了|で締切|締切済/.test(cell.desc)) {
+      assert.match(cell.desc, /継続|まで|受付中|減免|無料回収/, `${program.id}（${key}）は受付中の表示ですが、説明に終了・締切だけが書かれています: ${cell.desc}`);
+    }
+  }
+}
+
+// 10. 電話で相談したい方の入口（利用シナリオ：スマートフォンに不慣れな高齢の方）
+const contactsSection = html.match(/<section id="contacts" class="summary-contacts-section"[\s\S]*?<\/section>/)?.[0];
+assert.ok(contactsSection, "窓口一覧に #contacts の位置がありません（トップページ・被災された方へページから直接移動します）");
+assert.ok((contactsSection.match(/href="tel:/g) || []).length >= 5, "窓口一覧に5市町の電話リンクがありません");
+assert.match(html, /class="summary-call-jump" href="#contacts"/, "ページ冒頭に窓口一覧へ移動するボタンがありません");
+for (const file of ["index.html", "affected.html"]) {
+  const page = fs.readFileSync(path.join(root, file), "utf8");
+  assert.match(page, /href="priority-support-summary\.html#contacts"/, `${file} から電話相談窓口への入口がありません`);
+}
+// 「家を直したい」は応急修理の説明へ、「仮設住宅」は仮設住宅のページへ（修理希望者を仮設住宅ページへ誘導しない）
+const index = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const needs = index.match(/<div id="citizen-needs-list"[\s\S]*?<\/div>/)?.[0];
+assert.ok(needs);
+assert.match(needs, /<a href="priority-support-summary\.html#card-repair">家を直したい（住宅の応急修理）<\/a>/);
+assert.match(needs, /<a href="temporary-housing\.html">仮設住宅・住まいを探したい<\/a>/);
+assert.match(html.match(/id="card-repair"[\s\S]*?<\/article>/)?.[0] || "", /住宅の応急修理/);
+
+console.log("5市町 災害支援制度まとめ・比較ページ検査（5市町・全20制度・5ステータス・特設リンク・SEO・窓口・精査データ整合性・受付終了表示・電話相談の入口）: すべて合格");

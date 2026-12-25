@@ -184,12 +184,12 @@ function generateDetailsSection(matrix) {
 function generateContactsSection(matrix) {
   const lines = [];
   lines.push('    <!-- 5市町 総合窓口・相談先一覧 -->');
-  lines.push('    <section class="summary-contacts-section" aria-labelledby="contacts-title">');
+  lines.push('    <section id="contacts" class="summary-contacts-section" aria-labelledby="contacts-title">');
   lines.push('      <div class="summary-shell">');
   lines.push('        <header class="section-head">');
   lines.push('          <p class="summary-subkicker">OFFICIAL CONTACTS</p>');
   lines.push('          <h2 id="contacts-title">各自治体の総合被災者支援窓口・公式情報</h2>');
-  lines.push('          <p class="section-caption">手続きの不明点や申請窓口の場所は、各市町の総合相談ダイヤルへ直接お問い合わせください。</p>');
+  lines.push('          <p class="section-caption">手続きの不明点や申請窓口の場所は、各市町の総合相談ダイヤルへ直接お問い合わせください。上記5市町以外にお住まいの方は、<a href="municipalities.html">21市町村の支援・窓口</a>からお住まいの市町村をお選びください。</p>');
   lines.push('        </header>');
   lines.push('        <div class="contacts-grid">');
 

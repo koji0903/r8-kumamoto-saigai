@@ -13,6 +13,7 @@
 | `reports/site-inventory.json` / `reports/site-audit.md` | 全HTMLの棚卸し・サイトマップ漏れ・a11y簡易検査 | `node scripts/audit-site-inventory.mjs` |
 | `reports/reconstruction-source-review-queue.json` | 収集ソースの変更確認待ちキュー | 自動収集ワークフロー |
 | `reports/mobile-layout-audit.json` | 全公開ページ × 7幅（320〜1440px）の横スクロール・コンソールエラー・サイト内ファイルの読み込み失敗 | `npm run audit:mobile`（要Chrome） |
+| `reports/scenario-walkthrough.json` / `.md` | 利用者像12件ごとの、トップページから目的ページまでのタップ回数・電話リンク・公式リンク・誤誘導 | `npm run audit:scenarios`（要Chrome） |
 
 ## 2. 判定不能（403/429/5xx/タイムアウト）の扱い
 
@@ -45,3 +46,18 @@ npm run audit:mobile -- uki-support.html disaster.html # 指定ページだけ�
 - 外部サイトへの通信は遮断します（Webフォントのみ許可）。自治体サイトなどに負荷はかかりません。
 - `api/`（お問い合わせフォームの Vercel Functions）は手元の静的サーバーでは動かないため、読み込み失敗として数えません。
 - ヘッドレスChromeの `--window-size` は幅500px未満を再現できないため、スクリーンショットで幅の狭い表示を確かめる場合もこのスクリプトと同じく DevTools Protocol で画面幅を指定してください。
+
+## 5. 利用シナリオの到達確認（audit:scenarios）
+
+`npm run audit:scenarios` は、[sources/user-scenarios.json](../sources/user-scenarios.json) に定義した利用者像（スマートフォンに不慣れな75歳の方、半壊した宇土市民、仮設住宅を探す家族など12件）ごとに、スマートフォン幅（375px）でトップページから目的のページまで実際に進めるかを確かめます。Chrome が必要なので `npm run preflight` には含めていません。トップページ・共通メニュー・困りごとの入口を変えたとき、ページを追加・統合したときに実行してください（約1分）。
+
+1. 全公開ページを開き、JavaScript 実行後のリンクを集めます。画面に出ているリンクは1タップ、メニュー等に隠れたリンクは「開く」を足して2タップと数えます。
+2. 利用者は各ページの上の方しか見ないことが多いので、まず各ページの上から4画面以内のリンクだけで最少タップの経路を探します。たどれない場合だけフッター等の深いリンクも使い、「注意」として記録します。
+3. 到達先で、電話リンク・公式サイトへのリンク・必要な記載・あってはならない記載（受付終了した制度が受付中に見える表記など）・必要なページ内の位置を確かめます。経路上に別の自治体専用ページ（`uto-`・`uki-` など）が出たら誤誘導として記録します。
+4. 結果は `reports/scenario-walkthrough.json` と、読みやすい一覧の `reports/scenario-walkthrough.md` に保存します。「要改善」は到達できない・誤誘導・必要な情報がない、「注意」は見つけにくい・文字が小さい・押しにくい、です。
+
+迷った箇所・理解しにくい言葉など、人が読んで判断した結果は [reports/scenario-review.md](../reports/scenario-review.md) に日付を付けて残します。
+
+シナリオを足すときは `sources/user-scenarios.json` に、目的ページ（`targets`）、タップ回数の目安（`maxTaps`）、到達先で確かめる内容を書きます。目的ページ・ページ内の位置を変えたら、シナリオの定義も合わせて直してください。
+
+実ブラウザ点検（`audit:mobile` / `audit:scenarios`）は、Chrome の起動・静的サーバー・外部通信の遮断を [scripts/headless-browser.mjs](../scripts/headless-browser.mjs) で共用しています。`alert` などのダイアログは自動で閉じて記録します。
