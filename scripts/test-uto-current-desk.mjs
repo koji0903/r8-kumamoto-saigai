@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from "node:fs";
 const files = [
   ...readdirSync(".").filter(name => /\.(html|js)$/.test(name)),
   "tools/build-seo.mjs",
-  "tools/generate_uto_support.py",
+  "tools/legacy/living-support/generate_uto_support.py",
   "data/reconstruction/uto-emergency-repair.json",
   "sources/priority-support-matrix.json",
 ];

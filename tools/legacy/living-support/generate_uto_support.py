@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """uto-support.html を生成するスクリプト（幅レイアウト適正化・SVGイラストアイコン・シミュレーター付き）"""
+import sys as _legacy_sys
+if "--legacy-ok" not in _legacy_sys.argv:
+    _legacy_sys.exit("このスクリプトは初期生成に使った記録用です。現行ページはその後に直接編集しており、実行すると追加済みの制度カードや更新した期限・窓口が失われます（tools/legacy/README.md 参照）。")
 import json
 from pathlib import Path
 

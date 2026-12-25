@@ -1,10 +1,26 @@
 # tools/legacy — 過去の作業記録用スクリプト
 
-ここにあるスクリプトは、特定の版の公式資料をサイトへ反映したときに一度だけ使ったものです。
+ここにあるスクリプトは、ページの初期生成や、特定の版の公式資料をサイトへ反映したときに使ったものです。
 **現行のページ生成・検査には使っていません。** `npm run preflight` や GitHub Actions からも呼ばれません
 （`.github/workflows/validate-site.yml` で Python の構文検査だけ行っています）。
 
-削除せずに残しているのは、次の版を反映するときに「前回どう読み取ったか」を参照できるようにするためです。
+削除せずに残しているのは、次の版を反映するときやページを作り直すときに「前回どう読み取り、どう組み立てたか」を参照できるようにするためです。
+
+## living-support/ — 暮らしの支援・補助金 総合ガイドの初期生成
+
+| ファイル | 生成していたページ |
+| --- | --- |
+| `generate_uto_support.py` | `uto-support.html` |
+| `generate_uki_support.py` | `uki-living-support.html` |
+| `generate_hikawa_support.py` | `hikawa-living-support.html` |
+| `generate_yatsushiro_support.py` | `yatsushiro-living-support.html` |
+
+ページの初期生成に使ったスクリプトです。その後、制度カードの追加（保育料減免・井戸水検査補助など）や期限・窓口の更新は
+**HTMLを直接編集して行っており、スクリプトには反映されていません。** 2026-12-25 に一時コピーで実行して比べたところ、
+4ページ合計で約3,100行が消え、制度カードの要素も3〜4割減りました。現在の正本は各HTMLです。
+
+- 誤実行を防ぐため `--legacy-ok` を付けない限り停止します。
+- `scripts/test-uto-current-desk.mjs` は、旧窓口名が再混入しないよう `generate_uto_support.py` も検査対象にしています。
 
 ## yatsushiro-guidebook/ — 八代市「被災者応援ガイドブック」
 

@@ -47,7 +47,7 @@
 - `public-data/`: 公開JSON（`reconstruction/`、サイト内検索インデックス）
 - `scripts/`: 監視・監査・ページマスタ生成と自動テスト（`test-*.mjs` は `tools/validate-site.mjs` が自動発見）
 - `tools/`: SEO/OGP/トピックス/各ガイド生成・公式情報取得スクリプトと `validate-site.mjs`
-- `tools/legacy/`: 過去の版の反映に一度だけ使った記録用スクリプト（**通常は実行しない**。`tools/legacy/README.md`）
+- `tools/legacy/`: 過去の版の反映・ページの初期生成に使った記録用スクリプト（**通常は実行しない**。`tools/legacy/README.md`）。暮らしの支援ガイド4ページ（`uto-support.html` ほか）と八代市の被災者応援ガイドは、HTMLそのものが正本
 - `reports/`: 棚卸し・監査・監視レポート（`site-inventory.json`, `site-audit.md`, `guide-edition-watch.json` 等）
 - `docs/`: 運営・開発ドキュメント。索引は `docs/README.md`（基本文書は直下、`reconstruction/`・`my-recovery/`・`archive/` にテーマ別）
 - `official-articles/`: 自治体公式発表の保存記事（当時の内容を保存。書き換えない）

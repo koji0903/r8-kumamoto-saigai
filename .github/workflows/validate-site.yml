@@ -42,12 +42,8 @@ jobs:
       - name: PDF抽出コードの互換性を検査
         run: |
           python -m pip install --disable-pip-version-check --requirement requirements-hq.txt
-          python -m py_compile \
-            tools/build-hq-damage.py \
-            tools/build-municipality-hq.py \
-            tools/build-ogp-images.py \
-            tools/legacy/yatsushiro-guidebook/map_all_programs.py \
-            tools/uto_hq.py
+          # Git管理下の全Pythonを対象にする（追加・移設時の登録漏れを防ぐ）
+          git ls-files -z -- '*.py' | xargs -0 python -m py_compile
           python - <<'PY'
           import pymupdf
 
