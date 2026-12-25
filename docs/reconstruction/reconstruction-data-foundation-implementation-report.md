@@ -48,7 +48,7 @@
 ### 検証・設計文書
 
 - `scripts/validate-reconstruction-data.js`
-- `docs/reconstruction-data-design.md`
+- `docs/reconstruction/reconstruction-data-design.md`
 
 ## 各JSONの役割
 

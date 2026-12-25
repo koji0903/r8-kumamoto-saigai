@@ -231,5 +231,5 @@ MobileではDesktopを縮小せず、情報量、余白、Graphic量、motion量
 
 - 新しいColor、Component、Graphic、Motion、Layoutを追加したら、コードと本書を同じ変更で更新する。
 - 全公開HTMLは `design-system.css`、`org-site.css`、`org-site.js` を読み込む。検査は `tools/check-data.mjs` が強制する。
-- ページ準拠状況は [`site-ui-audit.md`](site-ui-audit.md) で管理する。
+- ページ準拠状況は [`site-ui-audit.md`](archive/site-ui-audit.md) で管理する。
 - 一度に全ページを書き換えず、共通Layout→Header/Footer→Typography→Color→Button/Link→Card→Motion→Graphic→個別ページの順に統合する。

@@ -8,8 +8,8 @@ import { spawnSync } from "node:child_process";
 
 const data = JSON.parse(fs.readFileSync(new URL("../public-data/reconstruction/response-tracks.json", import.meta.url), "utf8"));
 const html = fs.readFileSync(new URL("../official-response-tracks.html", import.meta.url), "utf8");
-const code = fs.readFileSync(new URL("../official-response-tracks.js", import.meta.url), "utf8");
-const css = fs.readFileSync(new URL("../official-response-tracks.css", import.meta.url), "utf8");
+const code = fs.readFileSync(new URL("../assets/js/pages/official-response-tracks.js", import.meta.url), "utf8");
+const css = fs.readFileSync(new URL("../assets/css/pages/official-response-tracks.css", import.meta.url), "utf8");
 const builder = fs.readFileSync(new URL("./build-response-tracks.mjs", import.meta.url), "utf8");
 
 // 5つの流れをすべて扱うこと

@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
+import sys as _legacy_sys
+if "--legacy-ok" not in _legacy_sys.argv:
+    _legacy_sys.exit("このスクリプトは過去の版の反映に使った記録用です。現行の yatsushiro-support.html を古い版で上書きするため、通常は実行しないでください（tools/legacy/README.md 参照）。")
 import re
 
 with open("yatsushiro-support.html", "r", encoding="utf-8") as f:
     html = f.read()
 
-with open("tools/generated_catalog.html", "r", encoding="utf-8") as f:
+with open("tools/legacy/yatsushiro-guidebook/generated_catalog.html", "r", encoding="utf-8") as f:
     new_catalog = f.read()
 
 # カタログ部分を置換

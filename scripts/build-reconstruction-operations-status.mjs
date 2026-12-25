@@ -43,5 +43,5 @@ ${warningLines}
 
 > 件数差は自治体の支援量を示しません。公式発信量と収集状況の差です。
 `;
-fs.writeFileSync("docs/reconstruction-operations-status.md",md);
+fs.writeFileSync("docs/reconstruction/reconstruction-operations-status.md",md);
 console.log(`運用ステータス: ${status} / action ${actions.length} / warning ${warnings.length}`);

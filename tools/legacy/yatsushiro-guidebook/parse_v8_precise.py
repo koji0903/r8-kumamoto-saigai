@@ -3,7 +3,7 @@
 import json
 import re
 
-with open("tools/programs_v8_raw.json", "r", encoding="utf-8") as f:
+with open("tools/legacy/yatsushiro-guidebook/programs_v8_raw.json", "r", encoding="utf-8") as f:
     programs = json.load(f)
 
 parsed_programs = []
@@ -85,7 +85,7 @@ for prog in programs:
         "phones": phones
     })
 
-with open("tools/v8_parsed_programs.json", "w", encoding="utf-8") as f:
+with open("tools/legacy/yatsushiro-guidebook/v8_parsed_programs.json", "w", encoding="utf-8") as f:
     json.dump(parsed_programs, f, ensure_ascii=False, indent=2)
 
 print(f"解析完了: {len(parsed_programs)}件")

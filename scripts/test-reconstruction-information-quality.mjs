@@ -21,5 +21,5 @@ const broken=structuredClone(nav);broken.municipalities[0].officialUrl="";assert
 const zero=structuredClone(nav);zero.validation.classifiedPageCount=0;assert.ok(validateNav(zero,master,{inputCount:1}).errors.some(x=>x.code==="ALL_CATEGORIES_EMPTY"));
 for(const term of ["家","住宅","修理","お金","税金","支援金","罹災証明","申請","健康","介護","薬","学校","子ども","保育","仕事","休業","事業","農業","漁業","農地","水道","ごみ","道路"]){const group=synonyms.groups.find(values=>values.includes(term))||[term];assert.ok(search.items.some(item=>group.some(word=>`${item.title} ${(item.keywords||[]).join(" ")}`.includes(word))),`検索代表語: ${term}`);}
 assert.ok(search.items.some(x=>x.sourceType==="municipal_official"));assert.ok(search.items.some(x=>x.sourceType==="primary_official"));assert.ok(search.items.every(x=>x.sourceType!=="verified_program"||x.verificationStatus==="verified"),"verified制度との境界");
-assert.match(fs.readFileSync("docs/reconstruction-information-quality-status.md","utf8"),/21市町村×8カテゴリ品質マトリクス/);
+assert.match(fs.readFileSync("docs/reconstruction/reconstruction-information-quality-status.md","utf8"),/21市町村×8カテゴリ品質マトリクス/);
 console.log("情報品質監査: 21×8・domain・confidence・過去災害・404/5xx/redirect・stale・fallback・検索・verified分離 OK");

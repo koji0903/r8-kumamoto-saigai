@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """yatsushiro-support.html を第8版（2026年10月9日発行）に更新するスクリプト"""
+import sys as _legacy_sys
+if "--legacy-ok" not in _legacy_sys.argv:
+    _legacy_sys.exit("このスクリプトは過去の版の反映に使った記録用です。現行の yatsushiro-support.html を古い版で上書きするため、通常は実行しないでください（tools/legacy/README.md 参照）。")
 import re
 
 PDF_URL = "https://www.city.yatsushiro.lg.jp/kiji00326858/3_26858_161072_up_eh14ogek.pdf"

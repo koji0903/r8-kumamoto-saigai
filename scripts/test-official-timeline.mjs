@@ -9,7 +9,7 @@ import { spawnSync } from "node:child_process";
 
 const data = JSON.parse(fs.readFileSync(new URL("../public-data/reconstruction/official-timeline.json", import.meta.url), "utf8"));
 const html = fs.readFileSync(new URL("../official-timeline.html", import.meta.url), "utf8");
-const code = fs.readFileSync(new URL("../official-timeline.js", import.meta.url), "utf8");
+const code = fs.readFileSync(new URL("../assets/js/pages/official-timeline.js", import.meta.url), "utf8");
 const css = fs.readFileSync(new URL("../official-timeline.css", import.meta.url), "utf8");
 const builder = fs.readFileSync(new URL("./build-official-timeline.mjs", import.meta.url), "utf8");
 

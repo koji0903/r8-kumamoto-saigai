@@ -5,7 +5,7 @@ const read=file=>fs.readFileSync(file,"utf8");
 const top=read("reconstruction.html");
 const logic=read("assets/js/pages/reconstruction.js");
 const official=read("municipality-official-nav.js");
-const definition=read("docs/reconstruction-core-product.md");
+const definition=read("docs/reconstruction/reconstruction-core-product.md");
 
 const hero=top.match(/<div class="rebuild-hero-actions"[\s\S]*?<\/div>/)?.[0]||"";
 assert.equal((hero.match(/<(?:a|button)\b/g)||[]).length,3,"主要入口は3つに固定");

@@ -1,3 +1,6 @@
+import sys as _legacy_sys
+if "--legacy-ok" not in _legacy_sys.argv:
+    _legacy_sys.exit("このスクリプトは過去の版の反映に使った記録用です。現行の yatsushiro-support.html を古い版で上書きするため、通常は実行しないでください（tools/legacy/README.md 参照）。")
 import re
 
 # Read current HTML

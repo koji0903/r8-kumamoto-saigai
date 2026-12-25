@@ -42,15 +42,15 @@ assert.match(validateYaml,/python-version:\s*["']?3\.14["']?/,"整合性チェ�
 assert.match(validateYaml,/python -m py_compile/,"整合性チェックでPDF抽出コードのPython構文を検査する");
 assert.match(validateYaml,/pymupdf\.open\("svg"/,"整合性チェックでPyMuPDFの描画互換性を検査する");
 assert.equal(hqRequirements.trim(),"pymupdf==2.1","検証済みのPyMuPDF 2.1を固定する");
-assert.match(yaml,/docs\/reconstruction-operations-status\.md \\\n\s+docs\/reconstruction-information-quality-status\.md/,"品質ステータスを同じgit addへ含める");
-for(const file of ["docs/reconstruction-contact-document-status.md","docs/reconstruction-eligibility-status.md","docs/reconstruction-amount-benefit-status.md","data/reconstruction/amount-benefits.json"]) assert.ok(yaml.includes(file),`${file}を自動更新対象へ含める`);
+assert.match(yaml,/docs\/reconstruction\/reconstruction-operations-status\.md \\\n\s+docs\/reconstruction\/reconstruction-information-quality-status\.md/,"品質ステータスを同じgit addへ含める");
+for(const file of ["docs/reconstruction/reconstruction-contact-document-status.md","docs/reconstruction/reconstruction-eligibility-status.md","docs/reconstruction/reconstruction-amount-benefit-status.md","data/reconstruction/amount-benefits.json"]) assert.ok(yaml.includes(file),`${file}を自動更新対象へ含める`);
 for(const text of ['cron: "37 23 * * 0-4"','cron: "37 3 * * 1-5"','cron: "37 8 * * 1-5"','cron: "17 11 * * 1-5"','cron: "17 9 * * 6,0"','portal.bousai.pref.kumamoto.jp/data/shelter/shelter.json','curl --fail --silent --show-error --location','tools/build-shelters.mjs','--retrieved-at=','data/generated/shelters-data.js','for attempt in 1 2 3','JSON.parse','Array.isArray(raw.items)','items.length===0','既存の検証済み避難所データを保持','::warning::'])assert.ok(yaml.includes(text),`避難所自動更新に ${text} が必要`);
 assert.ok(yaml.indexOf('JSON.parse')<yaml.indexOf('tools/build-shelters.mjs'),"避難所JSONは生成前に検証する");
 assert.equal(/push[^\n]*--force|push[^\n]*-f\b/.test(yaml),false,"force push禁止");
 assert.ok(yaml.includes("inputs.dry_run != true"),"dry-runではcommitしない");
 assert.ok(yaml.includes("git push origin HEAD:main")&&!yaml.includes("git push --force"),"通常pushのみ");
 assert.ok(yaml.includes("git rebase --abort")&&yaml.includes("force pushは行いません"),"競合時は安全に停止する");
-for(const text of ["git diff --name-only --diff-filter=U","generated_only=true","official-articles/index.html","data/generated/*.js","public-data/reconstruction/*.json","reports/*.json","docs/reconstruction-*-status.md","git checkout --ours","npm run preflight","git commit --amend --no-edit","一次情報または手書きページが競合したため"]) assert.ok(yaml.includes(text),`生成物の安全な競合解消に ${text} が必要`);
+for(const text of ["git diff --name-only --diff-filter=U","generated_only=true","official-articles/index.html","data/generated/*.js","public-data/reconstruction/*.json","reports/*.json","docs/reconstruction/reconstruction-*-status.md","git checkout --ours","npm run preflight","git commit --amend --no-edit","一次情報または手書きページが競合したため"]) assert.ok(yaml.includes(text),`生成物の安全な競合解消に ${text} が必要`);
 assert.ok(yaml.indexOf("git checkout --ours")<yaml.indexOf("git commit --amend --no-edit"),"最新main採用後に再生成コミットする");
 const coverage=fs.readFileSync("scripts/test-reconstruction-coverage.mjs","utf8");
 assert.match(coverage,/minInputCount\s*=\s*\d+/,"公式ページの収集量を検査する");

@@ -97,7 +97,7 @@ for (const [town, phone, source, desk] of [
 }
 assert.doesNotMatch(html, /益城町・美里町 11\/30|美里町の解体申請、益城町/);
 
-import { deadlineState, refreshDeadlines } from '../demolition-deadlines.mjs';
+import { deadlineState, refreshDeadlines } from '../assets/js/pages/demolition-deadlines.mjs';
 import { renderProcedures } from '../tools/demolition-procedures.mjs';
 import { reviewDemolition } from './review-demolition.mjs';
 
