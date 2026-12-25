@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-25T22:49:59.650Z",
+  "generatedAt": "2026-12-25T23:30:43.010Z",
   "municipalities": {
     "uto": {
-      "total": 14,
-      "common": 7,
+      "total": 16,
+      "common": 9,
       "dedicated": 7,
-      "openOrConsult": 13,
+      "openOrConsult": 15,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -23,14 +23,16 @@
         "uto-disaster-waste",
         "common-medical-care-exemption",
         "common-gienkin",
-        "uto-gakudou-genmen"
+        "uto-gakudou-genmen",
+        "common-water-reduction",
+        "common-tax-reduction"
       ]
     },
     "uki": {
-      "total": 11,
-      "common": 7,
+      "total": 13,
+      "common": 9,
       "dedicated": 4,
-      "openOrConsult": 10,
+      "openOrConsult": 12,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -44,14 +46,16 @@
         "uki-public-demolition",
         "uki-expert-consultation",
         "common-medical-care-exemption",
-        "common-gienkin"
+        "common-gienkin",
+        "common-water-reduction",
+        "common-tax-reduction"
       ]
     },
     "hikawa": {
-      "total": 10,
-      "common": 7,
+      "total": 11,
+      "common": 8,
       "dedicated": 3,
-      "openOrConsult": 9,
+      "openOrConsult": 10,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -64,14 +68,15 @@
         "hikawa-tax-genmen",
         "hikawa-interest-subsidy",
         "common-medical-care-exemption",
-        "common-gienkin"
+        "common-gienkin",
+        "common-water-reduction"
       ]
     },
     "yatsushiro": {
-      "total": 17,
-      "common": 7,
+      "total": 19,
+      "common": 9,
       "dedicated": 10,
-      "openOrConsult": 16,
+      "openOrConsult": 18,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -91,14 +96,16 @@
         "yatsushiro-well-repair",
         "yatsushiro-disaster-waste",
         "common-medical-care-exemption",
-        "common-gienkin"
+        "common-gienkin",
+        "common-water-reduction",
+        "common-tax-reduction"
       ]
     },
     "kumamoto": {
-      "total": 10,
-      "common": 7,
-      "dedicated": 3,
-      "openOrConsult": 9,
+      "total": 13,
+      "common": 9,
+      "dedicated": 4,
+      "openOrConsult": 12,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -111,7 +118,10 @@
         "common-general-consultation",
         "kumamoto-public-demolition",
         "common-medical-care-exemption",
-        "common-gienkin"
+        "common-gienkin",
+        "common-water-reduction",
+        "common-tax-reduction",
+        "kumamoto-daily-necessities"
       ]
     },
     "other": {
