@@ -97,8 +97,9 @@
       };
     }
 
-    // 公費解体
-    const docs = [
+    // 公費解体（自治体の公式チェックリストがある場合はページ側の設定 publicDocs を使う）
+    const custom = config.publicDocs;
+    const docs = custom ? [...custom.common] : [
       "公費解体申請書",
       "り災証明書（全壊・大規模半壊・中規模半壊・半壊）",
       "登記事項証明書（登記簿謄本）または固定資産税課税台帳登録事項証明書",
@@ -107,10 +108,10 @@
     ];
 
     if (ownership === "rental") {
-      docs.push("借家人・居住者の同意書");
+      docs.push(...(custom ? custom.rental : ["借家人・居住者の同意書"]));
     }
     if (ownership === "business") {
-      docs.push("中小企業者であることを証明する書類（確定申告書写し等）");
+      docs.push(...(custom ? custom.business : ["中小企業者であることを証明する書類（確定申告書写し等）"]));
     }
 
     return {
@@ -119,9 +120,10 @@
       body: `${config.muniName}による全額負担での公費解体・撤去の対象となる可能性が高いです。所有者・共有者・抵当権者全員の同意書等をご準備のうえ、受付窓口へ申請してください。`,
       docs,
       notes: [
-        "解体工事の実施順序は申請順ではなく、危険度や周辺への二次被害リスク、現場調整等により決定されます。",
-        "業者決定後の事前立会いまでに、電気・ガス・水道休止、浄化槽清掃等の手配が必要です。"
-      ],
+        // 自治体が示していない場合はページ側で orderNote: null とする
+        config.orderNote === null ? null : (config.orderNote || "解体工事の実施順序は申請順ではなく、危険度や周辺への二次被害リスク、現場調整等により決定されます。"),
+        config.lifelineNote || "業者決定後の事前立会いまでに、電気・ガス・水道休止、浄化槽清掃等の手配が必要です。"
+      ].filter(Boolean),
       link: ["#demolition-docs", "申請に必要な書類を確認する →"]
     };
   };

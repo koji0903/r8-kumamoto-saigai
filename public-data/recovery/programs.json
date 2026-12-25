@@ -1607,18 +1607,28 @@
       "summary": "全壊・大規模半壊・半壊等の家屋を市が解体・撤去する制度と、自費解体費用の払い戻し制度です。準半壊・一部損壊は対象外です。",
       "firstStep": "お手元にり災証明書を用意し、予約専用ダイヤルまたはWebから申請予約を行ってください。",
       "documents": [
-        "り災証明書",
-        "同意書",
-        "登記事項証明書等"
+        "り災証明書（写し）または被災証明書（写し）",
+        "申請書・建物配置図・状況写真（市の様式）",
+        "本人確認書類"
       ],
-      "caution": "準半壊・一部損壊は対象外です。自費解体の場合は契約・解体前の確認と書類保管が必要です。",
+      "caution": "準半壊・一部損壊は対象外です。申請期限は公費解体が令和9年6月30日（水）、自費解体が令和9年9月30日（木）です（令和8年12月25日に延長）。自費解体は令和9年8月31日（火）までに解体業者と契約する必要があり、契約・解体の前に市へ相談してください。",
       "contactName": "八代市 公費解体 予約専用ダイヤル（平日9:00〜17:00）",
       "phone": "0965-37-7550",
       "officialUrl": "yatsushiro-demolition.html",
       "officialLinkLabel": "よか隊ネットの八代市解体ガイドを見る",
       "sourceLabel": "八代市公式情報（yatsushiro-demolition.html掲載）",
       "verifiedAt": "2026-12-25",
-      "checklistId": "chk-demolition"
+      "checklistId": "chk-demolition",
+      "procedures": [
+        {
+          "procedureId": "public-demolition-apply",
+          "label": "公費解体（申請）"
+        },
+        {
+          "procedureId": "self-demolition-apply",
+          "label": "自費解体費用償還（申請）"
+        }
+      ]
     },
     {
       "programId": "yatsushiro-safetynet4",

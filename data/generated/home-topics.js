@@ -5,6 +5,15 @@ window.HOME_TOPICS = {
   "siteTopics": [
     {
       "date": "2026-12-25",
+      "category": "八代市",
+      "badge": "期限延長・6/30・9/30",
+      "title": "八代市 公費解体・自費解体の申請期限を延長（公費 6月30日・自費 9月30日）",
+      "url": "yatsushiro-demolition.html",
+      "targetPage": "yatsushiro-demolition.html",
+      "description": "八代市は12月25日、公費解体の申請期限を令和9年6月30日（水）まで、自費解体の申請期限を令和9年9月30日（木）まで延長しました（自費解体は8月31日（火）までの契約が必要）。あわせて受付場所の住所（港町299番地）・受付時間（9時〜17時）と、必要書類の様式番号を市のチェックリストに合わせて訂正しました。"
+    },
+    {
+      "date": "2026-12-25",
       "category": "重点5市町",
       "badge": "受付状況を訂正",
       "title": "5市町比較：住家の緊急修理・建設型仮設住宅などの「受付中」表示を訂正",
@@ -83,15 +92,6 @@ window.HOME_TOPICS = {
       "url": "kumamoto-support.html#money",
       "targetPage": "kumamoto-support.html",
       "description": "中規模半壊〜一部損壊世帯の住家修理費（一般最大15万円・重点最大20万円）と家財買替費（一般最大5万円・重点最大7万円）を支援。オンラインまたは特設窓口で申請。"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "宇土市",
-      "badge": "募集",
-      "title": "宇土市の建設型応急住宅、第4回募集は1月8日必着",
-      "url": "temporary-housing.html#uto-application-4",
-      "targetPage": "temporary-housing.html",
-      "description": "浦田1戸・高柳4戸の計5戸。年内は12月28日まで、年始は1月4日から8日まで。申請書と必要書類を市役所2階の都市整備課へ持参してください。"
     }
   ],
   "municipalityUpdates": [
