@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "note": "すべて既存サイトおよび自治体公式一次資料で確認済みの制度のみを収録しています。最終的な適用可否は各担当窓口が判断します。",
   "programs": [
     {
@@ -1853,6 +1853,266 @@
       "sourceLabel": "八代市 被災者応援ガイドブック第12版",
       "verifiedAt": "2026-12-25",
       "checklistId": "chk-waste-yatsushiro"
+    },
+    {
+      "programId": "common-medical-care-exemption",
+      "name": "医療機関・介護サービス窓口負担の免除（国保・後期高齢・介護）",
+      "citizenName": "病院や介護サービスの窓口負担を免除してもらう",
+      "municipalityIds": [
+        "uto",
+        "uki",
+        "hikawa",
+        "yatsushiro",
+        "kumamoto",
+        "other"
+      ],
+      "isCommon": true,
+      "requiresDamageGrade": false,
+      "category": "health",
+      "supportType": "減免",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "health",
+        "care",
+        "tax",
+        "money"
+      ],
+      "household": [
+        "senior",
+        "care_needed",
+        "alone"
+      ],
+      "status": "open",
+      "priority": "high",
+      "amount": "保険診療の窓口負担金・介護サービス利用料が免除（食費・差額ベッド代等は対象外）",
+      "summary": "住家が全半壊した方や生計維持者の失職等の被保険者は、医療機関や介護事業所の窓口で申し出ることで、自己負担分が免除されます（重点5市町とも令和9年2月末の診療・利用分まで）。",
+      "firstStep": "受診・利用時に医療機関や介護事業所の窓口で被災した旨を申し出てください。保険証が手元になくても、氏名・生年月日・住所・連絡先を申し立てることで受診できます。",
+      "documents": [
+        "資格確認書・マイナ保険証・介護保険証（手元になくても申し出で可）",
+        "り災証明書（自治体により後日提出・免除証明書が必要な場合あり）"
+      ],
+      "caution": "入院時の食費・居住費、差額ベッド代、保険適用外の費用は免除対象外です。勤務先の健康保険（協会けんぽ・健保組合等）は各保険者へご確認ください。",
+      "contactName": "お住まいの市町村の国保・介護担当窓口",
+      "phone": "",
+      "officialUrl": "priority-support-summary.html#card-medical-exemption",
+      "officialLinkLabel": "5市町比較で医療・介護窓口負担免除を見る",
+      "sourceLabel": "厚生労働省 保険者一覧・各市町公式案内",
+      "verifiedAt": "2026-12-26",
+      "checklistId": "chk-tax",
+      "byMunicipality": {
+        "uto": {
+          "contactName": "宇土市 国保・後期高齢・介護担当窓口",
+          "phone": "0964-22-1111",
+          "guideUrl": "priority-support-summary.html#card-medical-exemption",
+          "guideLabel": "宇土市の免除内容を確認する",
+          "officialUrl": "https://www.mhlw.go.jp/stf/newpage_75379.html",
+          "officialLabel": "厚生労働省の保険者一覧を見る"
+        },
+        "uki": {
+          "contactName": "宇城市 国保・高齢介護担当窓口",
+          "phone": "0964-32-1111",
+          "guideUrl": "priority-support-summary.html#card-medical-exemption",
+          "guideLabel": "宇城市の免除内容を確認する",
+          "officialUrl": "https://www.city.uki.kumamoto.jp/iryo_fukushi/hoken/kokuho/2616186",
+          "officialLabel": "宇城市の公式情報を見る"
+        },
+        "hikawa": {
+          "contactName": "氷川町 国保・介護担当窓口",
+          "phone": "0965-52-7111",
+          "guideUrl": "priority-support-summary.html#card-medical-exemption",
+          "guideLabel": "氷川町の免除内容を確認する",
+          "officialUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
+          "officialLabel": "氷川町の公式情報を見る"
+        },
+        "yatsushiro": {
+          "contactName": "八代市 国保・介護担当窓口",
+          "phone": "0965-33-4111",
+          "guideUrl": "yatsushiro-support.html#medical",
+          "guideLabel": "八代市の医療・介護免除ガイドを見る",
+          "officialUrl": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
+          "officialLabel": "八代市の公式情報を見る"
+        },
+        "kumamoto": {
+          "contactName": "熊本市 国保・介護担当窓口（各区役所）",
+          "phone": "096-328-2111",
+          "guideUrl": "kumamoto-support.html#reductions",
+          "guideLabel": "熊本市の減免ガイドを見る",
+          "officialUrl": "https://www.city.kumamoto.jp/kiji00372110/index.html",
+          "officialLabel": "熊本市の公式情報を見る"
+        }
+      }
+    },
+    {
+      "programId": "common-gienkin",
+      "name": "令和8年熊本地震 災害義援金",
+      "citizenName": "災害義援金を受け取る",
+      "municipalityIds": [
+        "uto",
+        "uki",
+        "hikawa",
+        "yatsushiro",
+        "kumamoto",
+        "other"
+      ],
+      "isCommon": true,
+      "requiresDamageGrade": false,
+      "category": "money",
+      "supportType": "給付",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "money",
+        "documents"
+      ],
+      "household": [],
+      "status": "open",
+      "priority": "high",
+      "amount": "住家被害区分等に応じて配分（全壊100万円〜等・自治体独自上乗せあり）",
+      "summary": "熊本県共通の配分基準および各自治体の独自配分に基づく義援金です。原則としてお住まいの市町村から対象世帯へ案内・申請書が順次発送されます。",
+      "firstStep": "自治体から届く通知・申請書を確認し、郵送・窓口・オンライン等（自治体により異なる）で申請してください。届いていない場合や引っ越した場合は担当窓口へお問い合わせください。",
+      "documents": [
+        "義援金申請書（市町村から送付または窓口・公式ページで入手）",
+        "本人確認書類・振込先口座が分かるもの",
+        "り災証明書（自治体により不要・写しが必要な場合あり）"
+      ],
+      "caution": "被災者生活再建支援金とは別の制度です。通知書を送らず口座振込をもって通知とする自治体（八代市など）もあります。",
+      "contactName": "お住まいの市町村の義援金担当窓口",
+      "phone": "",
+      "officialUrl": "gienkin.html",
+      "officialLinkLabel": "よか隊ネットの義援金配分・受付一覧を見る",
+      "sourceLabel": "よか隊ネット熊本 義援金ガイド（県・各市町公式リンクあり）",
+      "verifiedAt": "2026-12-26",
+      "checklistId": "chk-saiken",
+      "byMunicipality": {
+        "uto": {
+          "contactName": "宇土市 義援金受付（返信用封筒郵送・宇土市福祉センター特設会場）",
+          "phone": "0964-22-1111",
+          "guideUrl": "gienkin.html",
+          "guideLabel": "宇土市の義援金受付状況を見る",
+          "officialUrl": "https://www.city.uto.lg.jp/",
+          "officialLabel": "宇土市公式サイトを見る"
+        },
+        "uki": {
+          "contactName": "宇城市 義援金担当窓口",
+          "phone": "0964-27-7383",
+          "guideUrl": "gienkin.html",
+          "guideLabel": "宇城市の義援金受付状況を見る",
+          "officialUrl": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2624365",
+          "officialLabel": "宇城市の公式情報を見る"
+        },
+        "hikawa": {
+          "contactName": "氷川町 福祉課（義援金担当）",
+          "phone": "0965-52-5852",
+          "guideUrl": "gienkin.html",
+          "guideLabel": "氷川町の義援金受付状況を見る",
+          "officialUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036782/index.html",
+          "officialLabel": "氷川町の公式情報を見る"
+        },
+        "yatsushiro": {
+          "contactName": "八代市 こども未来課（本庁2階12番）・各支所地域振興課",
+          "phone": "0965-33-8721",
+          "guideUrl": "gienkin.html",
+          "guideLabel": "八代市の義援金受付状況を見る",
+          "officialUrl": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
+          "officialLabel": "八代市の公式情報を見る"
+        },
+        "kumamoto": {
+          "contactName": "熊本市 義援金担当窓口",
+          "phone": "096-328-2342",
+          "guideUrl": "gienkin.html",
+          "guideLabel": "熊本市の義援金受付状況を見る",
+          "officialUrl": "https://www.city.kumamoto.jp/kiji00372110/index.html",
+          "officialLabel": "熊本市の公式情報を見る"
+        }
+      }
+    },
+    {
+      "programId": "uto-gakudou-genmen",
+      "name": "宇土市 放課後児童（学童）クラブ利用料の減免",
+      "citizenName": "学童クラブの利用料を減免してもらう（宇土市）",
+      "municipalityIds": [
+        "uto"
+      ],
+      "isCommon": false,
+      "requiresDamageGrade": true,
+      "category": "child",
+      "supportType": "減免",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "public",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "child",
+        "money",
+        "tax"
+      ],
+      "household": [
+        "child"
+      ],
+      "status": "open",
+      "priority": "medium",
+      "amount": "全壊・大規模半壊：全額免除／中規模半壊・半壊：50%減免／準半壊：30%減免（令和8年9月〜令和9年3月分）",
+      "summary": "令和8年熊本地震で居住する住宅が準半壊以上の被害を受け、放課後児童（学童）クラブを利用するお子様がいる保護者に対して、利用料を減額・免除します。",
+      "firstStep": "減免を受けるには必ず申請が必要です。り災証明書の写しと本人確認書類を用意し、宇土市役所子育て支援課保育支援係へ申請してください（期限：令和9年2月末まで）。",
+      "documents": [
+        "利用料減額・免除申請書（令和8年熊本地震）",
+        "り災証明書の写し",
+        "本人確認書類（マイナンバーカード、運転免許証等）"
+      ],
+      "caution": "自動では減免されません。期限（令和9年2月末）までに必ず申請してください。",
+      "contactName": "宇土市役所 健康福祉部 子育て支援課 保育支援係",
+      "phone": "0964-27-3323",
+      "officialUrl": "https://www.city.uto.lg.jp/article/view/1307/17596.html",
+      "officialLinkLabel": "宇土市公式：学童クラブ利用料の減免を見る",
+      "sourceLabel": "宇土市公式（2026年12月7日更新）",
+      "verifiedAt": "2026-12-26",
+      "checklistId": "chk-child"
     }
   ]
 }

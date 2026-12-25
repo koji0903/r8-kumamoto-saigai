@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-25T22:30:48.180Z",
+  "generatedAt": "2026-12-25T22:49:59.650Z",
   "municipalities": {
     "uto": {
-      "total": 11,
-      "common": 5,
-      "dedicated": 6,
-      "openOrConsult": 10,
+      "total": 14,
+      "common": 7,
+      "dedicated": 7,
+      "openOrConsult": 13,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -20,14 +20,17 @@
         "common-general-consultation",
         "uto-jizokuka-disaster",
         "uto-interest-subsidy",
-        "uto-disaster-waste"
+        "uto-disaster-waste",
+        "common-medical-care-exemption",
+        "common-gienkin",
+        "uto-gakudou-genmen"
       ]
     },
     "uki": {
-      "total": 9,
-      "common": 5,
+      "total": 11,
+      "common": 7,
       "dedicated": 4,
-      "openOrConsult": 8,
+      "openOrConsult": 10,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -39,14 +42,16 @@
         "common-saishuppatsu",
         "common-general-consultation",
         "uki-public-demolition",
-        "uki-expert-consultation"
+        "uki-expert-consultation",
+        "common-medical-care-exemption",
+        "common-gienkin"
       ]
     },
     "hikawa": {
-      "total": 8,
-      "common": 5,
+      "total": 10,
+      "common": 7,
       "dedicated": 3,
-      "openOrConsult": 7,
+      "openOrConsult": 9,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -57,14 +62,16 @@
         "common-saishuppatsu",
         "common-general-consultation",
         "hikawa-tax-genmen",
-        "hikawa-interest-subsidy"
+        "hikawa-interest-subsidy",
+        "common-medical-care-exemption",
+        "common-gienkin"
       ]
     },
     "yatsushiro": {
-      "total": 15,
-      "common": 5,
+      "total": 17,
+      "common": 7,
       "dedicated": 10,
-      "openOrConsult": 14,
+      "openOrConsult": 16,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -82,14 +89,16 @@
         "yatsushiro-public-demolition",
         "yatsushiro-safetynet4",
         "yatsushiro-well-repair",
-        "yatsushiro-disaster-waste"
+        "yatsushiro-disaster-waste",
+        "common-medical-care-exemption",
+        "common-gienkin"
       ]
     },
     "kumamoto": {
-      "total": 8,
-      "common": 5,
+      "total": 10,
+      "common": 7,
       "dedicated": 3,
-      "openOrConsult": 7,
+      "openOrConsult": 9,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -100,14 +109,16 @@
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
         "common-general-consultation",
-        "kumamoto-public-demolition"
+        "kumamoto-public-demolition",
+        "common-medical-care-exemption",
+        "common-gienkin"
       ]
     },
     "other": {
-      "total": 5,
-      "common": 5,
+      "total": 7,
+      "common": 7,
       "dedicated": 0,
-      "openOrConsult": 4,
+      "openOrConsult": 6,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -115,7 +126,9 @@
         "common-seikatsu-saiken",
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
-        "common-general-consultation"
+        "common-general-consultation",
+        "common-medical-care-exemption",
+        "common-gienkin"
       ]
     }
   }
