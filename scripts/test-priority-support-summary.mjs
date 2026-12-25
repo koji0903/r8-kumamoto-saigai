@@ -247,6 +247,11 @@ assert.match(html.match(/id="card-repair"[\s\S]*?<\/article>/)?.[0] || "", /住�
   assert.equal(cell("well-septic", "uto").lastDay, "2027-07-27");
   assert.equal(cell("disaster-loan", "uki").lastDay, "2027-02-01");
   assert.equal(cell("medical-exemption", "uki").lastDay, "2027-02-28");
+  // 医療・介護の窓口負担免除は、厚生労働省の保険者一覧（令和8年12月〜令和9年2月分）に重点5市町がすべて載っている
+  for (const key of ["kumamoto", "uto", "uki", "hikawa", "yatsushiro"]) {
+    assert.equal(cell("medical-exemption", key).lastDay, "2027-02-28", `医療・介護の窓口負担免除（${key}）は2027年2月末まで`);
+  }
+  assert.doesNotMatch(matrixData.programs.find(p => p.id === "medical-exemption").lead, /11月末/);
   // 八代市の建設型は第5次募集（12/25締切）の後も、4団地の随時募集（市公式 kiji00327540、12月17日更新）が続く。
   // 第5次の締切を最終日にすると、12/26に「受付終了」と誤表示される。
   const yatsuHousing = cell("const-housing", "yatsushiro");
