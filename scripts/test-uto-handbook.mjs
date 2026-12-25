@@ -244,3 +244,11 @@ for (const label of ['住まいの相談は市役所1階へ', '条件を減ら�
   const bulletinDesk = read("uto-bulletin.html").match(/<aside [^>]*id="current-desk"[\s\S]*?<\/aside>/)?.[0] || "";
   assert.ok(bulletinDesk.includes("無料入浴証明書"), "災害臨時号の現行案内に無料入浴証明書の補足が必要です");
 }
+
+// 介護サービス利用料の免除は、厚生労働省の保険者一覧で令和9年2月分まで延長（ハンドブックの基準日時点では11月末まで）
+{
+  const card = html.match(/<article class="uh-card" id="p-kaigo-riyou"[\s\S]*?<\/article>/)?.[0] || "";
+  assert.ok(card.includes("令和9年2月末までのサービス分") && card.includes("mhlw.go.jp"), "介護サービス利用料の免除期間の延長");
+  assert.doesNotMatch(card, /#11月末まで/);
+  assert.match(html, /href="#p-kaigo-riyou"><span class="uh-dl-date">2027年2月末<\/span>/);
+}
