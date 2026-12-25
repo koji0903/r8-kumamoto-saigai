@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-25T03:31:56.523Z",
-  "officialCheckedAt": "12/25 12:31",
+  "retrievedAt": "2026-12-25T11:12:00.142Z",
+  "officialCheckedAt": "12/25 20:12",
   "siteTopics": [
     {
       "date": "2026-12-25",
@@ -96,6 +96,26 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "令和8年熊本地震 関連情報",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "date": "2026-12-25",
+      "time": "16:34",
+      "category": "その他",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261225-ad77f47a",
+      "archiveUrl": "official-articles/yatsushiro-20261225-ad77f47a.html"
+    },
+    {
+      "title": "罹災（りさい）証明及び罹災届出証明の申請手続き",
+      "url": "https://localcms.city.minamata.lg.jp/page1924.html?type=top",
+      "date": "2026-12-25",
+      "time": "13:09",
+      "category": "住まい・証明",
+      "municipality": "水俣市",
+      "archiveId": "minamata-20261225-46f204ea",
+      "archiveUrl": "official-articles/minamata-20261225-46f204ea.html"
+    },
+    {
       "title": "令和8年熊本地震関連情報",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
       "date": "2026-12-25",
@@ -126,16 +146,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/nishihara-20261225-50c34a23.html"
     },
     {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-25",
-      "time": "09:54",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261225-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261225-bad1de7e.html"
-    },
-    {
       "title": "2026年12月25日 令和8年熊本地震 関連情報 （12月25日8時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "date": "2026-12-25",
@@ -154,6 +164,16 @@ window.HOME_TOPICS = {
       "municipality": "熊本市",
       "archiveId": "kumamoto-20261225-06f9c805",
       "archiveUrl": "official-articles/kumamoto-20261225-06f9c805.html"
+    },
+    {
+      "title": "令和8年熊本地震で被災した井戸の応急修理について",
+      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6318.html",
+      "date": "2026-12-25",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "嘉島町",
+      "archiveId": "kashima-20261225-b6db1690",
+      "archiveUrl": "official-articles/kashima-20261225-b6db1690.html"
     },
     {
       "title": "予約制町営バスの運行再開について",
@@ -224,26 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "益城町",
       "archiveId": "mashiki-20261221-59e20426",
       "archiveUrl": "official-articles/mashiki-20261221-59e20426.html"
-    },
-    {
-      "title": "2026年12月18日 【令和８年熊本地震】セーフティネット保証４号の認定について",
-      "url": "https://www.city.kikuchi.lg.jp/article/view/1036/19143.html",
-      "date": "2026-12-18",
-      "time": null,
-      "category": "その他",
-      "municipality": "菊池市",
-      "archiveId": "kikuchi-20261218-cdf5cc43",
-      "archiveUrl": "official-articles/kikuchi-20261218-cdf5cc43.html"
-    },
-    {
-      "title": "「令和８年熊本地震」により住宅被害を受けた方へ（井戸等の応急修理制度）",
-      "url": "https://www.city.yamaga.kumamoto.jp/kiji0033232/index.html",
-      "date": "2026-12-11",
-      "time": "16:08",
-      "category": "住まい・証明",
-      "municipality": "山鹿市",
-      "archiveId": "yamaga-20261211-0f68bd29",
-      "archiveUrl": "official-articles/yamaga-20261211-0f68bd29.html"
     }
   ],
   "prefectureUpdates": [
@@ -271,6 +271,13 @@ window.HOME_TOPICS = {
   ],
   "nationalUpdates": [
     {
+      "url": "https://www.maff.go.jp/j/press/syouan/kansa/261225.html",
+      "title": "令和8年熊本地震を受けた食品表示法に基づく 食品表示基準の弾力的運用の終了について",
+      "date": "2026-12-25",
+      "time": null,
+      "kind": "農林水産省"
+    },
+    {
       "url": "https://www.bousai.go.jp/pdf/261105.pdf",
       "title": "令和８年11月３日 細野防災大臣の視察",
       "date": "2026-11-03",
@@ -283,13 +290,6 @@ window.HOME_TOPICS = {
       "date": "2026-10-05",
       "time": "12:00",
       "kind": "被害状況"
-    },
-    {
-      "url": "https://www.bousai.go.jp/pdf/260928_1930.pdf",
-      "title": "令和８年９月25日 細野内閣府特命担当大臣（防災）の視察",
-      "date": "2026-09-25",
-      "time": null,
-      "kind": "国の対応"
     }
   ]
 };
