@@ -7,7 +7,7 @@ console.log('宇城市・氷川町・八代市・熊本市 暮らしの支援・
 {
   console.log('--- 宇城市 (uki-living-support.html) ---');
   const html = fs.readFileSync('uki-living-support.html', 'utf8');
-  const expectedCount = 56;
+  const expectedCount = 57;
   assert.ok(html.includes('<title>宇城市：暮らしの支援・補助金 総合ガイド'), '宇城市：タイトルが正しくありません');
   assert.ok(html.includes('<meta name="description"'), '宇城市：descriptionがありません');
 
@@ -49,6 +49,7 @@ console.log('宇城市・氷川町・八代市・熊本市 暮らしの支援・
   assert.ok(html.includes('被災者支援のための無料相談会'), '宇城市：無料相談会がありません');
   assert.ok(html.includes('被災者生活再建支援金'), '宇城市：被災者生活再建支援金がありません');
   assert.ok(html.includes('被災者向け車両の無償貸出'), '宇城市：被災者向け車両の無償貸出がありません');
+  assert.ok(html.includes('災害子ども教育支援事業（奨学金支援）') && html.includes('令和9年1月29日'), '宇城市：災害子ども教育支援事業（奨学金支援）と申請期限がありません');
   assert.ok(html.includes('https://www.city.uki.kumamoto.jp/toppage/important/2655208'), '宇城市：車両無償貸出の公式リンクがありません');
 
   assert.ok(html.includes('class="uto-sup-hero-inner"'), '宇城市：ヒーロー内の幅制限がありません');
@@ -163,7 +164,7 @@ console.log('宇城市・氷川町・八代市・熊本市 暮らしの支援・
 {
   console.log('--- 熊本市 (kumamoto-living-support.html) ---');
   const html = fs.readFileSync('kumamoto-living-support.html', 'utf8');
-  const expectedCount = 105;
+  const expectedCount = 106;
   assert.ok(html.includes('<title>熊本市：暮らしの支援・補助金 総合ガイド'), '熊本市：タイトルが正しくありません');
   assert.ok(html.includes('<meta name="description"'), '熊本市：descriptionがありません');
 
@@ -192,6 +193,7 @@ console.log('宇城市・氷川町・八代市・熊本市 暮らしの支援・
   assert.ok(html.includes('こども医療費助成（ひまわりカード）'), '熊本市：こども医療費助成がありません');
   assert.ok(html.includes('被災者生活再建支援金'), '熊本市：被災者生活再建支援金がありません');
   assert.ok(html.includes('住宅の応急修理（災害救助法）'), '熊本市：応急修理がありません');
+  assert.ok(html.includes('くらし再建包括支援金') && html.includes('令和9年3月31日（水）'), '熊本市：くらし再建包括支援金と申請期限がありません');
   assert.ok(html.includes('おでかけICカード'), '熊本市：おでかけICカードがありません');
   assert.ok(html.includes('kumamoto-support.html'), '熊本市：被災者支援制度ガイドへの導線がありません');
 
@@ -202,6 +204,27 @@ console.log('宇城市・氷川町・八代市・熊本市 暮らしの支援・
   assert.ok(fs.existsSync('assets/css/municipalities/kumamoto-living-support.css'), '熊本市：CSSファイルがありません');
   assert.ok(fs.existsSync('assets/js/municipalities/kumamoto-living-support.js'), '熊本市：JSファイルがありません');
   console.log('熊本市 テスト OK');
+}
+
+// 件数表記の一致：カードを足したのに「主要N制度」やセクション件数、
+// 災害サマリー（disaster.html）のバッジだけ古いまま、を防ぐ（熊本市で104/105のずれがあった）。
+{
+  const disasterHtml = fs.readFileSync('disaster.html', 'utf8');
+  for (const file of ['uto-support.html', 'uki-living-support.html', 'hikawa-living-support.html', 'yatsushiro-living-support.html', 'kumamoto-living-support.html']) {
+    const html = fs.readFileSync(file, 'utf8');
+    const cards = (html.match(/class="uto-card"/g) || []).length;
+    const claims = [...html.matchAll(/主要(\d+)制度/g)].map(m => Number(m[1]));
+    assert.ok(claims.length > 0, `${file}：「主要N制度」の表記がありません`);
+    assert.deepEqual([...new Set(claims)], [cards], `${file}：「主要N制度」の表記（${[...new Set(claims)].join('・')}）がカード数 ${cards} と一致しません`);
+    const shown = html.match(/表示中：(\d+)件/);
+    if (shown) assert.equal(Number(shown[1]), cards, `${file}：表示中の件数がカード数 ${cards} と一致しません`);
+    const sectionTotal = [...html.matchAll(/class="sec-count">（(\d+)件）/g)].reduce((sum, m) => sum + Number(m[1]), 0);
+    if (sectionTotal) assert.equal(sectionTotal, cards, `${file}：セクション件数の合計 ${sectionTotal} がカード数 ${cards} と一致しません`);
+    const card = disasterHtml.split('<article class="muni-portal-card">').find(block => block.includes(`class="muni-btn primary" href="${file}"`));
+    assert.ok(card, `disaster.html：${file} への入口カードがありません`);
+    assert.ok(card.includes(`主要${cards}制度`), `disaster.html：${file} のバッジ件数がカード数 ${cards} と一致しません`);
+  }
+  console.log('件数表記（ヒーロー・表示件数・セクション合計・災害サマリーのバッジ）一致 OK');
 }
 
 console.log('=== 全自治体 暮らしの支援・補助金総合ガイドテスト 全て合格 ===');
