@@ -261,6 +261,10 @@ assert.match(html.match(/id="card-repair"[\s\S]*?<\/article>/)?.[0] || "", /住�
     assert.ok(hikawa.includes("宮原福祉センター 地図↗</a>のお風呂") && hikawa.includes("12月29日〜1月3日休館"), "氷川町ガイド：宮原福祉センターのお風呂");
     // 災害関係の窓口は役場2階（町の支援制度一覧 第3弾・1月の窓口カレンダー）。旧会場の竜翔センター（体育センター）を案内しない
     assert.doesNotMatch(hikawa, /竜翔センター2階|竜北体育センター|島地651/, "氷川町ガイド：災害関係の窓口は氷川町役場2階です");
+    // 毎日の暮らし：町の支援制度一覧 第3弾（12月8日時点）に合わせる
+    assert.ok(hikawa.includes("すぱーく竜北 北側駐車場") && hikawa.includes("JA吉野選果場 北側駐車場"), "氷川町ガイド：現在の応急給水栓の場所");
+    assert.doesNotMatch(hikawa, /竜北野菜集荷所|最終受付は終了15分前|使用料の減免等は検討中/, "氷川町ガイド：終了・変更された発災直後の案内が残っています");
+    assert.ok(hikawa.includes("12月17日で終了しました") && hikawa.includes("受付 10:00〜16:00（水・日・祝を除く）"), "氷川町ガイド：中学校の入浴終了と軽トラ貸出の受付時間");
     const desk = hikawa.match(/<p class="hk-service-lead" id="desk-schedule">[\s\S]*?<\/p>/)?.[0] || "";
     assert.ok(desk.includes("1月5日（火）から") && desk.includes("役場2階"), "氷川町ガイド：年明けの窓口開設日");
   }
