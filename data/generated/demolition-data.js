@@ -4,8 +4,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-25T03:31:56.523Z",
-    "officialCheckedAt": "12/25 12:31"
+    "retrievedAt": "2026-12-25T11:12:00.142Z",
+    "officialCheckedAt": "12/25 20:12"
   },
   "alerts": [
     "kashima",
@@ -39,6 +39,16 @@ window.DEMOLITION_DATA = {
     }
   ],
   "recentOfficialUpdates": [
+    {
+      "municipality": "八代市",
+      "date": "2026-12-25",
+      "time": "14:30",
+      "title": "令和８年熊本地震で被災した家屋等の解体・撤去について（申請期限を延長しました）",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327083/index.html",
+      "category": "その他",
+      "archiveId": null,
+      "archiveUrl": null
+    },
     {
       "municipality": "御船町",
       "date": "2026-12-25",
@@ -130,16 +140,6 @@ window.DEMOLITION_DATA = {
       "archiveUrl": "official-articles/mashiki-20261117-0b7ea06a.html"
     },
     {
-      "municipality": "嘉島町",
-      "date": "2026-11-27",
-      "time": null,
-      "title": "令和8年熊本地震で被災した家屋等の解体・撤去(公費解体)の申請...",
-      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html",
-      "category": "その他",
-      "archiveId": null,
-      "archiveUrl": null
-    },
-    {
       "municipality": "氷川町",
       "date": "2026-11-24",
       "time": "17:01",
@@ -155,6 +155,16 @@ window.DEMOLITION_DATA = {
       "time": "16:23",
       "title": "令和8年熊本地震で被災した家屋等の解体・撤去について（申請期限を延長しました）",
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html",
+      "category": "その他",
+      "archiveId": null,
+      "archiveUrl": null
+    },
+    {
+      "municipality": "嘉島町",
+      "date": "2026-11-20",
+      "time": null,
+      "title": "令和8年熊本地震で被災した家屋等の解体・撤去(公費解体)の申請受付は12月25日(金)までです。 - 重要なお知らせ",
+      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6258.html",
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null
@@ -188,16 +198,6 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null
-    },
-    {
-      "municipality": "氷川町",
-      "date": "2026-10-26",
-      "time": "17:40",
-      "title": "【令和8年熊本地震】被災家屋の解体・撤去に伴う浄化槽の手続きについて",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036865/index.html",
-      "category": "その他",
-      "archiveId": "hikawa-20261026-cf66038b",
-      "archiveUrl": "official-articles/hikawa-20261026-cf66038b.html"
     }
   ],
   "municipalities": [
