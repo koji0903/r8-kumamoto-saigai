@@ -71,4 +71,25 @@ for (const dir of readdirSync("docs").filter(name => statSync(`docs/${name}`).is
   assert.ok(docsIndex.includes(`${dir}/`), `docs/README.md: ${dir}/ の説明がありません`);
 }
 
-console.log(`ファイル配置: ルート共有CSS/JS ${rootAssets.length}件・docs直下 ${DOCS_TOP.size}件のルール OK`);
+// ---- 5. JavaScript が後から読み込むCSS/JSのパスが実在すること -------------------
+// HTMLのリンク検査では見えない。assets/ へ移した際に、JS内の動的読み込みだけ旧パスのまま
+// 残り、本番で相談メモが読み込まれていなかった（2026-12-25 に audit-mobile-layout で検出）。
+const jsFiles = [
+  ...rootFiles.filter(name => /\.m?js$/.test(name)),
+  ...["assets/js/pages", "assets/js/municipalities", "assets/js/recovery"].flatMap(dir =>
+    existsSync(dir) ? readdirSync(dir).filter(name => /\.m?js$/.test(name)).map(name => `${dir}/${name}`) : []),
+];
+let dynamicRefs = 0;
+for (const file of jsFiles) {
+  const code = readFileSync(file, "utf8");
+  for (const [, target] of code.matchAll(/\.(?:href|src)\s*=\s*["']([^"'$]+?\.(?:css|m?js))(?:\?[^"']*)?["']/g)) {
+    if (/^(?:https?:)?\/\//.test(target)) continue;
+    dynamicRefs++;
+    assert.ok(existsSync(target.replace(/^\//, "")), `${file}: 動的に読み込む ${target} が存在しません（ファイルを移した場合は読み込み側のパスも直してください）`);
+  }
+  for (const [, target] of code.matchAll(/\[(?:href|src)\^=["']([^"']+?\.(?:css|m?js))["']\]/g)) {
+    assert.ok(existsSync(target), `${file}: 読み込み済み判定のセレクタが存在しないパス ${target} を見ています`);
+  }
+}
+
+console.log(`ファイル配置: ルート共有CSS/JS ${rootAssets.length}件・docs直下 ${DOCS_TOP.size}件・JSの動的読み込み ${dynamicRefs}件の参照先 OK`);

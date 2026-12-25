@@ -1,7 +1,7 @@
 (() => {
   "use strict";
-  if(!document.querySelector('link[href^="reconstruction-action-nav.css"]')){const stylesheet=document.createElement("link");stylesheet.rel="stylesheet";stylesheet.href="reconstruction-action-nav.css?v=20260812-2";document.head.append(stylesheet)}
-  if(!document.querySelector('script[src^="reconstruction-action-nav.js"]')){const script=document.createElement("script");script.src="reconstruction-action-nav.js?v=20260812-2";script.defer=true;document.head.append(script)}
+  if(!document.querySelector('link[href^="assets/css/pages/reconstruction-action-nav.css"]')){const stylesheet=document.createElement("link");stylesheet.rel="stylesheet";stylesheet.href="assets/css/pages/reconstruction-action-nav.css?v=20260817-3";document.head.append(stylesheet)}
+  if(!document.querySelector('script[src^="assets/js/pages/reconstruction-action-nav.js"]')){const script=document.createElement("script");script.src="assets/js/pages/reconstruction-action-nav.js?v=20261225-1";script.defer=true;document.head.append(script)}
   const topics = {
     housing:{label:"住まい",prompt:"家に住めない・修理したい",title:"住まいのことで困っていますか？",lead:"家に住めない、修理したい、仮の住まいを探している方へ。",checks:["今の家で安全に生活できるか","修理が必要な場所を記録できているか","市町村へ相談できているか"],links:[{label:"応急仮設住宅の整備・募集状況を見る",href:"temporary-housing.html"},{label:"り災証明書の判定と支援を確認する",href:"risai-certificate.html"},{label:"宇土市の住まい支援を確認する",href:"uto-housing.html"},{label:"自治体別情報を見る",href:"municipalities.html"}]},
     money:{label:"お金・支払い",prompt:"生活費や支払いが心配",title:"生活費や支払いが心配ですか？",lead:"収入や毎月の支払いへの影響を、一つずつ整理します。",checks:["収入や仕事に変化があるか","住まいにも被害があるか","続いている支払いに心配があるか"],links:[{label:"お金・支払いを詳しく整理する",href:"reconstruction-money.html"},{label:"生活再建支援金・支援制度ガイドを見る",href:"guide.html"},{label:"自治体の減免・給付窓口を見る",href:"municipalities.html"}]},

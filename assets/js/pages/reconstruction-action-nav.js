@@ -1,8 +1,8 @@
 (() => {
   "use strict";
-  if (!document.querySelector('link[href^="reconstruction-consultation-memo.css"]')) { const stylesheet=document.createElement("link");stylesheet.rel="stylesheet";stylesheet.href="reconstruction-consultation-memo.css?v=20260812-1";document.head.append(stylesheet); }
-  if (!document.querySelector('link[href^="reconstruction-consultation-memo-controls.css"]')) { const controls=document.createElement("link");controls.rel="stylesheet";controls.href="reconstruction-consultation-memo-controls.css?v=20260812-1";document.head.append(controls); }
-  if (!document.querySelector('script[src^="reconstruction-consultation-memo.js"]')) { const script=document.createElement("script");script.src="reconstruction-consultation-memo.js?v=20260812-1";script.defer=true;document.head.append(script); }
+  if (!document.querySelector('link[href^="assets/css/pages/reconstruction-consultation-memo.css"]')) { const stylesheet=document.createElement("link");stylesheet.rel="stylesheet";stylesheet.href="assets/css/pages/reconstruction-consultation-memo.css?v=20260812-1";document.head.append(stylesheet); }
+  if (!document.querySelector('link[href^="assets/css/pages/reconstruction-consultation-memo-controls.css"]')) { const controls=document.createElement("link");controls.rel="stylesheet";controls.href="assets/css/pages/reconstruction-consultation-memo-controls.css?v=20260812-1";document.head.append(controls); }
+  if (!document.querySelector('script[src^="assets/js/pages/reconstruction-consultation-memo.js"]')) { const script=document.createElement("script");script.src="assets/js/pages/reconstruction-consultation-memo.js?v=20260812-1";script.defer=true;document.head.append(script); }
   const validCategories = new Set(["home","money","documents","health_care","family_education","work_business","agriculture_fishery","daily_life"]);
   const highRiskTypes = new Set(["check_before_contract","deadline","photograph","medical","safety","demolition","repair"]);
   const clean = value => String(value ?? "").replace(/[&<>"']/g, character => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[character]);

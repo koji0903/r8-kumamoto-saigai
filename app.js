@@ -189,6 +189,15 @@ if($("#metricTabs")){
   const renderMetrics=()=>{$("#metricTabs").innerHTML=metrics.map(m=>`<button class="metric-button ${m.key===activeMetric?"active":""}" data-key="${m.key}" aria-pressed="${m.key===activeMetric}"><span>${m.label}</span><strong>${statDisplay(latest,m.key)}</strong>${latest.stats[m.key]==null?"":` ${m.unit}`}</button>`).join("");$$('.metric-button').forEach(b=>b.onclick=()=>{activeMetric=b.dataset.key;renderMetrics();renderChart()})};
   // 変化量の起点(baseIdx)は指標ごとに違う（住家被害は7/31〜、断水は8/3〜）。
   // 「記録開始比」だと全期間の変化に見えるので、比較の起点になった日を表示する。
+  // 日付ラベルは枠の幅に収まる間隔で間引き、最新日は必ず出す。
+  // 1frは文字幅より縮まないため、日数が増えると1024px前後で横にはみ出していた。
+  const renderChartDates=()=>{
+    const box=$("#chartDates");if(!box)return;
+    const width=box.clientWidth||box.parentElement?.clientWidth||600;
+    const step=Math.max(1,Math.ceil(days.length*46/width));
+    box.style.gridTemplateColumns=`repeat(${days.length},minmax(0,1fr))`;
+    box.innerHTML=days.map((d,i)=>`<span>${(days.length-1-i)%step===0?dateLabel(d.date,false):""}</span>`).join('');
+  };
   const renderChart=()=>{
     const metric=metrics.find(m=>m.key===activeMetric),
           values=days.map(d=>d.stats[activeMetric]),
@@ -241,8 +250,7 @@ if($("#metricTabs")){
 
     $("#chart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><path d="M${padX} ${H-botPad}H${W-padX}" stroke="#d9ded8" stroke-width="1"/>${segs.map(s=>`<polyline fill="none" stroke="${metric.color}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" points="${s.map(p=>`${p.x},${p.y}`).join(' ')}"/>`).join('')}${pointsSvg}</svg>`;
 
-    $("#chartDates").style.gridTemplateColumns=`repeat(${days.length},1fr)`;
-    $("#chartDates").innerHTML=days.map(d=>`<span>${dateLabel(d.date,false)}</span>`).join('');
+    renderChartDates();
 
     const resetHeader=()=>{
       $("#chartLabel").textContent=metric.label;
@@ -267,6 +275,8 @@ if($("#metricTabs")){
     if($("#trendTable"))$("#trendTable").innerHTML=`<table><thead><tr><th>会議日</th><th>会議</th><th>${metric.label}</th></tr></thead><tbody>${days.map(d=>`<tr><td>${dateLabel(d.date,false)}</td><td>第${d.meeting}回</td><td>${d.stats[activeMetric]==null?statDisplay(d,activeMetric):`${fmt(d.stats[activeMetric])} ${metric.unit}`}</td></tr>`).join('')}</tbody></table>`;
   };
   renderMetrics();renderChart();
+  let chartDatesTimer;
+  window.addEventListener("resize",()=>{clearTimeout(chartDatesTimer);chartDatesTimer=setTimeout(renderChartDates,150)});
 }
 
 if($("#timelineList")){
