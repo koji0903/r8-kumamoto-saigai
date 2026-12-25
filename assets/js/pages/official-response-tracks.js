@@ -91,7 +91,7 @@
         .filter(([, source]) => source)
         .map(([id, source]) => {
           const track = tracks.find(item => item.id === id);
-          return `<p><b style="color:${track?.color}">${esc(track?.label ?? id)}</b>の節目の出典：`
+          return `<p><b class="tracks-source-label" style="--track-color:${esc(track?.color ?? "#5a6560")}">${esc(track?.label ?? id)}</b>の節目の出典：`
             + (source.url ? `<a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)} ↗</a>` : esc(source.label)) + "</p>";
         }).join("");
     })

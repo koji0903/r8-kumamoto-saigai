@@ -150,7 +150,7 @@
 /* ===== キーファクト ===== */
 .einou-keyfacts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
   gap: 14px;
   margin: 0;
 }
@@ -302,7 +302,7 @@
 /* ===== 支援メニュー ===== */
 .einou-menu-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 18px;
 }
 
@@ -478,7 +478,7 @@
 /* ===== 2カラムパネル ===== */
 .einou-two-col {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 18px;
 }
 
@@ -620,7 +620,7 @@
 /* ===== 説明会 ===== */
 .einou-briefing-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
   gap: 16px;
 }
 
@@ -690,7 +690,7 @@
 /* ===== 必要書類 ===== */
 .einou-doc-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 18px;
 }
 
@@ -912,7 +912,7 @@
 /* ===== 関連制度 ===== */
 .einou-related-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 18px;
   margin-top: 20px;
 }
@@ -995,7 +995,7 @@
 
 .einou-contact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
   gap: 14px;
 }
 
@@ -1040,10 +1040,10 @@
 /* ===== レスポンシブ ===== */
 @media(max-width: 768px) {
   .einou-hero {
-    padding: 40px max(5vw, 18px) 34px;
+    padding: 40px var(--site-gutter,16px) 34px;
   }
   .einou-shell {
-    padding: 30px max(5vw, 18px) 44px;
+    padding: 30px var(--site-gutter,16px) 44px;
   }
   .sim-result-items {
     grid-template-columns: 1fr;

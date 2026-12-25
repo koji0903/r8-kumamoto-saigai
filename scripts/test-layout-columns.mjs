@@ -36,9 +36,12 @@ for (const [file, selector] of FLEXIBLE) {
     new RegExp(`${selector.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\{[^}]*\\}`, "g")
   )].map(match => match[0]);
   assert.ok(blocks.length, `${file}: ${selector} の定義が見つかりません`);
-  const flexible = blocks.find(block => /grid-template-columns:repeat\(auto-fit,minmax\(\d+px,1fr\)\)/.test(block));
+  // minmax(min(100%,Npx),1fr) は、箱が N px より細いときに横へはみ出さないための同じ指定
+  const AUTO_FIT = /grid-template-columns:repeat\(auto-fit,minmax\((?:min\(100%,(\d+)px\)|(\d+)px),1fr\)\)/;
+  const flexible = blocks.find(block => AUTO_FIT.test(block));
   assert.ok(flexible, `${file}: ${selector} は列数を決め打ちせず auto-fit にしてください（狭い箱に入ると本文が潰れます）`);
-  const min = Number(flexible.match(/minmax\((\d+)px/)[1]);
+  const [, minInside, minPlain] = flexible.match(AUTO_FIT);
+  const min = Number(minInside ?? minPlain);
   assert.ok(min >= 150, `${file}: ${selector} の最小幅が${min}pxでは本文が入りません`);
   // 3列以上の決め打ちは、この崩れを起こした書き方そのもの
   for (const block of blocks) {

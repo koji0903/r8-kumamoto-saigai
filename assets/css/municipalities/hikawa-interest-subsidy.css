@@ -24,7 +24,7 @@ body.interest-page {
 .interest-hero {
   background: linear-gradient(135deg, #0f3d36 0%, #185f55 50%, #23786c 100%) !important;
   color: #ffffff !important;
-  padding: 44px 20px 48px;
+  padding: 44px max(var(--site-gutter,20px), calc((100% - 1180px) / 2)) 48px;
 }
 
 .organization-site .interest-hero h1,
@@ -59,7 +59,7 @@ body.interest-page {
 
 .interest-keyfacts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
   gap: 14px;
   margin-top: 28px;
 }
@@ -180,7 +180,7 @@ body.interest-page {
 /* 制度カードグリッド */
 .loan-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 20px;
   margin-top: 24px;
 }
@@ -262,7 +262,7 @@ body.interest-page {
 
 .calc-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 16px;
   margin-bottom: 24px;
 }
@@ -329,7 +329,7 @@ body.interest-page {
 /* フロータイムライン */
 .step-flow {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
   gap: 14px;
   margin: 24px 0;
 }
@@ -449,7 +449,7 @@ body.interest-page {
 /* レスポンシブ */
 @media (max-width: 640px) {
   .interest-hero {
-    padding: 32px 16px 36px;
+    padding: 32px var(--site-gutter,16px) 36px;
   }
   .interest-keyfacts {
     grid-template-columns: 1fr;

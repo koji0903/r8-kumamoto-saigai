@@ -75,7 +75,7 @@
 .eligibility-rules small{display:block;margin-top:14px;padding:12px 14px;background:#fff8d6;color:#5f4b27;font-size:14px;line-height:1.8}
 
 /* ---- この修理は対象になる？（uto-waste の品目選択カードを流用） ---- */
-.repair-filter{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.repair-filter{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
 .repair-filter button{min-height:130px}
 .item-status{display:inline-block!important;padding:3px 9px;border-radius:999px;font-size:13px!important}
 .item-status.status-ok{background:#d1fae5;color:#065f46!important}
@@ -84,7 +84,7 @@
 .repair-item-result{position:relative;max-width:1180px;margin:48px auto 0;padding:24px;border:4px solid var(--r-teal);border-radius:18px;background:#dff7f3;box-shadow:10px 10px 0 #99d9d1}
 .repair-item-result:before{content:"";position:absolute;left:50%;top:-42px;width:4px;height:38px;background:var(--r-orange);transform:translateX(-50%)}
 .repair-item-result:after{content:"";position:absolute;left:50%;top:-12px;width:14px;height:14px;border-right:4px solid var(--r-orange);border-bottom:4px solid var(--r-orange);transform:translateX(-50%) rotate(45deg)}
-.item-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:18px}
+.item-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:18px}
 .item-columns article{padding:18px 20px;border-radius:10px;background:#fff;box-shadow:0 5px 15px rgba(15,118,110,.14)}
 .item-columns h4{display:flex;align-items:center;gap:9px;margin:0 0 8px;font-size:18px}
 .item-columns h4 span{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;color:#fff;font-size:18px}
@@ -154,7 +154,7 @@
 .deadline-band strong{font-size:26px}.deadline-band span{color:#cbd5e1;font-size:14px;line-height:1.7}
 
 /* ---- 書類 ---- */
-.doc-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px;max-width:1180px;margin:0 auto;padding:0;list-style:none}
+.doc-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;max-width:1180px;margin:0 auto;padding:0;list-style:none}
 .doc-list>li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;padding:22px;border:3px solid #cbd5e1;border-radius:10px;background:#fff;box-shadow:6px 6px 0 #e2e8f0}
 .doc-no{display:grid;place-items:center;width:48px;height:48px;border-radius:10px;background:#172554;color:#fff;font-size:22px;font-weight:900}
 .doc-who{display:inline-block;margin:0;padding:3px 9px;border-radius:4px;font-size:12px;font-weight:900}
@@ -236,3 +236,10 @@
   .repair-timeline h3{font-size:18px}
   .contact-card dd{font-size:21px}
 }
+
+/* 狭い画面では窓口・受付時間・予約ボタンの文字を折り返して、枠からはみ出さないようにする */
+@media(max-width:600px){.contact-card dd{white-space:normal;overflow-wrap:anywhere}.contact-card dd .waste-button{white-space:normal;text-align:center}}
+
+/* 白背景に置いた公式リンク枠（div.form-links）は、見出しと説明を濃い文字にする */
+div.form-links summary{color:#1e293b;cursor:default}
+div.form-links p{color:#526173}

@@ -48,7 +48,7 @@
 .deadline-item a{display:inline-flex;align-items:center;min-height:44px;color:#0d766a;font-size:14px;font-weight:800}
 
 /* 電話応答装置 */
-.bulletin-phone{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;align-items:center;padding:22px;border:2px solid var(--ub-blue);border-radius:11px;background:#f3f8fc}
+.bulletin-phone{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;align-items:center;padding:22px;border:2px solid var(--ub-blue);border-radius:11px;background:#f3f8fc}
 .bulletin-phone span{display:block;margin-bottom:5px;color:var(--ub-blue);font-size:13.5px;font-weight:900;letter-spacing:.06em}
 .bulletin-phone b{display:block;font-size:17px;line-height:1.6;color:#123f38}
 .bulletin-phone p{margin:8px 0 0;font-size:14px;line-height:1.8;color:#3f5d55}
@@ -117,7 +117,7 @@
 
 /* 2列に割れると、中の「項目名｜内容」の内容側が70px程度しか残らず品目名が
    数文字ずつに折り返される。2列にするだけの幅があるときだけ2列にする。 */
-.waste-facilities{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:14px}
+.waste-facilities{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
 
 @media(max-width:760px){
   .bulletin-hero{padding:38px 16px 30px}
@@ -208,14 +208,14 @@ h3.has-art,b.has-art{display:grid;grid-template-columns:96px minmax(0,1fr);gap:1
 .bulletin-sources-head p{margin:0!important;color:#3f544e!important;font-size:15.5px!important;line-height:1.9}
 
 .bulletin-sources-label{margin:0 0 11px!important;padding-left:11px;border-left:5px solid #145e54;color:#123f38!important;font-size:14px!important;font-weight:900;letter-spacing:.06em}
-.bulletin-sources-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-bottom:26px}
+.bulletin-sources-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-bottom:26px}
 .bulletin-sources-grid a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;min-height:88px;padding:16px 18px;border:2px solid #cfdeda;border-radius:10px;background:#fff;color:#123f38;text-decoration:none}
 .bulletin-sources-grid a:hover{border-color:#168174;background:#edf7f4;box-shadow:4px 4px 0 #dceae6}
 .bulletin-sources-grid b{font-size:16px;line-height:1.55}
 .bulletin-sources-grid small{grid-column:1;color:#5d706a;font-size:13px;line-height:1.6}
 .bulletin-sources-grid i{grid-row:1/-1;grid-column:2;color:#0d766a;font-size:19px;font-style:normal;font-weight:900}
 
-.bulletin-sources-related{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.bulletin-sources-related{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px}
 .bulletin-sources-related a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:13px 17px;border:2px solid #145e54;border-radius:9px;background:#145e54;color:#fff;font-size:15px;font-weight:800;text-decoration:none}
 .bulletin-sources-related a:hover{background:#0f5147;box-shadow:4px 4px 0 #dceae6}
 .bulletin-sources-related i{font-style:normal;font-size:17px}
@@ -268,4 +268,9 @@ h3.has-art,b.has-art{display:grid;grid-template-columns:96px minmax(0,1fr);gap:1
 @media print{
   .bulletin-section[class*="tone-"]{background:#fff}
   .bulletin-section[class*="tone-"] .bulletin-card{box-shadow:none}
+}
+
+/* タブレット幅でも他ページと同じ端の余白にそろえる */
+@media(max-width:800px){
+  .bulletin-hero,.bulletin-section{padding-left:var(--site-gutter,16px);padding-right:var(--site-gutter,16px)}
 }

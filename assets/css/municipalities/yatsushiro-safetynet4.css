@@ -54,7 +54,7 @@
 /* ヒーローキーファクト（4分割グリッド） */
 .safetynet-keyfacts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
   gap: 12px;
   max-width: 980px;
   margin: 28px 0 0;
@@ -398,7 +398,7 @@
 /* 書類ダウンロードカード */
 .doc-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 16px;
   margin: 20px 0;
 }
@@ -554,7 +554,7 @@
 /* 窓口・問い合わせカード */
 .contact-card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 16px;
   margin: 20px 0;
 }

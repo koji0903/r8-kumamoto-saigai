@@ -67,6 +67,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 12px 20px;
+  width: min(calc(100% - (var(--site-gutter,20px) * 2)), 1180px);
   max-width: 1180px;
   margin: 18px auto 0;
   padding: 16px 22px;
@@ -450,7 +451,7 @@
 /* 書類カードグリッド */
 .demolition-doc-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
   gap: 18px;
   margin: 0;
   padding: 0;
@@ -573,7 +574,7 @@
 
 .lifeline-warning-card ul {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 10px;
   margin: 12px 0 0;
   padding: 0;

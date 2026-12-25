@@ -85,6 +85,17 @@ Code: [`design-system.css`](../design-system.css)
 
 ページ内で独自の1180/1200/1240pxを増やさない。複雑なDesktop横組みはMobileで縦組みに変える。
 
+### 画面端の余白（`.organization-site` のページ）
+
+ヘッダー・文脈バー・パンくず・更新情報の帯・本文の左端は、全ページで同じ位置にそろえる。
+
+- 端の余白は `--site-gutter` の1つだけを使う。〜600pxは16px（`--mobile-gutter`）、601px以上は20px。
+- 本文の枠は `width:min(calc(100% - (var(--site-gutter) * 2)), var(--org-content))` か、全幅の帯なら `padding-inline:max(var(--site-gutter), calc((100% - var(--org-content)) / 2))`。
+- `calc(100% - 20px)` や `padding:0 12px` のように端の余白を決め打ちしない。中央寄せの計算に `100vw` を使わない（スクロールバーの幅だけずれる）。
+- `max-width` と `margin:auto` だけの枠は、画面が枠より狭いと画面端に貼り付く。`width` に `--site-gutter` を入れる。
+- `repeat(auto-fit, minmax(280px, 1fr))` は `minmax(min(100%, 280px), 1fr)` と書く（細い箱でカードが横にはみ出す）。
+- `scripts/test-design-consistency.mjs` が書き方を、`npm run audit:design` が実ブラウザでの端の余白・切れた文字・地色と同色の文字を点検する。
+
 ## 7. Shape and Shadow
 
 - Radius small: 操作要素

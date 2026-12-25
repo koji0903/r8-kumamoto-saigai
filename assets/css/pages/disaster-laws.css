@@ -158,7 +158,7 @@
 /* 俯瞰マトリクス / タイムライン */
 .overview-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
   gap: 1.25rem;
   margin-top: 1.5rem;
 }
@@ -446,7 +446,7 @@
 /* 視点内のポイントグリッド */
 .p-points-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 1.25rem;
   margin-bottom: 2rem;
 }
@@ -697,7 +697,7 @@
 
 .law-subgrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 1rem;
   margin: 1.25rem 0;
 }
@@ -1012,7 +1012,7 @@
 /* DCM 3つの柱グリッド */
 .dcm-pillars-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 1.25rem;
   margin: 2rem 0;
 }
@@ -1116,7 +1116,7 @@
 /* 多職種チームグリッド */
 .dcm-team-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 1rem;
   margin: 1.5rem 0;
 }
@@ -1158,7 +1158,7 @@
 /* ケーススタディグリッド */
 .dcm-cases-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 1.25rem;
   margin: 1.5rem 0;
 }
@@ -1233,12 +1233,12 @@
 
 @media (max-width: 768px) {
   .laws-hero {
-    padding: 2.5rem 1rem 3rem;
+    padding: 2.5rem var(--site-gutter,16px) 3rem;
   }
 
   .laws-section {
     margin: 2.5rem auto;
-    padding: 0 1rem;
+    padding: 0 var(--site-gutter,16px);
   }
 
   .p-panel {
