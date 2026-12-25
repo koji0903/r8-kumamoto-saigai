@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-24T09:04:06+09:00",
+  "generatedAt": "2026-12-25T09:00:45+09:00",
   "municipalities": [
     {
       "id": "uto",
@@ -22,15 +22,15 @@
       "cardCount": 56,
       "candidateCount": 47,
       "listedCount": 34,
-      "siblingCount": 0,
+      "siblingCount": 1,
       "knownCount": 11,
       "indexErrors": [],
       "unlisted": [
         {
           "title": "災害子ども教育支援事業「被災地の子どもに対する支援（奨学金支援）」 について",
           "url": "https://www.city.uki.kumamoto.jp/kurashi/sonota_kurashi/2667188",
-          "coverage": "unlisted",
-          "reason": ""
+          "coverage": "sibling",
+          "reason": "uki-support.html に掲載"
         }
       ],
       "staleCandidates": []
@@ -75,34 +75,27 @@
       "cardCount": 105,
       "candidateCount": 123,
       "listedCount": 80,
-      "siblingCount": 0,
+      "siblingCount": 1,
       "knownCount": 42,
       "indexErrors": [],
       "unlisted": [
         {
           "title": "くらし再建包括支援金について",
           "url": "https://www.city.kumamoto.jp/kiji00374271/index.html",
-          "coverage": "unlisted",
-          "reason": ""
+          "coverage": "sibling",
+          "reason": "kumamoto-support.html に掲載"
         }
       ],
       "staleCandidates": []
     }
   ],
-  "deadLinks": [
-    {
-      "page": "kumamoto-living-support.html",
-      "url": "https://www.city.kumamoto.jp/kiji00372200/index.html",
-      "status": 404,
-      "error": ""
-    }
-  ],
+  "deadLinks": [],
   "blockedLinks": [],
   "indexErrorDetails": [],
   "summary": {
     "cardCount": 330,
     "unlistedCount": 3,
-    "deadLinkCount": 1,
+    "deadLinkCount": 0,
     "blockedLinkCount": 0,
     "indexErrorCount": 0,
     "staleCandidateCount": 0
