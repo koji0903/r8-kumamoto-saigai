@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-25T11:12:00.142Z",
-  "officialCheckedAt": "12/25 20:12",
+  "retrievedAt": "2026-12-25T16:07:11.317Z",
+  "officialCheckedAt": "12/26 01:07",
   "siteTopics": [
     {
       "date": "2026-12-26",
@@ -96,6 +96,36 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "【令和8年熊本地震】「住宅の被害の拡大を防止するための緊急の修理」について",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/sumai/2613949",
+      "date": "2026-12-26",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261226-20fafa33",
+      "archiveUrl": "official-articles/uki-20261226-20fafa33.html"
+    },
+    {
+      "title": "R8熊本地震に係る12月の相談窓口について",
+      "url": "https://www.town.hikawa.kumamoto.jp/kinkyu.html",
+      "date": "2026-12-26",
+      "time": null,
+      "category": "支援・制度",
+      "municipality": "氷川町",
+      "archiveId": "hikawa-20261226-e7ab199a",
+      "archiveUrl": "official-articles/hikawa-20261226-e7ab199a.html"
+    },
+    {
+      "title": "震度速報 12月25日 21時50分",
+      "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
+      "date": "2026-12-25",
+      "time": "21:50",
+      "category": "避難・安全",
+      "municipality": "山鹿市",
+      "archiveId": "yamaga-20261225-ed5178f4",
+      "archiveUrl": "official-articles/yamaga-20261225-ed5178f4.html"
+    },
+    {
       "title": "令和8年熊本地震 関連情報",
       "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
       "date": "2026-12-25",
@@ -114,16 +144,6 @@ window.HOME_TOPICS = {
       "municipality": "水俣市",
       "archiveId": "minamata-20261225-46f204ea",
       "archiveUrl": "official-articles/minamata-20261225-46f204ea.html"
-    },
-    {
-      "title": "令和8年熊本地震関連情報",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
-      "date": "2026-12-25",
-      "time": "11:41",
-      "category": "その他",
-      "municipality": "氷川町",
-      "archiveId": "hikawa-20261225-edaedf97",
-      "archiveUrl": "official-articles/hikawa-20261225-edaedf97.html"
     },
     {
       "title": "令和8年熊本地震で被災した家屋等の解体・撤去について",
@@ -146,16 +166,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/nishihara-20261225-50c34a23.html"
     },
     {
-      "title": "2026年12月25日 令和8年熊本地震 関連情報 （12月25日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-25",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261225-7912efae",
-      "archiveUrl": "official-articles/uki-20261225-7912efae.html"
-    },
-    {
       "title": "令和8年熊本地震で被災した住宅用井戸の不具合解消に向けた原因調査・洗浄等を支援します",
       "url": "https://www.city.kumamoto.jp/kiji00372691/index.html",
       "date": "2026-12-25",
@@ -176,14 +186,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kashima-20261225-b6db1690.html"
     },
     {
-      "title": "予約制町営バスの運行再開について",
-      "url": "https://www.town.kosa.lg.jp/q/aview/51/13522.html",
+      "title": "公費解体の相談・申込受付は12月25日(金)をもって終了します",
+      "url": "https://www.town.kosa.lg.jp/q/aview/179/13994.html",
       "date": "2026-12-25",
       "time": null,
-      "category": "交通",
+      "category": "支援・制度",
       "municipality": "甲佐町",
-      "archiveId": "kosa-20261225-d3547c4b",
-      "archiveUrl": "official-articles/kosa-20261225-d3547c4b.html"
+      "archiveId": "kosa-20261225-d5b0810a",
+      "archiveUrl": "official-articles/kosa-20261225-d5b0810a.html"
     },
     {
       "title": "宇土市内設置公共ライブカメラマップ",
@@ -234,16 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "上天草市",
       "archiveId": "kamiamakusa-20261221-ae68edcd",
       "archiveUrl": "official-articles/kamiamakusa-20261221-ae68edcd.html"
-    },
-    {
-      "title": "令和９年４月１日から指定ごみ袋の料金等を一部改定します",
-      "url": "https://www.town.mashiki.lg.jp/kiji0038230/index.html",
-      "date": "2026-12-21",
-      "time": null,
-      "category": "ごみ・生活",
-      "municipality": "益城町",
-      "archiveId": "mashiki-20261221-59e20426",
-      "archiveUrl": "official-articles/mashiki-20261221-59e20426.html"
     }
   ],
   "prefectureUpdates": [
