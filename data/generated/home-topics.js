@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-24T18:02:10.032Z",
-  "officialCheckedAt": "12/25 03:02",
+  "retrievedAt": "2026-12-25T03:31:56.523Z",
+  "officialCheckedAt": "12/25 12:31",
   "siteTopics": [
     {
       "date": "2026-12-25",
@@ -96,14 +96,54 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "令和9年4月1日から指定ごみ袋の料金等を一部改定します",
-      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032072/index.html",
+      "title": "令和8年熊本地震関連情報",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
       "date": "2026-12-25",
-      "time": "00:00",
-      "category": "ごみ・生活",
+      "time": "11:41",
+      "category": "その他",
+      "municipality": "氷川町",
+      "archiveId": "hikawa-20261225-edaedf97",
+      "archiveUrl": "official-articles/hikawa-20261225-edaedf97.html"
+    },
+    {
+      "title": "令和8年熊本地震で被災した家屋等の解体・撤去について",
+      "url": "https://www.town.mifune.kumamoto.jp/page9426.html",
+      "date": "2026-12-25",
+      "time": "10:33",
+      "category": "その他",
+      "municipality": "御船町",
+      "archiveId": "mifune-20261225-49e29fd1",
+      "archiveUrl": "official-articles/mifune-20261225-49e29fd1.html"
+    },
+    {
+      "title": "農地利用最適化推進委員の推薦及び募集について（欠員補充）",
+      "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032089/index.html",
+      "date": "2026-12-25",
+      "time": "10:16",
+      "category": "その他",
       "municipality": "西原村",
-      "archiveId": "nishihara-20261225-7f18fb0f",
-      "archiveUrl": "official-articles/nishihara-20261225-7f18fb0f.html"
+      "archiveId": "nishihara-20261225-50c34a23",
+      "archiveUrl": "official-articles/nishihara-20261225-50c34a23.html"
+    },
+    {
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "date": "2026-12-25",
+      "time": "09:54",
+      "category": "その他",
+      "municipality": "八代市",
+      "archiveId": "yatsushiro-20261225-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261225-bad1de7e.html"
+    },
+    {
+      "title": "2026年12月25日 令和8年熊本地震 関連情報 （12月25日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-25",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261225-7912efae",
+      "archiveUrl": "official-articles/uki-20261225-7912efae.html"
     },
     {
       "title": "令和8年熊本地震で被災した住宅用井戸の不具合解消に向けた原因調査・洗浄等を支援します",
@@ -116,16 +156,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kumamoto-20261225-06f9c805.html"
     },
     {
-      "title": "これまでの寄附状況",
-      "url": "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=1099",
-      "date": "2026-12-25",
-      "time": null,
-      "category": "支援・制度",
-      "municipality": "御船町",
-      "archiveId": "mifune-20261225-b3c916de",
-      "archiveUrl": "official-articles/mifune-20261225-b3c916de.html"
-    },
-    {
       "title": "予約制町営バスの運行再開について",
       "url": "https://www.town.kosa.lg.jp/q/aview/51/13522.html",
       "date": "2026-12-25",
@@ -134,36 +164,6 @@ window.HOME_TOPICS = {
       "municipality": "甲佐町",
       "archiveId": "kosa-20261225-d3547c4b",
       "archiveUrl": "official-articles/kosa-20261225-d3547c4b.html"
-    },
-    {
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-24",
-      "time": "17:10",
-      "category": "その他",
-      "municipality": "八代市",
-      "archiveId": "yatsushiro-20261224-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261224-bad1de7e.html"
-    },
-    {
-      "title": "2026年12月24日 令和8年熊本地震 関連情報 （12月24日16時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-24",
-      "time": "16:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261224-7912efae",
-      "archiveUrl": "official-articles/uki-20261224-7912efae.html"
-    },
-    {
-      "title": "令和8年熊本地震関連情報",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
-      "date": "2026-12-22",
-      "time": "15:20",
-      "category": "その他",
-      "municipality": "氷川町",
-      "archiveId": "hikawa-20261222-edaedf97",
-      "archiveUrl": "official-articles/hikawa-20261222-edaedf97.html"
     },
     {
       "title": "宇土市内設置公共ライブカメラマップ",
@@ -216,14 +216,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kamiamakusa-20261221-ae68edcd.html"
     },
     {
-      "title": "公私連携型保育所移行（第２保育所）に伴う第２回三者協議会を開催しました",
-      "url": "https://www.town.mashiki.lg.jp/kiji0038322/index.html",
+      "title": "令和９年４月１日から指定ごみ袋の料金等を一部改定します",
+      "url": "https://www.town.mashiki.lg.jp/kiji0038230/index.html",
       "date": "2026-12-21",
       "time": null,
-      "category": "施設・学校",
+      "category": "ごみ・生活",
       "municipality": "益城町",
-      "archiveId": "mashiki-20261221-b473c6bf",
-      "archiveUrl": "official-articles/mashiki-20261221-b473c6bf.html"
+      "archiveId": "mashiki-20261221-59e20426",
+      "archiveUrl": "official-articles/mashiki-20261221-59e20426.html"
     },
     {
       "title": "2026年12月18日 【令和８年熊本地震】セーフティネット保証４号の認定について",

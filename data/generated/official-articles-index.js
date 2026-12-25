@@ -57,12 +57,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-19T21:51:30.294Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html": {
-    "id": "hikawa-20261222-edaedf97",
-    "htmlPath": "official-articles/hikawa-20261222-edaedf97.html",
+    "id": "hikawa-20261225-edaedf97",
+    "htmlPath": "official-articles/hikawa-20261225-edaedf97.html",
     "title": "令和8年熊本地震関連情報",
     "municipality": "氷川町",
-    "date": "2026-12-22",
-    "retrievedAt": "2026-12-22T10:53:41.590Z"
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-25T03:32:08.656Z"
   },
   "https://www.city.kumamoto.jp/kiji00373157/index.html": {
     "id": "kumamoto-20261201-6d24c9ba",
@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261224-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261224-bad1de7e.html",
+    "id": "yatsushiro-20261225-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261225-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-24",
-    "retrievedAt": "2026-12-23T16:11:08.679Z"
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-25T03:32:13.874Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -377,12 +377,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-22T17:36:11.066Z"
   },
   "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699": {
-    "id": "uki-20261224-7912efae",
-    "htmlPath": "official-articles/uki-20261224-7912efae.html",
-    "title": "2026年12月24日 令和8年熊本地震 関連情報 （12月24日8時00分更新）",
+    "id": "uki-20261225-7912efae",
+    "htmlPath": "official-articles/uki-20261225-7912efae.html",
+    "title": "2026年12月25日 令和8年熊本地震 関連情報 （12月25日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-12-24",
-    "retrievedAt": "2026-12-24T03:51:45.876Z"
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-25T03:32:16.141Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036849/index.html": {
     "id": "hikawa-20261023-2e7c12ab",
@@ -2359,5 +2359,29 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "甲佐町",
     "date": "2026-12-25",
     "retrievedAt": "2026-12-24T16:04:52.039Z"
+  },
+  "https://www.town.mifune.kumamoto.jp/page9426.html": {
+    "id": "mifune-20261225-49e29fd1",
+    "htmlPath": "official-articles/mifune-20261225-49e29fd1.html",
+    "title": "令和8年熊本地震で被災した家屋等の解体・撤去について",
+    "municipality": "御船町",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-25T03:32:10.485Z"
+  },
+  "https://www.vill.nishihara.kumamoto.jp/kiji0032089/index.html": {
+    "id": "nishihara-20261225-50c34a23",
+    "htmlPath": "official-articles/nishihara-20261225-50c34a23.html",
+    "title": "農地利用最適化推進委員の推薦及び募集について（欠員補充）",
+    "municipality": "西原村",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-25T03:32:11.633Z"
+  },
+  "https://www.town.mashiki.lg.jp/kiji0038230/index.html": {
+    "id": "mashiki-20261221-59e20426",
+    "htmlPath": "official-articles/mashiki-20261221-59e20426.html",
+    "title": "令和９年４月１日から指定ごみ袋の料金等を一部改定します",
+    "municipality": "益城町",
+    "date": "2026-12-21",
+    "retrievedAt": "2026-12-25T03:32:17.690Z"
   }
 };
