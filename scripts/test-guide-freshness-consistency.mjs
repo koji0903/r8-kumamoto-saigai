@@ -29,8 +29,8 @@ for (const [label, content] of [
   assert.ok(!content.includes("宇土市・宇城市は9月末まで"), `${label} に古い受入期間表記が残っています`);
   assert.ok(content.includes("KIREKAのみ"), `${label} に宇土市KIREKA一本化の最新運用がありません`);
   assert.ok(!content.includes("稲川グラウンドのみ11/25まで") && !content.includes("宇城市（稲川グラウンド）は11月25日まで"));
-  assert.ok(content.includes("宇城市：一般受入は11/25終了。対象世帯の特別開場は12/21・22・23・25、搬入許可証の申請は12/24まで。"));
-  assert.ok(content.includes("一般受入は11月25日で終了。対象世帯の特別開場は12月25日まで（21・22・23・25日）、搬入許可証の申請は12月24日まで。品目ごとに搬入先が異なります。"));
+  assert.ok(content.includes("宇城市：一般受入は11/25、対象世帯の特別開場は12/25で終了。公費解体の申請者の片付けごみの受入れは継続。"));
+  assert.ok(content.includes("一般受入（11月25日）と対象世帯の特別開場（12月25日）は終了。公費解体の申請者の片付けごみの受入れは継続。品目ごとに搬入先が異なります。"));
   assert.ok(content.includes("uki-support.html#cleanup"));
 }
 
