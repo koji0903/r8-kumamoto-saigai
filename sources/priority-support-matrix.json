@@ -5,9 +5,16 @@
       "key": "kumamoto",
       "name": "熊本市",
       "phone": "096-328-2111",
-      "hours": "平日 8:30〜17:15",
-      "desk": "熊本市 総合被災者支援窓口（各区役所特設窓口）",
-      "closure": "市役所・区役所の主な窓口は令和8年12月29日〜令和9年1月3日は受付を休みます（公式窓口案内ページの受付時間の記載）。",
+      "phoneLabel": "代表",
+      "additionalPhones": [
+        {
+          "label": "り災証明（住家）・支援金・義援金（健康福祉政策課）",
+          "phone": "096-328-2340"
+        }
+      ],
+      "hours": "平日 8:30〜17:15（電話）",
+      "desk": "熊本市役所（担当課の電話番号は公式窓口案内に一覧があります）",
+      "closure": "市役所・区役所の主な窓口は令和8年12月29日〜令和9年1月3日は休みです。",
       "guideUrl": "kumamoto-support.html",
       "officialUrl": "https://www.city.kumamoto.jp/kiji00372110/index.html"
     },
@@ -45,12 +52,13 @@
     {
       "key": "hikawa",
       "name": "氷川町",
-      "phone": "0120-091-110",
+      "phone": "0965-52-7111",
+      "phoneLabel": "代表",
       "hours": "平日 8:30〜17:15",
-      "desk": "氷川町 災害専用フリーダイヤル（被災者支援窓口）",
-      "closure": "役場（本庁）・宮原振興局は令和8年12月29日〜令和9年1月3日閉庁です。",
-      "closureUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036182/index.html",
-      "closureSource": "氷川町 年末年始の休館情報",
+      "desk": "氷川町役場（災害専用フリーダイヤルは11月27日で受付終了）",
+      "closure": "役場は令和8年12月29日〜令和9年1月3日閉庁です。役場2階の災害関係窓口は12月26日（土）〜1月4日（月）休みです。",
+      "closureUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036782/3_6782_up_oiwyqqip.pdf#page=1",
+      "closureSource": "氷川町 支援制度一覧 第3弾（PDF）",
       "guideUrl": "hikawa-support.html",
       "officialUrl": "https://hikawa-shien-torisetsu.jp/"
     },
@@ -610,13 +618,13 @@
         },
         "hikawa": {
           "status": "active",
-          "desc": "障害福祉・介護等サービス利用料免除。",
+          "desc": "医療保険（国保・後期高齢）の窓口負担と介護保険の利用料を2027年2月28日まで免除。医療機関等の窓口で申し出ます。",
           "link": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
           "linkText": "氷川町公式 ↗"
         },
         "yatsushiro": {
           "status": "active",
-          "desc": "11月利用分まで窓口申立てで免除。",
+          "desc": "2027年2月利用分まで、利用先の窓口で申告すると免除（ガイドブック第12版）。",
           "link": "yatsushiro-support.html#medical",
           "linkText": "八代市ガイド →"
         }
@@ -697,7 +705,7 @@
         },
         "hikawa": {
           "status": "active",
-          "desc": "下水道使用料の減免受付。",
+          "desc": "下水道使用料（7〜9月請求分）を手続き不要で免除。",
           "link": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
           "linkText": "氷川町公式 ↗"
         },
@@ -741,9 +749,9 @@
         },
         "hikawa": {
           "status": "active",
-          "desc": "竜北グラウンド駐車場にて受入れ中。",
-          "link": "hikawa-support.html",
-          "linkText": "氷川町ガイド →"
+          "desc": "竜北グラウンドで受入れ。年内は12月26日（土）まで。1月は土曜（9・16・23・30日）13時〜17時のみで、公費解体申請書の写しまたはり災証明書が必要。",
+          "link": "https://www.town.hikawa.kumamoto.jp/kiji0036942/index.html",
+          "linkText": "氷川町公式 ↗"
         },
         "yatsushiro": {
           "status": "active",
@@ -785,7 +793,7 @@
         },
         "hikawa": {
           "status": "active",
-          "desc": "井戸原因調査・応急修理を受付中。町民課。",
+          "desc": "井戸の応急修理は2027年2月26日（金）まで受付（町民課・平日）。",
           "link": "https://www.town.hikawa.kumamoto.jp/kiji0036836/index.html",
           "linkText": "氷川町公式 ↗"
         },
@@ -828,7 +836,7 @@
         },
         "hikawa": {
           "status": "active",
-          "desc": "ホテル等避難・竜北福祉センター等入浴支援。",
+          "desc": "お風呂の無料開放：竜北福祉センター（14〜21時・月曜休み）、宮原福祉センター（15〜20時・日曜休み）。",
           "link": "https://www.town.hikawa.kumamoto.jp/kiji0036782/index.html",
           "linkText": "氷川町公式 ↗"
         },
@@ -959,8 +967,8 @@
         },
         "hikawa": {
           "status": "active",
-          "desc": "農林振興課にて農業施設・農地被害の記録受付。",
-          "link": "https://www.town.hikawa.kumamoto.jp/kiji0036411/index.html",
+          "desc": "営農再開支援のハード事業（農業機械・施設の修繕・再取得・撤去）は2027年2月26日まで（役場2階）。ソフト事業は受付終了。",
+          "link": "https://www.town.hikawa.kumamoto.jp/kiji0036846/index.html",
           "linkText": "氷川町公式 ↗"
         },
         "yatsushiro": {

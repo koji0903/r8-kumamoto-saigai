@@ -181,6 +181,12 @@ if (new Date() <= new Date("2027-01-03T23:59:59+09:00")) {
 const yatsushiroContact = matrixData.municipalities.find(m => m.key === "yatsushiro");
 assert.equal(yatsushiroContact.hours, "平日 9:00〜12:00／13:00〜16:00", "八代市の災害相談窓口の受付時間");
 assert.doesNotMatch(fs.readFileSync(path.join(root, "yatsushiro-support.html"), "utf8"), /33-4452<\/a>・平日9時〜17時|会議室D・平日9〜17時|13:00〜17:00）/, "八代市支援ガイドに災害相談窓口の旧受付時間（〜17時）が残っています");
+// 災害専用フリーダイヤル（0120-091-110）は11月27日で受付終了（氷川町「被災者支援のトリセツ」・総務省 生活支援窓口案内 第20版）。
+// 電話をかけるリンクとして残さない。氷川町の公費解体の予約は 050-6887-2407／050-6887-3391（町公式）
+for (const file of ["priority-support-summary.html", "hikawa-support.html", "hikawa-living-support.html", "disaster.html"]) {
+  assert.doesNotMatch(fs.readFileSync(path.join(root, file), "utf8"), /href="tel:0120091110"/, `${file} に受付を終えた災害専用フリーダイヤル（0120-091-110）への電話リンクが残っています`);
+}
+assert.doesNotMatch(fs.readFileSync(path.join(root, "hikawa-living-support.html"), "utf8"), /0120-091-110/, "氷川町の公費解体の予約番号は 050-6887-2407／050-6887-3391 です");
 // 「家を直したい」は応急修理の説明へ、「仮設住宅」は仮設住宅のページへ（修理希望者を仮設住宅ページへ誘導しない）
 const index = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const needs = index.match(/<div id="citizen-needs-list"[\s\S]*?<\/div>/)?.[0];
