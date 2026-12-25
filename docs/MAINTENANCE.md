@@ -12,6 +12,7 @@
 | `reports/all-page-official-link-watch.json` | 全公開ページの公式リンク生死・403判定不能 | `npm run monitor:all-pages` |
 | `reports/site-inventory.json` / `reports/site-audit.md` | 全HTMLの棚卸し・サイトマップ漏れ・a11y簡易検査 | `node scripts/audit-site-inventory.mjs` |
 | `reports/reconstruction-source-review-queue.json` | 収集ソースの変更確認待ちキュー | 自動収集ワークフロー |
+| `reports/mobile-layout-audit.json` | 全公開ページ × 7幅（320〜1440px）の横スクロール・コンソールエラー・サイト内ファイルの読み込み失敗 | `npm run audit:mobile`（要Chrome） |
 
 ## 2. 判定不能（403/429/5xx/タイムアウト）の扱い
 
@@ -27,3 +28,20 @@
 node scripts/build-site-phase.mjs
 npm run preflight
 ```
+
+## 4. 表示崩れ・エラーの実ブラウザ点検（audit:mobile）
+
+`npm run audit:mobile` は Chrome をヘッドレスで起動し、全公開ページを 320 / 375 / 390 / 430 / 768 / 1024 / 1440px で開いて次を調べます。Chrome が必要なので `npm run preflight` には含めていません。CSS・共通メニュー・JavaScript の読み込みを変えたときや、公開前に実行してください。
+
+- 横スクロール（ページ幅が画面幅を超える）と、はみ出している要素。要素が見つからない場合は、疑似要素（`::before`/`::after`）を持つ要素を報告します
+- コンソールエラー・JavaScriptの例外
+- サイト内のCSS/JS/画像/データの読み込み失敗（JavaScriptが後から読み込むファイルも含む）
+
+```bash
+npm run audit:mobile                                   # 全ページ（約10分）。reports/mobile-layout-audit.json を更新
+npm run audit:mobile -- uki-support.html disaster.html # 指定ページだけ（レポートは更新しない）
+```
+
+- 外部サイトへの通信は遮断します（Webフォントのみ許可）。自治体サイトなどに負荷はかかりません。
+- `api/`（お問い合わせフォームの Vercel Functions）は手元の静的サーバーでは動かないため、読み込み失敗として数えません。
+- ヘッドレスChromeの `--window-size` は幅500px未満を再現できないため、スクリーンショットで幅の狭い表示を確かめる場合もこのスクリプトと同じく DevTools Protocol で画面幅を指定してください。
