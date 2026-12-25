@@ -76,11 +76,34 @@ async function main() {
   const latestSiteDate = siteTopics[0]?.date || "2026-09-10";
   const retrievedAt = officialTopics.metadata?.retrievedAt || `${latestSiteDate}T00:00:00.000Z`;
 
+  // 同一 targetPage の連続更新で他ページの重要制度情報が埋もれないよう、
+  // まず各 targetPage の最新1件を優先採用し、10件に満たない枠を時系列順で補填する（元データは削除しない）
+  const selectTopSiteTopics = (items, limit = 10) => {
+    const picked = [];
+    const seenPages = new Set();
+    const rest = [];
+    for (const item of items) {
+      const pageKey = item.targetPage || item.url;
+      if (!seenPages.has(pageKey) && picked.length < limit) {
+        seenPages.add(pageKey);
+        picked.push(item);
+      } else {
+        rest.push(item);
+      }
+    }
+    for (const item of rest) {
+      if (picked.length >= limit) break;
+      picked.push(item);
+    }
+    return picked;
+  };
+  const displaySiteTopics = selectTopSiteTopics(siteTopics, 10);
+
   // 1. data/generated/home-topics.js の生成
   const homeTopicsData = {
     retrievedAt,
     officialCheckedAt: checkedAt,
-    siteTopics: siteTopics.slice(0, 10),
+    siteTopics: displaySiteTopics,
     municipalityUpdates: municipalities.slice(0, 15).map(item => {
       const art = archiveIndex[item.url];
       return {
@@ -101,7 +124,7 @@ async function main() {
   }
 
   // 2. index.html 内のトピックスセクション HTML を生成
-  const siteTopicsHtml = siteTopics.slice(0, 10).map(item => `            <article class="home-topic-card">
+  const siteTopicsHtml = displaySiteTopics.map(item => `            <article class="home-topic-card">
               <div class="home-topic-meta">
                 <time datetime="${esc(item.date)}">${formatDate(item.date)}</time>
                 <span class="home-topic-badge">${esc(item.badge || item.category)}</span>

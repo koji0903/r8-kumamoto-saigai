@@ -7,47 +7,10 @@ window.HOME_TOPICS = {
       "date": "2026-12-25",
       "category": "わたしの生活再建ナビ",
       "badge": "重要修正",
-      "title": "わたしの生活再建ナビ：地域未選択時の誤案内防止・保存拒否環境対応・状況別行動案内に改善",
+      "title": "わたしの生活再建ナビ：画面間の判定・期限・件数を共通化（第8次品質改善）",
       "url": "my-recovery.html",
       "targetPage": "my-recovery.html",
-      "description": "地域未選択時に限定制度が優先行動へ出る不具合、localStorageアクセス拒否時の例外、八代市証明書の再発行のみ受付判定、進捗集計の完了・不要・確認済み・過去日除外、旧記録の手動移行UIを修正しました。"
-    },
-    {
-      "date": "2026-12-25",
-      "category": "わたしの生活再建ナビ",
-      "badge": "重要修正",
-      "title": "わたしの生活再建ナビ：八代市証明書の申請方法別期限・申請後支援・制度別進捗管理に対応",
-      "url": "my-recovery.html",
-      "targetPage": "my-recovery.html",
-      "description": "八代市の証明書申請を窓口（1/29 16時）・オンライン（1/31 16時）・被災証明書（3/31 16時）・再発行（随時）に分離し、宇城市営農再開支援の第6回未定表示、申請後手続きの相談シート継続、制度別3要素キーによる進捗管理・共通集計・重要注意事項の常時表示を実装しました。"
-    },
-    {
-      "id": "my-recovery-v5-accuracy-fix-2026-12-25",
-      "date": "2026-12-25",
-      "category": "わたしの生活再建ナビ",
-      "badge": "重要修正",
-      "title": "わたしの生活再建ナビ：熊本市公費解体期限・宇土市り災証明窓口・自治体別期限判定を修正",
-      "url": "my-recovery.html",
-      "description": "熊本市公費解体の申請期限（2027年3月31日）と不足書類提出期限（2027年5月31日）を分離し、宇土市り災証明書申請窓口（0964-27-3314・#utoアンカー）・八代市災害ごみの独立制度化・自治体別期限の混入防止・ICS時刻出力を反映しました。",
-      "targetPage": "my-recovery.html"
-    },
-    {
-      "date": "2026-12-25",
-      "category": "わたしの生活再建ナビ",
-      "badge": "改善",
-      "title": "「わたしの生活再建ナビ」の地域分離・複数回締切・保存保護を強化",
-      "url": "my-recovery.html",
-      "targetPage": "my-recovery.html",
-      "description": "共通制度の相談窓口を自治体別に完全分離し、宇城市営農再開支援の第3〜6回募集（17時締切判定）に対応。本人・家族・支援員モードの保存分離、「まず確認する3つ」、個人別チェックリスト、A4長文印刷に対応しました。"
-    },
-    {
-      "date": "2026-12-25",
-      "category": "新機能",
-      "badge": "公開",
-      "title": "「わたしの生活再建ナビ」を公開（質問・期限・相談用シート）",
-      "url": "my-recovery.html",
-      "targetPage": "my-recovery.html",
-      "description": "かんたんな質問に答えるだけで、関連する支援制度、申請期限カレンダー（ICS対応）、チェックリスト、A4印刷できる相談用シートを整理できます。会員登録・サーバー送信なし。"
+      "description": "ホーム・優先行動・制度カード・チェックリスト・相談用シートを共通 ViewModel に統合し、熊本市公費解体の追加書類期限件数矛盾、八代市再発行のみの案内統一、地域限定参考・受付終了制度の進捗分離、市民向け表現を改善しました。"
     },
     {
       "date": "2026-12-25",
@@ -77,22 +40,58 @@ window.HOME_TOPICS = {
       "description": "日本ユネスコ協会連盟「災害子ども教育支援事業」。対象要件を満たす中学3年生へ月額2万円を3年間（計72万円）給付。申請期限は令和9年（2027年）1月29日（金）。"
     },
     {
-      "date": "2026-12-25",
-      "category": "八代市",
-      "badge": "更新",
-      "title": "八代市「被災者応援ガイド」を第12版（全62制度）へ更新",
-      "url": "yatsushiro-support.html",
-      "targetPage": "yatsushiro-support.html",
-      "description": "令和8年12月23日現在の公式第12版PDFに基づき全62制度へ更新。八代青年会議所の給水支援・軽トラック貸出、水質検査の上乗せ補助（1項目2,000円）を追加し、全PDFページリンクを照合済み。"
+      "date": "2026-12-24",
+      "category": "宇土市",
+      "badge": "募集",
+      "title": "宇土市の建設型応急住宅、第4回募集は1月8日必着",
+      "url": "temporary-housing.html#uto-application-4",
+      "targetPage": "temporary-housing.html",
+      "description": "浦田1戸・高柳4戸の計5戸。年内は12月28日まで、年始は1月4日から8日まで。申請書と必要書類を市役所2階の都市整備課へ持参してください。"
     },
     {
-      "date": "2026-12-25",
-      "category": "熊本市",
+      "date": "2026-12-21",
+      "category": "生活支援",
       "badge": "訂正",
-      "title": "熊本市ガイドの緊急小口資金（特例終了）と無料入浴のリンク切れを修正",
-      "url": "kumamoto-support.html#money",
-      "targetPage": "kumamoto-support.html",
-      "description": "緊急小口資金の災害特例貸付が2026年10月30日で終了済みであることを明記し、通常貸付と区別。第10版で掲載終了した無料入浴サービスの404リンクを現行公式ページへ修正しました。"
+      "title": "5市町比較の緊急小口資金特例貸付を「受付終了」に訂正",
+      "url": "priority-support-summary.html#card-emergency-small-loan",
+      "targetPage": "priority-support-summary.html",
+      "description": "特例貸付は10月30日に終了しました。別制度の災害援護資金は、宇土市では2027年1月29日まで申請できます（要件あり）。"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "宇土市",
+      "badge": "更新",
+      "title": "住宅の応急修理と広報うと臨時号に復興支援室の現在の連絡先を掲載",
+      "url": "uto-bulletin.html#current-desk",
+      "targetPage": "uto-bulletin.html",
+      "description": "住まい相談と公費解体の直通番号、平日の受付時間、年末年始の閉庁日を掲載しました。8月の広報紙に載った当時の窓口と区別しています。"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "サイト更新",
+      "badge": "改善",
+      "title": "自治体の公式発表アーカイブから保存記事を開けるようにしました",
+      "url": "official-articles/index.html",
+      "targetPage": "official-articles/index.html",
+      "description": "市町村別の一覧から保存記事に進むリンクを修正し、仮設住宅やり災証明書などの案内先も更新しました。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "氷川町",
+      "badge": "更新",
+      "title": "公費・自費解体の申請先は氷川町役場2階の大会議室です",
+      "url": "hikawa-demolition.html",
+      "targetPage": "hikawa-demolition.html",
+      "description": "12月1日からの受付場所と地図、月曜から土曜の受付時間、公費解体書類を再提出する場合の案内を更新しました。"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "氷川町",
+      "badge": "更新",
+      "title": "障害福祉サービス等の利用料免除は令和9年2月分まで延長",
+      "url": "hikawa-living-support.html",
+      "targetPage": "hikawa-living-support.html",
+      "description": "対象となる方は事業所に口頭で申告してください。町税・保険料の減免案内も追加しました。"
     }
   ],
   "municipalityUpdates": [
