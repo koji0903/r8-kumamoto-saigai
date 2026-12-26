@@ -873,7 +873,7 @@
     if (f.holidayRule === "always_open") {
       const nowTime = `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
       if (nowTime >= f.openTime && nowTime <= f.closeTime) {
-        return { isOpen: true, badgeClass: "status-open", text: "🟢 現在開館中", detail: `本日開館（${f.openTime}〜${f.closeTime}）` };
+        return { isOpen: true, badgeClass: "status-open", text: "🟢 通常開館中（時間目安）", detail: `通常開館時間内（${f.openTime}〜${f.closeTime}・臨時休館等は公式要確認）` };
       }
       return { isOpen: false, badgeClass: "status-closed", text: "⚪ 時間外", detail: `開館時間：${f.openTime}〜${f.closeTime}` };
     }
@@ -902,7 +902,7 @@
     const closeTotal = closeH * 60 + closeM;
 
     if (nowMinutes >= openTotal && nowMinutes <= closeTotal) {
-      return { isOpen: true, badgeClass: "status-open", text: "🟢 現在開館中", detail: `本日開館中（${f.openTime}〜${f.closeTime}）` };
+      return { isOpen: true, badgeClass: "status-open", text: "🟢 通常開館中（時間目安）", detail: `通常開館時間内（${f.openTime}〜${f.closeTime}・臨時休館等は公式要確認）` };
     }
     return { isOpen: false, badgeClass: "status-closed", text: "⚪ 現在は受付時間外", detail: `受付時間：${f.openTime}〜${f.closeTime}` };
   }

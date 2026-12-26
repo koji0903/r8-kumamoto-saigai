@@ -76,39 +76,56 @@ function generateArticleId(muniName, dateStr, url) {
   return `${muniKey}-${cleanDate}-${hash}`;
 }
 
-// HTMLバイト列を適切な文字コード（UTF-8, EUC-JP, Shift_JIS）でデコード
+// HTMLバイト列を最適な文字コード（UTF-8 / EUC-JP / Shift_JIS）でデコード
 function decodeHtml(bytes, type = "", url = "") {
-  const declared = type.match(/charset=([^;\s]+)/i)?.[1];
   const source = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes);
-  const head = new TextDecoder("latin1").decode(source.slice(0, 4000));
-  const meta = head.match(/charset=["']?([^"'\s/>;]+)/i)?.[1];
+  const declared = type.match(/charset=([^;\s]+)/i)?.[1] || "";
+  const head = new TextDecoder("latin1").decode(source.slice(0, 4096));
+  const meta = head.match(/charset=["']?([^"'\s/>;]+)/i)?.[1] || "";
 
-  let primaryCharset = (declared || meta || "").replace(/shift[-_]?jis|x-sjis|windows-31j/i, "shift_jis");
-  if (!primaryCharset) {
-    if (/kamiamakusa|kosa\.lg\.jp|kumamoto-kashima/i.test(url)) {
-      primaryCharset = "euc-jp";
-    } else {
-      primaryCharset = "utf-8";
+  const normalize = (cs) => {
+    const c = String(cs || "").trim().toLowerCase();
+    if (!c) return "";
+    if (/shift[-_]?jis|x-sjis|sjis|windows-31j|ms932|cp932/.test(c)) return "shift_jis";
+    if (/euc[-_]?jp|x-euc-jp/.test(c)) return "euc-jp";
+    if (/utf[-_]?8/.test(c)) return "utf-8";
+    return c;
+  };
+
+  const candidates = [];
+  for (const cs of [normalize(declared), normalize(meta)]) {
+    if (cs && !candidates.includes(cs)) candidates.push(cs);
+  }
+  if (/kamiamakusa|kosa\.lg\.jp|kumamoto-kashima/i.test(url)) {
+    for (const cs of ["euc-jp", "utf-8", "shift_jis"]) {
+      if (!candidates.includes(cs)) candidates.push(cs);
+    }
+  } else {
+    for (const cs of ["utf-8", "shift_jis", "euc-jp"]) {
+      if (!candidates.includes(cs)) candidates.push(cs);
     }
   }
 
-  try {
-    const text = new TextDecoder(primaryCharset).decode(source);
-    // UTF-8と判定されたが文字化け（やEUC年文字ǯ）が検出された場合はEUC-JP / Shift_JISにフォールバック
-    if (primaryCharset.toLowerCase() === "utf-8" && (/\uFFFD{2,}/.test(text) || /ǯ/.test(text))) {
-      try {
-        const euc = new TextDecoder("euc-jp").decode(source);
-        if (!/\uFFFD{2,}/.test(euc)) return euc;
-      } catch {}
-      try {
-        const sjis = new TextDecoder("shift_jis").decode(source);
-        if (!/\uFFFD{2,}/.test(sjis)) return sjis;
-      } catch {}
-    }
-    return text;
-  } catch {
-    return new TextDecoder("utf-8").decode(source);
+  let bestText = "";
+  let bestScore = -Infinity;
+  for (const cs of candidates) {
+    try {
+      const text = new TextDecoder(cs).decode(source);
+      const replCount = (text.match(/\uFFFD/g) || []).length;
+      const eucArtifactCount = (text.match(/ǯ|â|ã/g) || []).length;
+      const jpCount = (text.match(/[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/g) || []).length;
+      // 置換文字を強く減点、日本語文字数を加点
+      const score = jpCount - replCount * 100 - eucArtifactCount * 30;
+      if (score > bestScore) {
+        bestScore = score;
+        bestText = text;
+      }
+      if (replCount === 0 && eucArtifactCount === 0 && jpCount >= 20) {
+        return text;
+      }
+    } catch {}
   }
+  return bestText || new TextDecoder("utf-8").decode(source);
 }
 
 // curl による取得フォールバック（宇土市等の403対策）
@@ -293,18 +310,46 @@ function sanitizeArchiveBodyHtml(bodyHtml, articleTitle = "") {
   return sanitized;
 }
 
-// 明らかな文字化け（連続する置換文字やEUC化け字ǯ）を判定
+// 文字化け・空本文・エラー画面を検査する
 function isMojibake(text) {
   if (!text) return false;
-  return /\uFFFD{2,}/.test(text) || /ǯ/.test(text);
+  return /\uFFFD/.test(text) || /ǯ/.test(text);
+}
+
+function inspectArchiveBody(bodyHtml) {
+  if (!bodyHtml || !bodyHtml.trim()) {
+    return { ok: false, reason: "empty-body" };
+  }
+  if (isMojibake(bodyHtml)) {
+    return { ok: false, reason: "mojibake" };
+  }
+  const plain = bodyHtml.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  if (plain.length < 15) {
+    return { ok: false, reason: "too-short" };
+  }
+  const jpCount = (plain.match(/[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/g) || []).length;
+  if (jpCount < 5) {
+    return { ok: false, reason: "missing-japanese" };
+  }
+  if (/(?:404\s*Not\s*Found|403\s*Forbidden|Access\s*Denied|お探しのページは見つかりません|指定されたページは存在しません|error404\.aspx)/i.test(plain)) {
+    return { ok: false, reason: "error-page" };
+  }
+  return { ok: true, reason: null };
 }
 
 // 記事ページHTMLテンプレート
 function renderArticleHtml(article) {
-  const { id, title, municipality, category, date, time, url, bodyHtml, retrievedAt, isPdf } = article;
+  const { id, title, municipality, category, date, time, url, bodyHtml, retrievedAt, isPdf, bodyUnavailable, unavailableReason } = article;
   const pageTitle = formatArchivePageTitle(municipality, title);
   const desc = `${municipality}公式発表「${title}」（${date}）。自治体公式サイトの配信情報を発災時の記録およびリンク切れ防止のために保存したアーカイブページです。`;
-  const sanitizedBody = sanitizeArchiveBodyHtml(bodyHtml, title);
+  const bodyCheck = inspectArchiveBody(bodyHtml);
+  const sanitizedBody = (!isPdf && !bodyUnavailable && bodyCheck.ok)
+    ? sanitizeArchiveBodyHtml(bodyHtml, title)
+    : `<div class="archive-unavailable-notice" role="note" style="padding:1.25rem;border:1px solid #b9d0ca;border-left:5px solid #856413;border-radius:8px;background:#fff8df;line-height:1.75;">
+        <p style="margin:0 0 0.75rem;font-weight:800;color:#183b35;">アーカイブ本文の表示を控えています</p>
+        <p style="margin:0 0 0.75rem;">${esc(unavailableReason || "取得時の文字コード異常または元記事の更新により、当時の正確な本文を復元できないため、誤情報を防ぐ目的でアーカイブ本文の表示を控えています。")}</p>
+        <p style="margin:0;"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer" style="font-weight:800;color:#123f38;">${esc(municipality)}の公式原文ページを確認する ↗</a></p>
+      </div>`;
 
   return `<!doctype html>
 <html lang="ja">
@@ -661,25 +706,49 @@ async function main() {
         const retrievedAt = new Date().toISOString();
         let bodyHtml = "";
         let isPdf = fetched.type === "pdf";
+        let bodyUnavailable = false;
+        let unavailableReason = null;
 
         if (fetched.type === "html" && fetched.content) {
-          bodyHtml = extractArticleContent(fetched.content, item.url);
+          const extracted = extractArticleContent(fetched.content, item.url);
+          const check = inspectArchiveBody(extracted);
+          if (check.ok) {
+            bodyHtml = extracted;
+          } else {
+            console.warn(`[アーカイブ本文異常検知: ${check.reason}] ${item.municipality}: ${item.title}`);
+            bodyUnavailable = true;
+            unavailableReason = `取得時の検査で本文異常（${check.reason}）を検知したため、アーカイブ本文の表示を控えています。最新の公式原文をご確認ください。`;
+          }
         }
 
-        articleRecord = {
-          id,
-          url: item.url,
-          title: item.title,
-          municipality: item.municipality,
-          category: item.category || "その他",
-          date: item.date,
-          time: item.time || null,
-          retrievedAt,
-          bodyHtml,
-          isPdf
-        };
+        // 既存の正常な過去記事がある場合は異常結果で上書きしない
+        if (bodyUnavailable && await fileExists(jsonPath)) {
+          try {
+            const prev = JSON.parse(await readFile(jsonPath, "utf8"));
+            if (prev && prev.bodyHtml && inspectArchiveBody(prev.bodyHtml).ok) {
+              console.warn(`[上書き防止] 正常な既存アーカイブを保持します: ${id}`);
+              articleRecord = prev;
+            }
+          } catch {}
+        }
 
-        await writeFile(jsonPath, JSON.stringify(articleRecord, null, 2) + "\n", "utf8");
+        if (!articleRecord) {
+          articleRecord = {
+            id,
+            url: item.url,
+            title: item.title,
+            municipality: item.municipality,
+            category: item.category || "その他",
+            date: item.date,
+            time: item.time || null,
+            retrievedAt,
+            bodyHtml,
+            isPdf,
+            ...(bodyUnavailable ? { bodyUnavailable: true, unavailableReason } : {})
+          };
+
+          await writeFile(jsonPath, JSON.stringify(articleRecord, null, 2) + "\n", "utf8");
+        }
 
         // サーバー負荷軽減のウェイト
         await sleep(400);
@@ -716,16 +785,14 @@ async function main() {
     if (!await fileExists(jsonPath)) continue;
     try {
       let articleRecord = JSON.parse(await readFile(jsonPath, "utf8"));
-      // 過去記事の文字化け修復
+      // 過去記事の文字化けは、元記事が別日に更新されている可能性があるため
+      // 現在の内容で過去記録を上書きせず、復元不能として公式原文へ案内する。
       if (articleRecord.bodyHtml && isMojibake(articleRecord.bodyHtml)) {
-        console.log(`[過去記事 文字化け修復・再取得] ${articleRecord.municipality}: ${articleRecord.title}`);
-        const fetched = await fetchPage(articleRecord.url);
-        if (fetched.type === "html" && fetched.content) {
-          articleRecord.bodyHtml = extractArticleContent(fetched.content, articleRecord.url);
-          articleRecord.retrievedAt = new Date().toISOString();
-          await writeFile(jsonPath, JSON.stringify(articleRecord, null, 2) + "\n", "utf8");
-          await sleep(400);
-        }
+        console.warn(`[過去記事 文字化け保護] ${articleRecord.municipality}: ${articleRecord.title} -> 公式原文案内へ切替`);
+        articleRecord.bodyHtml = "";
+        articleRecord.bodyUnavailable = true;
+        articleRecord.unavailableReason = "取得時の文字コード異常により当時の正確な本文を復元できないため、誤情報を防ぐ目的でアーカイブ本文の表示を控えています。最新の公式原文をご確認ください。";
+        await writeFile(jsonPath, JSON.stringify(articleRecord, null, 2) + "\n", "utf8");
       }
       await writeFile(htmlPath, normalizeGeneratedText(renderArticleHtml(articleRecord)), "utf8");
       archivedArticles.push(articleRecord);

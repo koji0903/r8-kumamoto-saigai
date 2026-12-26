@@ -1606,7 +1606,7 @@
       const cMin = ch * 60 + cm;
 
       if (curMinutes >= oMin && curMinutes < cMin) {
-        return { isOpen: true, badgeClass: "status-open", text: `🟢 開館中（〜${f.closeTime}）`, detail: f.hours };
+        return { isOpen: true, badgeClass: "status-open", text: `🟢 通常開館中・目安（〜${f.closeTime}）`, detail: f.hours };
       } else if (curMinutes < oMin) {
         return { isOpen: false, badgeClass: "status-upcoming", text: `🟡 本日 ${f.openTime}〜 開館`, detail: f.hours };
       } else {
