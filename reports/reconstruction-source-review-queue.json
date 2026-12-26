@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-26T03:02:23+09:00",
+  "generatedAt": "2026-12-27T00:57:22+09:00",
   "summary": {
-    "unresolved": 168,
+    "unresolved": 170,
     "actionRequired": 78,
     "needsReviewEntities": 0
   },
@@ -2377,6 +2377,111 @@
           "sourceLinkId": "source_link_application_repair_uto_warning_candidate",
           "claimType": "warning",
           "lastVerifiedAt": "2026-08-09T07:20:05+09:00"
+        }
+      ],
+      "impactedEntities": [],
+      "resolved": false,
+      "reviewedAt": null,
+      "reviewedBy": null,
+      "resolutionNotes": null
+    },
+    {
+      "id": "source_change_20261227005722_source_hikawa_support_programs_20260820",
+      "fingerprint": "source_hikawa_support_programs_20260820:url_migrated:sha256:a2df365d70416d056c400d3e8d66caf6d50f06c773468f29ee855645c8ff63bc",
+      "sourceId": "source_hikawa_support_programs_20260820",
+      "sourceTitle": "令和8年熊本地震で被災された方に対する支援制度について（氷川町）",
+      "sourceUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036782/3_6782_up_oiwyqqip.pdf",
+      "eventType": "url_migrated",
+      "detectedAt": "2026-12-27T00:57:22+09:00",
+      "previousHash": "sha256:c01a88a89b5184260a589e6e0ed472017a8076b48a09d0dff9157adc29c7bb2f",
+      "currentHash": "sha256:a2df365d70416d056c400d3e8d66caf6d50f06c773468f29ee855645c8ff63bc",
+      "previousUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036782/3_6782_8258_up_e0ciixhm.pdf",
+      "currentUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036782/3_6782_up_oiwyqqip.pdf",
+      "claimTypes": [
+        "disaster_application",
+        "eligibility",
+        "application_office",
+        "warning",
+        "eligible_damage"
+      ],
+      "risk": "high",
+      "impactAssessment": "POTENTIALLY_RELEVANT",
+      "operationalStatus": "WARNING",
+      "relatedProgramIds": [
+        "program_emergency_housing_repair",
+        "program_livelihood_reconstruction_support_grant"
+      ],
+      "municipalityIds": [
+        "municipality_yatsushiro",
+        "municipality_minamata",
+        "municipality_yamaga",
+        "municipality_kikuchi",
+        "municipality_uto",
+        "municipality_kamiamakusa",
+        "municipality_uki",
+        "municipality_amakusa",
+        "municipality_koshi",
+        "municipality_misato",
+        "municipality_ozu",
+        "municipality_kikuyo",
+        "municipality_nishihara",
+        "municipality_mifune",
+        "municipality_kashima",
+        "municipality_mashiki",
+        "municipality_kosa",
+        "municipality_hikawa",
+        "municipality_ashikita",
+        "municipality_tsunagi"
+      ],
+      "relatedEntities": [
+        {
+          "entityType": "application",
+          "entityId": "application_r8_kumamoto_emergency_repair",
+          "sourceLinkId": "source_link_hikawa_repair_application",
+          "claimType": "disaster_application",
+          "lastVerifiedAt": "2026-08-09T07:20:05+09:00"
+        },
+        {
+          "entityType": "application",
+          "entityId": "application_r8_kumamoto_emergency_repair",
+          "sourceLinkId": "source_link_hikawa_repair_eligibility",
+          "claimType": "eligibility",
+          "lastVerifiedAt": "2026-08-09T07:20:05+09:00"
+        },
+        {
+          "entityType": "contact",
+          "entityId": "contact_hikawa_housing_repair",
+          "sourceLinkId": "source_link_hikawa_repair_office",
+          "claimType": "application_office",
+          "lastVerifiedAt": null
+        },
+        {
+          "entityType": "application",
+          "entityId": "application_r8_kumamoto_emergency_repair",
+          "sourceLinkId": "source_link_hikawa_repair_housing_warning",
+          "claimType": "warning",
+          "lastVerifiedAt": "2026-08-09T07:20:05+09:00"
+        },
+        {
+          "entityType": "application",
+          "entityId": "application_r8_kumamoto_livelihood_reconstruction_pending",
+          "sourceLinkId": "source_link_hikawa_livelihood_grant_application",
+          "claimType": "disaster_application",
+          "lastVerifiedAt": null
+        },
+        {
+          "entityType": "application",
+          "entityId": "application_r8_kumamoto_livelihood_reconstruction_pending",
+          "sourceLinkId": "source_link_hikawa_livelihood_grant_eligibility",
+          "claimType": "eligible_damage",
+          "lastVerifiedAt": null
+        },
+        {
+          "entityType": "contact",
+          "entityId": "contact_hikawa_welfare_reconstruction_grant",
+          "sourceLinkId": "source_link_hikawa_livelihood_grant_office",
+          "claimType": "application_office",
+          "lastVerifiedAt": null
         }
       ],
       "impactedEntities": [],
@@ -5429,6 +5534,64 @@
           "sourceLinkId": "source_link_disaster_relief_act_areas",
           "claimType": "disaster_application",
           "lastVerifiedAt": null
+        }
+      ],
+      "impactedEntities": [],
+      "resolved": false,
+      "reviewedAt": null,
+      "reviewedBy": null,
+      "resolutionNotes": null
+    },
+    {
+      "id": "source_change_20261227005722_source_uto_support_application_index_r8_earthquake",
+      "fingerprint": "source_uto_support_application_index_r8_earthquake:content_changed:sha256:ad0148bd78b72025ae0c26d41b0f5021e6f43415eb7a7a80271ca44cc0c92c68",
+      "sourceId": "source_uto_support_application_index_r8_earthquake",
+      "sourceTitle": "支援・申請",
+      "sourceUrl": "https://www.city.uto.lg.jp/article/list/1307.html",
+      "eventType": "content_changed",
+      "detectedAt": "2026-12-27T00:57:22+09:00",
+      "previousHash": "sha256:ded75d9dd66a18073847746693f892f11d09472f0862de8207d86cc6895e864e",
+      "currentHash": "sha256:ad0148bd78b72025ae0c26d41b0f5021e6f43415eb7a7a80271ca44cc0c92c68",
+      "previousUrl": "https://www.city.uto.lg.jp/article/list/1307.html",
+      "currentUrl": "https://www.city.uto.lg.jp/article/list/1307.html",
+      "claimTypes": [
+        "other"
+      ],
+      "risk": "low",
+      "impactAssessment": "UNKNOWN",
+      "operationalStatus": "WARNING",
+      "relatedProgramIds": [
+        "program_emergency_housing_repair"
+      ],
+      "municipalityIds": [
+        "municipality_yatsushiro",
+        "municipality_minamata",
+        "municipality_yamaga",
+        "municipality_kikuchi",
+        "municipality_uto",
+        "municipality_kamiamakusa",
+        "municipality_uki",
+        "municipality_amakusa",
+        "municipality_koshi",
+        "municipality_misato",
+        "municipality_ozu",
+        "municipality_kikuyo",
+        "municipality_nishihara",
+        "municipality_mifune",
+        "municipality_kashima",
+        "municipality_mashiki",
+        "municipality_kosa",
+        "municipality_hikawa",
+        "municipality_ashikita",
+        "municipality_tsunagi"
+      ],
+      "relatedEntities": [
+        {
+          "entityType": "application",
+          "entityId": "application_r8_kumamoto_emergency_repair",
+          "sourceLinkId": "source_link_application_repair_uto_index_checked",
+          "claimType": "other",
+          "lastVerifiedAt": "2026-08-09T07:20:05+09:00"
         }
       ],
       "impactedEntities": [],

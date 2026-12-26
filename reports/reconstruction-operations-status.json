@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-25T18:02:38.871Z",
+  "generatedAt": "2026-12-26T15:57:37.906Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "emergency",
   "collection": {
-    "generatedAt": "2026-12-25T17:50:41.022Z",
+    "generatedAt": "2026-12-26T15:45:56.205Z",
     "inputCount": 881,
-    "classifiedPageCount": 743,
-    "displayCandidateCount": 633,
+    "classifiedPageCount": 744,
+    "displayCandidateCount": 635,
     "deltaFromPrevious": {
       "inputCount": 0,
-      "classifiedPageCount": 0,
+      "classifiedPageCount": 1,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 7,
+      "ageHours": 0,
       "limitHours": 336
     }
   },
@@ -111,8 +111,8 @@
         "fallback": true
       },
       "municipality_mashiki": {
-        "classified": 53,
-        "displayCandidates": 50,
+        "classified": 54,
+        "displayCandidates": 51,
         "fallback": true
       },
       "municipality_kosa": {
@@ -122,7 +122,7 @@
       },
       "municipality_hikawa": {
         "classified": 56,
-        "displayCandidates": 46,
+        "displayCandidates": 47,
         "fallback": true
       },
       "municipality_ashikita": {
@@ -138,20 +138,20 @@
     },
     "categoryReport": {
       "home": {
-        "total": 185,
-        "high": 66,
+        "total": 186,
+        "high": 67,
         "medium": 73,
         "low": 46
       },
       "money": {
         "total": 286,
-        "high": 59,
+        "high": 60,
         "medium": 85,
-        "low": 142
+        "low": 141
       },
       "documents": {
-        "total": 167,
-        "high": 45,
+        "total": 168,
+        "high": 46,
         "medium": 32,
         "low": 90
       },
@@ -162,8 +162,8 @@
         "low": 0
       },
       "family_education": {
-        "total": 77,
-        "high": 14,
+        "total": 78,
+        "high": 15,
         "medium": 31,
         "low": 32
       },
@@ -180,16 +180,16 @@
         "low": 0
       },
       "daily_life": {
-        "total": 209,
-        "high": 52,
-        "medium": 153,
+        "total": 211,
+        "high": 53,
+        "medium": 154,
         "low": 4
       }
     },
     "confidence": {
-      "high": 270,
-      "medium": 363,
-      "low": 110
+      "high": 271,
+      "medium": 364,
+      "low": 109
     },
     "unclassifiedCount": 29,
     "excludedCount": 42,
@@ -236,7 +236,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:ded75d9dd66a18073847746693f892f11d09472f0862de8207d86cc6895e864e",
+        "currentHash": "sha256:ad0148bd78b72025ae0c26d41b0f5021e6f43415eb7a7a80271ca44cc0c92c68",
         "verificationStatus": "needs_review"
       }
     },
@@ -267,9 +267,9 @@
       "detail": {
         "id": "source_hikawa_support_programs_20260820",
         "title": "令和8年熊本地震で被災された方に対する支援制度について（氷川町）",
-        "url": "https://www.town.hikawa.kumamoto.jp/kiji0036782/3_6782_8258_up_e0ciixhm.pdf",
+        "url": "https://www.town.hikawa.kumamoto.jp/kiji0036782/3_6782_up_oiwyqqip.pdf",
         "previousHash": null,
-        "currentHash": "sha256:c01a88a89b5184260a589e6e0ed472017a8076b48a09d0dff9157adc29c7bb2f",
+        "currentHash": "sha256:a2df365d70416d056c400d3e8d66caf6d50f06c773468f29ee855645c8ff63bc",
         "verificationStatus": "needs_review"
       }
     }
@@ -454,7 +454,7 @@
         "title": "支援・申請",
         "url": "https://www.city.uto.lg.jp/article/list/1307.html",
         "previousHash": "sha256:cbbff8b82359c410f2bb1a599d85240dd5d50865de0ff055d0289d1c05e28ae8",
-        "currentHash": "sha256:ded75d9dd66a18073847746693f892f11d09472f0862de8207d86cc6895e864e",
+        "currentHash": "sha256:ad0148bd78b72025ae0c26d41b0f5021e6f43415eb7a7a80271ca44cc0c92c68",
         "verificationStatus": "needs_review"
       },
       {
@@ -476,9 +476,9 @@
       {
         "id": "source_hikawa_support_programs_20260820",
         "title": "令和8年熊本地震で被災された方に対する支援制度について（氷川町）",
-        "url": "https://www.town.hikawa.kumamoto.jp/kiji0036782/3_6782_8258_up_e0ciixhm.pdf",
+        "url": "https://www.town.hikawa.kumamoto.jp/kiji0036782/3_6782_up_oiwyqqip.pdf",
         "previousHash": null,
-        "currentHash": "sha256:c01a88a89b5184260a589e6e0ed472017a8076b48a09d0dff9157adc29c7bb2f",
+        "currentHash": "sha256:a2df365d70416d056c400d3e8d66caf6d50f06c773468f29ee855645c8ff63bc",
         "verificationStatus": "needs_review"
       }
     ]

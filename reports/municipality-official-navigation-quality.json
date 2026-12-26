@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-25T17:50:41.022Z",
+  "generatedAt": "2026-12-26T15:45:56.205Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
   "inputCount": 881,
-  "displayCandidateCount": 633,
-  "classifiedPageCount": 743,
+  "displayCandidateCount": 635,
+  "classifiedPageCount": 744,
   "categoryReport": {
     "home": {
-      "total": 185,
-      "high": 66,
+      "total": 186,
+      "high": 67,
       "medium": 73,
       "low": 46
     },
     "money": {
       "total": 286,
-      "high": 59,
+      "high": 60,
       "medium": 85,
-      "low": 142
+      "low": 141
     },
     "documents": {
-      "total": 167,
-      "high": 45,
+      "total": 168,
+      "high": 46,
       "medium": 32,
       "low": 90
     },
@@ -31,8 +31,8 @@
       "low": 0
     },
     "family_education": {
-      "total": 77,
-      "high": 14,
+      "total": 78,
+      "high": 15,
       "medium": 31,
       "low": 32
     },
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 209,
-      "high": 52,
-      "medium": 153,
+      "total": 211,
+      "high": 53,
+      "medium": 154,
       "low": 4
     }
   },
@@ -137,8 +137,8 @@
       "fallback": true
     },
     "municipality_mashiki": {
-      "classified": 53,
-      "displayCandidates": 50,
+      "classified": 54,
+      "displayCandidates": 51,
       "fallback": true
     },
     "municipality_kosa": {
@@ -148,7 +148,7 @@
     },
     "municipality_hikawa": {
       "classified": 56,
-      "displayCandidates": 46,
+      "displayCandidates": 47,
       "fallback": true
     },
     "municipality_ashikita": {
@@ -163,9 +163,9 @@
     }
   },
   "confidence": {
-    "high": 270,
-    "medium": 363,
-    "low": 110
+    "high": 271,
+    "medium": 364,
+    "low": 109
   },
   "unclassifiedCount": 29,
   "unclassifiedItems": [
@@ -315,7 +315,7 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 67,
+  "outOfScopeCount": 66,
   "outOfScopeByRule": {
     "donation_appeal": 3,
     "disaster_preparedness": 10,
@@ -325,7 +325,7 @@
     "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
-    "index_page": 15,
+    "index_page": 14,
     "mutual_aid": 1,
     "weather_warning": 2,
     "mayor_message": 1,
@@ -482,13 +482,6 @@
       "ruleLabel": "平時の防災・今後への備え"
     },
     {
-      "municipalityName": "山鹿市",
-      "title": "震度速報 12月25日 21時50分",
-      "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
-    },
-    {
       "municipalityName": "菊池市",
       "title": "地震関連情報",
       "url": "https://www.city.kikuchi.lg.jp/article/list/1350.html",
@@ -630,17 +623,17 @@
     },
     {
       "municipalityName": "宇城市",
+      "title": "2026年12月25日 令和8年熊本地震 関連情報 （12月26日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
+    },
+    {
+      "municipalityName": "宇城市",
       "title": "2026年12月25日 【報道機関の皆さまへ】令和8年熊本地震の取材・撮影について",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2608181",
       "ruleId": "press",
       "ruleLabel": "報道機関向け"
-    },
-    {
-      "municipalityName": "宇城市",
-      "title": "2026年12月25日 令和8年熊本地震 関連情報 （12月25日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "天草市",

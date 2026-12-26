@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-25T18:02:12.418Z",
-  "officialCheckedAt": "12/26 03:02",
+  "retrievedAt": "2026-12-26T15:57:11.326Z",
+  "officialCheckedAt": "12/27 00:57",
   "siteTopics": [
     {
       "date": "2026-12-26",
@@ -96,6 +96,26 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "【あじさいの湯】被災者への入浴支援事業について",
+      "url": "https://www.city.uto.lg.jp/article/view/1307/17115.html",
+      "date": "2026-12-27",
+      "time": null,
+      "category": "ごみ・生活",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261227-6e1a67e4",
+      "archiveUrl": "official-articles/uto-20261227-6e1a67e4.html"
+    },
+    {
+      "title": "落石による全面通行止めのお知らせ（袴野・福原線）",
+      "url": "https://www.town.mashiki.lg.jp/kiji0035618/index.html",
+      "date": "2026-12-27",
+      "time": null,
+      "category": "避難・安全",
+      "municipality": "益城町",
+      "archiveId": "mashiki-20261227-cb8c0df8",
+      "archiveUrl": "official-articles/mashiki-20261227-cb8c0df8.html"
+    },
+    {
       "title": "【令和8年熊本地震】「住宅の被害の拡大を防止するための緊急の修理」について",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/sumai/2613949",
       "date": "2026-12-26",
@@ -114,16 +134,6 @@ window.HOME_TOPICS = {
       "municipality": "氷川町",
       "archiveId": "hikawa-20261226-e7ab199a",
       "archiveUrl": "official-articles/hikawa-20261226-e7ab199a.html"
-    },
-    {
-      "title": "震度速報 12月25日 21時50分",
-      "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
-      "date": "2026-12-25",
-      "time": "21:50",
-      "category": "避難・安全",
-      "municipality": "山鹿市",
-      "archiveId": "yamaga-20261225-ed5178f4",
-      "archiveUrl": "official-articles/yamaga-20261225-ed5178f4.html"
     },
     {
       "title": "令和8年熊本地震 関連情報",
@@ -194,16 +204,6 @@ window.HOME_TOPICS = {
       "municipality": "甲佐町",
       "archiveId": "kosa-20261225-d5b0810a",
       "archiveUrl": "official-articles/kosa-20261225-d5b0810a.html"
-    },
-    {
-      "title": "宇土市内設置公共ライブカメラマップ",
-      "url": "https://www.city.uto.lg.jp/article/view/1306/1870.html",
-      "date": "2026-12-22",
-      "time": null,
-      "category": "その他",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261222-b02af6a9",
-      "archiveUrl": "official-articles/uto-20261222-b02af6a9.html"
     },
     {
       "title": "津奈木町令和8年度熊本地震融資資金利子補給補助金交付要綱の制定について",
