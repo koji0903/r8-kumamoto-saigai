@@ -244,6 +244,17 @@
   decorateVisualCards();
   setTimeout(decorateVisualCards,0);
   setTimeout(decorateVisualCards,400);
+  const setupFeedbackStrip=()=>{
+    const skip=new Set(['index.html','contact.html','privacy.html','about.html','join.html','404.html','sitemap.html','accessibility.html']);
+    if(skip.has(path)||document.querySelector('.org-feedback-strip'))return;
+    const main=document.querySelector('main');
+    if(!main)return;
+    const prefix=isNested?'../':'';
+    const pageTitle=(document.title||'').split('｜')[0].trim();
+    const q=new URLSearchParams({type:'correction',page:location.pathname,title:pageTitle});
+    main.insertAdjacentHTML('beforeend',`<aside class="org-feedback-strip" aria-label="掲載情報の訂正・改善連絡"><div class="org-feedback-inner"><div><b>このページの情報に誤り・リンク切れを見つけたときは</b><p>掲載内容が古い、リンクが開かない、窓口の案内と異なるなどの点があればお知らせください（不要な個人情報は入力不要です）。</p></div><a href="${prefix}contact.html?${q.toString()}">情報の訂正・改善を連絡する →</a></div></aside>`);
+  };
+  setupFeedbackStrip();
   const setupHomeMotion=()=>{
     if(path!=='index.html'||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
     const root=document.documentElement;
