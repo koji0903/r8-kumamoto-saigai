@@ -63,7 +63,7 @@
       "officialUrl": "risai-certificate.html",
       "officialLinkLabel": "よか隊ネットのり災証明書ガイドを見る",
       "sourceLabel": "よか隊ネット熊本 り災証明書ガイド（各自治体公式リンクあり）",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "checklistId": "chk-risai",
       "byMunicipality": {
         "uto": {
@@ -90,7 +90,7 @@
             "被災証明書（非住家）",
             "罹災届出証明書"
           ],
-          "receptionNote": "ウイングまつばせで受付中。2026年12月から窓口受付・2次調査とも平日のみ。"
+          "receptionNote": "窓口の新規受付は2027年1月29日まで（ウイングまつばせ・平日）。1月30日からはオンラインで申請できます。"
         },
         "hikawa": {
           "contactName": "氷川町 支援窓口（ガイド参照）",
@@ -127,7 +127,8 @@
           "certificateTypes": [
             "り災証明書（住家）",
             "被災証明書（非住家）"
-          ]
+          ],
+          "receptionNote": "2027年3月31日まで。電子申請は停止中のため、お急ぎの方は各区の窓口へ。"
         }
       }
     },
@@ -175,7 +176,7 @@
       "priority": "high",
       "amount": "複数人世帯：合計最大300万円（全壊・解体等）／大規模半壊 最大250万円／中規模半壊 最大100万円（単身世帯は各4分の3）",
       "summary": "返済不要の給付金です。住宅の被害程度による「基礎支援金」と、再建方法による「加算支援金」があります。",
-      "firstStep": "り災証明書の判定を確認し、半壊でやむを得ず解体する場合は必ず解体前に自治体窓口へ相談してください。",
+      "firstStep": "基礎支援金は2027年8月27日、加算支援金は2029年8月27日までです。り災証明書の判定を確認し、半壊でやむを得ず解体する場合は必ず解体前に自治体窓口へ相談してください。",
       "documents": [
         "り災証明書",
         "住民票（世帯全員・続柄記載）",
@@ -188,7 +189,7 @@
       "officialUrl": "municipalities.html",
       "officialLinkLabel": "お住まいの市町村の窓口を探す",
       "sourceLabel": "国・県および各自治体公式の被災者生活再建支援制度案内",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "checklistId": "chk-saiken",
       "byMunicipality": {
         "uto": {
@@ -218,8 +219,8 @@
         "yatsushiro": {
           "contactName": "八代市 生活援護課（本庁舎2階15番）",
           "phone": "0965-33-8722",
-          "guideUrl": "yatsushiro-rebuild.html",
-          "guideLabel": "よか隊ネットの八代市解説を見る",
+          "guideUrl": "yatsushiro-support.html#rebuild",
+          "guideLabel": "よか隊ネットの八代市解説（令和8年熊本地震）を見る",
           "officialUrl": "https://www.city.yatsushiro.lg.jp/kiji00326937/",
           "officialLabel": "八代市の公式情報を見る"
         },
@@ -525,24 +526,24 @@
         "housing"
       ],
       "household": [],
-      "status": "closing",
+      "status": "open",
       "priority": "urgent",
       "amount": "原則無償入居（駐車場・光熱水費等は自己負担）",
-      "summary": "住まいを失い自力で確保できない方向けの仮設住宅です。先着順ではありません。",
-      "firstStep": "最新の募集・空き状況やみなし仮設住宅との違いを八代市住宅課へ確認してください。",
+      "summary": "住まいを失い自力で確保できない方向けの仮設住宅です。植柳上・（仮称）古城町・（仮称）西宮町・（仮称）やまびこ公園内の4団地で随時募集中（受付順に審査、戸数に達し次第終了）。第5次募集（三楽町等4地区）は12月25日で終了しました。",
+      "firstStep": "八代市役所本庁1階 多目的ホール（9:00〜11:30／13:00〜15:30、休日は日曜のみ受付）で直接お申し込みください（電話・郵送不可）。12月26日〜1月3日は年末年始のため受付休みです。",
       "documents": [
         "り災証明書",
         "入居申込書等"
       ],
-      "caution": "住宅の応急修理や障害物除去制度とは原則併用できません。",
+      "caution": "住宅の応急修理や障害物除去制度とは原則併用できません。年末年始（12月26日〜1月3日）は受付休みです。",
       "contactName": "八代市 住宅課（本庁舎5階）",
       "phone": "0965-33-4122",
       "officialUrl": "yatsushiro-support.html#temporary",
       "officialLinkLabel": "よか隊ネットの八代市ガイドを見る",
-      "externalUrl": "https://www.city.yatsushiro.lg.jp/kiji00326858/index.html",
-      "externalLabel": "八代市の公式情報を見る",
-      "sourceLabel": "八代市 被災者応援ガイドブック第12版 p.34（PDF 40枚目）",
-      "verifiedAt": "2026-12-25",
+      "externalUrl": "https://www.city.yatsushiro.lg.jp/kiji00327540/index.html",
+      "externalLabel": "八代市の公式情報（随時募集）を見る",
+      "sourceLabel": "八代市公式・建設型応急住宅入居者の随時募集（2026年12月17日更新）／被災者応援ガイドブック第12版 p.34",
+      "verifiedAt": "2026-12-26",
       "checklistId": "chk-temp-housing"
     },
     {
@@ -699,11 +700,11 @@
       ],
       "caution": "自費解体の場合、契約前に町へ確認し領収書・写真・マニフェスト等の書類保管が必要です。",
       "contactName": "氷川町 公費解体受付窓口",
-      "phone": "",
+      "phone": "050-6887-2407",
       "officialUrl": "hikawa-demolition.html",
       "officialLinkLabel": "よか隊ネットの氷川町解説を見る",
       "sourceLabel": "氷川町公式（hikawa-demolition.html掲載）",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "checklistId": "chk-demolition"
     },
     {
@@ -928,6 +929,85 @@
       "sourceLabel": "熊本市公式（kiji00372104・2026年12月1日更新）",
       "verifiedAt": "2026-12-25",
       "checklistId": "chk-repair"
+    },
+    {
+      "programId": "common-emergency-repair",
+      "name": "被災した住宅の応急修理（宇城市・氷川町・八代市）",
+      "citizenName": "自宅の修理費の公費支援",
+      "municipalityIds": [
+        "uki",
+        "hikawa",
+        "yatsushiro"
+      ],
+      "isCommon": true,
+      "requiresDamageGrade": true,
+      "category": "home",
+      "supportType": "現物支援",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "semi",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "unknown"
+      ],
+      "needs": [
+        "repair",
+        "water"
+      ],
+      "household": [],
+      "status": "consult",
+      "priority": "urgent",
+      "amount": "全壊〜半壊：757,000円以内／準半壊：367,000円以内（市町から業者へ直接支払い）",
+      "summary": "日常生活に欠かせない最小限の修理を、市町が業者へ直接支払う制度です。現金給付ではありません。",
+      "firstStep": "業者へ支払う前に、お住まいの市町の窓口へ相談してください。",
+      "documents": [
+        "り災証明書",
+        "申込書・見積書",
+        "施工前・施工後の写真"
+      ],
+      "caution": "一部損壊は対象外です。写真不足や対象外工事では支払いできない場合があります。",
+      "contactName": "お住まいの市町の応急修理担当窓口",
+      "phone": "",
+      "officialUrl": "priority-support-summary.html#card-repair",
+      "officialLinkLabel": "5市町の応急修理を比べる",
+      "sourceLabel": "各市町公式の住宅の応急修理の案内",
+      "verifiedAt": "2026-12-27",
+      "checklistId": "chk-repair",
+      "byMunicipality": {
+        "uki": {
+          "contactName": "宇城市 応急修理制度受付専用ダイヤル",
+          "phone": "0964-27-8071",
+          "guideUrl": "uki-support.html#regular-repair",
+          "guideLabel": "宇城市の支援ガイドを見る",
+          "officialUrl": "https://www.city.uki.kumamoto.jp/toppage/important/2607269",
+          "officialLabel": "宇城市の公式情報を見る"
+        },
+        "hikawa": {
+          "contactName": "氷川町 建設下水道課 住宅係（役場2階）",
+          "phone": "0965-52-5862",
+          "guideUrl": "hikawa-support.html#housing",
+          "guideLabel": "氷川町の支援ガイドを見る",
+          "officialUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036771/index.html",
+          "officialLabel": "氷川町の公式情報を見る"
+        },
+        "yatsushiro": {
+          "contactName": "八代市 応急修理窓口（本庁舎1階 多目的ホール）",
+          "phone": "0965-33-4111",
+          "guideUrl": "yatsushiro-support.html#repair",
+          "guideLabel": "八代市の支援ガイドを見る",
+          "officialUrl": "https://www.city.yatsushiro.lg.jp/kiji00326747/index.html",
+          "officialLabel": "八代市の公式情報を見る"
+        }
+      }
     },
     {
       "programId": "kumamoto-emergency-small-loan-special",
@@ -1400,16 +1480,17 @@
       "summary": "被災した小規模事業者の事業再建・販路開拓等を支援する補助金です。",
       "firstStep": "罹災証明書またはセーフティネット保証4号認定書等を用意し、宇土市商工会へご相談ください。",
       "documents": [
-        "罹災証明書または売上減少証明（セーフティネット4号認定書等）",
-        "事業計画書等"
+        "罹災証明書またはセーフティネット4号認定書",
+        "経営計画書（様式2）",
+        "支援機関確認書（様式3）"
       ],
-      "caution": "申請手続き・公募回ごとに要件が異なります。早めに商工会へ相談してください。",
+      "caution": "第3次公募の申請は2027年1月12日から2月12日まで、支援機関確認書の依頼は2月5日までです。間接被害への支援は第3次公募で終了する予定です。",
       "contactName": "宇土市商工会",
       "phone": "0964-22-5555",
       "officialUrl": "uto-jizokuka.html",
       "officialLinkLabel": "よか隊ネットの宇土市持続化補助金ガイドを見る",
       "sourceLabel": "公式情報（uto-jizokuka.html掲載）",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "checklistId": "chk-business"
     },
     {
@@ -1570,6 +1651,96 @@
       "sourceLabel": "八代市公式情報（yatsushiro-loan.html掲載）",
       "verifiedAt": "2026-12-25",
       "checklistId": "chk-money-consult"
+    },
+    {
+      "programId": "common-saigai-engo-loan",
+      "name": "災害援護資金貸付（宇土市・宇城市・氷川町・熊本市）",
+      "citizenName": "生活再建のための貸付（最大350万円）",
+      "municipalityIds": [
+        "uto",
+        "uki",
+        "hikawa",
+        "kumamoto"
+      ],
+      "isCommon": true,
+      "requiresDamageGrade": true,
+      "category": "money",
+      "supportType": "貸付",
+      "damageGrades": [
+        "full",
+        "large",
+        "middle",
+        "half",
+        "unassessed",
+        "applying",
+        "unknown"
+      ],
+      "ownership": [
+        "owned",
+        "rental",
+        "relative",
+        "other",
+        "unknown"
+      ],
+      "needs": [
+        "money",
+        "repair",
+        "goods",
+        "housing"
+      ],
+      "household": [],
+      "status": "open",
+      "priority": "high",
+      "amount": "最大350万円（貸付のため返済が必要。利率・保証人の条件は市町の案内で確認）",
+      "summary": "世帯主の負傷や住家・家財の損害を受けた方向けの貸付制度です。所得制限があります。",
+      "firstStep": "所得の要件と被害の区分を確認し、期限までにお住まいの市町へ相談してください。",
+      "documents": [
+        "り災証明書",
+        "所得証明書等",
+        "借入申込書"
+      ],
+      "caution": "返済が必要な貸付金です。返済不要の給付金（生活再建支援金）とは別制度です。",
+      "contactName": "お住まいの市町の災害援護資金担当窓口",
+      "phone": "",
+      "officialUrl": "priority-support-summary.html#card-disaster-loan",
+      "officialLinkLabel": "5市町の期限を比べる",
+      "sourceLabel": "各市町公式の災害援護資金の案内",
+      "verifiedAt": "2026-12-27",
+      "checklistId": "chk-money-consult",
+      "byMunicipality": {
+        "uto": {
+          "contactName": "宇土市 福祉課",
+          "phone": "0964-27-3317",
+          "guideUrl": "uto-support.html",
+          "guideLabel": "宇土市の支援ガイドを見る",
+          "officialUrl": "https://www.city.uto.lg.jp/article/view/1089/16751.html",
+          "officialLabel": "宇土市の公式情報を見る"
+        },
+        "uki": {
+          "contactName": "宇城市 社会福祉課 地域福祉係",
+          "phone": "0964-32-1387",
+          "guideUrl": "uki-support.html#loans",
+          "guideLabel": "宇城市の支援ガイドを見る",
+          "officialUrl": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/bosai/2520292",
+          "officialLabel": "宇城市の公式情報を見る"
+        },
+        "hikawa": {
+          "contactName": "氷川町役場2階（9時から12時、13時から16時）",
+          "phone": "0965-52-7111",
+          "guideUrl": "hikawa-support.html",
+          "guideLabel": "氷川町の支援ガイドを見る",
+          "officialUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036833/index.html",
+          "officialLabel": "氷川町の公式情報を見る"
+        },
+        "kumamoto": {
+          "contactName": "熊本市 健康福祉政策課",
+          "phone": "096-328-2340",
+          "guideUrl": "kumamoto-support.html#money",
+          "guideLabel": "熊本市の支援ガイドを見る",
+          "officialUrl": "https://www.city.kumamoto.jp/kiji00372481/index.html",
+          "officialLabel": "熊本市の公式情報を見る"
+        }
+      }
     },
     {
       "programId": "yatsushiro-public-demolition",

@@ -1,3 +1,4 @@
+import { groupReviewQueue, renderReviewQueue } from "./monitor-signals.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -120,7 +121,5 @@ const amountPriority=event=>(event.claimTypes||[]).includes("amount")?0:1;
 const unresolved = events.filter(event => !event.resolved).sort((a, b) => riskOrder[a.risk] - riskOrder[b.risk] || amountPriority(a)-amountPriority(b) || b.detectedAt.localeCompare(a.detectedAt));
 const queue = { schemaVersion: "1.0.0", generatedAt: now, summary: { unresolved: unresolved.length, actionRequired: unresolved.filter(event => event.operationalStatus === "ACTION_REQUIRED").length, needsReviewEntities: [...new Set(unresolved.flatMap(event => event.impactedEntities.map(item => `${item.entityType}:${item.entityId}`)))].length }, items: unresolved };
 writeAtomic("reports/reconstruction-source-review-queue.json", queue);
-const rows = unresolved.map(event => `| ${event.risk} | ${event.operationalStatus} | ${event.sourceTitle} | ${event.claimTypes.join(" / ")} | ${(event.relatedProgramIds || []).join("<br>") || "-"} | ${(event.municipalityIds || []).join("<br>") || "広域・未特定"} | ${(event.relatedEntities || event.impactedEntities).map(item => `${item.entityType}:${item.entityId}`).join("<br>") || "影響確認待ち"} | ${(event.relatedEntities || []).map(item => item.lastVerifiedAt).filter(Boolean).sort().at(-1) || "未記録"} | ${event.detectedAt} | [原文](${event.sourceUrl}) |`);
-const markdown = `# 公式情報変更レビューキュー\n\n生成日時: ${now}\n\n- 未解決変更: ${queue.summary.unresolved}件\n- ACTION_REQUIRED: ${queue.summary.actionRequired}件\n- needs_review対象: ${queue.summary.needsReviewEntities}件\n\n> 上から高リスク順です。変更内容を一次資料で確認し、人によるレビュー・承認後にのみ verified へ戻してください。\n\n| リスク | 状態 | source | claimType | program | 自治体 | 関連entity | 最終確認 | 検知日時 | 原文 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n${rows.length ? rows.join("\n") : "| - | OK | 未解決変更なし | - | - | - | - | - | - | - |"}\n`;
-fs.writeFileSync(path.join(root, "docs/reconstruction/reconstruction-source-review-queue.md"), markdown);
-console.log(`厳密source監視: ${monitored.length} URL / 新規イベント ${newEvents.length} / 未解決 ${unresolved.length} / needs_review移行 ${newEvents.flatMap(event => event.impactedEntities).length}`);
+fs.writeFileSync(path.join(root, "docs/reconstruction/reconstruction-source-review-queue.md"), renderReviewQueue(queue));
+console.log(`厳密source監視: ${monitored.length} URL / 新規イベント ${newEvents.length} / 確認待ち ${groupReviewQueue(unresolved).length}資料（検知 ${unresolved.length}回） / needs_review移行 ${newEvents.flatMap(event => event.impactedEntities).length}`);

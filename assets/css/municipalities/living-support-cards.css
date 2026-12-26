@@ -1,0 +1,156 @@
+/* 市町の「暮らしの支援」ガイド共通：折りたたみカードと、検索を先に見せる並び */
+.uto-sup-shell .near-deadlines {
+  width: 100%;
+  margin: 0 0 var(--space-6);
+}
+.uto-sup-section {
+  scroll-margin-top: var(--space-16);
+}
+
+/* しぼり込みの結果へ */
+.uto-result-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch-target-min);
+  padding: var(--space-2) var(--space-5);
+  border-radius: var(--radius-md);
+  background: var(--color-brand-primary);
+  color: var(--color-surface);
+  font-size: var(--text-body);
+  font-weight: 700;
+  text-decoration: none;
+}
+.uto-result-link[hidden] {
+  display: none;
+}
+
+/* 条件でしぼり込む・よくあるお困りごと */
+.uto-sim-wrap,
+.uto-quick-wrap {
+  margin-bottom: var(--space-6);
+}
+.uto-sim-wrap > summary,
+.uto-quick-wrap > summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--touch-target-min);
+  padding: var(--space-3) var(--space-4);
+  border: 2px solid var(--uto-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--uto-primary-dark);
+  font-size: var(--text-body);
+  font-weight: 700;
+  cursor: pointer;
+}
+.uto-quick-wrap > summary {
+  border-width: 1px;
+}
+.uto-sim-wrap[open] > summary,
+.uto-quick-wrap[open] > summary {
+  margin-bottom: var(--space-4);
+}
+.uto-sup-sec-lead {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-body);
+  line-height: 1.75;
+}
+.uto-sup-sec-lead a {
+  color: var(--uto-primary-dark);
+  font-weight: 700;
+}
+
+/* カード：制度名・内容・期限・電話を先に見せる */
+.uto-card .uto-badge-cat:empty {
+  display: none;
+}
+.uto-card .uto-badge-cat,
+.uto-card .uto-badge-feature,
+.uto-card .uto-card-amount-label,
+.uto-card .uto-card-dept-label,
+.uto-card .uto-card-dept,
+.uto-card .uto-card-dept-name,
+.uto-card .card-hash-tag {
+  font-size: var(--text-caption);
+}
+.uto-card .uto-card-amount-label {
+  color: var(--color-text-muted);
+}
+.uto-card-due {
+  margin: 0 0 var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-left: 4px solid var(--color-warning);
+  background: #fff8df;
+  color: var(--color-text);
+  font-size: var(--text-body-sm);
+  line-height: 1.75;
+}
+.uto-card-due b {
+  margin-right: var(--space-1);
+}
+.uto-card-more {
+  margin-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+}
+.uto-card-more > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-target-min);
+  color: var(--uto-primary-dark);
+  font-size: var(--text-body-sm);
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+.uto-card-more > summary::-webkit-details-marker {
+  display: none;
+}
+.uto-card-more > summary::before {
+  content: "＋";
+}
+.uto-card-more[open] > summary::before {
+  content: "－";
+}
+.uto-card-links {
+  display: grid;
+  gap: var(--space-2);
+}
+.uto-card-links .uto-card-link {
+  justify-self: start;
+}
+.uto-card-more > summary:focus-visible,
+.uto-sim-wrap > summary:focus-visible,
+.uto-quick-wrap > summary:focus-visible,
+.uto-result-link:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.uto-sup-about {
+  margin-bottom: var(--space-6);
+  font-size: var(--text-body-sm);
+  line-height: 1.75;
+}
+.uto-sup-about h2 {
+  font-size: var(--text-h3);
+}
+@media (max-width: 640px) {
+  .uto-sup-shell .uto-sup-toolbar {
+    margin-bottom: var(--space-4);
+  }
+  .uto-card-links .uto-card-link {
+    justify-self: stretch;
+  }
+}
+@media print {
+  .uto-card-more::details-content {
+    block-size: auto;
+    content-visibility: visible;
+  }
+  .uto-sup-toolbar,
+  .uto-sim-wrap,
+  .uto-result-link {
+    display: none !important;
+  }
+}

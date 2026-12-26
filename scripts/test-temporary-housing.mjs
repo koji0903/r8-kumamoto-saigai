@@ -25,7 +25,7 @@ assert.ok(!html.includes('仮設施設整備支援事業'), '仮設店舗の募�
 
 console.log('仮設住宅・みなし仮設ガイド テスト OK');
 
-const application = /<article class="uto-application" id="uto-application-4">[\s\S]*?<\/article>/g;
+const application = /<article class="uto-application" id="uto-application-4"[^>]*>[\s\S]*?<\/article>/g;
 const cards = html.split('id="applications"')[1].split('</section>')[0].match(application);
 assert.equal(cards?.length, 1);
 assert.deepEqual(fs.readFileSync('uto-housing.html', 'utf8').match(application), cards);

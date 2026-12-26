@@ -10,7 +10,7 @@
  * 4. sources/official/topics/latest-topics.json（自動収集メタデータ）
  * 
  * を統合し、
- * ・risai-certificate.html 内に「直近の申請期限・受付アラート」および「自治体公式 り災・被災証明書の最新発表タイムライン」を自動埋め込み・更新する。
+ * ・risai-certificate.html 内に「市町村ごとの受付状況と期限」（ヒーロー直後）および「自治体公式 り災・被災証明書の最新発表タイムライン」を自動埋め込み・更新する。
  * 
  * 使い方:
  *   node tools/build-risai-certificate.mjs          # 生成・更新
@@ -27,6 +27,7 @@ const MUNI_UPDATES_PATH = join(ROOT, "sources/official/municipalities/municipali
 const ARCHIVE_INDEX_PATH = join(ROOT, "sources/official/articles/archive-index.json");
 const OFFICIAL_TOPICS_PATH = join(ROOT, "sources/official/topics/latest-topics.json");
 const HTML_PATH = join(ROOT, "risai-certificate.html");
+const STATUS_PATH = join(ROOT, "config/reception-statuses.json");
 
 const checkOnly = process.argv.includes("--check");
 const OFFICIAL_URL_OVERRIDES = new Map([
@@ -50,12 +51,13 @@ const normalizeGeneratedText = value => String(value)
   .replace(/[\t ]+$/gm, "");
 
 async function main() {
-  const [risaiDataRaw, muniUpdatesRaw, archiveIndexRaw, officialTopicsRaw, htmlContent] = await Promise.all([
+  const [risaiDataRaw, muniUpdatesRaw, archiveIndexRaw, officialTopicsRaw, htmlContent, statusRaw] = await Promise.all([
     readFile(RISAI_DATA_PATH, "utf8"),
     readFile(MUNI_UPDATES_PATH, "utf8").catch(() => '{"municipalities":[]}'),
     readFile(ARCHIVE_INDEX_PATH, "utf8").catch(() => "{}"),
     readFile(OFFICIAL_TOPICS_PATH, "utf8").catch(() => "{}"),
-    readFile(HTML_PATH, "utf8")
+    readFile(HTML_PATH, "utf8"),
+    readFile(STATUS_PATH, "utf8")
   ]);
 
   const risaiData = JSON.parse(risaiDataRaw);
@@ -107,14 +109,36 @@ async function main() {
     .sort((a, b) => `${b.date} ${b.time || ""}`.localeCompare(`${a.date} ${a.time || ""}`))
     .slice(0, 16);
 
-  // 2. 直近アラートHTML
+  // 2. 市町村別の受付状況HTML（確認日は市町村ごと。ヒーローの直後に出す）
+  const statusIds = new Set(JSON.parse(statusRaw).statuses.map(status => status.id));
+  const fullDate = value => {
+    const day = new Date(`${value}T00:00:00Z`);
+    if (Number.isNaN(day.getTime()) || day.toISOString().slice(0, 10) !== value) throw new Error(`日付を確認してください ${value}`);
+    return `${day.getUTCFullYear()}年${day.getUTCMonth() + 1}月${day.getUTCDate()}日`;
+  };
+  const PRIORITY_IDS = { 熊本市: "kumamoto", 宇土市: "uto", 宇城市: "uki", 氷川町: "hikawa", 八代市: "yatsushiro" };
+  const card = a => {
+    if (!statusIds.has(a.status)) throw new Error(`受付状況の値を確認してください ${a.muni} ${a.status}`);
+    return `            <article class="risai-status-card" data-risai-muni="${esc(a.muni)}" data-reception="${esc(a.status)}"${PRIORITY_IDS[a.muni] ? ` data-deadline-ref="risai:${PRIORITY_IDS[a.muni]}"` : ""}>
+              <h3>${esc(a.muni)} <span class="ds-status" data-status="${esc(a.status)}">${esc(a.label)}</span></h3>
+${a.correction ? `              <p class="risai-status-correction"><b>訂正（${fullDate(a.correction.date)}）</b>${esc(a.correction.text)}</p>\n` : ""}              <ul>
+${a.lines.map(line => `                <li>${esc(line)}</li>`).join("\n")}
+              </ul>
+              <p class="risai-status-source">${fullDate(a.checked)}に公式ページで確認 <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.muni)}の公式案内 ↗</a></p>
+            </article>`;
+  };
+  const group = (title, rows) => rows.length ? `          <h3 class="risai-status-group">${title}</h3>
+          <div class="risai-status-grid">
+${rows.map(card).join("\n").replaceAll("<h3>", "<h4>").replaceAll("</span></h3>", "</span></h4>")}
+          </div>` : "";
+  const alertRows = risaiData.alerts;
   const alertsHtml = `<!-- RISAI_ALERT_START -->
-      <section class="risai-deadline-alert" aria-label="直近の申請期限・受付終了注意" style="margin:20px 0 24px;padding:16px 20px;border-left:5px solid #d8552f;background:#fff7ed;border-radius:8px;">
+      <section id="risai-status" class="risai-deadline-alert" aria-labelledby="risai-status-title">
         <div class="risai-shell">
-          <strong style="display:block;margin-bottom:8px;font-size:16px;color:#c2410c;">【重要】り災証明書・被災証明書の申請期限・受付終了にご注意ください（${lastConfirmedFormatted}確認）</strong>
-          <ul style="margin:0;padding-left:20px;font-size:14px;line-height:1.75;color:#431407;">
-${risaiData.alerts.map(a => `            <li><b>${esc(a.muni)}：</b>${a.text}</li>`).join("\n")}
-          </ul>
+          <h2 id="risai-status-title">【重要】市町村ごとの受付状況と期限</h2>
+          <p>地震のときに住んでいた家がある市町村の案内を確認してください。ここにない市町村は、<a href="#all-municipalities">市町村の公式サイト</a>でご確認ください。</p>
+${group("宇土市・宇城市・氷川町・八代市・熊本市", alertRows.filter(a => a.priority))}
+${group("そのほかの市町村", alertRows.filter(a => !a.priority))}
         </div>
       </section>
       <!-- RISAI_ALERT_END -->`;
@@ -189,19 +213,10 @@ ${cardsHtml}
     );
   }
 
-  // アラートの置換
-  if (nextHtml.includes("<!-- RISAI_ALERT_START -->")) {
-    nextHtml = nextHtml.replace(
-      /<!-- RISAI_ALERT_START -->[\s\S]*?<!-- RISAI_ALERT_END -->/,
-      alertsHtml
-    );
-  } else {
-    // <nav class="risai-quick risai-shell" ...> の直後に挿入
-    nextHtml = nextHtml.replace(
-      /(<\/nav>\s*)(<section class="risai-alert">)/,
-      `$1${alertsHtml}\n\n      $2`
-    );
-  }
+  // 受付状況の置換。手続きの案内より先に見えるよう、ヒーローの直後（ページ内メニューの前）に置く
+  nextHtml = nextHtml.replace(/\s*<!-- RISAI_ALERT_START -->[\s\S]*?<!-- RISAI_ALERT_END -->/, "");
+  if (!/<nav class="risai-quick/.test(nextHtml)) throw new Error("ページ内メニュー（risai-quick）が見つかりません");
+  nextHtml = nextHtml.replace(/\s*<nav class="risai-quick/, () => `\n\n      ${alertsHtml}\n\n      <nav class="risai-quick`);
 
   // タイムラインの置換
   if (nextHtml.includes("<!-- RISAI_UPDATES_START -->")) {

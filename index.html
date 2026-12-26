@@ -9,9 +9,9 @@
   <meta name="description" content="一般社団法人よか隊ネット熊本の公式サイトです。令和8年熊本地震の被災者向け支援制度ガイド、分野別の生活再建ナビ、熊本県内21市町村の公式発表・災害対策本部資料、災害ボランティア募集情報、火の国会議などの現場記録まで、被災された方と支援者を正確につなぐ総合情報を一次資料に基づき継続的に発信しています。">
   <link rel="icon" href="favicon.png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=20260817-4">
-  <link rel="stylesheet" href="design-system.css?v=20260810-1"><link rel="stylesheet" href="org-site.css?v=20260907-2">
-  <script src="site-phase.js?v=20260811-1"></script>
+  <link rel="stylesheet" href="styles.css?v=20261227-1">
+  <link rel="stylesheet" href="design-system.css?v=20260810-1"><link rel="stylesheet" href="org-site.css?v=20261227-1">
+  <script src="site-phase.js?v=20261227-1"></script>
   <link rel="canonical" href="https://www.yokatainet.jp/">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
@@ -42,6 +42,13 @@
         <p class="kicker">YOKATAI NET KUMAMOTO</p>
         <p class="home-role">熊本の<span>災害支援</span>・<span>生活再建</span>・<span>地域支援</span></p>
         <h1 id="home-title">災害支援から、これからの地域づくりへ。</h1>
+        <nav class="home-entry" aria-labelledby="home-entry-title">
+          <p id="home-entry-title"><b>令和8年熊本地震で被災された方へ</b></p>
+          <a class="is-accent" href="my-recovery.html"><strong>質問に答えて探す</strong><span>わたしの生活再建ナビ</span></a>
+          <a href="#citizen-needs-list"><strong>困りごとから探す</strong><span>住まい・お金・証明</span></a>
+          <a href="municipalities.html"><strong>地域から探す</strong><span>県内21市町村の窓口</span></a>
+          <a href="priority-support-summary.html#contacts"><strong>電話で相談する</strong><span>5市町の相談窓口</span></a>
+        </nav>
         <p class="home-hero-lead">必要な人に、必要な支援を。<br>そして、そのつながりを地域の力へ。</p>
         <div class="home-hero-actions"><a class="home-hero-primary" href="disaster.html">令和8年熊本地震<br><b>支援情報ポータルを開く</b><span aria-hidden="true">→</span></a><a href="about.html">私たちについて</a></div>
       </div>
@@ -86,42 +93,16 @@
       </figure>
       <a class="home-scroll-cue" href="#citizen-finder-title"><span>SCROLL</span><i aria-hidden="true">↓</i></a>
     </section>
+    <section class="holiday-notice" data-hide-from="2027-01-04" aria-labelledby="holidayTitle"><h2 id="holidayTitle">年末年始の窓口の休み（12月29日〜1月3日）</h2><p><b>熊本市・宇土市・宇城市・氷川町・八代市の役所・役場は、12月29日（火）〜1月3日（日）が休みです。</b>期限が近い申請は12月28日（月）までに窓口へご相談ください。</p><ul><li><b>命に関わるとき：</b><a href="tel:119">119番</a>・<a href="tel:110">110番</a></li><li><b>急な病気やけがで迷うとき（熊本市の案内）：</b>#7119（24時間・年中無休。つながらないときは <a href="tel:0364563290">03-6456-3290</a>）。子どもは#8000（夜間・休日。つながらないときは <a href="tel:0963649999">096-364-9999</a>）</li><li><b>熊本市の手続き・市政のこと：</b>熊本市コールセンター <a href="tel:0963341500">096-334-1500</a>（年中無休・8時〜20時）</li><li><b>不安や悩みを話したいとき：</b><a href="https://www.mhlw.go.jp/mamorouyokokoro/" target="_blank" rel="noopener">厚生労働省「まもろうよ こころ」 ↗</a>（年末年始も一部を除き相談を続ける予定）</li></ul><details><summary>確認した公式ページ</summary><p>2026年12月27日に確認：<a href="https://www.city.kumamoto.jp/kiji003102/index.html" target="_blank" rel="noopener">熊本市（休日・夜間の医療） ↗</a>、<a href="https://www.city.uto.lg.jp/article/view/1007/16820.html" target="_blank" rel="noopener">宇土市 ↗</a>、<a href="https://www.city.uki.kumamoto.jp/toppage/important/2515854" target="_blank" rel="noopener">宇城市 ↗</a>、<a href="https://www.town.hikawa.kumamoto.jp/kiji0036182/index.html" target="_blank" rel="noopener">氷川町 ↗</a>、<a href="https://www.city.yatsushiro.lg.jp/kiji00327586/index.html" target="_blank" rel="noopener">八代市 ↗</a>。施設や窓口によって休みの日が違うことがあります。</p></details></section>
 
     <section class="ds-citizen-finder" aria-labelledby="citizen-finder-title">
       <div class="ds-container">
         <header class="ds-section-header">
           <p class="ds-section-header__eyebrow">FIND SUPPORT</p>
           <h2 id="citizen-finder-title" class="ds-heading-2">必要な支援を、一緒に探します。</h2>
-          <p class="ds-body">困っていること、お住まいの地域、キーワードから、今の状況に合う支援情報へ進めます。</p>
+          <p class="ds-body">近い困りごとを選ぶと、制度の内容と窓口、期限の案内へ進めます。</p>
         </header>
-        <div class="ds-kpi-grid" aria-label="公開している支援情報の規模（2026年12月現在）">
-          <div class="ds-kpi" data-tone="brand">
-            <span class="ds-kpi__label">公開ガイド・情報</span>
-            <span class="ds-kpi__value">82<span class="ds-kpi__unit">ページ</span></span>
-            <span class="ds-kpi__note">サイト内検索・目次に対応</span>
-          </div>
-          <div class="ds-kpi" data-tone="support">
-            <span class="ds-kpi__label">わたしの生活再建ナビ</span>
-            <span class="ds-kpi__value">37<span class="ds-kpi__unit">制度</span></span>
-            <span class="ds-kpi__note">33件の申請・完了期限を収録</span>
-          </div>
-          <div class="ds-kpi" data-tone="brand">
-            <span class="ds-kpi__label">公式発表の自動収集</span>
-            <span class="ds-kpi__value">21<span class="ds-kpi__unit">市町村</span></span>
-            <span class="ds-kpi__note">881件の公式発信を整理</span>
-          </div>
-          <div class="ds-kpi" data-tone="warning">
-            <span class="ds-kpi__label">制度の横断比較</span>
-            <span class="ds-kpi__value">5<span class="ds-kpi__unit">市町</span></span>
-            <span class="ds-kpi__note">熊本・八代・宇土・宇城・氷川</span>
-          </div>
-        </div>
-        <div class="ds-finder-actions" role="group" aria-label="支援情報の探し方">
-          <a class="ds-finder-action is-accent" href="my-recovery.html"><strong>質問に答えて支援を探す</strong><span>わたしの生活再建ナビ（期限・相談シート）</span></a>
-          <a class="ds-finder-action" href="#citizen-needs-list"><strong>困りごとから探す</strong><span>住まい・お金・解体・健康など</span></a>
-          <a class="ds-finder-action" href="municipalities.html"><strong>お住まいの地域から探す</strong><span>県内21市町村の支援・窓口</span></a>
-          <a class="ds-finder-action" href="reconstruction-search.html"><strong>キーワードから探す</strong><span>公式発表・制度名を横断検索</span></a>
-        </div>
+        <p class="ds-body"><a href="reconstruction-search.html">制度名や知りたい言葉から探す（公式情報の検索） →</a></p>
         <div id="citizen-needs-list" class="ds-needs-grid" role="navigation" aria-label="困りごと別の支援情報">
           <a class="is-call" href="priority-support-summary.html#contacts"><span aria-hidden="true">📞</span>電話で相談したい（市町の総合相談窓口の電話番号）</a>
           <a href="priority-support-summary.html#card-repair">家を直したい（住宅の応急修理）</a>
@@ -129,6 +110,7 @@
           <a href="reconstruction-money.html">お金や生活費の支援を受けたい</a>
           <a href="risai-certificate.html">り災証明書を申請したい</a>
           <a href="demolition.html">家を解体したい・片付けたい</a>
+          <a href="disaster.html#near-deadlines">期限が近い手続きを確かめたい</a>
           <a href="reconstruction-health-care.html">健康や介護について相談したい</a>
           <a href="reconstruction-family.html">子育てや学校について相談したい</a>
           <a href="reconstruction-work-business.html">仕事や事業を再開したい</a>
@@ -163,6 +145,36 @@
               </div>
             </div>
             <div class="home-topic-list">
+            <article class="home-topic-card">
+              <div class="home-topic-meta">
+                <time datetime="2026-12-27">12月27日</time>
+                <span class="home-topic-badge">期限案内を訂正</span>
+                <span class="home-topic-cat">お知らせ・訂正</span>
+              </div>
+              <h3 class="home-topic-title">
+                <a href="risai-certificate.html#risai-status">八代市のり災証明書は「受付終了」ではなく2027年1月29日まで申請できます。支援金・貸付・解体などの期限の誤りも直しました <span aria-hidden="true">→</span></a>
+              </h3>
+            </article>
+            <article class="home-topic-card">
+              <div class="home-topic-meta">
+                <time datetime="2026-12-27">12月27日</time>
+                <span class="home-topic-badge">年末年始・相談先</span>
+                <span class="home-topic-cat">お知らせ・訂正</span>
+              </div>
+              <h3 class="home-topic-title">
+                <a href="community-support.html#centers">年末年始の窓口の休みと、地域支え合いセンターの連絡先を載せました。5市町の支援ガイドも探しやすくしました <span aria-hidden="true">→</span></a>
+              </h3>
+            </article>
+            <article class="home-topic-card">
+              <div class="home-topic-meta">
+                <time datetime="2026-12-26">12月26日</time>
+                <span class="home-topic-badge">期限案内を訂正</span>
+                <span class="home-topic-cat">お知らせ・訂正</span>
+              </div>
+              <h3 class="home-topic-title">
+                <a href="yatsushiro-rebuild.html">八代市生活再建支援金・支援情報ポータル・生活再建ナビの期限の案内を訂正しました <span aria-hidden="true">→</span></a>
+              </h3>
+            </article>
             <article class="home-topic-card">
               <div class="home-topic-meta">
                 <time datetime="2026-12-26">12月26日</time>
@@ -231,36 +243,6 @@
               </div>
               <h3 class="home-topic-title">
                 <a href="yatsushiro-demolition.html">八代市 公費解体・自費解体の申請期限を延長（公費 6月30日・自費 9月30日） <span aria-hidden="true">→</span></a>
-              </h3>
-            </article>
-            <article class="home-topic-card">
-              <div class="home-topic-meta">
-                <time datetime="2026-12-25">12月25日</time>
-                <span class="home-topic-badge">給付型奨学金・1/29締切</span>
-                <span class="home-topic-cat">宇城市</span>
-              </div>
-              <h3 class="home-topic-title">
-                <a href="uki-living-support.html#sec-disaster">宇城市 暮らしの支援ガイド：災害子ども教育支援事業（奨学金支援）を追加 <span aria-hidden="true">→</span></a>
-              </h3>
-            </article>
-            <article class="home-topic-card">
-              <div class="home-topic-meta">
-                <time datetime="2026-12-25">12月25日</time>
-                <span class="home-topic-badge">期限・業者一覧</span>
-                <span class="home-topic-cat">八代市</span>
-              </div>
-              <h3 class="home-topic-title">
-                <a href="yatsushiro-well-repair.html">八代市 井戸の応急修理：工事完了期限（令和9年7月27日）と12月23日現在の業者一覧（37業者）を反映 <span aria-hidden="true">→</span></a>
-              </h3>
-            </article>
-            <article class="home-topic-card">
-              <div class="home-topic-meta">
-                <time datetime="2026-12-25">12月25日</time>
-                <span class="home-topic-badge">年末年始の受付休み</span>
-                <span class="home-topic-cat">宇城市</span>
-              </div>
-              <h3 class="home-topic-title">
-                <a href="uki-support.html#contacts">宇城市：被災者サポートダイヤルの受付時間と年末年始の休み（12月29日〜1月3日）を掲載 <span aria-hidden="true">→</span></a>
               </h3>
             </article>
             </div>
@@ -550,7 +532,7 @@
           <p>片付け依頼、り災証明、応急仮設住宅、お金や健康の困りごと相談</p>
           <div class="pillar-links">
             <a href="affected.html">被災された方・ご家族へ <span aria-hidden="true">→</span></a>
-            <a href="reconstruction.html">暮らしの再建ナビ <span aria-hidden="true">→</span></a>
+            <a href="reconstruction.html">困りごと別に一覧から探す（暮らしの再建） <span aria-hidden="true">→</span></a>
             <a href="risai-certificate.html">り災証明書 完全ガイド <span aria-hidden="true">→</span></a>
             <a href="volunteer-centers.html">災害ボランティアセンター <span aria-hidden="true">→</span></a>
           </div>
@@ -559,7 +541,7 @@
 
       <div class="home-current-actions">
         <a href="affected.html"><b>被災された方・ご家族</b><span>困りごとから必要な情報を探す <i aria-hidden="true">→</i></span></a>
-        <a href="reconstruction.html"><b>暮らしの再建</b><span>住まい・お金・手続きなどから探す <i aria-hidden="true">→</i></span></a>
+        <a href="reconstruction.html"><b>困りごと別に一覧から探す</b><span>暮らしの再建：住まい・お金・手続きなど <i aria-hidden="true">→</i></span></a>
         <a href="municipalities.html"><b>地域から探す</b><span>市町村ごとの支援・公式発表・記録 <i aria-hidden="true">→</i></span></a>
         <a href="supporters.html"><b>支援する方・支援団体</b><span>現場ニーズと活動前の確認 <i aria-hidden="true">→</i></span></a>
       </div>
@@ -586,6 +568,6 @@
     <section class="home-contact-v2"><div><p>できることを、必要な場所へ。</p><h2>つながることから、始めませんか。</h2></div><div><a href="join.html">支援・協力について</a><a href="contact.html">お問い合わせ</a></div></section>
   </main>
   <footer class="site-footer"></footer>
-  <script src="org-site.js?v=20261215-3"></script>
+  <script src="org-site.js?v=20261227-1"></script>
 </body>
 </html>

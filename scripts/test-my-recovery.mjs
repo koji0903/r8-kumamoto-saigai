@@ -172,7 +172,8 @@ assert.deepEqual(reloadedSelf.checklistNotes, {}, "自由記述メモは永続�
 // 01-04: 宇土・宇城・氷川・熊本に八代市のり災証明期限（2027-01-29）を表示しない
 for (const muni of ["uto", "uki", "hikawa", "kumamoto"]) {
   const dl = getNextActiveDeadline("common-risai-certificate", deadlines, "2026-12-25T10:00:00+09:00", { municipalityId: muni });
-  assert.equal(dl, null, `${muni} に八代市のり災証明期限を適用しないこと`);
+  // 2026年12月27日に熊本市（3/31）と宇城市（窓口1/29）の期限を公式で確認して登録した。八代市の期限は流用しない。
+  assert.ok(dl === null || dl.dl.municipalityId === muni, `${muni} に八代市のり災証明期限を適用しないこと`);
 }
 const yatsushiroRisaiDl = getNextActiveDeadline("common-risai-certificate", deadlines, "2026-12-25T10:00:00+09:00", { municipalityId: "yatsushiro" });
 assert.equal(yatsushiroRisaiDl.dl.date, "2027-01-29", "八代市選択時のみ八代市期限を返すこと");
@@ -196,9 +197,16 @@ assert.equal(utoRisai.phone, "0964-27-3314", "宇土市り災証明書の公式�
 assert.equal(utoRisai.guideUrl, "risai-certificate.html#uto");
 assert.ok(read("risai-certificate.html").includes('id="uto"'), "risai-certificate.html に id=\"uto\" アンカーが存在すること");
 
-// 10-11: 八代市仮設(12/26)・宇土市仮設(1/9)の実効状態
+// 10-11: 八代市仮設(12/26・随時募集4団地継続中)・宇土市仮設(1/9・期限経過)の実効状態
 const yatsuTemp = programs.find((p) => p.programId === "yatsushiro-temp-housing");
-assert.equal(resolveEffectiveStatus(yatsuTemp, deadlines, "2026-12-26T10:00:00+09:00", "yatsushiro").isOpenForNew, false, "12/26に八代市仮設を受付中としないこと");
+const yatsuTempDec26 = resolveEffectiveStatus(yatsuTemp, deadlines, "2026-12-26T10:00:00+09:00", "yatsushiro");
+assert.equal(yatsuTempDec26.isOpenForNew, true, "12/26に八代市仮設は4団地の随時募集として新規申込可能であること");
+assert.equal(yatsuTempDec26.canApplyNew, true, "12/26に八代市仮設は canApplyNew=true であること");
+assert.equal(yatsuTempDec26.css, "open", "12/26に八代市仮設は open 表示であること");
+assert.equal(yatsuTempDec26.label, "随時受付中", "12/26に八代市仮設は『随時受付中』表示であること");
+assert.ok(yatsuTempDec26.availableProcedures.some((x) => x.dl.deadlineId === "dl-yatsushiro-temp-ongoing"), "八代市仮設の随時募集手続きが含まれること");
+assert.ok(yatsuTempDec26.extraNote.includes("新規で申し込めます"), "第5次終了後も随時募集で新規申込可能なことが案内されること");
+assert.ok(yatsuTemp.firstStep.includes("12月26日〜1月3日"), "八代市仮設の年末年始の受付休みが案内されること");
 const utoTemp = programs.find((p) => p.programId === "uto-temp-housing-4");
 assert.equal(resolveEffectiveStatus(utoTemp, deadlines, "2027-01-09T10:00:00+09:00", "uto").isOpenForNew, false, "1/9に宇土市仮設を受付中としないこと");
 
@@ -218,10 +226,10 @@ assert.equal(deadlineAppliesToMunicipality(yatsushiroRisaiDl.dl, "unknown"), fal
 // 20/22: 地域変更時のチェックリスト進捗キー分離
 assert.notEqual(getChecklistKey("chk-repair", "uto"), getChecklistKey("chk-repair", "kumamoto"));
 
-// 23: 優先行動から期限経過済み制度を除外
-const expiredGroups = matchPrograms({ municipality: "yatsushiro", needs: ["housing"] }, programs, deadlines, "2026-12-26T10:00:00+09:00").groups;
-const rankedAfterExp = rankPriorityActions(expiredGroups, { municipality: "yatsushiro", needs: ["housing"] }, []);
-assert.ok(!rankedAfterExp.some((e) => e.program.programId === "yatsushiro-temp-housing"), "期限経過済み仮設住宅を優先行動から除外すること");
+// 23: 優先行動から期限経過済み制度を除外（宇土市仮設 1/9）、八代市仮設は12/26時点で随時募集のため除外しない
+const utoExpiredGroups = matchPrograms({ municipality: "uto", needs: ["housing"] }, programs, deadlines, "2027-01-09T10:00:00+09:00").groups;
+const rankedUtoAfterExp = rankPriorityActions(utoExpiredGroups, { municipality: "uto", needs: ["housing"] }, []);
+assert.ok(!rankedUtoAfterExp.some((e) => e.program.programId === "uto-temp-housing-4"), "期限経過済み仮設住宅を優先行動から除外すること");
 
 // 17: 制度カード（resolveEffectiveStatus）とカレンダー（evaluateDeadline）の受付状態一致
 const utoEinou = programs.find((p) => p.programId === "uki-einou-saikai");
@@ -244,9 +252,12 @@ const bdl = { date: "2026-12-25", endAt: "", officialStatus: "open" };
 assert.equal(evaluateDeadline(bdl, "2026-12-25T23:59:00+09:00").label, "本日締切");
 assert.equal(evaluateDeadline(bdl, "2026-12-26T00:01:00+09:00").isActive, false);
 
-// 25: 古い期限のみ残った場合の期限経過・要確認検出
-const staleEff = resolveEffectiveStatus(yatsuTemp, deadlines, "2027-02-01T10:00:00+09:00", "yatsushiro");
+// 25: 古い期限のみ残った場合の期限経過・要確認検出（宇土市仮設 2/1）および再発行のみ残る場合の判定（八代市証明書 4/1）
+const staleEff = resolveEffectiveStatus(utoTemp, deadlines, "2027-02-01T10:00:00+09:00", "uto");
 assert.equal(staleEff.label, "期限経過・延長確認中");
+const yatsuCertReissueOnly = resolveEffectiveStatus(risaiProg, deadlines, "2027-04-01T10:00:00+09:00", "yatsushiro");
+assert.equal(yatsuCertReissueOnly.isOpenForNew, false, "再発行のみ残る場合は新規申込可能としないこと");
+assert.equal(yatsuCertReissueOnly.label, "再発行のみ受付");
 
 // === 第6次回帰テスト ===
 // 01-06: 八代市証明書の申請方法別・種類別・再発行期限分離

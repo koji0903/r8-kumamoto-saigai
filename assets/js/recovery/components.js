@@ -1,5 +1,5 @@
 // わたしの生活再建ナビ：共通UI表示コンポーネント（エスケープ・バッジ・日付整形・制度カード）
-import { getMunicipalityLabel } from "./eligibility.js";
+import { getMunicipalityLabel } from "./eligibility.js?v=20261227-1";
 
 export const WEEKDAYS = ["日", "月", "火", "水", "木", "金", "土"];
 
@@ -46,7 +46,7 @@ export function renderProgramCard(vmItem, selectedMunicipality = "unknown") {
           ? "相談窓口（受付時間・相談方法をご確認ください）"
           : !eff.isOpenForNew
             ? vmItem.citizenStatusLabel
-            : "申請時期について担当窓口へご確認ください");
+            : "期限を確認できていません（担当窓口へご確認ください）");
 
   const cautionHtml = p.caution && vmItem.cautionTier !== "none"
     ? `<div class="mr-notice"${vmItem.cautionTier === "critical" ? ' style="border-left-color:#a83c33;background:#fdf2f2;"' : ""}><strong>${vmItem.cautionTier === "critical" ? "行動前に必ず確認：" : "申請準備の確認："}</strong>${esc(p.caution)}</div>`

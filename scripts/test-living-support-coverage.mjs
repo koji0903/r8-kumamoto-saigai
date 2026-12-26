@@ -143,7 +143,7 @@ for (const text of [
   'cron: "5 20 * * *"', "5自治体", "workflow_dispatch:", "dry_run:", "contents: write", "issues: write",
   "concurrency:", "cancel-in-progress: false", "timeout-minutes: 30",
   "scripts/monitor-living-support-coverage.mjs --check", "reports/living-support-coverage.json",
-  "GITHUB_STEP_SUMMARY", "gh issue create", "git fetch origin main", "git rebase origin/main",
+  "GITHUB_STEP_SUMMARY", "scripts/sync-monitor-issues.mjs", "git fetch origin main", "git rebase origin/main",
   "COVERAGE_MONITOR_CONCURRENCY",
   "git push origin HEAD:main", "for attempt in 1 2 3", "inputs.dry_run != true"
 ]) {

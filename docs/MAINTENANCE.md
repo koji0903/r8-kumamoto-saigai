@@ -15,6 +15,13 @@
 | `reports/mobile-layout-audit.json` | 全公開ページ × 7幅（320〜1440px）の横スクロール・コンソールエラー・サイト内ファイルの読み込み失敗 | `npm run audit:mobile`（要Chrome） |
 | `reports/scenario-walkthrough.json` / `.md` | 利用者像12件ごとの、トップページから目的ページまでのタップ回数・電話リンク・公式リンク・誤誘導 | `npm run audit:scenarios`（要Chrome） |
 
+### 内容の点検（期限切れ・確認日・食い違い）
+
+- `node scripts/check-expired-deadlines.mjs`：過ぎた期限を「受付中」のように書いている箇所を探す。`--today=2027-02-01` のように日付を変えて、先に確かめられる。
+- `node scripts/report-content-health.mjs`：期限切れ、確認日が30日を超えたページ、対象の災害名がないページをまとめる。毎日の更新Workflowが、対象ごとに1件のIssueにする。
+- `node scripts/test-deadline-consistency.mjs`：同じ制度・同じ市町の期限が、ページの間で食い違っていないかを調べる。
+- 監視のIssueは `scripts/sync-monitor-issues.mjs` が対象ごとに1件へまとめ、解決したら閉じる。目印（`monitor-key`）のない以前のIssueには触れない。
+
 ## 2. 判定不能（403/429/5xx/タイムアウト）の扱い
 
 - HTTP 403 / 429 / 5xx / タイムアウトは「リンク切れ」と混同せず「判定不能」として記録する。
@@ -29,6 +36,8 @@
 node scripts/build-site-phase.mjs
 npm run preflight
 ```
+
+年末年始の案内のように日付で役目を終える欄は、要素に `data-hide-from="2027-01-04"` を付けると、その日から表示されなくなる（日本時間）。
 
 ## 4. 表示崩れ・エラーの実ブラウザ点検（audit:mobile）
 

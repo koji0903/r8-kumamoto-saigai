@@ -599,7 +599,7 @@ try {
   const archiveContent = await readFile(archiveIndexPath, "utf8").catch(() => "");
   if (archiveContent) {
     const archiveDate = lastModified("official-articles/index.html", archiveContent);
-    urls.push(`  <url>\n    <loc>${origin}/official-articles/</loc>${archiveDate ? `\n    <lastmod>${archiveDate}</lastmod>` : ""}\n    <image:image>\n      <image:loc>${origin}/ogp-official-articles.png</image:loc>\n    </image:image>\n  </url>`);
+    urls.push(`  <url>\n    <loc>${origin}/official-articles/</loc>${archiveDate ? `\n    <lastmod>${archiveDate}</lastmod>` : ""}\n    <image:image>\n      <image:loc>${origin}/assets/ogp/ogp-official-articles.png</image:loc>\n    </image:image>\n  </url>`);
   }
 } catch {}
 

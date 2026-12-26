@@ -1,0 +1,23 @@
+/* 支援情報ポータル（disaster.html）の入口。スマホ2画面以内に、ナビ・主な案内・避難所を収める。 */
+.disaster-portal{padding-block:var(--space-6)}
+.page-disaster .disaster-portal-heading h1{margin:0 0 var(--space-2);font-size:var(--text-h2)}
+.page-disaster .disaster-portal-heading>p{margin:0 0 var(--space-2);font-size:var(--text-body);line-height:1.75;color:var(--color-text)}
+.disaster-portal .portal-day-counter{display:block;font-weight:700}
+.disaster-portal-first{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:var(--space-3);margin-top:var(--space-4)}
+.disaster-portal-first a{display:grid;gap:var(--space-1);align-content:center;min-height:var(--touch-target-min);padding:var(--space-4);border-radius:var(--radius-md);text-decoration:none;font-size:var(--text-body)}
+.disaster-portal-first b{font-size:var(--text-h4)}
+.portal-main-action{background:var(--color-brand-primary-dark);color:var(--color-surface)}
+.portal-shelter{background:var(--color-surface);color:var(--color-emergency);border:2px solid var(--color-emergency)}
+.page-disaster .disaster-service-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));margin-top:var(--space-4);gap:var(--space-3)}
+.page-disaster .disaster-service-grid a{min-height:var(--touch-target-min);padding:var(--space-4);border:1px solid var(--color-border);display:grid;align-content:center;gap:var(--space-1)}
+.page-disaster .disaster-service-grid b{margin:0;font-size:var(--text-h4)}
+.page-disaster .disaster-service-grid small{margin:0;font-size:var(--text-caption);color:var(--color-text-muted)}
+.page-disaster .disaster-service-grid.is-primary a{border:2px solid var(--color-brand-primary)}
+.portal-list-link{margin:var(--space-3) 0 0;font-size:var(--text-body)}
+.portal-list-link a{display:inline-flex;align-items:center;min-height:var(--touch-target-min);font-weight:700;color:var(--color-brand-primary-dark)}
+@media (max-width:640px){
+  .page-disaster .disaster-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-2)}
+  .page-disaster .disaster-service-grid a{padding:var(--space-3)}
+}
+@media (min-width:1000px){.page-disaster .disaster-service-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:640px){.page-disaster .disaster-service-grid .visual-pictogram{display:none}}

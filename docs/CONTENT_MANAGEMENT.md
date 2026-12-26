@@ -23,10 +23,17 @@
 4. **PDFの版が上がった場合**: ファイル名置換だけで終わらせず、追加・削除によるページ番号のずれを全件確認し、該当ページの `#page=N` と本文表記を一致させる。
 5. **連動ファイルの更新**:
    - `sources/guide-edition-watch.json` の `pageClaim` / `sourceClaim` / `documentUrl`
-   - `org-site.js` の `guideSourceMeta`
+   - 期限は `public-data/recovery/deadlines.json` だけを直す（正本）。各ページの期限の1行（`DEADLINE_LINE`）と「期限が近い手続き」（`NEAR_DEADLINES`）は `node tools/build-near-deadlines.mjs` が書き出す
+   - 内容の確認日は、公式ページを実際に開いた日だけを、そのページの `<meta name="content-checked">` か元データの `checked` に書く。帯の表示は `node tools/build-page-freshness.mjs` と `org-site.js` が作る
+   - 大きな誤りを直したときは、`about.html#corrections` の訂正の履歴に、日付・ページ・内容を足す
    - 関連テスト（`scripts/test-*.mjs`）の期待値（一次情報を根拠に変更）
    - `sources/site-topics.json` への更新履歴追記
 6. **検証**: `npm run preflight` を実行し、全チェックが通過することを確認する。
+
+### 「暮らしの支援」ガイド（5市町）のカード
+
+- カードは、制度名・内容・期限・電話を先に見せ、残りを `<details class="uto-card-more">` に入れる。
+- 期限と受付終了は `uto-card-due` か `DEADLINE_LINE` に書き、折りたたみの中だけに書かない（`scripts/test-living-support-cards.mjs` が検査）。
 
 ## 3. やさしい日本語の編集ルール
 

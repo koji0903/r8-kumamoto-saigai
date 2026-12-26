@@ -10,14 +10,14 @@ import {
   deadlineAppliesToMunicipality,
   evaluateDeadline,
   getCautionTier,
-} from "./eligibility.js";
+} from "./eligibility.js?v=20261227-1";
 import {
   getProgressKey,
   normalizeStatus,
   isCompletedOrSkippedStatus,
   isPostApplicationStatus,
   calculateProgress,
-} from "./progress.js";
+} from "./progress.js?v=20261227-1";
 
 /** 市民向けのやさしい行動見出しを本人状態・制度状態から決定する */
 export function resolveActionHeading(userStatus, effectiveStatus = {}) {
@@ -41,7 +41,7 @@ export function toCitizenStatusLabel(label) {
     case "受付終了":
       return "新しい申請の受付は終了しています";
     case "期限未確認":
-      return "申請時期を窓口へご確認ください";
+      return "期限を確認できていません";
     default:
       return label;
   }

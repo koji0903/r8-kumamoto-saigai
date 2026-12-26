@@ -66,7 +66,7 @@ export function getLivingLabel(livingId) {
   return LIVING_LABELS[livingId] || "未選択";
 }
 
-import { getProgressKey, isCompletedOrSkippedStatus, isPostApplicationStatus, normalizeStatus } from "./progress.js";
+import { getProgressKey, isCompletedOrSkippedStatus, isPostApplicationStatus, normalizeStatus } from "./progress.js?v=20261227-1";
 import {
   APPLICATION_DEADLINE_TYPES,
   DOCS_OR_COMPLETION_TYPES,
@@ -79,7 +79,7 @@ import {
   deadlineAppliesToMunicipality,
   getNextActiveDeadline,
   buildMonthGrid,
-} from "./deadline.js";
+} from "./deadline.js?v=20261227-1";
 
 export {
   toJstYmd,
@@ -191,9 +191,13 @@ export function resolveEffectiveStatus(program, deadlines = [], now = new Date()
 
   const nextOther = activeOther[0] || null;
   const hasPostApplicationProcedures = activeOther.length > 0;
-  const canRequestReissue = ongoingDls.some((d) => /再発行/.test(`${d.applicationStage || ""}${d.round || ""}${d.title || ""}`));
+  const isReissueDl = (d) => /再発行/.test(`${d.applicationStage || ""}${d.round || ""}${d.title || ""}`);
+  const reissueDls = ongoingDls.filter(isReissueDl);
+  const ongoingAppDls = ongoingDls.filter((d) => !isReissueDl(d));
+  const canRequestReissue = reissueDls.length > 0;
+  const hasOngoingApplication = ongoingAppDls.length > 0;
   const flags = {
-    canApplyNew: activeApp.length > 0,
+    canApplyNew: activeApp.length > 0 || hasOngoingApplication,
     canConsult: program.supportType === "相談" || program.status === "consult" || ongoingDls.length > 0,
     canSubmitAdditionalDocuments: activeOther.some((x) => x.dl.deadlineType === "不足書類提出期限"),
     canRequestReissue,
@@ -207,6 +211,10 @@ export function resolveEffectiveStatus(program, deadlines = [], now = new Date()
     const nxt = activeApp[0].dl;
     const nxtTime = formatDeadlineTime(nxt);
     extraNoteParts.push(`${exp.round || exp.title}の期限は経過しましたが、${nxt.round || nxt.applicationMethod || nxt.title}は ${nxt.date}${nxtTime ? ` ${nxtTime}` : ""} まで受け付けています。`);
+  } else if (expiredApp.length > 0 && activeApp.length === 0 && hasOngoingApplication) {
+    const exp = expiredApp[expiredApp.length - 1].dl;
+    const ong = ongoingAppDls[0];
+    extraNoteParts.push(`${exp.round || exp.title}の受付は終了しましたが、${ong.title || ong.round}は引き続き新規で申し込めます。`);
   } else if (expiredApp.length > 0 && activeApp.length === 0 && canRequestReissue) {
     extraNoteParts.push("新規申請の期限は経過しましたが、証明書の再発行については引き続き窓口へご相談できます。");
   }
@@ -220,7 +228,8 @@ export function resolveEffectiveStatus(program, deadlines = [], now = new Date()
 
   const availableProcedures = [
     ...activeApp.map((x) => ({ type: "application", dl: x.dl, ev: x.ev })),
-    ...ongoingDls.map((d) => ({ type: canRequestReissue ? "reissue" : "ongoing", dl: d, ev: { css: "open", label: canRequestReissue ? "再発行可能" : "随時受付", isActive: true, remainingDays: null } })),
+    ...ongoingAppDls.map((d) => ({ type: "ongoing", dl: d, ev: { css: "open", label: "随時受付中", isActive: true, remainingDays: null } })),
+    ...reissueDls.map((d) => ({ type: "reissue", dl: d, ev: { css: "open", label: "再発行可能", isActive: true, remainingDays: null } })),
   ];
 
   // 新規申請系の期限が登録されており、有効なものがある場合
@@ -232,13 +241,29 @@ export function resolveEffectiveStatus(program, deadlines = [], now = new Date()
     return { ...flags, css: next.ev.css, label: next.ev.label, isOpenForNew: true, hasPostApplicationProcedures, availableProcedures, nextAppDeadline: next, nextOtherDeadline: nextOther, extraNote };
   }
 
-  // 新規申請はすべて経過したが、再発行・随時受付のみ残っている場合（新規申請可能とは扱わない！）
-  if (ongoingDls.length > 0) {
+  // 期限付き募集は終了したが、新規申込可能な随時募集が続いている場合
+  if (hasOngoingApplication) {
+    return {
+      ...flags,
+      canApplyNew: true,
+      css: "open",
+      label: "随時受付中",
+      isOpenForNew: true,
+      hasPostApplicationProcedures,
+      availableProcedures,
+      nextAppDeadline: null,
+      nextOtherDeadline: nextOther,
+      extraNote,
+    };
+  }
+
+  // 新規申請はすべて経過したが、再発行のみ残っている場合（新規申請可能とは扱わない）
+  if (reissueDls.length > 0) {
     return {
       ...flags,
       canApplyNew: false,
       css: "upcoming",
-      label: canRequestReissue ? "再発行のみ受付" : "一部受付中",
+      label: "再発行のみ受付",
       isOpenForNew: false,
       hasPostApplicationProcedures,
       availableProcedures,

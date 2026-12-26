@@ -64,6 +64,22 @@ function lastDayAttr(mData) {
   return ` data-last-day="${mData.lastDay}"`;
 }
 
+// 公式ページを実際に開いて確かめた日（checked）だけを出す。確かめていない欄には出さない。
+function checkedNote(mData) {
+  if (!mData.checked) return "";
+  const [y, m, d] = mData.checked.split("-").map(Number);
+  if (!y || !m || !d) throw new Error(`checked は YYYY-MM-DD で指定してください: ${mData.checked}`);
+  return `<small class="cell-checked">${y}年${m}月${d}日 公式で確認</small>`;
+}
+
+// 期限の正本（public-data/recovery/deadlines.json の coreSubjects）と照合するための目印
+const DEADLINE_SUBJECTS = {
+  certificate: ["risai"], rebuild: ["saiken"], repair: ["repair"],
+  demolition: ["demolition-public", "demolition-self"], "const-housing": ["temp-built"], "disaster-loan": ["loan"],
+};
+const deadlineRef = (programId, muniKey) => DEADLINE_SUBJECTS[programId]
+  ? ` data-deadline-ref="${DEADLINE_SUBJECTS[programId].map(subject => `${subject}:${muniKey}`).join(" ")}"` : "";
+
 function renderStatusBadge(status) {
   switch (status) {
     case "guide":
@@ -103,9 +119,9 @@ function generateMatrixTbody(matrix) {
         const mData = prog.data[muni.key] || { status: "na", desc: "情報なし" };
         const badge = renderStatusBadge(mData.status);
         const linkHtml = mData.link ? `<a href="${mData.link}">${mData.linkText || "詳細 →"}</a>` : "";
-        lines.push(`                <td class="cell-muni col-${muni.key}"${lastDayAttr(mData)}>`);
+        lines.push(`                <td class="cell-muni col-${muni.key}"${lastDayAttr(mData)}${deadlineRef(prog.id, muni.key)}>`);
         lines.push(`                  ${badge}`);
-        lines.push(`                  <p class="cell-desc">${mData.desc}${linkHtml ? " " + linkHtml : ""}</p>`);
+        lines.push(`                  <p class="cell-desc">${mData.desc}${linkHtml ? " " + linkHtml : ""}</p>${checkedNote(mData)}`);
         lines.push(`                </td>`);
       }
       lines.push(`              </tr>`);
@@ -172,10 +188,10 @@ function generateDetailsSection(matrix) {
           ? `<div class="muni-links"><a href="${mData.link}"${isHighlight ? ' class="primary-btn"' : ""}>${mData.linkText || "詳細を見る →"}</a></div>`
           : "";
 
-        lines.push(`              <div class="${colClass}" data-muni="${muni.key}"${lastDayAttr(mData)}>`);
+        lines.push(`              <div class="${colClass}" data-muni="${muni.key}"${lastDayAttr(mData)}${deadlineRef(prog.id, muni.key)}>`);
         lines.push(`                <h5>${muni.name}</h5>`);
         lines.push(`                ${badge}`);
-        lines.push(`                <p>${mData.desc}</p>`);
+        lines.push(`                <p>${mData.desc}</p>${checkedNote(mData)}`);
         if (linkHtml) lines.push(`                ${linkHtml}`);
         lines.push(`              </div>`);
       }

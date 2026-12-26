@@ -3,12 +3,15 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { classifyStatus, diffKeyLines } from "./monitor-signals.mjs";
 
 const ROOT = new URL("..", import.meta.url).pathname;
 const CONFIG_PATH = path.join(ROOT, "sources/guide-official-watch.json");
 const REPORT_PATH = path.join(ROOT, "reports/guide-official-watch.json");
 
 const checkMode = process.argv.includes("--check");
+// 検出結果を、対象ごとに1件のIssueへまとめるための一覧（scripts/sync-monitor-issues.mjs が読む）
+const findingsPath = process.argv.find((arg) => arg.startsWith("--findings="))?.slice("--findings=".length);
 const CONCURRENCY = Math.max(1, Number(process.env.GUIDE_WATCH_CONCURRENCY || 2));
 const TIMEOUT_MS = 15000;
 
@@ -134,58 +137,66 @@ const nowIso = new Date().toISOString();
 
 const nextTargets = {};
 const changed = [];
+const gone = [];
 const unavailable = [];
+const resolved = [];
+const today = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
 
 for (let i = 0; i < config.targets.length; i++) {
   const target = config.targets[i];
   const result = fetched[i];
-  const prev = prevReport.targets?.[target.id];
+  // 監視先のURLを直したときは、別のページと比べないよう最初から記録し直す
+  const stored = prevReport.targets?.[target.id];
+  const prev = stored?.url === target.url ? stored : undefined;
+  const base = { municipality: target.municipality, title: target.title, url: target.url, guidePages: target.guidePages };
+  // openFinding: まだ人が確かめていない検出。変更は sources/guide-official-watch.json の reviewedAt、
+  // ページ消失はページの再表示かURLの修正で解決とみなす
+  let openFinding = stored?.openFinding || null;
+  const resolve = (reason) => { resolved.push({ id: target.id, ...base, reason }); openFinding = null; };
+  if (openFinding?.type === "gone" && !prev) resolve(`監視先のURLを ${target.url} に直しました`);
+  if (openFinding?.type === "changed" && target.reviewedAt && target.reviewedAt >= openFinding.detectedOn) resolve(`${target.reviewedAt} に公式ページとガイドを照合しました`);
 
   if (!result.ok) {
+    if (classifyStatus(result.status) === "gone") {
+      const isNew = openFinding?.type !== "gone";
+      if (isNew) openFinding = { type: "gone", detectedOn: today };
+      gone.push({ id: target.id, ...base, reason: result.reason, isNew, detectedOn: openFinding.detectedOn });
+      nextTargets[target.id] = { ...(prev || base), ...base, status: "gone", lastAttemptAt: nowIso, lastAttemptStatus: result.reason, openFinding };
+      continue;
+    }
     unavailable.push({ id: target.id, municipality: target.municipality, url: target.url, reason: result.reason });
-    // 取得不能時は前回のスナップショットを維持し、誤って変更扱いしない
-    nextTargets[target.id] = prev
-      ? { ...prev, lastAttemptAt: nowIso, lastAttemptStatus: result.reason }
-      : {
-          municipality: target.municipality,
-          title: target.title,
-          url: target.url,
-          guidePages: target.guidePages,
-          status: "unavailable",
-          lastAttemptAt: nowIso,
-          lastAttemptStatus: result.reason
-        };
+    // 403・429・5xx・通信不能は判定できないので、前回のスナップショットを維持し、変更扱いしない
+    nextTargets[target.id] = {
+      ...(prev || { ...base, status: "unavailable" }), ...base,
+      lastAttemptAt: nowIso, lastAttemptStatus: result.reason,
+      ...(openFinding ? { openFinding } : { openFinding: undefined })
+    };
     continue;
   }
 
-  if (prev && prev.fingerprint && prev.fingerprint !== result.fingerprint) {
-    const prevSet = new Set(prev.keyLines || []);
-    const currSet = new Set(result.keyLines);
-    const added = result.keyLines.filter((l) => !prevSet.has(l)).slice(0, 12);
-    const removed = (prev.keyLines || []).filter((l) => !currSet.has(l)).slice(0, 12);
-    changed.push({
-      id: target.id,
-      municipality: target.municipality,
-      title: target.title,
-      url: target.url,
-      guidePages: target.guidePages,
-      prevUpdatedLabel: prev.updatedLabel || null,
-      currUpdatedLabel: result.updatedLabel || null,
-      added,
-      removed
-    });
+  if (openFinding?.type === "gone") resolve("ページが再び表示されました");
+  if (prev?.keyLines) {
+    const { added, removed } = diffKeyLines(prev.keyLines, result.keyLines);
+    if (added.length || removed.length) {
+      openFinding = { type: "changed", detectedOn: today };
+      changed.push({
+        id: target.id, ...base,
+        prevUpdatedLabel: prev.updatedLabel || null,
+        currUpdatedLabel: result.updatedLabel || null,
+        added: added.slice(0, 12),
+        removed: removed.slice(0, 12)
+      });
+    }
   }
 
   nextTargets[target.id] = {
-    municipality: target.municipality,
-    title: target.title,
-    url: target.url,
-    guidePages: target.guidePages,
+    ...base,
     status: "ok",
     checkedAt: nowIso,
     updatedLabel: result.updatedLabel,
     fingerprint: result.fingerprint,
-    keyLines: result.keyLines
+    keyLines: result.keyLines,
+    ...(openFinding ? { openFinding } : {})
   };
 }
 
@@ -197,6 +208,7 @@ fs.writeFileSync(
       checkedAt: nowIso,
       totalTargets: config.targets.length,
       changedCount: changed.length,
+      goneCount: gone.length,
       unavailableCount: unavailable.length,
       targets: nextTargets
     },
@@ -206,10 +218,18 @@ fs.writeFileSync(
   "utf8"
 );
 
-console.log(`公式一次情報監視完了: 対象${config.targets.length}件 / 変更検出${changed.length}件 / 取得不能${unavailable.length}件`);
+console.log(`公式一次情報監視完了: 対象${config.targets.length}件 / 変更検出${changed.length}件 / ページがなくなった可能性${gone.length}件 / 判定不能${unavailable.length}件`);
+
+if (gone.length > 0) {
+  console.log("\n[ページがなくなった可能性（404・410）。現在の公式ページを探して、監視先とガイドのリンクを直してください]");
+  for (const g of gone) {
+    console.log(`- ${g.municipality} - ${g.title}: ${g.reason} | ${g.url}（${g.detectedOn} から）`);
+    console.log(`  対応ガイドページ: ${g.guidePages.join(", ")}`);
+  }
+}
 
 if (unavailable.length > 0) {
-  console.log("\n[取得不能（WAF等によるスキップ・誤報防止のため変更なし扱い）]");
+  console.log("\n[判定不能（403・429・5xx・通信不能。前回の内容を維持）]");
   for (const u of unavailable) {
     console.log(`- ${u.municipality} (${u.id}): ${u.reason} | ${u.url}`);
   }
@@ -231,5 +251,28 @@ if (changed.length > 0) {
       for (const line of c.removed) console.log(`    - ${line}`);
     }
   }
-  if (checkMode) process.exit(1);
 }
+
+if (findingsPath) {
+  const pages = (item) => item.guidePages.map((page) => `\`${page}\``).join("、");
+  const list = (lines, mark) => lines.map((line) => `${mark} ${line}`).join("\n");
+  const steps = "確かめ終えたら `sources/guide-official-watch.json` のこの対象に `reviewedAt`（公式ページを開いて確かめた日）を書くと、次の監視でこのIssueを自動で閉じます。";
+  const findings = [
+    ...gone.filter((g) => g.isNew).map((g) => ({
+      key: `guide-source:${g.id}`, state: "open",
+      title: `【要確認】${g.municipality}「${g.title}」の公式ページがなくなった可能性`,
+      body: `公式ページが ${g.reason} を返しました（${today}）。\n\n- URL：${g.url}\n- 対応するガイド：${pages(g)}\n\n現在の公式ページを探し、ガイドのリンクと \`sources/guide-official-watch.json\` の \`url\` を直してください。直すか、ページが再び表示されると、このIssueを自動で閉じます。`
+    })),
+    ...changed.map((c) => ({
+      key: `guide-source:${c.id}`, state: "open",
+      title: `【要ガイド更新】${c.municipality}「${c.title}」の公式ページに変更`,
+      body: `期限・窓口・運用などの記載が変わりました（${today}）。\n\n- URL：${c.url}\n- 対応するガイド：${pages(c)}\n- 更新日の表示：${c.prevUpdatedLabel || "（なし）"} → ${c.currUpdatedLabel || "（なし）"}\n\n\`\`\`diff\n${[list(c.added, "+"), list(c.removed, "-")].filter(Boolean).join("\n")}\n\`\`\`\n\n${steps}`
+    })),
+    ...resolved.filter((r) => !changed.some((c) => c.id === r.id) && !gone.some((g) => g.id === r.id)).map((r) => ({
+      key: `guide-source:${r.id}`, state: "resolved", title: "", body: `解決したので閉じます：${r.reason}（${today}）。`
+    }))
+  ];
+  fs.writeFileSync(findingsPath, JSON.stringify(findings, null, 2) + "\n");
+}
+
+if (checkMode && (changed.length > 0 || gone.some((g) => g.isNew))) process.exit(1);

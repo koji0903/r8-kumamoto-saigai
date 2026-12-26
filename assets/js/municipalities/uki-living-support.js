@@ -201,6 +201,11 @@
 
       // 適用中条件タグの更新
       updateActiveTags(filters);
+
+      // 折りたたみと「結果を見る」リンクの更新（living-support-cards.js）
+      document.dispatchEvent(new CustomEvent('living-support:filtered', {
+        detail: { query, count: visibleCount, filtered: hasActiveFilters || Boolean(query) || activeCategory !== 'all' }
+      }));
     }
 
     // 適用中条件タグの描画

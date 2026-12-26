@@ -17,7 +17,7 @@
   background: #fff;
   border-bottom: 1px solid #e2e8f0;
   padding: 10px 0;
-  font-size: 13px;
+  font-size: var(--text-caption);
 }
 .summary-breadcrumb ol {
   display: flex;
@@ -80,7 +80,7 @@
   backdrop-filter: blur(4px);
   border: 1px solid rgba(255, 255, 255, 0.4);
   color: #fff;
-  font-size: 13px;
+  font-size: var(--text-caption);
   font-weight: 700;
   padding: 4px 12px;
   border-radius: 999px;
@@ -130,7 +130,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font-size: 12px;
+  font-size: var(--text-caption);
   font-weight: 700;
   padding: 3px 8px;
   border-radius: 4px;
@@ -200,7 +200,7 @@
   gap: 4px;
 }
 .legend-desc {
-  font-size: 12px;
+  font-size: var(--text-caption);
   color: #475569;
   line-height: 1.45;
 }
@@ -217,7 +217,7 @@
   gap: 10px;
 }
 .filter-label {
-  font-size: 13px;
+  font-size: var(--text-caption);
   font-weight: 700;
   color: #334155;
 }
@@ -230,7 +230,7 @@
   background: #f1f5f9;
   color: #334155;
   border: 1px solid #cbd5e1;
-  font-size: 13px;
+  font-size: var(--text-caption);
   font-weight: 700;
   padding: 6px 14px;
   border-radius: 6px;
@@ -256,12 +256,12 @@
   border-top: 1px solid #e2e8f0;
 }
 .jump-label {
-  font-size: 13px;
+  font-size: var(--text-caption);
   font-weight: 700;
   color: #64748b;
 }
 .jump-link {
-  font-size: 12px;
+  font-size: var(--text-caption);
   font-weight: 700;
   color: #0f766e;
   text-decoration: none;
@@ -304,7 +304,7 @@
 .matrix-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 13px;
+  font-size: var(--text-caption);
   text-align: left;
   min-width: 980px;
 }
@@ -354,12 +354,12 @@
 }
 .cell-program b {
   display: block;
-  font-size: 13px;
+  font-size: var(--text-caption);
   margin-bottom: 2px;
 }
 .cell-program small {
   color: #64748b;
-  font-size: 11px;
+  font-size: var(--text-caption);
 }
 
 .cell-muni .cell-desc {
@@ -432,7 +432,7 @@
 .cat-pill {
   background: #e2e8f0;
   color: #475569;
-  font-size: 11px;
+  font-size: var(--text-caption);
   font-weight: 700;
   padding: 2px 8px;
   border-radius: 999px;
@@ -461,7 +461,7 @@
   gap: 6px;
 }
 .point-item {
-  font-size: 13px;
+  font-size: var(--text-caption);
   color: #334155;
   line-height: 1.5;
 }
@@ -514,7 +514,7 @@
 }
 .muni-links a {
   display: inline-block;
-  font-size: 12px;
+  font-size: var(--text-caption);
   font-weight: 700;
   color: #0f766e;
   text-decoration: none;
@@ -639,7 +639,7 @@
     font-size: 1.6rem;
   }
   .matrix-table thead th {
-    font-size: 12px;
+    font-size: var(--text-caption);
   }
   .matrix-table th,
   .matrix-table td {
@@ -652,3 +652,6 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* 公式ページで確かめた日 */
+.cell-checked{display:block;margin-top:var(--space-1);font-size:var(--text-caption);line-height:1.6;color:var(--color-text-muted)}

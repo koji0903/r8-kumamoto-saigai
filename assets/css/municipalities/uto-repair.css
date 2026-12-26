@@ -10,7 +10,7 @@
 .repair-keyfacts dt{color:var(--r-muted);font-size:12px;font-weight:800}
 .repair-keyfacts dd{margin:2px 0 0;font-size:24px;font-weight:900;white-space:nowrap}
 .repair-keyfacts .keyfact-deadline{border-color:#ea580c;background:#fff7ed;box-shadow:4px 4px 0 #fed7aa}
-.keyfacts-note{display:block;margin-top:10px;color:var(--r-muted);font-size:13px;font-weight:700}
+.keyfacts-note{display:block;margin-top:10px;color:var(--r-muted);font-size:var(--text-caption);font-weight:700}
 
 /* ---- 3つの約束の絵（uto-waste の step-illustration に足りない部品） ---- */
 .step-illustration .doc-x{fill:#fecaca;stroke:#b91c1c}
