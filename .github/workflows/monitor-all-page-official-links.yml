@@ -64,7 +64,8 @@ jobs:
         if: inputs.dry_run != true
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/sync-monitor-issues.mjs monitor-findings.json --resolve-missing=link:
+        run: |
+          node scripts/sync-monitor-issues.mjs monitor-findings.json --resolve-missing=link:
 
       - name: 監視レポートを反映
         if: inputs.dry_run != true
