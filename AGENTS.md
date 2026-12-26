@@ -38,3 +38,9 @@
 - コード、HTML、CSS、データ、Workflowのいずれかを変更した場合は、完了前に必ず `npm run preflight` を実行する。
 - `npm run preflight` が更新したSEO・サイト内検索・トピックスの生成物も、作業の差分に含める。
 - GitHub Actions とローカルの検査は `tools/validate-site.mjs` を共用する。検査を追加する場合は個別のWorkflowに重複記載しない。
+
+## デザインシステムとフロントエンド変更
+
+- HTML・CSS・UI系JavaScriptを新規作成または修正する前に、必ずルートの `DESIGN.md` および `.agents/skills/frontend-design-system/SKILL.md` を読む。
+- 間隔・角丸・フォントサイズ・色・コンポーネントサイズは `design-system.css` の Design Tokens を使用し、未定義の独自値を勝手に指定しない。
+- 変更後は `npm run preflight` に加えて、可能であれば実ブラウザ計測（`npm run audit:design` / `npm run audit:mobile`）とスクリーンショット確認（375px / 768px / 1280px）を実施する。
