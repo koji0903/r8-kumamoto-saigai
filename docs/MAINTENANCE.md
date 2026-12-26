@@ -61,3 +61,22 @@ npm run audit:mobile -- uki-support.html disaster.html # 指定ページだけ�
 シナリオを足すときは `sources/user-scenarios.json` に、目的ページ（`targets`）、タップ回数の目安（`maxTaps`）、到達先で確かめる内容を書きます。目的ページ・ページ内の位置を変えたら、シナリオの定義も合わせて直してください。
 
 実ブラウザ点検（`audit:mobile` / `audit:scenarios`）は、Chrome の起動・静的サーバー・外部通信の遮断を [scripts/headless-browser.mjs](../scripts/headless-browser.mjs) で共用しています。`alert` などのダイアログは自動で閉じて記録します。
+
+## 6. 文字化けの検知・復旧手順
+
+1. `scripts/test-official-articles-integrity.mjs`（`npm run preflight` で自動実行）により、全 `official-articles/*.html` および `sources/official/articles/*.json` の Unicode置換文字（`U+FFFD`）や EUC化け字（`ǯ`）を検査します。
+2. 新たに文字化けを検知した場合、元記事が後日更新されている可能性があるため、**現在の内容で過去日付のアーカイブを上書きしません**。
+3. 復元不能な記事は `bodyUnavailable: true`・`bodyHtml: ""` として公式原文ページへの案内を表示し、`reports/official-articles-integrity.json` に記録します。
+
+## 7. 公的施設マップの更新（JS無効時 `<noscript>` 同期）
+
+宇土・宇城・八代・氷川の公的施設データ（`assets/js/municipalities/*-public-services.js` の `FACILITIES`）を更新したら、以下を実行して `<noscript>` 用の静的全施設一覧を同期します。
+
+```bash
+node tools/build-public-services-noscript.mjs
+npm run preflight
+```
+
+## 8. 市民からの訂正・改善連絡への対応
+
+各ガイドページ末尾のフィードバック帯（`.org-feedback-strip`）から送信された訂正連絡（種別：`correction`）を受けたら、必ず自治体公式の一次情報を確認したうえで修正し、確認日を明記して `npm run preflight` を通過させてから反映します。

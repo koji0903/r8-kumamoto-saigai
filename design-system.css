@@ -281,3 +281,28 @@
 .org-feedback-inner p{margin:0;font-size:var(--text-caption);color:var(--color-text-muted);line-height:1.65;max-width:60ch}
 .org-feedback-inner a{display:inline-flex;align-items:center;justify-content:center;min-height:var(--touch-target-min);padding:var(--space-2) var(--space-4);border:2px solid var(--color-brand-primary);border-radius:var(--radius-sm);background:var(--color-surface);color:var(--color-brand-primary-dark);font-size:var(--text-body-sm);font-weight:800;text-decoration:none;white-space:nowrap}
 .org-feedback-inner a:hover{background:var(--color-mint)}
+
+/* Prevent sticky header from covering anchor targets across all pages */
+:where(h1,h2,h3,h4,section,article)[id]{scroll-margin-top:6.5rem}
+
+/* Selected municipality context bar (session-only, easy switch/clear) */
+.org-muni-bar{padding:var(--space-2) max(var(--site-gutter,var(--space-4)),calc((100% - var(--container-content))/2));border-bottom:1px solid var(--color-border);background:var(--color-mint);font-size:var(--text-caption)}
+.org-muni-bar__inner{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);flex-wrap:wrap}
+.org-muni-bar__label{display:inline-flex;align-items:center;gap:var(--space-2);color:var(--color-brand-primary-dark);font-weight:800}
+.org-muni-bar__actions{display:inline-flex;align-items:center;gap:var(--space-2);flex-wrap:wrap}
+.org-muni-bar__actions a,.org-muni-bar__actions button{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:var(--space-1) var(--space-3);border:1px solid var(--color-brand-primary);border-radius:var(--radius-sm);background:var(--color-surface);color:var(--color-brand-primary-dark);font:inherit;font-weight:800;text-decoration:none;cursor:pointer}
+.org-muni-bar__actions button[data-muni-clear]{border-color:var(--color-border);color:var(--color-text-muted)}
+
+/* Senior-friendly font size toggle (standard / large) */
+html[data-font-scale="large"]{font-size:118.75%}
+.org-font-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:0 var(--space-3);border:1px solid var(--color-border);border-radius:var(--radius-sm);background:var(--color-surface);color:var(--color-brand-primary-dark);font:inherit;font-size:var(--text-label);font-weight:800;white-space:nowrap;cursor:pointer}
+.org-font-toggle[aria-pressed="true"]{border-color:var(--color-brand-primary);background:var(--color-mint)}
+.org-font-toggle:hover{border-color:var(--color-brand-primary);background:var(--color-background-subtle)}
+
+/* Common print styles (A4 readability across all pages) */
+@media print{
+  .org-feedback-strip,.org-muni-bar,.org-font-toggle,.org-menu-toggle,.org-search-toggle,.site-search-modal,.skip{display:none!important}
+  body{background:#fff!important;color:#000!important}
+  .ds-visual-block,.ds-kpi,.ds-feature-card,.ds-flow-step,.ds-callout{break-inside:avoid;box-shadow:none!important}
+  .ds-bar-fill,.ds-progress-fill,.ds-status{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}

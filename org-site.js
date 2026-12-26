@@ -40,7 +40,25 @@
   const currentClass=key=>active(key)?' is-current':'';
   const header=document.querySelector('.site-header');
   if(header){header.innerHTML=`<div class="org-header-inner"><a class="brand" href="/"><img class="org-logo" src="yokatai-logo.webp" alt="一般社団法人よか隊ネット熊本"><span>熊本の地域と暮らしを支える<br><b>情報・支援プラットフォーム</b></span></a><button class="org-menu-toggle" type="button" aria-expanded="false" aria-controls="org-global-nav"><span aria-hidden="true"></span><b>メニュー</b></button><nav id="org-global-nav" aria-label="メインメニュー"><a class="org-nav-home" href="/"${currentAttr('home')}>ホーム</a><details class="org-nav-group org-nav-reconstruction-group${currentClass('reconstruction')}"><summary>支援を受けたい<span aria-hidden="true">⌄</span></summary><div class="org-mega-menu org-mega-pos-reconstruction"><div class="org-mega-intro"><b>支援を受けたい</b><p>罹災証明から公費解体、給付金、生活再建まで、必要な制度と手続きを案内します。</p><a href="reconstruction.html">暮らしの再建ガイドへ →</a></div><div class="org-mega-links"><b class="org-mega-head">住まいの再建・公費解体・ごみ</b><a href="demolition.html"><b>被災した家の解体について調べる</b><small>公費解体・自分で支払った費用の払い戻し</small></a><a href="uto-repair.html"><b>宇土市 住宅の応急修理ガイド</b><small>宇土市対象要件・工事範囲・制度解説</small></a><a href="temporary-housing.html"><b>仮設住宅の整備状況</b><small>建設型応急住宅の着工・入居</small></a><a href="uto-waste.html"><b>宇土市 災害ごみ持ち込み案内</b><small>宇土市の仮置場・搬入ルール</small></a><b class="org-mega-head">生活再建ナビ（分野別の制度）</b><a href="reconstruction-money.html"><b>お金・給付金・減免</b><small>生活再建支援金・融資・税等の免除</small></a><a href="reconstruction-documents.html"><b>証明・各種申請</b><small>罹災証明書・被災届出・手続き</small></a><a href="reconstruction-health-care.html"><b>健康・医療・介護</b><small>医療費免除・心のケア・福祉</small></a><a href="reconstruction-work-business.html"><b>仕事・事業者支援</b><small>雇用調整・補助金・生業再建</small></a><a href="reconstruction-family.html"><b>子ども・家族</b><small>就学援助・保育・育児支援</small></a><a href="reconstruction-agriculture-fishery.html"><b>農業・漁業の支援</b><small>営農再開・農機具・共済</small></a><b class="org-mega-head">困りごと・緊急情報</b><a href="affected.html"><b>困りごとから探す</b><small>被災直後〜現在の悩み別</small></a><a href="my-recovery.html"><b>わたしの生活再建ナビ</b><small>質問に答えて支援と期限を整理</small></a><a href="disaster.html"><b>今必要な情報（ポータル）</b><small>緊急情報・被害の全体像</small></a><a href="shelters.html"><b>開設中の避難所</b><small>避難所一覧と施設状況</small></a><a href="alert-channels.html"><b>お知らせの受け取り方</b><small>自治体公式LINE・防災メール</small></a></div></div></details><details class="org-nav-group org-nav-municipalities-group${currentClass('municipalities')}"><summary>地域から探す<span aria-hidden="true">⌄</span></summary><div class="org-mega-menu org-mega-pos-municipalities"><div class="org-mega-intro"><b>自治体別の支援・情報</b><p>市町村ごとの被災者支援、暮らしのガイド、公的施設マップ、公式発信を確認できます。</p><a href="municipalities.html">市町村一覧トップへ →</a></div><div class="org-mega-links"><b class="org-mega-head">暮らしの支援総合ガイド・施設マップ</b><a href="uto-support.html"><b>宇土市 支援ガイド</b><small>暮らし72制度・ハンドブック69制度</small></a><a href="uto-public-services.html"><b>宇土市 公的施設マップ</b><small>行政窓口・学校・ゴミ・医療</small></a><a href="uki-support.html"><b>宇城市 支援ガイド</b><small>制度一覧・支援金・公費解体</small></a><a href="yatsushiro-support.html"><b>八代市 支援ガイド</b><small>被災者応援・井戸修理・公費解体</small></a><a href="hikawa-support.html"><b>氷川町 支援ガイド</b><small>制度一覧・公費解体・住まい</small></a><a href="kumamoto-support.html"><b>熊本市 支援ガイド</b><small>被災者支援制度・公費解体</small></a><b class="org-mega-head">自治体情報・公式発信</b><a href="municipalities.html"><b>市町村別 情報一覧</b><small>県内21市町村の被害・窓口まとめ</small></a><a href="municipality-updates.html"><b>市町村の公式発信</b><small>全自治体の新着発信タイムライン</small></a></div></div></details><details class="org-nav-group org-nav-supporters-group${currentClass('supporters')}"><summary>支援・協力したい<span aria-hidden="true">⌄</span></summary><div class="org-mega-menu org-mega-compact org-mega-pos-supporters"><div class="org-mega-intro"><b>支援・協力したい</b><p>災害VCや地域支え合いセンターの最新情報、活動の注意点を掲載しています。</p><a href="volunteer-centers.html">ボランティア情報へ →</a></div><div class="org-mega-links"><b class="org-mega-head">災害VC・支え合いセンター</b><a href="volunteer-centers.html"><b>災害ボランティアセンター</b><small>全11社協の開設・募集・移行状況</small></a><b class="org-mega-head">支援活動と官民連携</b><a href="supporters.html"><b>支援する方へ</b><small>活動の心得・現地ニーズの把握</small></a><a href="support.html"><b>支援分野別の情報</b><small>技術系・物資・生活支援・医療</small></a><a href="official.html"><b>国・県の公的情報</b><small>中央省庁・熊本県の公式発表</small></a></div></div></details><details class="org-nav-group org-nav-activity-group${currentClass('activity')}"><summary>活動・記録を見る<span aria-hidden="true">⌄</span></summary><div class="org-mega-menu org-mega-compact org-mega-records org-mega-pos-activity"><div class="org-mega-intro"><b>活動・記録を見る</b><p>原資料そのものと、そこから読み取れることの両方を置いています。</p><a href="timeline.html">日々の記録へ →</a></div><div class="org-mega-links"><b class="org-mega-head">原資料・議事録をたどる</b><a href="timeline.html"><b>日々の記録</b><small>状況と支援経過の推移</small></a><a href="meetings.html"><b>火の国会議 議事録</b><small>会議記録と原本PDF</small></a><a href="hq-kumamoto.html"><b>熊本市 災害対策本部会議</b><small>市の資料を回ごとに整理</small></a><a href="hq-yatsushiro.html"><b>八代市 災害対策本部会議</b><small>市の資料を回ごとに整理</small></a><a href="hq-uto.html"><b>宇土市 災害対策本部会議</b><small>市の資料を回ごとに整理</small></a><a href="terms.html"><b>災害用語集</b><small>難しい言葉・制度用語を調べる</small></a><b class="org-mega-head">発信から読み解く</b><a href="official-timeline.html"><b>被災地の局面</b><small>何が話題になっていたかの移り変わり</small></a><a href="official-water-recovery.html"><b>水の復旧</b><small>断水戸数に表れない水の問題</small></a><a href="official-response-tracks.html"><b>5つの対応の流れ</b><small>断水・罹災証明・災害VC・ごみ・相談</small></a></div></div></details><details class="org-nav-group org-nav-organization-group${currentClass('organization')}"><summary>よか隊ネットについて<span aria-hidden="true">⌄</span></summary><div class="org-mega-menu org-mega-compact org-mega-right org-mega-pos-organization"><div class="org-mega-intro"><b>よか隊ネットについて</b><p>活動、連携、お問い合わせはこちら。</p><a href="about.html">団体概要へ →</a></div><div class="org-mega-links"><a href="about.html"><b>私たちについて</b><small>理念・活動・団体概要</small></a><a href="join.html"><b>支援・協力する</b><small>一緒にできること・寄付</small></a><a href="contact.html"><b>お問い合わせ</b><small>メール・電話でのご相談</small></a><a href="privacy.html"><b>プライバシーポリシー</b><small>個人情報の取り扱い方針</small></a><a href="sitemap.html"><b>サイトマップ</b><small>全ページ一覧とサイト構成</small></a></div></div></details></nav></div>`;
-    header.querySelector('.brand')?.insertAdjacentHTML('afterend','<button class="org-search-toggle" type="button" data-site-search-open aria-expanded="false"><span aria-hidden="true">⌕</span><b>検索</b></button>');
+    header.querySelector('.brand')?.insertAdjacentHTML('afterend','<button class="org-search-toggle" type="button" data-site-search-open aria-expanded="false"><span aria-hidden="true">⌕</span><b>検索</b></button><button class="org-font-toggle" type="button" data-font-scale-toggle aria-pressed="false" title="文字サイズを標準と大きめで切り替え"><b>文字 大</b></button>');
+    (()=>{
+      const KEY='yokatai_font_scale';
+      const btn=header.querySelector('[data-font-scale-toggle]');
+      const apply=(isLarge)=>{
+        if(isLarge){document.documentElement.dataset.fontScale='large';}
+        else{delete document.documentElement.dataset.fontScale;}
+        if(btn){
+          btn.setAttribute('aria-pressed',String(isLarge));
+          btn.innerHTML=isLarge?'<b>文字 標準</b>':'<b>文字 大</b>';
+        }
+      };
+      try{apply(localStorage.getItem(KEY)==='large');}catch{}
+      btn?.addEventListener('click',()=>{
+        const next=document.documentElement.dataset.fontScale!=='large';
+        apply(next);
+        try{if(next)localStorage.setItem(KEY,'large');else localStorage.removeItem(KEY);}catch{}
+      });
+    })();
     const searchStyle=document.createElement('link');searchStyle.rel='stylesheet';searchStyle.href=`${root}site-search.css?v=20261025-1`;document.head.append(searchStyle);
     const searchScript=document.createElement('script');searchScript.src=`${root}site-search.js?v=20261025-1`;searchScript.defer=true;document.head.append(searchScript);
     const toggle=header.querySelector('.org-menu-toggle'),nav=header.querySelector('nav');
@@ -255,6 +273,34 @@
     main.insertAdjacentHTML('beforeend',`<aside class="org-feedback-strip" aria-label="掲載情報の訂正・改善連絡"><div class="org-feedback-inner"><div><b>このページの情報に誤り・リンク切れを見つけたときは</b><p>掲載内容が古い、リンクが開かない、窓口の案内と異なるなどの点があればお知らせください（不要な個人情報は入力不要です）。</p></div><a href="${prefix}contact.html?${q.toString()}">情報の訂正・改善を連絡する →</a></div></aside>`);
   };
   setupFeedbackStrip();
+  const setupMunicipalityContext=()=>{
+    const MUNIS={
+      uto:{name:'宇土市',guide:'uto-support.html',summary:'priority-support-summary.html?muni=uto'},
+      uki:{name:'宇城市',guide:'uki-support.html',summary:'priority-support-summary.html?muni=uki'},
+      hikawa:{name:'氷川町',guide:'hikawa-support.html',summary:'priority-support-summary.html?muni=hikawa'},
+      yatsushiro:{name:'八代市',guide:'yatsushiro-support.html',summary:'priority-support-summary.html?muni=yatsushiro'},
+      kumamoto:{name:'熊本市',guide:'kumamoto-support.html',summary:'priority-support-summary.html?muni=kumamoto'}
+    };
+    const KEY='yokatai_selected_muni';
+    let current='';
+    try{
+      const qMuni=new URLSearchParams(location.search).get('muni');
+      const pathMuni=Object.keys(MUNIS).find(k=>path.startsWith(`${k}-`));
+      if(qMuni&&MUNIS[qMuni]){current=qMuni;sessionStorage.setItem(KEY,current);}
+      else if(pathMuni){current=pathMuni;sessionStorage.setItem(KEY,current);}
+      else{current=sessionStorage.getItem(KEY)||'';}
+    }catch{return;}
+    if(!current||!MUNIS[current]||path==='index.html'||isNested||document.querySelector('.org-muni-bar'))return;
+    const m=MUNIS[current];
+    const anchor=document.querySelector('.site-breadcrumb')||document.querySelector('.site-header');
+    if(!anchor)return;
+    anchor.insertAdjacentHTML('afterend',`<div class="org-muni-bar" role="region" aria-label="選択中の地域"><div class="org-muni-bar__inner"><span class="org-muni-bar__label">選択中の地域：${m.name}</span><div class="org-muni-bar__actions"><a href="${m.guide}">${m.name}の支援ガイド</a><a href="${m.summary}">5市町比較（${m.name}）</a><a href="municipalities.html">地域を変更</a><button type="button" data-muni-clear>解除</button></div></div></div>`);
+    document.querySelector('[data-muni-clear]')?.addEventListener('click',()=>{
+      try{sessionStorage.removeItem(KEY);}catch{}
+      document.querySelector('.org-muni-bar')?.remove();
+    });
+  };
+  setupMunicipalityContext();
   const setupHomeMotion=()=>{
     if(path!=='index.html'||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
     const root=document.documentElement;
