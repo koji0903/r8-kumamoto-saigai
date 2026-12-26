@@ -94,7 +94,7 @@ const qualityMd = [
   "",
   "## 未実施・制約",
   "",
-  "- 実ブラウザ検証：320px〜1440pxの7幅は `npm run audit:mobile` で全公開ページ確認済み。200%拡大・印刷プレビューは未実施。",
+  "- 実ブラウザ検証：320px〜1440pxの7幅（`npm run audit:mobile`）および 200%拡大・印刷プレビュー（`npm run audit:zoom-print`）はいずれもヘッドレスChromeで確認済み。",
   "- 宇城市「令和8年12月21日時点」ガイドPDFは公式サイト側でHTTP 404のため内容未確認。",
   "",
 ].join("\n");

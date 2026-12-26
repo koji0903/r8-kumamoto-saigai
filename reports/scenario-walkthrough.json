@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-25T09:24:59.966Z",
+  "generatedAt": "2026-12-26T08:43:37.112Z",
   "viewport": 375,
   "pageCount": 83,
   "unreachablePages": [],
@@ -38,8 +38,8 @@
       "readability": [
         {
           "page": "index.html",
-          "textNodes": 63,
-          "smallText": 5,
+          "textNodes": 71,
+          "smallText": 9,
           "targets": 35,
           "smallTargets": 0,
           "baseFontSize": 16
@@ -67,17 +67,17 @@
       "route": [
         {
           "from": "index.html",
-          "to": "my-recovery.html",
-          "text": "質問に答えて支援を探す わたしの生活再建ナビ（期限・相談シート）",
-          "hash": "",
+          "to": "priority-support-summary.html",
+          "text": "📞 電話で相談したい（市町の総合相談窓口の電話番号）",
+          "hash": "#contacts",
           "hiddenInMenu": false,
-          "screensDown": 1,
+          "screensDown": 2,
           "taps": 1
         },
         {
-          "from": "my-recovery.html",
+          "from": "priority-support-summary.html",
           "to": "uto-repair.html",
-          "text": "住宅の応急修理ガイド",
+          "text": "宇土市応急修理ガイド →",
           "hash": "",
           "hiddenInMenu": false,
           "screensDown": 3,
@@ -108,7 +108,7 @@
           "text": "仮設住宅・住まいを探したい",
           "hash": "",
           "hiddenInMenu": false,
-          "screensDown": 2,
+          "screensDown": 3,
           "taps": 1
         }
       ],
@@ -158,24 +158,24 @@
       "route": [
         {
           "from": "index.html",
-          "to": "reconstruction-search.html",
-          "text": "キーワードから探す 公式発表・制度名を横断検索",
-          "hash": "",
+          "to": "priority-support-summary.html",
+          "text": "📞 電話で相談したい（市町の総合相談窓口の電話番号）",
+          "hash": "#contacts",
           "hiddenInMenu": false,
           "screensDown": 2,
           "taps": 1
         },
         {
-          "from": "reconstruction-search.html",
+          "from": "priority-support-summary.html",
           "to": "uki-support.html",
-          "text": "宇城市 被災者支援制度ガイド",
+          "text": "宇城市支援ガイド →",
           "hash": "",
           "hiddenInMenu": false,
           "screensDown": 3,
           "taps": 1
         }
       ],
-      "telCount": 34,
+      "telCount": 35,
       "telSamples": [
         "0964-27-8002（0964278002）",
         "0964-32-1798（0964321798）",
@@ -199,7 +199,7 @@
           "text": "子育てや学校について相談したい",
           "hash": "",
           "hiddenInMenu": false,
-          "screensDown": 2,
+          "screensDown": 3,
           "taps": 1
         }
       ],
@@ -247,7 +247,7 @@
           "text": "仕事や事業を再開したい",
           "hash": "",
           "hiddenInMenu": false,
-          "screensDown": 2,
+          "screensDown": 3,
           "taps": 1
         }
       ],
@@ -351,7 +351,7 @@
           "text": "質問に答えて支援を探す わたしの生活再建ナビ（期限・相談シート）",
           "hash": "",
           "hiddenInMenu": false,
-          "screensDown": 1,
+          "screensDown": 2,
           "taps": 1
         }
       ],

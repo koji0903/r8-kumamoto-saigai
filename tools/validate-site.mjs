@@ -26,6 +26,7 @@ if (fix) {
   run("node", ["tools/build-demolition.mjs"], "公費解体ダッシュボードの生成");
   run("node", ["tools/build-temporary-housing.mjs"], "仮設住宅ガイドの生成");
   run("node", ["tools/build-risai-certificate.mjs"], "り災証明書ガイドの生成");
+  run("node", ["tools/build-public-services-noscript.mjs"], "公的施設マップ noscript 静的一覧の生成");
   run("node", ["tools/build-seo.mjs"], "SEO・サイト内検索の生成");
 }
 run("node", ["tools/build-priority-support.mjs", "--check"], "5市町支援制度まとめ生成物");
@@ -33,6 +34,7 @@ run("node", ["tools/build-home-topics.mjs", "--check"], "トップページト�
 run("node", ["tools/build-demolition.mjs", "--check"], "公費解体ダッシュボード生成物");
 run("node", ["tools/build-temporary-housing.mjs", "--check"], "仮設住宅ガイド生成物");
 run("node", ["tools/build-risai-certificate.mjs", "--check"], "り災証明書ガイド生成物");
+run("node", ["tools/build-public-services-noscript.mjs", "--check"], "公的施設マップ noscript 静的一覧生成物");
 run("node", ["tools/build-seo.mjs", "--check"], "SEO生成物");
 run("node", ["tools/check-data.mjs"], "HTML・災害データ");
 run("node", ["scripts/build-site-phase.mjs", "--check"], "サイト局面");
