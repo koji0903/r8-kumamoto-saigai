@@ -28,7 +28,7 @@ const workflow = fs.readFileSync(".github/workflows/monitor-all-page-official-li
 for (const required of [
   'cron: "35 20 * * 0"', "workflow_dispatch:", "dry_run:", "contents: write", "issues: write",
   "concurrency:", "cancel-in-progress: false", "scripts/monitor-all-page-official-links.mjs --check",
-  "reports/all-page-official-link-watch.json", "GITHUB_STEP_SUMMARY", "gh issue create",
+  "reports/all-page-official-link-watch.json", "GITHUB_STEP_SUMMARY", "scripts/sync-monitor-issues.mjs",
   "git fetch origin main", "git rebase origin/main", "git push origin HEAD:main", "inputs.dry_run != true"
 ]) assert.ok(workflow.includes(required), `全ページ監視Workflowに ${required} が必要です`);
 assert.equal(/push[^\n]*--force|push[^\n]*\s-f\b/.test(workflow), false, "force pushは禁止です");

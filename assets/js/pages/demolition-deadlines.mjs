@@ -35,7 +35,7 @@ export function refreshDeadlines(root, now = new Date()) {
   root.querySelector('#due-now').hidden = false;
 }
 
-if (typeof document !== 'undefined') {
+if (typeof document !== 'undefined' && document.querySelector('#due-now')) {
   const update = () => refreshDeadlines(document);
   update();
   window.addEventListener('pageshow', update);

@@ -51,23 +51,23 @@
       ],
       "phoneNote": null,
       "officialUrl": "https://www.city.yatsushiro.lg.jp/kiji00327083/index.html",
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "guide": "yatsushiro-demolition.html",
       "procedures": {
         "public": {
           "deadline": "2027-06-30",
           "start": "2026-09-28",
-          "checked": "2026-12-25",
+          "checked": "2026-12-27",
           "note": "令和8年12月25日に3月31日から延長されました。"
         },
         "contract": {
           "deadline": "2027-08-31",
-          "checked": "2026-12-25",
+          "checked": "2026-12-27",
           "note": "契約・解体の前に、必ず市へ相談してください（非住家は市の現地調査で判定）。"
         },
         "refund": {
           "deadline": "2027-09-30",
-          "checked": "2026-12-25",
+          "checked": "2026-12-27",
           "note": "令和8年12月25日に3月31日から延長されました。"
         }
       },
@@ -88,7 +88,7 @@
       ],
       "phoneNote": "公費解体直通・平日9:00〜12:00／13:00〜16:00（祝日を除く）",
       "officialUrl": "https://www.city.uto.lg.jp/article/view/1307/16892.html",
-      "checked": "2026-12-19",
+      "checked": "2026-12-27",
       "guide": "uto-demolition.html",
       "procedures": {
         "public": {
@@ -96,7 +96,8 @@
           "start": "2026-09-14"
         },
         "contract": {
-          "deadline": "2026-11-27"
+          "deadline": "2026-11-27",
+          "closed": "期限を過ぎています"
         },
         "refund": {
           "deadline": "2026-12-28",
@@ -113,7 +114,7 @@
       "paymentWarning": "片付け費用などの前払いを求められても、その場で契約・振込をせず、",
       "damageCriteria": "全壊〜半壊",
       "statusLabel": "事前予約制",
-      "statusSub": "電話 / Web・月〜土",
+      "statusSub": "電話 / Web・月〜土（日祝・12月29日〜1月3日は休み）",
       "desk": "市役所新館1階 第2会議室",
       "phones": [
         {
@@ -121,9 +122,9 @@
           "tel": "0964277533"
         }
       ],
-      "phoneNote": "平日9:00〜12:00・13:00〜16:00",
+      "phoneNote": "電話予約は平日9:00〜12:00・13:00〜16:00",
       "officialUrl": "https://www.city.uki.kumamoto.jp/toppage/important/2641256",
-      "checked": "2026-11-19",
+      "checked": "2026-12-27",
       "guide": "uki-demolition.html",
       "procedures": {
         "public": {
@@ -132,7 +133,7 @@
         },
         "contract": {
           "deadline": null,
-          "note": "契約・着工前に自治体へ相談"
+          "note": "自費解体を希望する方は、写真と見積書を持って事前に相談してください。"
         },
         "refund": {
           "deadline": "2027-03-31"
@@ -155,7 +156,7 @@
       ],
       "phoneNote": null,
       "officialUrl": "https://www.city.kumamoto.jp/kiji00372403/index.html",
-      "checked": "2026-11-19",
+      "checked": "2026-12-27",
       "guide": "kumamoto-demolition.html",
       "procedures": {
         "public": {
@@ -169,10 +170,12 @@
           "deadline": "2027-03-31"
         },
         "publicDocs": {
-          "deadline": "2027-05-31"
+          "deadline": "2027-05-31",
+          "note": "2027年3月31日までに申請した方の、同意書などの提出期限です。"
         },
         "refundDocs": {
-          "deadline": "2027-03-31"
+          "deadline": "2027-03-31",
+          "note": "領収書などの必要書類も、この日までに提出してください。"
         }
       }
     },
@@ -195,13 +198,13 @@
       ],
       "phoneNote": "予約専用。問い合わせは050-6877-4469",
       "officialUrl": "https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html",
-      "checked": "2026-11-19",
+      "checked": "2026-12-27",
       "guide": "hikawa-demolition.html",
       "procedures": {
         "public": {
           "deadline": "2027-03-31",
           "start": "2026-09-15",
-          "checked": "2026-12-13",
+          "checked": "2026-12-27",
           "time": "16:00",
           "note": "再提出は予約不要。午前は11時、午後は15時までに来場。"
         },
@@ -209,12 +212,12 @@
           "deadline": null,
           "url": "https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html",
           "abolished": true,
-          "checked": "2026-12-13"
+          "checked": "2026-12-27"
         },
         "refund": {
           "deadline": "2027-03-31",
           "url": "https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html",
-          "checked": "2026-12-13",
+          "checked": "2026-12-27",
           "time": "16:00",
           "note": "再提出は予約不要。午前は11時、午後は15時までに来場。"
         }
@@ -235,32 +238,35 @@
       ],
       "phoneNote": "（代表）",
       "officialUrl": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
-      "checked": "2026-11-19",
+      "checked": "2026-12-27",
       "procedures": {
         "public": {
           "deadline": "2026-12-28",
           "start": "2026-09-10",
-          "checked": "2026-12-13",
+          "checked": "2026-12-27",
           "time": "16:00"
         },
         "contract": {
           "deadline": "2026-09-30",
           "url": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "closed": "期限を過ぎています"
         },
         "refund": {
           "deadline": "2026-12-18",
           "url": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
-          "checked": "2026-12-13"
+          "checked": "2026-12-13",
+          "closed": "期限を過ぎています"
         },
         "damage": {
           "deadline": "2026-11-30",
           "relativeRule": "1次調査結果の発行日から30日後",
-          "checked": "2026-12-13"
+          "checked": "2026-12-27"
         },
         "loss": {
           "deadline": "2026-11-30",
-          "checked": "2026-12-13"
+          "checked": "2026-12-27",
+          "closed": "受付終了"
         }
       }
     },
@@ -278,12 +284,14 @@
         }
       ],
       "phoneNote": null,
-      "officialUrl": "https://www.town.kumamoto-misato.lg.jp/soshiki/juminsekatsu/3471.html",
-      "checked": "2026-11-19",
+      "officialUrl": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
+      "checked": "2026-12-27",
       "procedures": {
         "public": {
           "deadline": "2026-12-25",
-          "checked": "2026-12-13"
+          "checked": "2026-12-27",
+          "closed": "期限を過ぎています",
+          "note": "公費解体の案内ページは町のサイトで見られなくなっています。延長したかどうかは確認できていません。住民生活課へご確認ください。"
         },
         "contract": {
           "deadline": null,
@@ -309,7 +317,7 @@
       ],
       "phoneNote": "（代表）",
       "officialUrl": "https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html",
-      "checked": "2026-11-19",
+      "checked": "2026-12-27",
       "procedures": {
         "public": {
           "deadline": "2026-12-28",
@@ -329,7 +337,7 @@
       "name": "菊池市",
       "damageCriteria": "全壊〜半壊",
       "statusLabel": "窓口受付",
-      "statusSub": null,
+      "statusSub": "開庁日9:00〜12:00、13:00〜16:00",
       "desk": "菊池市役所 環境課",
       "phones": [
         {
@@ -339,11 +347,12 @@
       ],
       "phoneNote": null,
       "officialUrl": "https://www.city.kikuchi.lg.jp/article/view/1350/19246.html",
-      "checked": "2026-11-19",
+      "checked": "2026-12-27",
       "procedures": {
         "public": {
           "deadline": null,
-          "start": "2026-09-14"
+          "start": "2026-09-14",
+          "note": "市の案内ページに申請期限の記載はありません（期限を確認できていません）。"
         },
         "contract": {
           "deadline": null
@@ -357,9 +366,9 @@
       "id": "mifune",
       "name": "御船町",
       "damageCriteria": "全壊〜半壊",
-      "statusLabel": "窓口受付",
-      "statusSub": null,
-      "desk": "御船町役場 第2分庁舎",
+      "statusLabel": "窓口受付（2月からは電話で事前予約）",
+      "statusSub": "9:00〜11:00、13:30〜16:00",
+      "desk": "御船町役場庁舎1階 特設窓口（1月末まで。2月以降は予約時に案内）",
       "phones": [
         {
           "display": "096-282-1111",
@@ -368,18 +377,20 @@
       ],
       "phoneNote": "（代表）",
       "officialUrl": "https://www.town.mifune.kumamoto.jp/page9426.html",
-      "checked": "2026-11-19",
+      "checked": "2026-12-27",
       "procedures": {
         "public": {
-          "deadline": null,
-          "start": "2026-09-01"
+          "deadline": "2027-03-31",
+          "start": "2026-09-01",
+          "note": "2026年12月25日に、町が期限を延長しました。"
         },
         "contract": {
           "deadline": null,
-          "note": "契約・着工前に自治体へ相談"
+          "note": "契約・着工前に必ず町へ相談してください。"
         },
         "refund": {
-          "deadline": null
+          "deadline": "2027-03-31",
+          "note": "解体が終わってから申請します。工事の前に必ず町へ相談してください。"
         }
       }
     },
@@ -397,22 +408,24 @@
         }
       ],
       "phoneNote": null,
-      "officialUrl": "https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6258.html",
-      "checked": "2026-11-19",
+      "officialUrl": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6258.html",
+      "checked": "2026-12-27",
       "procedures": {
         "public": {
           "deadline": "2026-12-25",
           "start": "2026-09-10",
           "label": "公費解体の申請相談（予約済みの方）",
           "time": "17:00",
-          "checked": "2026-12-13",
-          "note": "平日9〜12時、13〜17時のうち予約した1時間枠で相談。"
+          "checked": "2026-12-27",
+          "note": "延長の案内はありません。事情がある方は水環境課へご相談ください。",
+          "closed": "受付終了"
         },
         "reservation": {
           "start": "2026-09-01",
           "deadline": "2026-12-24",
           "time": "17:00",
-          "checked": "2026-12-13"
+          "checked": "2026-12-27",
+          "closed": "受付終了"
         },
         "contract": {
           "deadline": null
@@ -437,14 +450,15 @@
       ],
       "phoneNote": null,
       "officialUrl": "https://www.town.kosa.lg.jp/q/aview/51/13994.html",
-      "checked": "2026-11-19",
+      "checked": "2026-12-27",
       "procedures": {
         "public": {
           "deadline": "2026-12-25",
-          "checked": "2026-12-13",
+          "checked": "2026-12-27",
           "exception": "次の方は1月以降も受付。環境衛生課へ事前にご連絡ください。\n① り災証明書の2次申請以降で判定待ちの方\n② 相続人や抵当権設定者の同意が必要で、12月中の申込が難しい方",
           "label": "公費解体の相談・申込",
-          "time": "16:30"
+          "time": "16:30",
+          "closed": "通常の受付は終了（例外あり）"
         },
         "contract": {
           "deadline": null
@@ -469,12 +483,12 @@
       ],
       "phoneNote": null,
       "officialUrl": "https://www.town.kikuyo.lg.jp/kiji0035711/index.html",
-      "checked": "2026-11-19",
+      "checked": "2026-12-27",
       "procedures": {
         "public": {
           "deadline": "2026-12-28",
           "start": "2026-11-06",
-          "checked": "2026-12-13",
+          "checked": "2026-12-27",
           "time": "16:30",
           "note": "必要書類が揃う前でも申請できます。まず環境生活課にご相談ください。"
         },
@@ -487,7 +501,7 @@
         },
         "publicDocs": {
           "deadline": "2027-02-26",
-          "checked": "2026-12-13",
+          "checked": "2026-12-27",
           "note": "同意書などの必要書類を不備なく提出してください。"
         }
       }

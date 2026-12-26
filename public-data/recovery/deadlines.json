@@ -1,5 +1,311 @@
 {
   "schemaVersion": "2.0.0",
+  "coreSubjects": {
+    "risai": {
+      "name": "り災証明書（新規申請）",
+      "kumamoto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-kumamoto-risai-20270331"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "uto": {
+        "status": "unknown",
+        "deadlineIds": [],
+        "note": "市の公式ページに申請期限の記載がありません",
+        "verifiedAt": "2026-12-27"
+      },
+      "uki": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-uki-risai-20270129"
+        ],
+        "verifiedAt": "2026-12-27",
+        "note": "1月30日以降はオンライン申請のみ",
+        "labels": {
+          "dl-uki-risai-20270129": "窓口"
+        }
+      },
+      "hikawa": {
+        "status": "unknown",
+        "deadlineIds": [],
+        "note": "町の公式ページに申請期限の記載がありません",
+        "verifiedAt": "2026-12-27"
+      },
+      "yatsushiro": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-yatsushiro-risai-20270129",
+          "dl-yatsushiro-risai-online-20270131"
+        ],
+        "verifiedAt": "2026-12-27",
+        "labels": {
+          "dl-yatsushiro-risai-20270129": "窓口",
+          "dl-yatsushiro-risai-online-20270131": "オンライン"
+        }
+      },
+      "deadlineLabel": "申請期限"
+    },
+    "saiken": {
+      "name": "被災者生活再建支援金",
+      "kumamoto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-common-saiken-kiso-20270827",
+          "dl-common-saiken-kasan-20290827"
+        ],
+        "verifiedAt": "2026-12-27",
+        "labels": {
+          "dl-common-saiken-kiso-20270827": "基礎支援金",
+          "dl-common-saiken-kasan-20290827": "加算支援金"
+        }
+      },
+      "uto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-common-saiken-kiso-20270827",
+          "dl-common-saiken-kasan-20290827"
+        ],
+        "verifiedAt": "2026-12-27",
+        "labels": {
+          "dl-common-saiken-kiso-20270827": "基礎支援金",
+          "dl-common-saiken-kasan-20290827": "加算支援金"
+        }
+      },
+      "uki": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-common-saiken-kiso-20270827",
+          "dl-common-saiken-kasan-20290827"
+        ],
+        "verifiedAt": "2026-12-27",
+        "labels": {
+          "dl-common-saiken-kiso-20270827": "基礎支援金",
+          "dl-common-saiken-kasan-20290827": "加算支援金"
+        }
+      },
+      "hikawa": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-common-saiken-kiso-20270827",
+          "dl-common-saiken-kasan-20290827"
+        ],
+        "verifiedAt": "2026-12-27",
+        "labels": {
+          "dl-common-saiken-kiso-20270827": "基礎支援金",
+          "dl-common-saiken-kasan-20290827": "加算支援金"
+        }
+      },
+      "yatsushiro": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-common-saiken-kiso-20270827",
+          "dl-common-saiken-kasan-20290827"
+        ],
+        "verifiedAt": "2026-12-27",
+        "labels": {
+          "dl-common-saiken-kiso-20270827": "基礎支援金",
+          "dl-common-saiken-kasan-20290827": "加算支援金"
+        }
+      },
+      "deadlineLabel": "申請期限"
+    },
+    "repair": {
+      "name": "住宅の応急修理（工事の完了期限）",
+      "kumamoto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-kumamoto-repair-20280127"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "uto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-uto-repair-20280127"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "uki": {
+        "status": "unknown",
+        "deadlineIds": [],
+        "note": "市の公式ページに工事完了の期限の記載がありません",
+        "verifiedAt": "2026-12-27"
+      },
+      "hikawa": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-hikawa-repair-20280127"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "yatsushiro": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-yatsushiro-repair-20280127"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "deadlineLabel": "工事完了の期限"
+    },
+    "demolition-public": {
+      "name": "公費解体",
+      "kumamoto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-kumamoto-public-demolition-20270331"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "uto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-uto-demolition-20270331"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "uki": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-uki-demolition-20270331"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "hikawa": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-hikawa-demolition-20270331"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "yatsushiro": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-yatsushiro-public-demolition-20270630"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "deadlineLabel": "公費解体の申請期限"
+    },
+    "demolition-self": {
+      "name": "自費解体の費用償還",
+      "kumamoto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-kumamoto-self-demolition-20270331"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "uto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-uto-self-demolition-20261228"
+        ],
+        "verifiedAt": "2026-12-27",
+        "note": "11月27日までに契約した工事が対象"
+      },
+      "uki": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-uki-demolition-20270331"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "hikawa": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-hikawa-demolition-20270331"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "yatsushiro": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-yatsushiro-self-demolition-20270930"
+        ],
+        "verifiedAt": "2026-12-27",
+        "note": "2027年8月31日までの契約が必要"
+      },
+      "deadlineLabel": "自費解体の申請期限"
+    },
+    "temp-built": {
+      "name": "建設型応急住宅（仮設住宅）の募集",
+      "kumamoto": {
+        "status": "closed",
+        "deadlineIds": [],
+        "note": "市の支援メニュー第10版（12月1日時点）で受付終了と案内されています",
+        "verifiedAt": "2026-12-26"
+      },
+      "uto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-uto-temp-4-20270108"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "uki": {
+        "status": "closed",
+        "deadlineIds": [],
+        "note": "2026年11月30日で募集が終了しました",
+        "verifiedAt": "2026-12-25"
+      },
+      "hikawa": {
+        "status": "closed",
+        "deadlineIds": [],
+        "note": "2次募集は2026年12月18日で締め切られました",
+        "verifiedAt": "2026-12-26"
+      },
+      "yatsushiro": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-yatsushiro-temp-ongoing"
+        ],
+        "note": "植柳上・古城町・西宮町・やまびこ公園内の4団地で随時募集。戸数に達し次第終了",
+        "verifiedAt": "2026-12-27"
+      },
+      "deadlineLabel": "募集の締切"
+    },
+    "loan": {
+      "name": "災害援護資金",
+      "kumamoto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-kumamoto-loan-20270531"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "uto": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-uto-loan-20270129"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "uki": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-uki-loan-20270201"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "hikawa": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-hikawa-loan-20270201"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "yatsushiro": {
+        "status": "open",
+        "deadlineIds": [
+          "dl-yatsushiro-loan-20270201"
+        ],
+        "verifiedAt": "2026-12-27"
+      },
+      "deadlineLabel": "申請期限"
+    }
+  },
   "deadlines": [
     {
       "deadlineId": "dl-uki-einou-r3-20261225",
@@ -13,7 +319,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2634814",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-uki-einou-r4-20270129",
@@ -27,7 +333,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2634814",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-uki-einou-r5-20270226",
@@ -41,7 +347,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2634814",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-uki-einou-r6-tbd",
@@ -61,15 +367,29 @@
       "deadlineId": "dl-yatsushiro-temp-20261225",
       "programId": "yatsushiro-temp-housing",
       "municipalityId": "yatsushiro",
-      "round": "4地区新規募集",
-      "title": "八代市 建設型応急住宅 新規募集締切（三楽町等4地区）",
+      "round": "第5次募集（4地区）",
+      "title": "八代市 建設型応急住宅 第5次募集締切（三楽町等4地区）",
       "date": "2026-12-25",
       "endAt": "",
       "timeZone": "Asia/Tokyo",
       "deadlineType": "募集期間",
       "officialStatus": "open",
       "url": "yatsushiro-support.html#temporary",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "deadlineId": "dl-yatsushiro-temp-ongoing",
+      "programId": "yatsushiro-temp-housing",
+      "municipalityId": "yatsushiro",
+      "round": "随時募集（4団地）",
+      "title": "八代市 建設型応急住宅 随時募集（植柳上・古城町・西宮町・やまびこ公園内／12月26日〜1月3日は受付休み）",
+      "date": "",
+      "endAt": "",
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "随時受付",
+      "officialStatus": "ongoing",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00327540/index.html",
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-yatsushiro-waste-20261228",
@@ -149,7 +469,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00326836/index.html",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "procedureId": "yatsushiro-risai-window",
       "certificateType": "り災証明書",
       "applicationMethod": "窓口・郵送",
@@ -193,7 +513,8 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "uto-demolition.html",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27",
+      "round": "公費解体"
     },
     {
       "deadlineId": "dl-uto-repair-20280127",
@@ -206,7 +527,7 @@
       "deadlineType": "工事完了期限",
       "officialStatus": "open",
       "url": "uto-repair.html",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-yatsushiro-fp-20261223",
@@ -259,7 +580,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "uki-demolition.html",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-uto-interest-20270226",
@@ -286,7 +607,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "yatsushiro-loan.html",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-kumamoto-self-demolition-20270331",
@@ -300,7 +621,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "https://www.city.kumamoto.jp/kiji00372403/index.html",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "procedureId": "self-demolition-apply"
     },
     {
@@ -315,7 +636,7 @@
       "deadlineType": "不足書類提出期限",
       "officialStatus": "open",
       "url": "https://www.city.kumamoto.jp/kiji00372403/index.html",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-27",
       "procedureId": "public-demolition-docs"
     },
     {
@@ -331,7 +652,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "https://www.city.kumamoto.jp/kiji00372403/index.html",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-yatsushiro-risai-online-20270131",
@@ -349,7 +670,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00326836/index.html",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-yatsushiro-hisai-20270331",
@@ -367,7 +688,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00326836/index.html",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-yatsushiro-cert-reissue",
@@ -385,7 +706,7 @@
       "deadlineType": "随時受付",
       "officialStatus": "ongoing",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00326836/index.html",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-yatsushiro-public-demolition-20270630",
@@ -400,7 +721,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327083/index.html",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-yatsushiro-self-demolition-20270930",
@@ -415,7 +736,7 @@
       "deadlineType": "申請期限",
       "officialStatus": "open",
       "url": "https://www.city.yatsushiro.lg.jp/kiji00327083/index.html",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-27"
     },
     {
       "deadlineId": "dl-common-medical-exemption-20270228",
@@ -472,6 +793,247 @@
       "officialStatus": "open",
       "url": "https://www.city.kumamoto.jp/kiji00372110/index.html",
       "verifiedAt": "2026-12-26"
+    },
+    {
+      "deadlineId": "dl-common-saiken-kiso-20270827",
+      "programId": "common-seikatsu-saiken",
+      "municipalityId": "common",
+      "round": "基礎支援金",
+      "title": "被災者生活再建支援金（基礎支援金）の申請期限",
+      "date": "2027-08-27",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.pref.kumamoto.jp/soshiki/27/276299.html",
+      "verifiedAt": "2026-12-27",
+      "scope": "common"
+    },
+    {
+      "deadlineId": "dl-common-saiken-kasan-20290827",
+      "programId": "common-seikatsu-saiken",
+      "municipalityId": "common",
+      "round": "加算支援金",
+      "title": "被災者生活再建支援金（加算支援金）の申請期限",
+      "date": "2029-08-27",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.pref.kumamoto.jp/soshiki/27/276299.html",
+      "verifiedAt": "2026-12-27",
+      "scope": "common"
+    },
+    {
+      "deadlineId": "dl-kumamoto-risai-20270331",
+      "programId": "common-risai-certificate",
+      "municipalityId": "kumamoto",
+      "round": "り災証明書（住家）",
+      "title": "熊本市 り災証明書（住家）申請期限（窓口は16時まで・電子申請は停止中）",
+      "date": "2027-03-31",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.city.kumamoto.jp/kiji0032451/index.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-uki-risai-20270129",
+      "programId": "common-risai-certificate",
+      "municipalityId": "uki",
+      "round": "窓口の新規受付",
+      "title": "宇城市 り災証明書・被災証明書 窓口の新規受付（16時まで）",
+      "date": "2027-01-29",
+      "endAt": "2027-01-29T16:00:00+09:00",
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2515854",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-uki-risai-online",
+      "programId": "common-risai-certificate",
+      "municipalityId": "uki",
+      "round": "オンライン申請",
+      "title": "宇城市 り災証明書 オンライン申請（1月30日以降も受付）",
+      "date": null,
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "随時受付",
+      "officialStatus": "ongoing",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2515854",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-kumamoto-loan-20270531",
+      "programId": "common-saigai-engo-loan",
+      "municipalityId": "kumamoto",
+      "round": null,
+      "title": "熊本市 災害援護資金 申込期限（延長後）",
+      "date": "2027-05-31",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.city.kumamoto.jp/kiji00372481/index.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-uto-loan-20270129",
+      "programId": "common-saigai-engo-loan",
+      "municipalityId": "uto",
+      "round": null,
+      "title": "宇土市 災害援護資金 申請期限",
+      "date": "2027-01-29",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.city.uto.lg.jp/article/view/1089/16751.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-uki-loan-20270201",
+      "programId": "common-saigai-engo-loan",
+      "municipalityId": "uki",
+      "round": null,
+      "title": "宇城市 災害援護資金 申請期限（延長後）",
+      "date": "2027-02-01",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/bosai/2520292",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-hikawa-loan-20270201",
+      "programId": "common-saigai-engo-loan",
+      "municipalityId": "hikawa",
+      "round": null,
+      "title": "氷川町 災害援護資金 申請期限（延長後）",
+      "date": "2027-02-01",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036833/index.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-kumamoto-repair-20280127",
+      "programId": "kumamoto-emergency-repair",
+      "municipalityId": "kumamoto",
+      "round": null,
+      "title": "熊本市 住宅の応急修理 工事完了期限（完了報告を含む）",
+      "date": "2028-01-27",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "工事完了期限",
+      "officialStatus": "open",
+      "url": "https://www.city.kumamoto.jp/kiji00372104/index.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-yatsushiro-repair-20280127",
+      "programId": "common-emergency-repair",
+      "municipalityId": "yatsushiro",
+      "round": null,
+      "title": "八代市 住宅の応急修理 工事完了期限（延長後）",
+      "date": "2028-01-27",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "工事完了期限",
+      "officialStatus": "open",
+      "url": "https://www.city.yatsushiro.lg.jp/kiji00326747/index.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-hikawa-repair-20280127",
+      "programId": "common-emergency-repair",
+      "municipalityId": "hikawa",
+      "round": null,
+      "title": "氷川町 住宅の応急修理 工事完了期限（完了報告を含む）",
+      "date": "2028-01-27",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "工事完了期限",
+      "officialStatus": "open",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036771/index.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-uto-self-demolition-20261228",
+      "programId": "uto-public-demolition",
+      "municipalityId": "uto",
+      "round": "自費解体の費用償還",
+      "title": "宇土市 自費解体の費用償還 申請期限（11月27日までの契約が対象）",
+      "date": "2026-12-28",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.city.uto.lg.jp/article/view/1307/16892.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-uto-self-demolition-docs-20270226",
+      "programId": "uto-public-demolition",
+      "municipalityId": "uto",
+      "round": "自費解体（申請済みの方）",
+      "title": "宇土市 自費解体の費用償還 不足書類の提出期限（申請済みの方）",
+      "date": "2027-02-26",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "不足書類提出期限",
+      "officialStatus": "open",
+      "url": "https://www.city.uto.lg.jp/article/view/1307/16892.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-hikawa-demolition-20270331",
+      "programId": "hikawa-public-demolition",
+      "municipalityId": "hikawa",
+      "round": null,
+      "title": "氷川町 公費解体・自費解体の費用償還 申請期限（延長後）",
+      "date": "2027-03-31",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-uto-jizokuka-doc-20270205",
+      "programId": "uto-jizokuka-disaster",
+      "municipalityId": "uto",
+      "round": "第3次公募（確認書の依頼）",
+      "title": "持続化補助金＜災害支援枠＞第3次公募 支援機関確認書の発行依頼期限",
+      "date": "2027-02-05",
+      "endAt": null,
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "事前相談期限",
+      "officialStatus": "open",
+      "url": "uto-jizokuka.html",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "deadlineId": "dl-uto-jizokuka-20270212",
+      "programId": "uto-jizokuka-disaster",
+      "municipalityId": "uto",
+      "round": "第3次公募（申請）",
+      "title": "持続化補助金＜災害支援枠＞第3次公募 申請期限（1月12日受付開始）",
+      "date": "2027-02-12",
+      "endAt": "2027-02-12T17:00:00+09:00",
+      "timeZone": "Asia/Tokyo",
+      "deadlineType": "申請期限",
+      "officialStatus": "open",
+      "url": "uto-jizokuka.html",
+      "verifiedAt": "2026-12-27",
+      "startDate": "2027-01-12"
     }
   ]
 }

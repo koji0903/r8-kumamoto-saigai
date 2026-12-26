@@ -42,7 +42,7 @@ jobs:
           EDITION_WATCH_RETRIES: "3"
         run: |
           set +e
-          node scripts/monitor-guide-editions.mjs --check > monitor-output.txt 2>&1
+          node scripts/monitor-guide-editions.mjs --check --findings=monitor-findings.json > monitor-output.txt 2>&1
           status=$?
           set -e
           cat monitor-output.txt
@@ -62,43 +62,18 @@ jobs:
             echo "::warning::公式資料の版が上がった可能性があります。ガイドページの版表記と引用ページ番号を更新してください。"
           fi
 
+      # 同じ対象のIssueは1件にまとめて追記し、解決したら閉じる（目印のない既存のIssueには触れない）
       - name: 版の差し替えをIssueに登録
-        if: steps.monitor.outputs.changed == '1' && inputs.dry_run != true
+        if: inputs.dry_run != true
         env:
           GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          title="【要ガイド更新】公式資料の版が上がった可能性（$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M JST')）"
-          {
-            echo "\`scripts/monitor-guide-editions.mjs\` が、ガイドページの版表記と自治体公式資料のずれを検出しました。"
-            echo ""
-            echo "検出の種類"
-            echo "- \`edition-bumped\`: 公式ページのラベルから、ページが名乗っている版・基準日が消えた（URLが変わらない差し替えはこれでしか気づけない）"
-            echo "- \`document-gone\`: 引用している資料そのものが404になった（版が上がると旧PDFは削除されることが多い）"
-            echo "- \`document-replaced\`: 同じURLのまま資料のサイズが変わった"
-            echo "- \`page-claim-missing\`: ガイドページから版・基準日の表記が消えた"
-            echo ""
-            echo "対応手順"
-            echo "1. 新しい版の資料を取得し、ガイドページの金額・期限・制度構成を照合する"
-            echo "2. 版が変わるとページ番号もずれるため、資料の該当ページへのリンクを張り直す"
-            echo "3. ページの版表記と \`sources/guide-edition-watch.json\` の pageClaim / sourceClaim / documentUrl を更新する"
-            echo "4. \`npm run preflight\` を実行して全テスト合格を確認する"
-            echo ""
-            echo "<details open><summary>監視ログ</summary>"
-            echo ""
-            echo '```'
-            cat monitor-output.txt
-            echo '```'
-            echo ""
-            echo "</details>"
-          } > issue-body.md
-          gh issue create --title "$title" --body-file issue-body.md || true
+        run: node scripts/sync-monitor-issues.mjs monitor-findings.json --resolve-missing=edition:
 
       - name: 監視レポートを反映
         if: inputs.dry_run != true
         shell: bash
         run: |
-          rm -f monitor-output.txt issue-body.md
+          rm -f monitor-output.txt monitor-findings.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add reports/guide-edition-watch.json

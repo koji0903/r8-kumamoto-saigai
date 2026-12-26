@@ -42,7 +42,7 @@ jobs:
           ALL_PAGE_LINK_CONCURRENCY: "4"
         run: |
           set +e
-          node scripts/monitor-all-page-official-links.mjs --check > monitor-output.txt 2>&1
+          node scripts/monitor-all-page-official-links.mjs --check --findings=monitor-findings.json > monitor-output.txt 2>&1
           status=$?
           set -e
           cat monitor-output.txt
@@ -59,27 +59,18 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
+      # 同じ対象のIssueは1件にまとめて追記し、解決したら閉じる（目印のない既存のIssueには触れない）
       - name: 要確認リンクをIssueに登録
-        if: steps.monitor.outputs.findings == '1' && inputs.dry_run != true
+        if: inputs.dry_run != true
         env:
           GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          title="【要確認】公開ページの行政公式リンクに異常を検出（$(TZ=Asia/Tokyo date '+%Y-%m-%d')）"
-          {
-            echo "全公開HTMLを自動発見して行政公式リンクを総点検し、404/410、公式外への転送、または3回連続の通信不能を検出しました。403・429・5xxはリンク切れと断定せず判定不能として記録します。"
-            echo ""
-            echo '```'
-            cat monitor-output.txt
-            echo '```'
-          } > issue-body.md
-          gh issue create --title "$title" --body-file issue-body.md || true
+        run: node scripts/sync-monitor-issues.mjs monitor-findings.json --resolve-missing=link:
 
       - name: 監視レポートを反映
         if: inputs.dry_run != true
         shell: bash
         run: |
-          rm -f monitor-output.txt issue-body.md
+          rm -f monitor-output.txt monitor-findings.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add reports/all-page-official-link-watch.json

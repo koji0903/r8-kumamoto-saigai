@@ -3,7 +3,7 @@
 // ・支援員モード（supporter）および persist=false ではストレージへ一切アクセスしない
 // ・自由記述メモは永続保存しない
 
-import { migrateChecklistRecords } from "./progress.js";
+import { migrateChecklistRecords } from "./progress.js?v=20261227-1";
 
 export const STORAGE_KEYS = {
   self: "yokatai_my_recovery_self_v2",

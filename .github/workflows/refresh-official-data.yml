@@ -23,6 +23,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: refresh-official-disaster-data
@@ -200,8 +201,20 @@ jobs:
           node scripts/build-reconstruction-amount-benefit-status.mjs
           node scripts/test-reconstruction-information-quality.mjs
 
+      # 期限切れの案内は、定期更新では止めずに警告とIssueで知らせる（プルリクエストでは失敗にする）
       - name: サイト全体の共通検査
+        env:
+          SITE_CHECK_WARN_ONLY: "1"
         run: npm run preflight
+
+      - name: 期限切れの案内と確認日の古い制度をIssueに登録
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run != true }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/report-content-health.mjs --findings="${RUNNER_TEMP}/content-health.json"
+          node scripts/sync-monitor-issues.mjs "${RUNNER_TEMP}/content-health.json" --resolve-missing=content-health:
 
       - name: dry-run結果を記録
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run == true }}
@@ -316,7 +329,7 @@ jobs:
                 git add "${conflict}"
               done <<< "${conflicts}"
               GIT_EDITOR=true git rebase --continue
-              npm run preflight
+              SITE_CHECK_WARN_ONLY=1 npm run preflight
               git add '*.html' sitemap.xml public-data/site-search-index.json data/generated/home-topics.js sources/priority-support-matrix.json
               git add -u
               git commit --amend --no-edit

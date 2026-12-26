@@ -19,8 +19,11 @@ const orderedMunicipalities=[...municipalities].sort((a,b)=>a.name.localeCompare
 const municipalityReconstructionIds={"熊本市":"municipality_kumamoto","八代市":"municipality_yatsushiro","水俣市":"municipality_minamata","山鹿市":"municipality_yamaga","菊池市":"municipality_kikuchi","宇土市":"municipality_uto","上天草市":"municipality_kamiamakusa","宇城市":"municipality_uki","天草市":"municipality_amakusa","合志市":"municipality_koshi","美里町":"municipality_misato","大津町":"municipality_ozu","菊陽町":"municipality_kikuyo","西原村":"municipality_nishihara","御船町":"municipality_mifune","嘉島町":"municipality_kashima","益城町":"municipality_mashiki","甲佐町":"municipality_kosa","氷川町":"municipality_hikawa","芦北町":"municipality_ashikita","津奈木町":"municipality_tsunagi"};
 const municipalityNote=document.querySelector(".municipality-equality-note");
 if(municipalityNote){const officialFeedLink=document.createElement("a");officialFeedLink.className="button";officialFeedLink.href="municipalities.html?tab=updates";officialFeedLink.textContent="市町村の公式発信を時系列で見る →";municipalityNote.append(officialFeedLink)}
-const fmt=n=>n==null?"調査中":n.toLocaleString("ja-JP");
-const statDisplay=(day,key)=>key==="outages"&&day.stats.outageStatus?day.stats.outageStatus:key==="waterOutages"&&day.stats[key]==null?"資料記載なし":fmt(day.stats[key]);
+// 値がない（null）のは「調べている途中」ではなく、その日の資料に数値が載っていないということ
+const fmt=n=>n==null?"資料に記載なし":n.toLocaleString("ja-JP");
+// 値がないときは「資料に記載なし戸」とならないよう単位を付けない
+const fmtUnit=(n,unit)=>n==null?fmt(n):`${fmt(n)}<small>${unit}</small>`;
+const statDisplay=(day,key)=>key==="outages"&&day.stats.outageStatus?day.stats.outageStatus:key==="waterOutages"&&day.stats[key]==null?"資料に記載なし":fmt(day.stats[key]);
 const dateLabel=(iso,full=true)=>new Intl.DateTimeFormat("ja-JP",full?{timeZone:"Asia/Tokyo",year:"numeric",month:"long",day:"numeric",weekday:"short"}:{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric"}).format(new Date(`${iso}T00:00:00+09:00`));
 const latest=days.at(-1);
 const SITE_NAME="よか隊ネット熊本　災害・支援状況レポート";
@@ -108,7 +111,7 @@ if($("#latest-title")){
   $("#latest-title").textContent=latest.headline;
   $("#latest-time").textContent=`${dateLabel(latest.date)} 第${latest.meeting}回会議時点`;
   $("#latestPdf").href=`meetings.html?meeting=${latest.meeting}`;
-  $("#latest-stats").innerHTML=[["避難者",latest.stats.evacuees,"人"],["避難所",latest.stats.shelters,"か所"],["住家被害",latest.stats.homes,"棟"],["断水",latest.stats.waterOutages,"戸"]].map(([l,v,u])=>`<div><dt>${l}</dt><dd>${fmt(v)}<small>${u}</small></dd></div>`).join("");
+  $("#latest-stats").innerHTML=[["避難者",latest.stats.evacuees,"人"],["避難所",latest.stats.shelters,"か所"],["住家被害",latest.stats.homes,"棟"],["断水",latest.stats.waterOutages,"戸"]].map(([l,v,u])=>`<div><dt>${l}</dt><dd>${fmtUnit(v,u)}</dd></div>`).join("");
 }
 const heroActions=document.querySelector(".summary-hero .hero-actions");
 if(heroActions&&!heroActions.querySelector('a[href^="municipalities.html?tab=updates"]'))heroActions.insertAdjacentHTML("afterbegin",'<a class="button official-feed-button" href="municipalities.html?tab=updates">市町村の公式発信を見る</a>');
@@ -135,20 +138,22 @@ if(homeHero&&!homeHero.querySelector(".home-search")){
 if($("#casualtySummary")){
   // 人的被害はライフラインの数値と並べず、独立した枠で示す
   $("#casualtySummary").innerHTML=
-    `<h3>人的被害</h3><div><p><span>人的被害（死亡を含む）</span><strong>${fmt(latest.stats.injured)}<small>人</small></strong></p>`+
-    `<p><span>うち死者</span><strong>${fmt(latest.stats.deaths)}<small>人</small></strong></p></div>`+
+    `<h3>人的被害</h3><div><p><span>人的被害（死亡を含む）</span><strong>${fmtUnit(latest.stats.injured,"人")}</strong></p>`+
+    `<p><span>うち死者</span><strong>${fmtUnit(latest.stats.deaths,"人")}</strong></p></div>`+
     `<small>${dateLabel(latest.date)} 第${latest.meeting}回会議時点の県内合計。「人的被害」は死者を含む原資料の集計です。災害関連死の認定など、今後の調査により変動します。</small>`;
 }
 if($("#situationSnapshot")){
-  const maxEvac=[...days].sort((a,b)=>b.stats.evacuees-a.stats.evacuees)[0],evacChange=latest.stats.evacuees-maxEvac.stats.evacuees;
+  const maxEvac=[...days].sort((a,b)=>b.stats.evacuees-a.stats.evacuees)[0],evacChange=latest.stats.evacuees==null?null:latest.stats.evacuees-maxEvac.stats.evacuees;
   // 断水の内訳自治体は data/report-data.js の waterOutageAreas から出す（記載を忘れた日は範囲を断定しない）
   const waterAreas=latest.stats.waterOutageAreas;
   const waterAreaNote=waterAreas?.length
     ? `${waterAreas.map(n=>n.replace(/[市町村]$/,"")).join("・")}の${waterAreas.length}${[...new Set(waterAreas.map(n=>n.slice(-1)))].join("")}合計`
-    : "会議資料に記載された県内の合計";
+    : latest.stats.waterOutages==null
+      ? "この回の会議資料には断水戸数の記載がありません。いまの状況は各市町村の公式発表をご確認ください"
+      : "会議資料に記載された県内の合計";
   $("#situationAsOf").textContent=`${dateLabel(latest.date)} 第${latest.meeting}回`;
   $("#situationPdf").href=encodeURI(latest.pdf);
-  $("#situationSnapshot").innerHTML=`<article><span>最新会議の避難者</span><strong>${fmt(latest.stats.evacuees)}<small>人</small></strong><p>記録期間内最多の${dateLabel(maxEvac.date,false)}から ${fmt(Math.abs(evacChange))}人減</p></article><article><span>最新会議の開設避難所</span><strong>${fmt(latest.stats.shelters)}<small>か所</small></strong><p>${dateLabel(days[0].date,false)}の${fmt(days[0].stats.shelters)}か所から減少</p></article><article><span>住家被害</span><strong>${fmt(latest.stats.homes)}<small>棟</small></strong><p>最新資料の推定値。判定済み棟数とは定義が異なります</p></article><article><span>断水</span><strong>${fmt(latest.stats.waterOutages)}<small>戸</small></strong><p>${waterAreaNote}</p></article>`;
+  $("#situationSnapshot").innerHTML=`<article><span>最新会議の避難者</span><strong>${fmtUnit(latest.stats.evacuees,"人")}</strong><p>${evacChange==null?`記録期間内の最多は${dateLabel(maxEvac.date,false)}の${fmt(maxEvac.stats.evacuees)}人です`:`記録期間内最多の${dateLabel(maxEvac.date,false)}から ${fmt(Math.abs(evacChange))}人減`}</p></article><article><span>最新会議の開設避難所</span><strong>${fmtUnit(latest.stats.shelters,"か所")}</strong><p>${dateLabel(days[0].date,false)}の${fmt(days[0].stats.shelters)}か所${latest.stats.shelters==null?"が最初の会議の記録です":"から減少"}</p></article><article><span>住家被害</span><strong>${fmtUnit(latest.stats.homes,"棟")}</strong><p>最新資料の推定値。判定済み棟数とは定義が異なります</p></article><article><span>断水</span><strong>${fmtUnit(latest.stats.waterOutages,"戸")}</strong><p>${waterAreaNote}</p></article>`;
 }
 
 if($("#sectionLinks")){
@@ -282,17 +287,34 @@ if($("#metricTabs")){
 if($("#timelineList")){
   const timelineTools=document.querySelector(".timeline-tools");
   if(timelineTools&&!document.querySelector(".timeline-reading-guide"))timelineTools.insertAdjacentHTML("beforebegin",`<aside class="timeline-reading-guide" aria-label="日々の記録の読み方"><div><span>1</span><p><b>日付と発災日</b><small>いつの記録かを確認</small></p></div><div><span>2</span><p><b>状況と主な対応</b><small>数値と動きを大きく表示</small></p></div><div><span>3</span><p><b>現場報告と原資料</b><small>詳しい根拠まで確認できます</small></p></div></aside>`);
-  const topics=["すべて",...new Set(days.flatMap(d=>d.topics))];let activeTopic="すべて";
+  const topics=["すべて",...new Set(days.flatMap(d=>d.topics))];let activeTopic="すべて",activePeriod="all";
+  const periods={week1:["2026-07-28","2026-08-03"],week23:["2026-08-04","2026-08-17"],week4:["2026-08-18","9999-12-31"]};
+  const inPeriod=d=>!periods[activePeriod]||(d.date>=periods[activePeriod][0]&&d.date<=periods[activePeriod][1]);
   const dailyDetails=d=>{const support=supportEvents.filter(event=>event.date===d.date),municipal=municipalEvents.filter(event=>event.date===d.date);return support.length?support:municipal.map(event=>({...event,category:event.category,page:event.page||1,pdf:event.pdf||d.pdf}))};
   const metricDefs=[["evacuees","避難者","人"],["shelters","避難所","か所"],["deaths","死者","人"],["injured","人的被害","人"],["homes","住家被害","棟"],["waterOutages","断水","戸"]];
   const changeLabel=(d,key,value)=>{const index=days.findIndex(day=>day.date===d.date),previous=days[index-1],definitionChanged=(key==="homes"&&d.date==="2026-08-03")||(key==="outages"&&d.date==="2026-08-01");if(definitionChanged)return"集計定義変更";const before=previous?.stats?.[key];if(typeof value!=="number"||typeof before!=="number")return"会議時点の値";const diff=value-before;return`前回比 ${diff>0?"+":""}${fmt(diff)}`};
   const renderStats=d=>`<section class="daily-snapshot" aria-label="${dateLabel(d.date,false)}の主な数値"><header><b>この日の状況</b><span>火の国会議の報告時点</span></header><dl>${metricDefs.map(([key,label,unit])=>{const value=d.stats[key];return value==null?"":`<div><dt>${label}</dt><dd>${fmt(value)}<small>${unit}</small></dd><span>${changeLabel(d,key,value)}</span></div>`}).join("")}${d.stats.outageStatus?`<div><dt>停電</dt><dd class="status-value">${d.stats.outageStatus}</dd><span>0件とは扱いません</span></div>`:""}</dl></section>`;
   const renderDetails=d=>{const events=dailyDetails(d);if(!events.length)return"";const cards=events.map(event=>{const category=supportCategories.find(item=>item.key===event.category)?.label||event.category;return `<article><div><span>${category}</span>${event.areas?.length?`<small>${event.areas.join("・")}</small>`:""}</div><h3>${event.title}</h3><p>${event.detail}</p><a href="${encodeURI(`${event.pdf}#page=${event.page}`)}" target="_blank" rel="noopener">議事録 p.${event.page} ↗</a></article>`});return `<section class="daily-field-report"><header><div><b>この日の現場報告</b><span>議事録で共有された支援・課題</span></div><strong>${events.length}件</strong></header><div>${cards.slice(0,4).join("")}</div>${cards.length>4?`<details><summary>その他${cards.length-4}件の報告を見る</summary><div>${cards.slice(4).join("")}</div></details>`:""}</section>`};
-  const renderTimeline=()=>{const q=$("#search").value.trim().toLowerCase(),filtered=[...days].reverse().filter(d=>{const detailText=dailyDetails(d).map(event=>`${event.title}${event.detail}${event.areas?.join("")||""}`).join("");return(activeTopic==="すべて"||d.topics.includes(activeTopic))&&`${d.headline}${d.summary}${d.actions.join('')}${d.note}${d.topics.join('')}${detailText}`.toLowerCase().includes(q)});$("#timelineList").innerHTML=filtered.map(d=>`<article class="day-card"><div class="date-block"><time datetime="${d.date}">${dateLabel(d.date)}</time><strong>発災 ${d.disasterDay}日目</strong><span>第${d.meeting}回 火の国会議</span></div><div class="day-content"><div class="tags">${d.topics.map(t=>`<span class="tag">${t}</span>`).join('')}</div><h2>${d.headline}</h2><p>${d.summary}</p>${renderStats(d)}<section class="daily-actions"><header><b>この日に進んだ対応</b><span>会議で共有された主な動き</span></header><ul class="actions">${d.actions.map(a=>`<li>${a}</li>`).join('')}</ul></section>${renderDetails(d)}<div class="related-official"><span>関連する自治体の公式情報</span><div>${d.areas.map(name=>{const m=municipalities.find(x=>x.name===name);return `<a href="${m.url}" target="_blank" rel="noopener">${name} ↗</a>`}).join('')}</div></div><p class="day-note">注：${d.note}</p><div class="day-links"><a class="day-link" href="meetings.html?meeting=${d.meeting}">第${d.meeting}回の議事録を読む →</a><a class="day-link sub" href="${encodeURI(d.pdf)}" target="_blank" rel="noopener">原本PDF ↗</a></div></div></article>`).join('');$("#noResults").hidden=filtered.length>0};
-  const renderFilters=()=>{$("#topicFilters").innerHTML=topics.map(t=>`<button class="filter ${t===activeTopic?"active":""}" data-topic="${t}">${t}</button>`).join('');$$('.filter').forEach(b=>b.onclick=()=>{activeTopic=b.dataset.topic;renderFilters();renderTimeline()})};
+  // 一度に見せるのは10日分。検索としぼり込みは、まだ見せていない日も含む全件が対象
+  const DAYS_PER_PAGE=10;let shownDays=DAYS_PER_PAGE;
+  // 検索した言葉が折りたたみの中にだけあるときは、その日を開いておく
+  const openFor=(d,q)=>Boolean(q)&&!`${d.headline}${d.summary}${d.topics.join('')}`.toLowerCase().includes(q);
+  $("#timelineList").insertAdjacentHTML("beforebegin",'<p class="timeline-count" id="timelineCount" role="status"></p>');
+  $("#timelineList").insertAdjacentHTML("afterend",'<button type="button" class="timeline-more" id="timelineMore" hidden></button>');
+  $("#timelineList").removeAttribute("aria-live");
+  const renderMore=total=>{const shown=Math.min(shownDays,total),rest=total-shown,more=$("#timelineMore");$("#timelineCount").textContent=total?`${total}日分のうち、新しい順に${shown}日分を表示`:"";more.hidden=rest<=0;more.textContent=`さらに${Math.min(DAYS_PER_PAGE,rest)}日分を表示する ↓`};
+  $("#timelineMore").addEventListener("click",()=>{const from=shownDays;shownDays+=DAYS_PER_PAGE;renderTimeline();const next=$$("#timelineList .day-card h2")[from];if(next){next.tabIndex=-1;next.focus()}});
+  const resetTimeline=()=>{shownDays=DAYS_PER_PAGE;renderTimeline()};
+  const periodButtons=$$("#periodFilters [data-period]"),markPeriod=()=>periodButtons.forEach(b=>{const on=b.dataset.period===activePeriod;b.classList.toggle("is-active",on);b.setAttribute("aria-pressed",String(on))});
+  periodButtons.forEach(b=>b.addEventListener("click",()=>{activePeriod=b.dataset.period;markPeriod();resetTimeline()}));markPeriod();
+  let printState=null;
+  window.addEventListener("beforeprint",()=>{printState=shownDays;shownDays=days.length;renderTimeline();$$("#timelineList details").forEach(x=>{x.open=true})});
+  window.addEventListener("afterprint",()=>{if(printState==null)return;shownDays=printState;printState=null;renderTimeline()});
+  const renderTimeline=()=>{const q=$("#search").value.trim().toLowerCase(),filtered=[...days].reverse().filter(d=>{const detailText=dailyDetails(d).map(event=>`${event.title}${event.detail}${event.areas?.join("")||""}`).join("");return inPeriod(d)&&(activeTopic==="すべて"||d.topics.includes(activeTopic))&&`${d.headline}${d.summary}${d.actions.join('')}${d.note}${d.topics.join('')}${detailText}`.toLowerCase().includes(q)});$("#timelineList").innerHTML=filtered.slice(0,shownDays).map(d=>`<article class="day-card"><div class="date-block"><time datetime="${d.date}">${dateLabel(d.date)}</time><strong>発災 ${d.disasterDay}日目</strong><span>第${d.meeting}回 火の国会議</span></div><div class="day-content"><div class="tags">${d.topics.map(t=>`<span class="tag">${t}</span>`).join('')}</div><h2>${d.headline}</h2><p>${d.summary}</p><details class="day-more"${openFor(d,q)?" open":""}><summary>この日の数値・対応・議事録を見る<span class="visually-hidden">（${dateLabel(d.date)}）</span></summary>${renderStats(d)}<section class="daily-actions"><header><b>この日に進んだ対応</b><span>会議で共有された主な動き</span></header><ul class="actions">${d.actions.map(a=>`<li>${a}</li>`).join('')}</ul></section>${renderDetails(d)}<div class="related-official"><span>関連する自治体の公式情報</span><div>${d.areas.map(name=>{const m=municipalities.find(x=>x.name===name);return `<a href="${m.url}" target="_blank" rel="noopener">${name} ↗</a>`}).join('')}</div></div><p class="day-note">注：${d.note}</p><div class="day-links"><a class="day-link" href="meetings.html?meeting=${d.meeting}">第${d.meeting}回の議事録を読む →</a><a class="day-link sub" href="${encodeURI(d.pdf)}" target="_blank" rel="noopener">原本PDF ↗</a></div></details></div></article>`).join('');renderMore(filtered.length);$("#noResults").hidden=filtered.length>0};
+  const renderFilters=()=>{$("#topicFilters").innerHTML=topics.map(t=>`<button class="filter ${t===activeTopic?"active":""}" data-topic="${t}">${t}</button>`).join('');$$('.filter').forEach(b=>b.onclick=()=>{activeTopic=b.dataset.topic;renderFilters();resetTimeline()})};
   const initialQuery=new URLSearchParams(location.search).get("q");
   if(initialQuery)$("#search").value=initialQuery;
-  $("#search").addEventListener("input",renderTimeline);renderFilters();renderTimeline();
+  $("#search").addEventListener("input",resetTimeline);renderFilters();renderTimeline();
 }
 
 if($("#archive")) $("#archive").innerHTML=[...days].reverse().map(d=>`<a class="archive-row" href="${encodeURI(d.pdf)}" target="_blank" rel="noopener"><time datetime="${d.date}">${dateLabel(d.date,false)}</time><span>第${d.meeting}回</span><b>${d.headline}</b><i>PDFを開く ↗</i></a>`).join('');
@@ -311,7 +333,7 @@ if($("#officialPrimary")){
 if($("#municipalityDetail")){
   const municipalityPages={
     "熊本市":{support:[["kumamoto-saishuppatsu.html","くまもと事業者再出発支援補助金","施設・設備・車両の復旧補助率3/4（多重被災は定額5億円）、上限最大15億円。事前着手特例あり",false,false,"biz"],["kumamoto-support.html","被災者支援制度ガイド","証明・お金・住まい・生活・減免・事業を困りごとから確認"],["kumamoto-living-support.html","暮らしの支援・補助金 総合ガイド","住まい（耐震・空き家）・子育て（高校生医療費・保育料無償化）・福祉・地域・創業を条件から探す"]],records:[["hq-kumamoto.html","災害対策本部会議","市の対応と被害・避難の推移"]]},
-    "八代市":{support:[["yatsushiro-support.html","被災者応援ガイドブック（第7版）","全54制度を対象・金額・期限・条件・必要書類から確認",false,false,"handbook"],["kumamoto-saishuppatsu.html","くまもと事業者再出発支援補助金","施設・設備・車両の復旧補助率3/4（多重被災は定額5億円）、上限最大15億円",false,false,"biz"],["yatsushiro-safetynet4.html","セーフティネット保証4号","売上減少事業者の信用保証・資金繰り支援（保証限度額別枠2.8億円）",false,false,"biz"],["yatsushiro-living-support.html","暮らしの支援・補助金 総合ガイド","住まい（八代産材）・子育て（高校生医療費・保育料無償化）・福祉・移住・創業を条件から探す"]],records:[["hq-yatsushiro.html","災害対策本部会議","市の対応と被害・避難の推移"]]},
+    "八代市":{support:[["yatsushiro-support.html","被災者応援ガイドブック（第12版）","全62制度を対象・金額・期限・条件・必要書類から確認",false,false,"handbook"],["kumamoto-saishuppatsu.html","くまもと事業者再出発支援補助金","施設・設備・車両の復旧補助率3/4（多重被災は定額5億円）、上限最大15億円",false,false,"biz"],["yatsushiro-safetynet4.html","セーフティネット保証4号","売上減少事業者の信用保証・資金繰り支援（保証限度額別枠2.8億円）",false,false,"biz"],["yatsushiro-living-support.html","暮らしの支援・補助金 総合ガイド","住まい（八代産材）・子育て（高校生医療費・保育料無償化）・福祉・移住・創業を条件から探す"]],records:[["hq-yatsushiro.html","災害対策本部会議","市の対応と被害・避難の推移"]]},
     "宇土市":{support:[["uto-handbook.html","被災者支援制度ハンドブック 全69制度","市公式ハンドブックの全制度を判定・困りごと・種類から検索",false,false,"handbook"],["kumamoto-saishuppatsu.html","くまもと事業者再出発支援補助金","施設・設備・車両の復旧補助率3/4（多重被災は定額5億円）、上限最大15億円。事前着手特例・説明会",false,false,"biz"],["uto-jizokuka.html","小規模事業者持続化補助金＜災害支援枠＞","事業再建・店舗設備復旧（直接被害最大200万円／間接被害100万円）の申請ガイド",false,false,"biz"],["uto-support.html","暮らしの支援・補助金 総合ガイド","住まい・子育て・健康・福祉・産業・特別支援を条件から探す"],["uto-public-services.html","公的施設・市民サービス マップ","市役所・支所・警察・上下水道・ごみ処理・保健所・包括支援など全39施設"],["uto-housing.html","住まいの相談・再建支援","応急修理・みなし仮設・相談窓口"],["uto-repair.html","住宅の応急修理ガイド","対象・上限額・対象になる修理・写真・書類・流れ"],["uto-waste.html","災害ごみの持ち込み","ごみの種類、持込先、入場券配布場所"],["uto-bulletin.html","広報うと 災害臨時号","期限のある手続きと支援制度"]],records:[["hq-uto.html","災害対策本部会議","全公開資料から市の対応をたどる"]]},
     "宇城市":{support:[["kumamoto-saishuppatsu.html","くまもと事業者再出発支援補助金","施設・設備・車両の復旧補助率3/4（多重被災は定額5億円）、上限最大15億円",false,false,"biz"],["uki-einou-saikai.html","営農再開支援事業（ハード事業）","被災した農業用機械・ハウス・畜舎の修繕／再取得を9/10〜7/10で補助",false,false,"biz"],["uki-living-support.html","暮らしの支援・補助金 総合ガイド","住まい・子育て（医療無償化）・福祉・移住・創業を条件から探す"],["https://labs-dr.bosai.go.jp/uki/shien-navi","うき支援ナビ（市公式）","困りごと・判定・キーワードから支援検索（サポートダイヤル 0964-27-8002）",true],["uki-support.html","被災者支援制度ガイド","証明・住まい・お金・健康・片づけ・減免"]],records:[]},
     "氷川町":{support:[["kumamoto-saishuppatsu.html","くまもと事業者再出発支援補助金","施設・設備・車両の復旧補助率3/4（多重被災は定額5億円）、上限最大15億円",false,false,"biz"],["hikawa-living-support.html","暮らしの支援・補助金 総合ガイド","住まい（畳表張替・耐震）・子育て・福祉・移住・産業を条件から探す"],["https://hikawa-shien-torisetsu.jp/","被災者支援のトリセツ（町公式）","申請期限つきで制度・窓口を検索・案内",true],["hikawa-support.html","被災者支援制度一覧","証明書・住まい・支援金・毎日の生活"],["hikawa-demolition.html","被災家屋等の公費解体・自費解体ガイド","全壊〜半壊の申請手続き・予約電話・必要書類10点・自費解体"]],records:[]}
@@ -326,7 +348,7 @@ if($("#municipalityDetail")){
             }
             const isHandbook=bizType==="handbook"||href.includes("handbook")||href==="uto-handbook.html";
             if(isHandbook){
-              const badgeText=href.includes("uto-handbook")?"★ 市公式・被災者支援 全69制度":href.includes("yatsushiro-support")?"★ 市公式・被災者応援 全54制度":"★ 市公式・被災者支援制度ガイド";
+              const badgeText=href.includes("uto-handbook")?"★ 市公式・被災者支援 全69制度":href.includes("yatsushiro-support")?"★ 市公式・被災者応援 全62制度":"★ 市公式・被災者支援制度ガイド";
               const ctaText=href.includes("uto-handbook")?"ハンドブックを開く（全制度検索） →":"ガイドブックを開く →";
               return `<a href="${href}" class="municipality-hub-handbook"${external?' target="_blank" rel="noopener"':''}${isTab?` data-tab-target="${isTab}"`:''}><span class="hub-handbook-badge">${badgeText}</span><b>${label}</b><span class="hub-card-desc">${description}</span><i>${ctaText}</i></a>`;
             }

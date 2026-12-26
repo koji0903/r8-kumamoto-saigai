@@ -24,7 +24,7 @@ const CONFIG_PATH = path.join(ROOT, "sources/guide-edition-watch.json");
 const REPORT_PATH = path.join(ROOT, "reports/guide-edition-watch.json");
 
 const args = process.argv.slice(2);
-const unknown = args.filter(a => !["--check", "--dry-run", "--json"].includes(a));
+const unknown = args.filter(a => !["--check", "--dry-run", "--json"].includes(a) && !a.startsWith("--findings="));
 if (unknown.length) {
   console.error(`不明な引数です: ${unknown.join(", ")}`);
   process.exit(2);
@@ -209,6 +209,22 @@ if (!jsonMode) {
   if (fresh.some(f => f.kind === "edition-bumped" || f.kind === "document-gone")) {
     console.log("::warning::公式資料の版が上がっている可能性があります。ページの版表記と引用ページ番号を確認してください。");
   }
+}
+
+// 検出結果を、資料と指摘の種類ごとに1件のIssueへまとめる（scripts/sync-monitor-issues.mjs が読む）
+const findingsPath = args.find(arg => arg.startsWith("--findings="))?.slice("--findings=".length);
+if (findingsPath) {
+  fs.writeFileSync(findingsPath, `${JSON.stringify([
+    // 取得できなかった資料は判定不能。新しいIssueは作らず、開いているIssueも閉じない
+    ...all.filter(f => f.kind.endsWith("-unavailable")).flatMap(f => ["edition-bumped", "document-gone"].map(kind => ({
+      key: `edition:${f.id}:${kind}`, state: "open", existingOnly: true
+    }))),
+    ...all.filter(f => !f.kind.endsWith("-unavailable")).map(f => ({
+    // サイズの変化は次の監視では出なくなるので、自動では閉じない別の目印にする
+    key: `${f.kind === "document-replaced" ? "edition-replaced" : "edition"}:${f.id}:${f.kind}`, state: "open", once: f.kind !== "document-replaced",
+    title: `【要ガイド更新】${f.municipality}「${f.document}」の版が変わった可能性（${f.kind}）`,
+    body: `- ガイド：\`${f.page}\`\n- 公式の掲載ページ：${f.sourceUrl}\n- 引用している資料：${f.documentUrl}\n- 内容：${f.detail}\n\n対応手順\n1. 新しい版を開き、金額・期限・制度構成をガイドと照合する\n2. 資料の該当ページへのリンクを張り直す（版が変わるとページ番号もずれます）\n3. ページの版表記と \`sources/guide-edition-watch.json\` を更新し、\`npm run preflight\` を通す\n\n指摘がなくなると、次の監視でこのIssueを自動で閉じます（資料のサイズだけが変わった場合は、照合後に手で閉じてください）。`
+  }))], null, 2)}\n`);
 }
 
 if (checkMode && fresh.length) process.exit(1);

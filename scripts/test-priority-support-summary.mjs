@@ -83,7 +83,7 @@ for (const badge of STATUS_BADGES) {
 
 // 6. サイト内特設ガイドへのリンク切れ確認
 const INTERNAL_GUIDE_LINKS = [
-  "yatsushiro-rebuild.html",
+  "yatsushiro-support.html#rebuild",
   "uto-repair.html",
   "uto-housing.html",
   "hikawa-demolition.html",
@@ -99,8 +99,16 @@ const INTERNAL_GUIDE_LINKS = [
 
 for (const link of INTERNAL_GUIDE_LINKS) {
   assert.ok(html.includes(link), `サイト内特設リンク ${link} が priority-support-summary.html に含まれていません`);
-  const targetFile = path.join(root, link);
-  assert.ok(fs.existsSync(targetFile), `リンク先 ${link} がファイルシステムに存在しません`);
+  const [filePart, hashPart] = link.split("#");
+  const targetFile = path.join(root, filePart);
+  assert.ok(fs.existsSync(targetFile), `リンク先 ${filePart} がファイルシステムに存在しません`);
+  if (hashPart) {
+    const targetHtml = fs.readFileSync(targetFile, "utf8");
+    assert.ok(
+      targetHtml.includes(`id="${hashPart}"`) || targetHtml.includes(`id='${hashPart}'`),
+      `リンク先アンカー ${link} が対象HTML内に存在しません`
+    );
+  }
 }
 
 // 7. 5市町の総合問い合わせ先カードの確認

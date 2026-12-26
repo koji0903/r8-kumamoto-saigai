@@ -1,0 +1,13 @@
+/* 期限が近い手続き（tools/build-near-deadlines.mjs が生成） */
+.near-deadlines{width:min(calc(100% - (var(--gutter) * 2)),var(--container-content));margin:var(--space-6) auto;padding:var(--space-5);border:2px solid var(--color-warning);border-radius:var(--radius-md);background:#fff8df}
+.near-deadlines h2{margin:0 0 var(--space-2);font-size:var(--text-h3);line-height:var(--leading-heading);color:var(--color-text)}
+.near-deadlines p{margin:0 0 var(--space-2);font-size:var(--text-body);line-height:1.75;color:var(--color-text)}
+.near-deadline-list{display:grid;gap:var(--space-2);margin:var(--space-3) 0;padding:0;list-style:none}
+.near-deadline{padding:var(--space-3) var(--space-4);border:1px solid var(--color-border);border-radius:var(--radius-sm);background:var(--color-surface)}
+.near-deadline[hidden]{display:none}
+.near-deadline p{margin:0}
+.near-deadline-date{display:flex;flex-wrap:wrap;gap:var(--space-2);align-items:center}
+.near-deadline-type{padding:var(--space-05) var(--space-2);border:1px solid var(--color-warning);border-radius:var(--radius-pill);font-size:var(--text-caption);font-weight:700}
+.near-deadline a,.near-deadlines-more a{display:inline-flex;align-items:center;min-height:var(--touch-target-min);font-weight:700;color:var(--color-brand-primary-dark)}
+.near-deadlines .near-deadline-note{font-size:var(--text-caption);color:var(--color-text-muted)}
+@media print{.near-deadline[hidden]{display:none}}

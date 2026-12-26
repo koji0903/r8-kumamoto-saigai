@@ -11,7 +11,7 @@ import path from "node:path";
 import { applyCandidateStatuses, buildReport, configPath, diffReports, formatSummary, indexEntry, isDeadStatus, readJson, reportPath } from "./living-support-coverage.mjs";
 
 const args = process.argv.slice(2);
-const unknown = args.filter(argument => !["--check", "--no-links", "--dry-run", "--json"].includes(argument));
+const unknown = args.filter(argument => !["--check", "--no-links", "--dry-run", "--json"].includes(argument) && !argument.startsWith("--findings="));
 if (unknown.length) {
   console.error(`不明な引数です: ${unknown.join(", ")}`);
   process.exit(2);
@@ -150,6 +150,28 @@ if (newUnlisted.length) {
 if (newDeadLinks.length) {
   console.log("\n### 新たなリンク切れ");
   for (const entry of newDeadLinks) console.log(`- [${entry.status}] ${entry.page} → ${entry.url}`);
+}
+
+// 検出結果を、自治体ごとに1件のIssueへまとめる（scripts/sync-monitor-issues.mjs が読む）
+const findingsPath = args.find(arg => arg.startsWith("--findings="))?.slice("--findings=".length);
+if (findingsPath) {
+  const issues = report.municipalities.flatMap(item => {
+    const key = `living-support:${item.id}`;
+    const unlisted = newUnlisted.filter(entry => entry.municipality === item.name);
+    const dead = newDeadLinks.filter(entry => entry.page === item.page);
+    if (unlisted.length || dead.length) return [{
+      key, state: "open", title: `【掲載監視】${item.name}の暮らしの支援ガイドに、未掲載の制度・リンク切れ`,
+      body: [
+        unlisted.length ? `新たに見つかった未掲載の制度\n${unlisted.map(entry => `- [${entry.title}](${entry.url})`).join("\n")}` : "",
+        dead.length ? `新たなリンク切れ\n${dead.map(entry => `- [${entry.status}] ${entry.url}`).join("\n")}` : "",
+        "対応の目安\n- 未掲載の制度：金額・対象・期限・担当窓口を公式ページで確かめてカードを追加する\n- リンク切れ：公式の後継ページへ差し替える\n- 制度ではない記事：`sources/living-support-coverage-targets.json` の `known` に理由付きで登録する\n\n未掲載とリンク切れが0件になると、次の監視でこのIssueを自動で閉じます。"
+      ].filter(Boolean).join("\n\n")
+    }];
+    // 索引を取得できなかった自治体は、0件でも解決したとは言えない
+    const remaining = item.unlisted.length + report.deadLinks.filter(entry => entry.page === item.page).length;
+    return remaining || item.indexErrors.length ? [] : [{ key, state: "resolved", title: "", body: "未掲載の制度とリンク切れが0件になったため閉じます。" }];
+  });
+  fs.writeFileSync(findingsPath, `${JSON.stringify(issues, null, 2)}\n`);
 }
 
 if (checkOnly && (newUnlisted.length || newDeadLinks.length)) process.exit(1);

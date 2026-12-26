@@ -86,7 +86,8 @@ console.log('公費解体・自費解体 総合ガイドテスト OK（13自治�
 
 const comparisonRows = html.match(/<tr\b[^>]*>[\s\S]*?<\/tr>/g);
 for (const [town, phone, source, desk] of [
-  ['美里町', '0964462116', '/juminsekatsu/3471.html', '電話で事前予約'],
+  // 美里町の公費解体ページ（juminsekatsu/3471.html）は2026年12月27日時点で404。町の地震情報ページへ案内する。
+  ['美里町', '0964462116', '/gou-saigai_1/index.html', '電話で事前予約'],
   ['甲佐町', '0962341169', '/51/13994.html', '甲佐町水道管理センター']
 ]) {
   const row = comparisonRows.find(item => item.includes(`<b>${town}</b>`));

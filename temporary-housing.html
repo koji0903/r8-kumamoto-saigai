@@ -5,13 +5,16 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#185f55">
   <meta name="description" content="令和8年熊本地震に伴う応急仮設住宅の総合案内ページです。熊本県内各市町村における建設型応急住宅の整備戸数・完成状況・団地別の入居予定スケジュール、自治体の入居募集案内をはじめ、民間賃貸住宅を借り上げる「みなし仮設住宅」や自宅敷地内仮設の要件・相談窓口まで、住まいの確保に必要な情報をまとめています。">
+  <meta name="content-source" content="熊本県の整備状況（2026年12月2日時点・43団地1,272戸）と各市町の募集案内">
+  <meta name="content-checked" content="2026-12-25/2026-12-27">
+  <meta name="content-checked-note" content="募集の期限を確かめた日です。団地・戸数は県の資料の時点です">
   <title>熊本地震 仮設住宅・みなし仮設の募集要件・入居予定・団地一覧｜よか隊ネット熊本</title>
   <link rel="icon" href="favicon.png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=20260817-4">
+  <link rel="stylesheet" href="styles.css?v=20261227-1">
   <link rel="stylesheet" href="design-system.css?v=20260810-1">
-  <link rel="stylesheet" href="org-site.css?v=20260907-7">
+  <link rel="stylesheet" href="org-site.css?v=20261227-1">
   <link rel="stylesheet" href="assets/css/municipalities/uto-housing-application.css">
   <link rel="canonical" href="https://www.yokatainet.jp/temporary-housing.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
@@ -39,7 +42,7 @@
 <main id="main" class="temporary-housing-page">
   <section class="th-hero">
     <div>
-      <p class="kicker">CONSTRUCTED TEMPORARY HOUSING</p>
+      <p class="kicker">令和8年熊本地震</p>
       <h1>建設型応急住宅の整備状況</h1>
       <p>熊本県の資料をもとに、団地ごとの整備状況と入居予定を掲載しています。申し込みを検討する方は、募集案内から受付期限と窓口をご確認ください。</p>
       <nav class="th-jump" aria-label="ページ内メニュー">
@@ -56,7 +59,8 @@
 
   <section class="th-section th-sources" id="applications">
     <header class="th-heading"><h2>募集・相談先</h2></header>
-    <article class="uto-application" id="uto-application-4">
+    <p class="center-link">仮設住宅に入ったあとの困りごとや、見守りの相談は、<a href="community-support.html#centers">各市町の地域支え合いセンターへ →</a></p>
+    <article class="uto-application" id="uto-application-4" data-deadline-ref="temp-built:uto">
       <h3>宇土市｜建設型応急住宅の入居者募集（第4回）</h3>
       <p><strong>締切は2027年1月8日（金）必着</strong></p>
       <p>浦田仮設団地1戸、高柳仮設団地4戸の計5戸。応募条件があり、優先順位に基づいて選考します。</p>
@@ -209,7 +213,7 @@
   <aside class="th-scope">
     <b>12月2日発表で確認した主な動き</b>
     <p>八代市のがめさん公園内仮設団地44戸が12月2日に完成し、12月5日に入居開始予定です。宇城市の博物館ネットワークセンター仮設団地は、宇城市分の第2期28戸について12月3日着手、2027年1月下旬入居の予定です。</p>
-    <p><b>【八代市 建設型仮設住宅 随時募集】</b>植柳上・古城町・西宮町・やまびこ公園内の4団地で、申込書類を受け付けた順に審査して入居者を決めています（団地ごとの募集戸数に達し次第終了）。受付：八代市役所本庁1階 多目的ホール（9:00〜11:30／13:00〜15:30、休日は日曜のみ受付。12月26日〜1月3日は受付休み）。電話・郵送では申し込めません。三楽町・鏡町の4地区の第5次募集は12月25日で終了しました。問い合わせ：八代市住宅課 <a href="tel:0965334122">0965-33-4122</a>／<a href="https://www.city.yatsushiro.lg.jp/kiji00327540/index.html" target="_blank" rel="noopener">八代市公式・随時募集の案内（12月17日更新） ↗</a></p>
+    <p data-deadline-ref="temp-built:yatsushiro"><b>【八代市 建設型仮設住宅 随時募集】</b>植柳上・古城町・西宮町・やまびこ公園内の4団地で、申込書類を受け付けた順に審査して入居者を決めています（団地ごとの募集戸数に達し次第終了）。受付：八代市役所本庁1階 多目的ホール（9:00〜11:30／13:00〜15:30、休日は日曜のみ受付。12月26日〜1月3日は受付休み）。電話・郵送では申し込めません。三楽町・鏡町の4地区の第5次募集は12月25日で終了しました。問い合わせ：八代市住宅課 <a href="tel:0965334122">0965-33-4122</a>／<a href="https://www.city.yatsushiro.lg.jp/kiji00327540/index.html" target="_blank" rel="noopener">八代市公式・随時募集の案内（12月17日更新） ↗</a></p>
   </aside>
 
   <section class="th-section" id="occupancy">
@@ -588,8 +592,8 @@
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="data/report-data.js"></script>
 <script src="data/generated/hq-latest.js"></script>
-<script src="org-site.js?v=20261215-3"></script>
-<script src="app.js?v=20260817-1"></script>
+<script src="org-site.js?v=20261227-1"></script>
+<script src="app.js?v=20261227-1"></script>
 <script src="assets/js/pages/temporary-housing.js?v=20261007-1"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-27",
   "municipalities": [
     {
       "key": "kumamoto",
@@ -122,33 +122,38 @@
       "data": {
         "kumamoto": {
           "status": "active",
-          "desc": "全壊〜中規模半壊。最大300万円。",
+          "desc": "基礎支援金は2027年8月27日、加算支援金は2029年8月27日まで。最大300万円。全壊〜中規模半壊など。各区福祉課。",
           "link": "kumamoto-support.html#money",
-          "linkText": "熊本市支援ガイド →"
+          "linkText": "熊本市支援ガイド →",
+          "checked": "2026-12-27"
         },
         "uto": {
           "status": "active",
-          "desc": "法・県支援適用。復興支援室受付。",
+          "desc": "基礎支援金は2027年8月27日、加算支援金は2029年8月27日まで。最大300万円。復興支援室（0964-27-6647）で受付。",
           "link": "uto-housing.html",
-          "linkText": "宇土市住まいガイド →"
+          "linkText": "宇土市住まいガイド →",
+          "checked": "2026-12-27"
         },
         "uki": {
           "status": "active",
-          "desc": "最大300万円。被災者生活再建支援室受付。",
+          "desc": "基礎支援金は2027年8月27日、加算支援金は2029年8月27日まで。最大300万円。被災者生活再建支援室で受付。",
           "link": "uki-support.html",
-          "linkText": "宇城市支援ガイド →"
+          "linkText": "宇城市支援ガイド →",
+          "checked": "2026-12-27"
         },
         "hikawa": {
           "status": "active",
-          "desc": "中規模半壊以上。町福祉課受付。",
+          "desc": "基礎支援金は2027年8月27日、加算支援金は2029年8月27日まで。最大300万円。中規模半壊以上など。町へ相談。",
           "link": "hikawa-support.html",
-          "linkText": "氷川町支援一覧 →"
+          "linkText": "氷川町支援一覧 →",
+          "checked": "2026-12-27"
         },
         "yatsushiro": {
           "status": "guide",
-          "desc": "最大300万円。生活援護課受付。",
-          "link": "yatsushiro-rebuild.html",
-          "linkText": "八代市支援金ガイド・診断 →"
+          "desc": "基礎支援金は2027年8月27日、加算支援金は2029年8月27日まで。最大300万円。生活援護課で受付。",
+          "link": "yatsushiro-support.html#rebuild",
+          "linkText": "八代市地震支援ガイド →",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -166,33 +171,38 @@
       "data": {
         "kumamoto": {
           "status": "active",
-          "desc": "最大75.7万円（準半壊36.7万円）。営繕課。",
+          "desc": "2028年1月27日までに工事と完了報告を終えることが条件。最大75.7万円（準半壊36.7万円）。必ず工事・支払いの前に申込み。住宅政策課096-328-2449。",
           "link": "kumamoto-support.html#housing",
-          "linkText": "熊本市ガイド →"
+          "linkText": "熊本市ガイド →",
+          "checked": "2026-12-27"
         },
         "uto": {
           "status": "guide",
-          "desc": "最大75.7万円。復興支援室受付。",
+          "desc": "2028年1月27日までに工事と完了報告を終えることが条件。最大75.7万円（準半壊36.7万円）。必ず工事・支払いの前に申込み。復興支援室0964-27-6647。",
           "link": "uto-repair.html",
-          "linkText": "宇土市応急修理ガイド →"
+          "linkText": "宇土市応急修理ガイド →",
+          "checked": "2026-12-27"
         },
         "uki": {
           "status": "active",
-          "desc": "最大75.7万円。建築課受付。",
+          "desc": "受付中。最大75.7万円（準半壊36.7万円）。市の案内ページに完了期限の記載はなく、期限を確認できていません。専用電話0964-27-8071。",
           "link": "uki-support.html",
-          "linkText": "宇城市ガイド →"
+          "linkText": "宇城市ガイド →",
+          "checked": "2026-12-27"
         },
         "hikawa": {
           "status": "active",
-          "desc": "最大75.7万円。建設課受付。",
+          "desc": "2028年1月27日までに工事と完了報告を終えることが条件。最大75.7万円（準半壊36.7万円）。必ず工事・支払いの前に申込み。役場2階。",
           "link": "hikawa-support.html",
-          "linkText": "氷川町ガイド →"
+          "linkText": "氷川町ガイド →",
+          "checked": "2026-12-27"
         },
         "yatsushiro": {
           "status": "active",
-          "desc": "最大75.7万円。営繕課受付。",
+          "desc": "2028年1月27日までに工事と完了報告を終えることが条件。最大75.7万円（準半壊36.7万円）。必ず工事・支払いの前に申込み。本庁1階多目的ホール。",
           "link": "yatsushiro-support.html#repair",
-          "linkText": "八代市ガイド →"
+          "linkText": "八代市ガイド →",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -210,9 +220,10 @@
       "data": {
         "kumamoto": {
           "status": "active",
-          "desc": "単身5.5万〜5人以上13万円。最長2年。住環境課。",
+          "desc": "単身5.5万〜5人以上13万円。最長2年。住環境課。市の案内ページに申込期限の記載はなく、期限を確認できていません。",
           "link": "kumamoto-support.html#housing",
-          "linkText": "熊本市ガイド →"
+          "linkText": "熊本市ガイド →",
+          "checked": "2026-12-27"
         },
         "uto": {
           "status": "guide",
@@ -234,9 +245,10 @@
         },
         "yatsushiro": {
           "status": "active",
-          "desc": "最長2年・遡及可能。住宅課受付。",
+          "desc": "最長2年・遡及可能。住宅課受付。市の案内ページに申込期限の記載はなく、期限を確認できていません。",
           "link": "yatsushiro-support.html#temporary",
-          "linkText": "八代市ガイド →"
+          "linkText": "八代市ガイド →",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -280,7 +292,8 @@
           "status": "active",
           "desc": "植柳上・古城町・西宮町・やまびこ公園内の4団地の随時募集を受付中（受付順に審査し、戸数に達し次第終了。12月26日〜1月3日は受付休み）。第5次募集は12月25日で終了。住宅課 0965-33-4122。",
           "link": "https://www.city.yatsushiro.lg.jp/kiji00327540/index.html",
-          "linkText": "八代市公式 ↗"
+          "linkText": "八代市公式 ↗",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -297,34 +310,39 @@
       "data": {
         "kumamoto": {
           "status": "active",
-          "desc": "全壊等対象・環境局窓口相談。",
-          "link": "kumamoto-support.html#housing",
-          "linkText": "熊本市ガイド →"
+          "desc": "公費解体は2027年3月31日まで（不足書類は5月31日まで）。自費解体の費用償還は書類も含めて3月31日まで。事前予約制096-328-2430。",
+          "link": "kumamoto-demolition.html",
+          "linkText": "熊本市ガイド →",
+          "checked": "2026-12-27"
         },
         "uto": {
           "status": "active",
-          "desc": "環境課相談。領収書・写真保存案内。",
-          "link": "uto-housing.html",
-          "linkText": "宇土市住まいガイド →"
+          "desc": "公費解体は2027年3月31日まで。自費解体の費用償還は12月28日まで（不足書類は2月26日まで、11月27日までの契約が対象）。0964-27-6697。",
+          "link": "uto-demolition.html",
+          "linkText": "宇土市住まいガイド →",
+          "checked": "2026-12-27"
         },
         "uki": {
           "status": "active",
-          "desc": "環境課受付。解体事前相談。",
-          "link": "uki-support.html",
-          "linkText": "宇城市ガイド →"
+          "desc": "2027年3月31日まで。事前予約制0964-27-7533。自費解体は契約の前に相談。",
+          "link": "uki-demolition.html",
+          "linkText": "宇城市ガイド →",
+          "checked": "2026-12-27"
         },
         "hikawa": {
           "status": "guide",
-          "desc": "解体手順・償還要件を完全整理。住民生活課。",
+          "desc": "公費解体・自費解体とも2027年3月31日まで。自費解体の契約期限は撤廃。電話予約制。",
           "link": "hikawa-demolition.html",
-          "linkText": "氷川町公費解体ガイド →"
+          "linkText": "氷川町公費解体ガイド →",
+          "checked": "2026-12-27"
         },
         "yatsushiro": {
           "status": "active",
           "lastDay": "2027-09-30",
-          "desc": "公費解体は2027年6月30日、自費解体は9月30日まで（12月25日に延長・8月31日までの契約が必要）。事前予約制。",
+          "desc": "公費解体は2027年6月30日、自費解体は2027年9月30日まで（12月25日に延長・2027年8月31日までの契約が必要）。事前予約制。",
           "link": "yatsushiro-demolition.html",
-          "linkText": "八代市 解体ガイド →"
+          "linkText": "八代市 解体ガイド →",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -353,21 +371,24 @@
         },
         "uki": {
           "status": "closed",
-          "desc": "申込は2026年12月15日で締切。完了報告（修理業者が提出）は12月26日まで。",
+          "desc": "申込は2026年12月15日で終了。完了報告（修理業者が提出）は12月26日まで。",
           "link": "uki-support.html#emergency-repair",
-          "linkText": "宇城市ガイド →"
+          "linkText": "宇城市ガイド →",
+          "checked": "2026-12-27"
         },
         "hikawa": {
           "status": "closed",
-          "desc": "2026年9月27日で受付終了。",
+          "desc": "受付期間は2026年12月27日まで（修理・書類の提出・業者の請求まで完了が条件）。",
           "link": "hikawa-support.html#housing",
-          "linkText": "氷川町ガイド →"
+          "linkText": "氷川町ガイド →",
+          "checked": "2026-12-27"
         },
         "yatsushiro": {
           "status": "closed",
           "desc": "申込は2026年11月30日で終了。完了報告（修理業者が提出）は12月27日まで。",
           "link": "yatsushiro-support.html#deadlines",
-          "linkText": "八代市ガイド →"
+          "linkText": "八代市ガイド →",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -375,8 +396,8 @@
       "id": "disaster-loan",
       "categoryId": "cat-money",
       "name": "災害援護資金貸付",
-      "subName": "最大150万〜350万円・低利/無利子",
-      "lead": "世帯主の負傷や住居・家財の一定以上の損害を受けた世帯に対する公的融資制度（所得制限あり）。年利1%（保証人を立てる場合は無利子）、据置最長5年。",
+      "subName": "最大150万〜350万円・返済が必要",
+      "lead": "世帯主の負傷や住居・家財の一定以上の損害を受けた世帯に対する公的融資制度（所得制限あり）。利率と保証人の条件は市町で違います。",
       "points": [
         "限度額：家財被害のみ150万円 / 住家被害250万〜350万円（世帯主負傷加算あり）",
         "所得制限：世帯人数により基準額あり（住居滅失時は特別控除あり）",
@@ -385,36 +406,41 @@
       "data": {
         "kumamoto": {
           "status": "active",
-          "desc": "所得制限あり・最大350万円。健康福祉局。",
+          "desc": "2027年5月31日まで（延長）。所得制限あり・最大350万円。連帯保証人ありは無利子、なしは年1.5%（据置中は無利子）。健康福祉政策課096-328-2340。",
           "link": "kumamoto-support.html#money",
-          "linkText": "熊本市ガイド →"
+          "linkText": "熊本市ガイド →",
+          "checked": "2026-12-27"
         },
         "uto": {
           "status": "active",
           "lastDay": "2027-01-29",
-          "desc": "2027年1月29日まで。被害状況・所得などの要件あり。相談は宇土市福祉課へ。",
+          "desc": "2027年1月29日まで。被害状況・所得などの要件あり。年利3%（据置中は無利子）、保証人が必要。相談は宇土市福祉課へ。",
           "link": "https://www.city.uto.lg.jp/d?q=154ec52b0232d0e4e263c795e49e8eef.pdf#page=8",
-          "linkText": "宇土市資料（PDF・本文6頁）"
+          "linkText": "宇土市資料（PDF・本文6頁）",
+          "checked": "2026-12-27"
         },
         "uki": {
           "status": "active",
-          "desc": "2027年2月1日まで。所得制限あり。社会福祉課で相談・申請。",
+          "desc": "2027年2月1日まで。保証人ありは無利子、なしは年1%（据置中は無利子）。所得制限あり。社会福祉課で相談・申請。",
           "link": "uki-support.html",
           "linkText": "宇城市ガイド →",
-          "lastDay": "2027-02-01"
+          "lastDay": "2027-02-01",
+          "checked": "2026-12-27"
         },
         "hikawa": {
           "status": "active",
           "lastDay": "2027-02-01",
-          "desc": "2027年2月1日まで（延長）。役場2階で受付。",
+          "desc": "2027年2月1日まで（延長）。年利3%（据置中は無利子）、保証人が必要。役場2階で受付。",
           "link": "hikawa-support.html",
-          "linkText": "氷川町ガイド →"
+          "linkText": "氷川町ガイド →",
+          "checked": "2026-12-27"
         },
         "yatsushiro": {
           "status": "guide",
-          "desc": "期限R9.2/1（延長）。健康福祉政策課。",
+          "desc": "2027年2月1日まで（延長）。保証人ありは無利子、なしは年1%（据置中は無利子）。所得などの要件あり。",
           "link": "yatsushiro-loan.html",
-          "linkText": "八代市援護資金ガイド・診断 →"
+          "linkText": "八代市援護資金ガイド・診断 →",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -697,33 +723,36 @@
       "data": {
         "kumamoto": {
           "status": "active",
-          "desc": "被災・断水地域等の基本料金減免。",
+          "desc": "被災・断水地域などの減免。いま申請できるかと期限は確認できていません。上下水道局へご確認ください。",
           "link": "kumamoto-support.html#reductions",
           "linkText": "熊本市ガイド →"
         },
         "uto": {
           "status": "active",
-          "desc": "9月請求分は無料（手続き不要）。地震による漏水は申請で減免（1件につき2か月分まで）。上下水道課。",
+          "desc": "9月請求分の無料は終了（10月請求分から通常料金）。地震による漏水は申請で減免。上下水道課0964-27-6612。",
           "link": "https://www.city.uto.lg.jp/article/view/1308/16554.html",
-          "linkText": "宇土市公式 ↗"
+          "linkText": "宇土市公式 ↗",
+          "checked": "2026-12-27"
         },
         "uki": {
           "status": "active",
-          "desc": "8・9月請求分は手続き不要で全額減免。10月請求分以降は漏水修繕時に申請で減免（全額ではありません）。上下水道課。",
+          "desc": "8・9月請求分の全額減免は終了。10月請求分からは、漏水を直したときに申請で減免（全額ではありません）。上下水道課。",
           "link": "https://www.city.uki.kumamoto.jp/kurashi/sumai/jogesuido/2622095",
-          "linkText": "宇城市公式 ↗"
+          "linkText": "宇城市公式 ↗",
+          "checked": "2026-12-27"
         },
         "hikawa": {
-          "status": "active",
-          "desc": "下水道使用料（7〜9月請求分）を手続き不要で免除。",
+          "status": "closed",
+          "desc": "下水道使用料（7〜9月請求分）の免除は終了（手続きは不要でした）。",
           "link": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
           "linkText": "氷川町公式 ↗"
         },
         "yatsushiro": {
-          "status": "active",
-          "desc": "水道7・8月分全額免除（自動適用）。",
+          "status": "closed",
+          "desc": "下水道使用料などの減免（8・9月分）は終了。減免の対象と請求の状況は下水道総務課へ。",
           "link": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326905/index.html",
-          "linkText": "八代市公式 ↗"
+          "linkText": "八代市公式 ↗",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -874,33 +903,38 @@
       "data": {
         "kumamoto": {
           "status": "guide",
-          "desc": "各区窓口・オンライン。発行手数料免除。",
+          "desc": "2027年3月31日まで。電子申請は停止中のため、お急ぎの方は各区の窓口へ（平日9〜16時）。",
           "link": "risai-certificate.html",
-          "linkText": "り災証明完全ガイド →"
+          "linkText": "り災証明完全ガイド →",
+          "checked": "2026-12-27"
         },
         "uto": {
           "status": "guide",
-          "desc": "市民交流スペース特設窓口・オンライン対応。",
+          "desc": "受付中（平日9〜17時）。申請期限は市の案内に記載がなく確認できていません。0964-27-3314。",
           "link": "risai-certificate.html",
-          "linkText": "完全ガイド →"
+          "linkText": "完全ガイド →",
+          "checked": "2026-12-27"
         },
         "uki": {
           "status": "guide",
-          "desc": "新館1階総合窓口・オンライン。「うき支援ナビ」連携。",
+          "desc": "窓口の新規受付は2027年1月29日まで。1月30日からはオンライン。ウイングまつばせ（平日9〜12時・13〜16時）。",
           "link": "risai-certificate.html",
-          "linkText": "完全ガイド →"
+          "linkText": "完全ガイド →",
+          "checked": "2026-12-27"
         },
         "hikawa": {
           "status": "guide",
-          "desc": "役場本庁窓口・オンライン申請対応。",
+          "desc": "受付中（役場2階・郵送）。申請期限は町の案内に記載がなく確認できていません。",
           "link": "risai-certificate.html",
-          "linkText": "完全ガイド →"
+          "linkText": "完全ガイド →",
+          "checked": "2026-12-27"
         },
         "yatsushiro": {
           "status": "guide",
-          "desc": "本庁・各支所窓口・オンライン。行政書士支援あり。",
+          "desc": "り災証明は窓口2027年1月29日16時、オンライン1月31日16時まで。被災証明は3月31日まで。",
           "link": "risai-certificate.html",
-          "linkText": "完全ガイド →"
+          "linkText": "完全ガイド →",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -913,38 +947,44 @@
       "points": [
         "補助上限：直接被害 最大200万円（定額10/10措置あり） / 間接被害（売上減等） 最大100万円（補助率2/3）",
         "対象：商業・サービス業（宿泊・娯楽除く）常時従業員5人以下、製造業その他20人以下の小規模事業者",
-        "申請先：管轄の商工会または商工会議所で事業支援計画書（様式4）の発行を受けて電子申請。"
+        "申請先：管轄の商工会または商工会議所で支援機関確認書（様式3）の発行を受け、郵送または電子申請。",
+        "間接被害への支援は第3次公募で終了する予定です（第3次公募要領）。"
       ],
       "data": {
         "kumamoto": {
           "status": "active",
-          "desc": "熊本商工会議所・市内各商工会で相談受付。",
+          "desc": "第3次公募の申請は2027年1月12日〜2月12日。支援機関確認書は2月5日まで。熊本商工会議所・各商工会へ相談。",
           "link": "kumamoto-support.html#business",
-          "linkText": "熊本市ガイド →"
+          "linkText": "熊本市ガイド →",
+          "checked": "2026-12-27"
         },
         "uto": {
           "status": "guide",
-          "desc": "宇土市商工会。受給額診断・締切完全解説。",
+          "desc": "第3次公募の申請は2027年1月12日〜2月12日。支援機関確認書は2月5日まで。宇土市商工会0964-22-5555。",
           "link": "uto-jizokuka.html",
-          "linkText": "持続化補助金特設ガイド →"
+          "linkText": "持続化補助金特設ガイド →",
+          "checked": "2026-12-27"
         },
         "uki": {
           "status": "active",
-          "desc": "宇城広域商工会にて申請・相談受付中。",
+          "desc": "第3次公募の申請は2027年1月12日〜2月12日。支援機関確認書は2月5日まで。宇城市商工会へ相談。",
           "link": "uki-support.html",
-          "linkText": "宇城市ガイド →"
+          "linkText": "宇城市ガイド →",
+          "checked": "2026-12-27"
         },
         "hikawa": {
           "status": "active",
-          "desc": "氷川町商工会にて申請・相談受付中。",
+          "desc": "第3次公募の申請は2027年1月12日〜2月12日。支援機関確認書は2月5日まで。氷川町商工会へ相談。",
           "link": "https://www.town.hikawa.kumamoto.jp/kiji0036804/index.html",
-          "linkText": "氷川町公式 ↗"
+          "linkText": "氷川町公式 ↗",
+          "checked": "2026-12-27"
         },
         "yatsushiro": {
           "status": "guide",
-          "desc": "八代商工会議所・八代市商工会。売上減はセーフティネット4号も活用可。",
+          "desc": "第3次公募の申請は2027年1月12日〜2月12日。支援機関確認書は2月5日まで。八代商工会議所・八代市商工会へ相談。",
           "link": "yatsushiro-safetynet4.html",
-          "linkText": "4号保証ガイド・診断 →"
+          "linkText": "4号保証ガイド・診断 →",
+          "checked": "2026-12-27"
         }
       }
     },

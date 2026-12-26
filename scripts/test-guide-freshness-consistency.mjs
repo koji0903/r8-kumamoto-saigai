@@ -98,7 +98,8 @@ assert.ok(read("uto-handbook.html").includes("https://www.city.uto.lg.jp/article
   "uto-handbook.html が現行の公式掲載ページ（1307/17021）を指していません");
 assert.ok(!read("uto-handbook.html").includes("article/view/1309/16342.html"),
   "uto-handbook.html に記載が消えた旧掲載ページ（1309/16342）が残っています");
-assert.ok(utoHandbookHtml.includes("令和8年11月2日（月）"), "uto-handbook.html に災害援護資金の申請期限（令和8年11月2日）がありません");
+// 災害援護資金は、ハンドブックの11月2日から令和9年1月29日へ延長された（市公式 1089/16751、2026-12-27確認）
+assert.ok(utoHandbookHtml.includes("申請期限 令和9年（2027年）1月29日（金）") && !utoHandbookHtml.includes("11月2日（月）（経過しています）"), "uto-handbook.html の災害援護資金の申請期限は令和9年1月29日です");
 assert.ok(utoHandbookHtml.includes("国保年金係"), "uto-handbook.html に市民保険課 国保年金係の表記がありません");
 assert.ok(!utoHandbookHtml.includes("修理期間 令和8年10月27日"), "uto-handbook.html に住家の緊急修理の旧期限（10月27日）が残っています");
 
@@ -125,7 +126,7 @@ assert.ok(ukiSupportHtml.includes("申請期限は令和9年8月31日（火）")
 assert.ok(!ukiSupportHtml.includes("令和8年11月23日時点"), "uki-support.html に旧版（11月23日時点）の基準日が残っています");
 
 const ukiLivingHtml = stripTags(read("uki-living-support.html"));
-assert.ok(ukiLivingHtml.includes("受付期限は令和9年1月29日（金）"), "uki-living-support.html に中小企業等利子補給補助金の受付期限がありません");
+assert.ok(ukiLivingHtml.includes("令和9年1月29日（金）17時15分必着") && ukiLivingHtml.includes("令和9年3月31日までに実行されたもの"), "uki-living-support.html に中小企業等利子補給補助金の受付期限がありません");
 
 const ukiConsultHtml = stripTags(read("uki-consultation.html"));
 assert.ok(ukiConsultHtml.includes("11月23日"), "uki-consultation.html に11月23日祝日の休止注記がありません");
@@ -183,9 +184,15 @@ const watchConfig = JSON.parse(read("sources/guide-official-watch.json"));
 assert.ok(Array.isArray(watchConfig.targets) && watchConfig.targets.length >= 27, "公式監視対象が27件以上登録されている必要があります");
 assert.ok(watchConfig.targets.some(target => target.id === "uki-support-overview" && target.guidePages.includes("uki-support.html")), "宇城市の支援制度概要を優先監視してください");
 
-// 7. 全ガイドページ上部の「公式情報 参照基準バー」網羅検証
+// 7. ガイドページ上部の「公式情報 参照基準」の帯
+// 以前は org-site.js の手書き一覧（guideSourceMeta）を検査していたが、一覧が本文より古いまま残った
+// （仮設住宅：帯「11月16日時点・1,212戸」／本文「12月2日・1,272戸」）。もとにした資料と確認日を各ページの meta に移し、
+// 書式と生成データとの一致は tools/build-page-freshness.mjs --check が調べる。ここでは全ガイドにあることと、表示の処理を確かめる。
 const orgSiteJs = read("org-site.js");
 assert.ok(orgSiteJs.includes("org-freshness-bar"), "org-site.js に公式情報参照基準バー（.org-freshness-bar）の描画処理がありません");
+assert.ok(!orgSiteJs.includes("guideSourceMeta"), "org-site.js に参照基準の手書き一覧を戻さないでください（各ページの meta に書く）");
+assert.ok(orgSiteJs.indexOf("内容の確認日：") > 0 && orgSiteJs.indexOf("内容の確認日：") < orgSiteJs.indexOf("自動更新日："), "帯は「内容の確認日」を「自動更新日」より先に表示してください");
+assert.ok(orgSiteJs.includes("内容を確かめた日ではありません"), "自動更新日が確認日と誤解されない説明が必要です");
 for (const page of [
   "demolition.html", "uto-demolition.html", "uki-demolition.html", "kumamoto-demolition.html", "hikawa-demolition.html", "yatsushiro-demolition.html",
   "uto-support.html", "uto-handbook.html", "uto-housing.html", "uto-repair.html", "uto-waste.html", "uto-interest-subsidy.html", "uto-jizokuka.html", "uto-public-services.html",
@@ -195,7 +202,9 @@ for (const page of [
   "kumamoto-support.html", "kumamoto-living-support.html", "kumamoto-saishuppatsu.html",
   "temporary-housing.html", "risai-certificate.html", "priority-support-summary.html", "municipality-support-compare.html"
 ]) {
-  assert.ok(orgSiteJs.includes(`'${page}':`), `org-site.js の guideSourceMeta に ${page} の参照基準表記がありません`);
+  const html = read(page);
+  assert.match(html, /<meta name="content-source" content="[^"]+">/, `${page} に、もとにした資料（content-source）がありません`);
+  assert.match(html, /<meta name="content-checked" content="(?:unknown|\d{4}-\d{2}-\d{2}(?:\/\d{4}-\d{2}-\d{2})?)">/, `${page} に、内容の確認日（content-checked）がありません`);
 }
 
 console.log(`ガイドページ横断最新性・整合性テスト OK（監視台帳 ${watchConfig.targets.length}件・参照基準バー37ページ網羅・横断チェック完了）`);

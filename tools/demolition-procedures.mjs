@@ -36,6 +36,8 @@ export function renderProcedures(data, esc) {
       if (p.time && !/^([01]\d|2[0-3]):[0-5]\d$/.test(p.time)) throw Error('締切時刻を確認してください');
       value = `<span data-due="${esc(p.deadline)}" data-time="${esc(p.time || '')}"><b>${displayDate(p.deadline)}${p.time ? ' '+p.time : ''}まで</b> <em class="due-status"></em></span>`;
     }
+    // 受付が終わった手続きは、JavaScriptが動かなくても分かるように状態を文字で出す
+    if (p.closed) value = `<span class="ds-status" data-status="closed">${esc(p.closed)}</span> ${value}`;
     const exception = p.exception ? `<strong class="due-exception">例外受付</strong>${esc(p.exception).replaceAll('\n','<br>')}` : '';
     const note = p.note ? `<small>${esc(p.note)}</small>` : '';
     const start = p.start ? `<small>受付開始 ${displayDate(p.start)}</small>` : '';
@@ -67,7 +69,7 @@ export function renderProcedures(data, esc) {
     <a class="muni-btn" href="${esc(m.guide)}">${esc(m.name)} 解体ガイドを見る →</a></article>`).join('\n');
   const rows = towns.map(m => {
     const p = m.items[0];
-    return `<tr><td><b>${esc(m.name)}</b></td><td>${esc(m.damageCriteria)}</td><td>${warnings.get(m.id) || ""}${application(m)}</td>
+    return `<tr${m.guide ? ` data-deadline-ref="demolition-public:${m.id} demolition-self:${m.id}"` : ""}><td><b>${esc(m.name)}</b></td><td>${esc(m.damageCriteria)}</td><td>${warnings.get(m.id) || ""}${application(m)}</td>
       <td>${esc(p.method)}</td><td>${esc(p.desk).replaceAll('&lt;br&gt;', '<br>')}</td><td>${contact(p)}</td>
       <td>${others(m)}</td><td><a class="doc-link" href="${esc(m.guide || p.url)}">${esc(m.name)}${m.guide ? 'ガイド' : '公式 ↗'}</a></td></tr>`;
   }).join('\n');

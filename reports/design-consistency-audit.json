@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-25T20:47:33.782Z",
+  "generatedAt": "2026-12-26T21:46:42.481Z",
   "widths": [
     320,
     375,
@@ -14,194 +14,35 @@
   },
   "summary": {
     "pageCount": 84,
-    "tightEdgePageCount": 0,
+    "tightEdgePageCount": 1,
     "clippedPageCount": 1,
-    "lowContrastPageCount": 3
+    "lowContrastPageCount": 0
   },
   "problems": [
     {
-      "page": "affected.html",
+      "page": "uto-jizokuka.html",
       "widths": [
         {
           "width": 320,
           "expectedGutter": 16,
-          "tightEdges": [],
-          "clipped": [],
-          "lowContrast": [
+          "tightEdges": [
             {
-              "element": "div.need-grid > a.illustration-card > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "01"
-            }
-          ]
-        },
-        {
-          "width": 375,
-          "expectedGutter": 16,
-          "tightEdges": [],
-          "clipped": [],
-          "lowContrast": [
-            {
-              "element": "div.need-grid > a.illustration-card > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "01"
-            }
-          ]
-        },
-        {
-          "width": 768,
-          "expectedGutter": 20,
-          "tightEdges": [],
-          "clipped": [],
-          "lowContrast": [
-            {
-              "element": "div.need-grid > a.illustration-card > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "01"
-            }
-          ]
-        },
-        {
-          "width": 1280,
-          "expectedGutter": 50,
-          "tightEdges": [],
-          "clipped": [],
-          "lowContrast": [
-            {
-              "element": "div.need-grid > a.illustration-card > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "01"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "page": "official-timeline.html",
-      "widths": [
-        {
-          "width": 768,
-          "expectedGutter": 20,
-          "tightEdges": [],
-          "clipped": [
-            {
-              "element": "div.timeline-bar > span.timeline-seg > b",
-              "by": "div.timeline-bar",
-              "over": 9,
-              "text": "暮らし・移動"
+              "side": "右",
+              "px": -11,
+              "at": [
+                "dl.jizokuka-keyfacts > div.keyfact-deadline > dd"
+              ]
             }
           ],
-          "lowContrast": [
+          "clipped": [
             {
-              "element": "div.timeline-bar > span.timeline-seg > b",
-              "ratio": 2.47,
-              "color": "rgb(255, 255, 255)",
-              "text": "お金・支払い"
+              "element": "dl.jizokuka-keyfacts > div.keyfact-deadline > dd",
+              "by": "section.waste-hero.jizokuka-hero",
+              "over": 11,
+              "text": "令和9年1月12日（火）〜2月12日（金）"
             }
-          ]
-        },
-        {
-          "width": 1280,
-          "expectedGutter": 50,
-          "tightEdges": [],
-          "clipped": [],
-          "lowContrast": [
-            {
-              "element": "div.timeline-bar > span.timeline-seg > b",
-              "ratio": 2.47,
-              "color": "rgb(255, 255, 255)",
-              "text": "お金・支払い"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "page": "supporters.html",
-      "widths": [
-        {
-          "width": 320,
-          "expectedGutter": 16,
-          "tightEdges": [],
-          "clipped": [],
-          "lowContrast": [
-            {
-              "element": "div.need-grid.supporter-needs > a > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "VC"
-            },
-            {
-              "element": "div.need-grid.supporter-needs > a.illustration-card.site-stagger-item > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "01"
-            }
-          ]
-        },
-        {
-          "width": 375,
-          "expectedGutter": 16,
-          "tightEdges": [],
-          "clipped": [],
-          "lowContrast": [
-            {
-              "element": "div.need-grid.supporter-needs > a.illustration-card > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "VC"
-            },
-            {
-              "element": "div.need-grid.supporter-needs > a.illustration-card.site-stagger-item > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "01"
-            }
-          ]
-        },
-        {
-          "width": 768,
-          "expectedGutter": 20,
-          "tightEdges": [],
-          "clipped": [],
-          "lowContrast": [
-            {
-              "element": "div.need-grid.supporter-needs > a > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "VC"
-            },
-            {
-              "element": "div.need-grid.supporter-needs > a.illustration-card.site-stagger-item > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "01"
-            }
-          ]
-        },
-        {
-          "width": 1280,
-          "expectedGutter": 50,
-          "tightEdges": [],
-          "clipped": [],
-          "lowContrast": [
-            {
-              "element": "div.need-grid.supporter-needs > a.illustration-card > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "VC"
-            },
-            {
-              "element": "div.need-grid.supporter-needs > a.illustration-card.site-stagger-item > span",
-              "ratio": 2.47,
-              "color": "rgb(145, 170, 164)",
-              "text": "01"
-            }
-          ]
+          ],
+          "lowContrast": []
         }
       ]
     }

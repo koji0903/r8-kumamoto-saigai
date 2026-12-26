@@ -21,7 +21,12 @@ for (const url of officialUrls) {
   assert.ok(html.includes(url), `公式URL ${url} へのリンクがありません`);
 }
 
-// 2. 重要な制度数値（上限額・期間・電話番号）の検査
+// 2. 重要な制度数値（上限額・期間・電話番号）および対象災害・地震期限の検査
+assert.ok(html.includes("令和7年8月大雨災害"), "対象災害（令和7年8月大雨災害）の明記が必要です");
+assert.ok(html.includes("令和8年熊本地震"), "令和8年熊本地震の案内が必要です");
+assert.ok(html.includes("2027年8月27日"), "令和8年熊本地震の基礎支援金期限（2027年8月27日）の表示が必要です");
+assert.ok(html.includes("2029年8月27日"), "令和8年熊本地震の加算支援金期限（2029年8月27日）の表示が必要です");
+assert.ok(html.includes('href="yatsushiro-support.html#rebuild"'), "令和8年熊本地震の八代市案内へのリンクが必要です");
 assert.ok(html.includes("300万円"), "最大支給額300万円の記載が必要です");
 assert.ok(html.includes("225万円"), "単数世帯最大支給額225万円の記載が必要です");
 assert.ok(html.includes("2027年9月9日"), "基礎支援金期限（2027年9月9日）の記載が必要です");

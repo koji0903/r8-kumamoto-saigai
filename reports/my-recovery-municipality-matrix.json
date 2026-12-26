@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-26T08:25:26.305Z",
+  "generatedAt": "2026-12-26T21:04:40.336Z",
   "municipalities": {
     "uto": {
-      "total": 16,
-      "common": 9,
+      "total": 17,
+      "common": 10,
       "dedicated": 7,
-      "openOrConsult": 15,
+      "openOrConsult": 16,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -21,6 +21,7 @@
         "uto-jizokuka-disaster",
         "uto-interest-subsidy",
         "uto-disaster-waste",
+        "common-saigai-engo-loan",
         "common-medical-care-exemption",
         "common-gienkin",
         "uto-gakudou-genmen",
@@ -29,10 +30,10 @@
       ]
     },
     "uki": {
-      "total": 13,
-      "common": 9,
+      "total": 15,
+      "common": 11,
       "dedicated": 4,
-      "openOrConsult": 12,
+      "openOrConsult": 14,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -40,11 +41,13 @@
         "common-seikatsu-saiken",
         "uki-einou-saikai",
         "uki-unesco-scholarship",
+        "common-emergency-repair",
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
         "common-general-consultation",
         "uki-public-demolition",
         "uki-expert-consultation",
+        "common-saigai-engo-loan",
         "common-medical-care-exemption",
         "common-gienkin",
         "common-water-reduction",
@@ -52,31 +55,33 @@
       ]
     },
     "hikawa": {
-      "total": 11,
-      "common": 8,
+      "total": 13,
+      "common": 10,
       "dedicated": 3,
-      "openOrConsult": 10,
+      "openOrConsult": 12,
       "closed": 1,
       "checking": 0,
       "programIds": [
         "common-risai-certificate",
         "common-seikatsu-saiken",
         "hikawa-public-demolition",
+        "common-emergency-repair",
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
         "common-general-consultation",
         "hikawa-tax-genmen",
         "hikawa-interest-subsidy",
+        "common-saigai-engo-loan",
         "common-medical-care-exemption",
         "common-gienkin",
         "common-water-reduction"
       ]
     },
     "yatsushiro": {
-      "total": 19,
-      "common": 9,
+      "total": 20,
+      "common": 10,
       "dedicated": 10,
-      "openOrConsult": 18,
+      "openOrConsult": 19,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -87,6 +92,7 @@
         "yatsushiro-temp-housing",
         "yatsushiro-volunteer",
         "yatsushiro-agri-recovery",
+        "common-emergency-repair",
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
         "common-general-consultation",
@@ -102,10 +108,10 @@
       ]
     },
     "kumamoto": {
-      "total": 13,
-      "common": 9,
+      "total": 14,
+      "common": 10,
       "dedicated": 4,
-      "openOrConsult": 12,
+      "openOrConsult": 13,
       "closed": 1,
       "checking": 0,
       "programIds": [
@@ -116,6 +122,7 @@
         "kumamoto-emergency-small-loan-special",
         "common-saishuppatsu",
         "common-general-consultation",
+        "common-saigai-engo-loan",
         "kumamoto-public-demolition",
         "common-medical-care-exemption",
         "common-gienkin",

@@ -8,9 +8,11 @@
   <title>令和8年熊本地震 支援情報総合ポータル｜生活再建・制度ナビ・公式発表｜よか隊ネット熊本</title>
   <link rel="icon" href="favicon.png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=20260817-4">
+  <link rel="stylesheet" href="styles.css?v=20261227-1">
   <link rel="stylesheet" href="design-system.css?v=20260810-1">
-  <link rel="stylesheet" href="org-site.css?v=20260924-1">
+  <link rel="stylesheet" href="org-site.css?v=20261227-1">
+  <link rel="stylesheet" href="assets/css/pages/disaster-portal.css?v=20261227-1">
+  <link rel="stylesheet" href="assets/css/pages/near-deadlines.css?v=20261227-1">
   <link rel="canonical" href="https://www.yokatainet.jp/disaster.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
@@ -57,7 +59,7 @@
       <p>JavaScript が無効なため一部の動的コンテンツを表示できません。主要な各支援ページへは以下のリンクから直接移動できます。</p>
       <div class="noscript-links" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;">
         <a href="affected.html">被災された方へ（困りごと別案内） ↗</a>
-        <a href="reconstruction.html">暮らしの再建・制度の谷間ナビ ↗</a>
+        <a href="reconstruction.html">困りごと別に一覧から探す（暮らしの再建） →</a>
         <a href="volunteer-centers.html">災害ボランティアセンター ↗</a>
         <a href="meetings.html">火の国会議 議事録 ↗</a>
         <a href="municipalities.html">自治体別情報 ↗</a>
@@ -66,156 +68,295 @@
     </div>
   </noscript>
 
-  <!-- 1. ポータルヒーロー & 目的別クイックジャンプ -->
-  <section class="portal-hero" id="top">
-    <div class="wrapper" style="width:min(calc(100% - (var(--site-gutter,20px) * 2)),var(--org-content,1180px));margin:0 auto;">
-      <div class="portal-status-bar">
-        <span class="portal-phase-badge">支援フェーズ：第4期（仮設住宅入居開始・公費解体受付・生活再建移行期）</span>
-        <span class="portal-day-counter">発災57日目（2026年7月28日 16:27 発生）</span>
-      </div>
-
-      <div class="portal-hero-main">
-        <div class="portal-hero-copy">
-          <p class="eyebrow">KUMAMOTO EARTHQUAKE SUPPORT PORTAL</p>
-          <h1>令和8年熊本地震 支援情報ポータル</h1>
-          <p class="lead">被災された方の「暮らしの再建」と、支援者の「現場活動・連携」をつなぐ総合案内。住まい・お金・手続きの相談窓口から、自治体別ガイド、火の国会議議事録、最新推移データまでを一元的に整理しています。</p>
-        </div>
-
-        <aside class="latest-panel" aria-labelledby="latest-title">
-          <p>火の国会議 最新報告</p>
-          <h2 id="latest-title">最新の状況・重要なお知らせ</h2>
-          <time id="latest-time"></time>
-          <dl id="latest-stats"></dl>
-          <p class="source-note">会議資料に記載された各時点の数値です。<a id="latestPdf" href="meetings.html">最新の議事録を読む ↗</a></p>
-        </aside>
-      </div>
-
-      <nav class="portal-quicknav" aria-label="目的別クイックジャンプ">
-        <a class="quicknav-card theme-affected" href="#affected-hub">
-          <span class="quicknav-icon" aria-hidden="true">🏠</span>
-          <div>
-            <strong>被災された方へ</strong>
-            <small>住まい・資金・手続き・片付け</small>
-          </div>
-          <b aria-hidden="true">↓</b>
-        </a>
-        <a class="quicknav-card theme-muni" href="#municipality-hub">
-          <span class="quicknav-icon" aria-hidden="true">🗺️</span>
-          <div>
-            <strong>自治体別ガイド</strong>
-            <small>宇土・宇城・氷川・八代・熊本等</small>
-          </div>
-          <b aria-hidden="true">↓</b>
-        </a>
-        <a class="quicknav-card theme-supporter" href="#supporter-hub">
-          <span class="quicknav-icon" aria-hidden="true">🤝</span>
-          <div>
-            <strong>支援者・行政へ</strong>
-            <small>議事録・災害VC・対応の流れ</small>
-          </div>
-          <b aria-hidden="true">↓</b>
-        </a>
-        <a class="quicknav-card theme-data" href="#situation-hub">
-          <span class="quicknav-icon" aria-hidden="true">📊</span>
-          <div>
-            <strong>推移・データ</strong>
-            <small>推移グラフ・被害集計・タイムライン</small>
-          </div>
-          <b aria-hidden="true">↓</b>
-        </a>
-      </nav>
+  <!-- 1. 入口（被災された方の案内を先に） -->
+  <section class="disaster-portal" id="top" aria-labelledby="disaster-portal-title">
+    <div class="disaster-portal-heading">
+      <h1 id="disaster-portal-title">令和8年熊本地震 <em>支援情報ポータル</em></h1>
+      <p class="portal-day-counter" id="portalDayCounter" data-disaster-date="2026-07-28">2026年7月28日 16:27 発生</p>
+      <p>被災された方とご家族が、住まい・お金・手続きの案内へ進むための入口です。</p>
     </div>
+    <div class="disaster-portal-first">
+      <a class="portal-main-action" href="my-recovery.html"><b>質問に答えて探す</b><span>わたしの生活再建ナビ →</span></a>
+      <a class="portal-shelter" href="shelters.html"><b>いま避難先が必要な方へ</b><span>開いている避難所を見る →</span></a>
+    </div>
+    <nav class="disaster-service-grid is-primary" aria-label="被災された方の主な案内">
+      <a href="#home-help"><b>住まい</b><small>修理・解体・仮設住宅</small></a>
+      <a href="#money-help"><b>お金・減免</b><small>支援金・貸付・税や保険料</small></a>
+      <a href="#document-help"><b>り災証明・手続き</b><small>市町村ごとの受付と書類</small></a>
+      <a href="#near-deadlines"><b>期限が近い手続き</b><small>近い順に5件</small></a>
+    </nav>
+    <p class="portal-list-link"><a href="reconstruction.html">困りごと別に一覧から探す（暮らしの再建） →</a></p>
+    <nav class="disaster-service-grid" aria-label="令和8年熊本地震の情報メニュー">
+      <a href="shelters.html"><b>避難所</b><small>開設中の避難所を確認</small></a>
+      <a href="municipalities.html"><b>自治体別情報</b><small>市町村ごとの被害・支援</small></a>
+      <a href="municipalities.html?tab=updates"><b>市町村の公式発信</b><small>自治体発表を時系列で確認</small></a>
+      <a href="timeline.html"><b>日ごとの動き</b><small>被災地の状況と支援経過</small></a>
+      <a href="meetings.html"><b>火の国会議 議事録</b><small>現場報告と原資料</small></a>
+      <a href="official.html"><b>国・県の公式情報</b><small>公的機関の一次情報</small></a>
+      <a href="volunteer-centers.html"><b>ボランティア</b><small>災害VCの募集・活動状況</small></a>
+      <a href="supporters.html"><b>支援する方へ</b><small>現場ニーズと支援情報</small></a>
+    </nav>
   </section>
 
-  <!-- 緊急・重要告知バナー -->
-  <section class="portal-urgent-banner" aria-label="急ぎの確認事項・重要なお知らせ">
-    <div class="urgent-banner-head">
-      <span class="urgent-banner-badge">重要</span>
-      <h2>いま動いている主要な支援制度・手続き</h2>
-    </div>
-    <div class="urgent-banner-grid">
-      <a class="urgent-item-link" href="uto-repair.html">
-        <span>住宅応急修理・緊急修理</span>
-        <strong>全市町村で10/27まで延長（熊本市除く）</strong>
-      </a>
-      <a class="urgent-item-link" href="temporary-housing.html">
-        <span>建設型応急仮設住宅</span>
-        <strong>7市町700戸整備・入居開始が進行</strong>
-      </a>
-      <a class="urgent-item-link" href="hikawa-demolition.html">
-        <span>公費解体・自費解体</span>
-        <strong>各市町で受付順次開始・部分解体基準</strong>
-      </a>
-      <a class="urgent-item-link" href="yatsushiro-rebuild.html">
-        <span>生活再建支援金・貸付</span>
-        <strong>最大300万円支援金・災害援護資金</strong>
-      </a>
-    </div>
-  </section>
-
-  <!-- 2. 災害の現在地・最新ハイライト -->
-  <section class="disaster-highlights-section" aria-labelledby="highlightsTitle">
-    <div class="highlights-heading">
-      <p class="kicker">OVERVIEW HIGHLIGHTS</p>
-      <h2 id="highlightsTitle">災害・支援の現在地サマリー</h2>
-      <p>発災後の全県的な被害・復旧概況と、現場支援の重点フェーズです。</p>
-    </div>
-    <div class="highlights-grid">
-      <div class="highlight-card">
-        <div class="highlight-card-header"><span class="highlight-icon" aria-hidden="true">🏠</span><h3>避難・避難所</h3></div>
-        <p class="highlight-main">避難者1,626人に縮小</p>
-        <p class="highlight-sub">指定避難所の集約・ホテル避難（1,444人）・仮設住宅への移行が進行中</p>
-      </div>
-      <div class="highlight-card">
-        <div class="highlight-card-header"><span class="highlight-icon" aria-hidden="true">🏗️</span><h3>住まい・仮設住宅</h3></div>
-        <p class="highlight-main">建設型仮設 7市町700戸</p>
-        <p class="highlight-sub">熊本市・宇城市当尾で入居開始。氷川町で自宅敷地内設置着工・2階建て仮設も</p>
-      </div>
-      <div class="highlight-card">
-        <div class="highlight-card-header"><span class="highlight-icon" aria-hidden="true">📝</span><h3>罹災証明・生活再建</h3></div>
-        <p class="highlight-main">罹災証明交付 5.4万件</p>
-        <p class="highlight-sub">交付率71.9%。公費解体受付が順次拡大、生活再建支援金・特例貸付の申請受付中</p>
-      </div>
-      <div class="highlight-card">
-        <div class="highlight-card-header"><span class="highlight-icon" aria-hidden="true">🤝</span><h3>災害ボランティア</h3></div>
-        <p class="highlight-main">7市町で活動中</p>
-        <p class="highlight-sub">美里・御船が閉所。熊本市は週末型、益城・甲佐は随時型。地域支え合いセンターへ移行</p>
-      </div>
-    </div>
-  </section>
+  <!-- 2. 期限が近い手続き（public-data/recovery/deadlines.json から生成） -->
+  <!-- NEAR_DEADLINES_START municipality="all" -->
+      <section class="near-deadlines" id="near-deadlines" aria-labelledby="near-deadlines-title">
+        <h2 id="near-deadlines-title">期限が近い手続き</h2>
+        <p>申請の締切、書類の提出、工事の完了など、種類の違う期限が並んでいます。<b>すべての期限ではありません。</b>ここにない制度は、市町の窓口へご確認ください。</p>
+        <ol class="near-deadline-list">
+          <li class="near-deadline" data-near-due="2026-12-28" data-near-time="16:00">
+            <p class="near-deadline-date"><b>2026年12月28日（月） 16:00</b><span class="near-deadline-type">窓口受付期限</span></p>
+            <p><a href="https://www.city.kumamoto.jp/kiji00372110/index.html" target="_blank" rel="noopener">熊本市 生活必需品の支給 窓口申込最終日（年末年始休庁前） ↗</a></p>
+            <p class="near-deadline-note">熊本市・12月26日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2026-12-28">
+            <p class="near-deadline-date"><b>2026年12月28日（月）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.uto.lg.jp/article/view/1307/16892.html" target="_blank" rel="noopener">宇土市 自費解体の費用償還 申請期限（11月27日までの契約が対象） ↗</a></p>
+            <p class="near-deadline-note">宇土市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2026-12-28">
+            <p class="near-deadline-date"><b>2026年12月28日（月）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="yatsushiro-support.html#deadlines">八代市 農業用機械・施設等復旧支援 要望調査期限 →</a></p>
+            <p class="near-deadline-note">八代市・12月25日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2026-12-28">
+            <p class="near-deadline-date"><b>2026年12月28日（月）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="yatsushiro-support.html#waste">八代市 災害ごみの一般搬入期限（水処理センター西側・鏡支所） →</a></p>
+            <p class="near-deadline-note">八代市・12月25日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2026-12-31">
+            <p class="near-deadline-date"><b>2026年12月31日（木）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.kumamoto.jp/kiji00372110/index.html" target="_blank" rel="noopener">熊本市 被服・寝具その他生活必需品の支給 申込最終締切（電子申請含む） ↗</a></p>
+            <p class="near-deadline-note">熊本市・12月26日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-01-08">
+            <p class="near-deadline-date"><b>2027年1月8日（金）</b><span class="near-deadline-type">郵送必着</span></p>
+            <p><a href="temporary-housing.html#uto-application-4">宇土市 建設型応急住宅 第4回募集（必着） →</a></p>
+            <p class="near-deadline-note">宇土市・12月25日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-01-08">
+            <p class="near-deadline-date"><b>2027年1月8日（金）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_needs_kigen.html" target="_blank" rel="noopener">八代市 災害ボランティア新規支援依頼の受付期限 ↗</a></p>
+            <p class="near-deadline-note">八代市・12月25日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-01-29" data-near-time="17:00">
+            <p class="near-deadline-date"><b>2027年1月29日（金） 17:00</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2634814" target="_blank" rel="noopener">宇城市 営農再開支援事業（ハード事業）第4回締切 ↗</a></p>
+            <p class="near-deadline-note">宇城市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-01-29" data-near-time="16:00">
+            <p class="near-deadline-date"><b>2027年1月29日（金） 16:00</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2515854" target="_blank" rel="noopener">宇城市 り災証明書・被災証明書 窓口の新規受付（16時まで） ↗</a></p>
+            <p class="near-deadline-note">宇城市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-01-29">
+            <p class="near-deadline-date"><b>2027年1月29日（金）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.uki.kumamoto.jp/kurashi/sonota_kurashi/2667188" target="_blank" rel="noopener">宇城市掲載 災害子ども教育支援事業（給付型奨学金）申請期限 ↗</a></p>
+            <p class="near-deadline-note">宇城市・12月25日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-01-29">
+            <p class="near-deadline-date"><b>2027年1月29日（金）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.uto.lg.jp/article/view/1089/16751.html" target="_blank" rel="noopener">宇土市 災害援護資金 申請期限 ↗</a></p>
+            <p class="near-deadline-note">宇土市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-01-29" data-near-time="16:00">
+            <p class="near-deadline-date"><b>2027年1月29日（金） 16:00</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.yatsushiro.lg.jp/kiji00326836/index.html" target="_blank" rel="noopener">八代市 り災証明書 窓口新規申請期限（16時まで） ↗</a></p>
+            <p class="near-deadline-note">八代市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-01-31" data-near-time="16:00">
+            <p class="near-deadline-date"><b>2027年1月31日（日） 16:00</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.yatsushiro.lg.jp/kiji00326836/index.html" target="_blank" rel="noopener">八代市 り災証明書 オンライン申請期限（16時まで） ↗</a></p>
+            <p class="near-deadline-note">八代市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-01">
+            <p class="near-deadline-date"><b>2027年2月1日（月）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.town.hikawa.kumamoto.jp/kiji0036833/index.html" target="_blank" rel="noopener">氷川町 災害援護資金 申請期限（延長後） ↗</a></p>
+            <p class="near-deadline-note">氷川町・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-01">
+            <p class="near-deadline-date"><b>2027年2月1日（月）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/bosai/2520292" target="_blank" rel="noopener">宇城市 災害援護資金 申請期限（延長後） ↗</a></p>
+            <p class="near-deadline-note">宇城市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-01">
+            <p class="near-deadline-date"><b>2027年2月1日（月）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="yatsushiro-loan.html">八代市 災害援護資金 申請期限（延長後） →</a></p>
+            <p class="near-deadline-note">八代市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-05">
+            <p class="near-deadline-date"><b>2027年2月5日（金）</b><span class="near-deadline-type">事前相談期限</span></p>
+            <p><a href="uto-jizokuka.html">持続化補助金＜災害支援枠＞第3次公募 支援機関確認書の発行依頼期限 →</a></p>
+            <p class="near-deadline-note">宇土市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-12" data-near-time="17:00">
+            <p class="near-deadline-date"><b>2027年2月12日（金） 17:00</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="uto-jizokuka.html">持続化補助金＜災害支援枠＞第3次公募 申請期限（1月12日受付開始） →</a></p>
+            <p class="near-deadline-note">宇土市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-26" data-near-time="17:00">
+            <p class="near-deadline-date"><b>2027年2月26日（金） 17:00</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.uki.kumamoto.jp/jigyosha/sangyo/nogyo/2634814" target="_blank" rel="noopener">宇城市 営農再開支援事業（ハード事業）第5回締切 ↗</a></p>
+            <p class="near-deadline-note">宇城市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-26">
+            <p class="near-deadline-date"><b>2027年2月26日（金）</b><span class="near-deadline-type">郵送必着</span></p>
+            <p><a href="uto-interest-subsidy.html">宇土市 中小企業等利子補給金 初年度分申請（必着） →</a></p>
+            <p class="near-deadline-note">宇土市・12月25日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-26">
+            <p class="near-deadline-date"><b>2027年2月26日（金）</b><span class="near-deadline-type">不足書類提出期限</span></p>
+            <p><a href="https://www.city.uto.lg.jp/article/view/1307/16892.html" target="_blank" rel="noopener">宇土市 自費解体の費用償還 不足書類の提出期限（申請済みの方） ↗</a></p>
+            <p class="near-deadline-note">宇土市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-26">
+            <p class="near-deadline-date"><b>2027年2月26日（金）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.yatsushiro.lg.jp/kiji00327090/index.html" target="_blank" rel="noopener">八代市 農業用機械・施設等復旧支援事業 申請期限（延長後） ↗</a></p>
+            <p class="near-deadline-note">八代市・12月25日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-28">
+            <p class="near-deadline-date"><b>2027年2月28日（日）</b><span class="near-deadline-type">対象期間終了</span></p>
+            <p><a href="https://www.mhlw.go.jp/stf/newpage_75379.html" target="_blank" rel="noopener">医療・介護窓口負担免除の対象期間（重点5市町とも2月末診療・利用分まで） ↗</a></p>
+            <p class="near-deadline-note">県内共通・12月26日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-02-28">
+            <p class="near-deadline-date"><b>2027年2月28日（日）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.uto.lg.jp/article/view/1307/17596.html" target="_blank" rel="noopener">宇土市 放課後児童（学童）クラブ利用料減免 申請期限（令和9年2月末） ↗</a></p>
+            <p class="near-deadline-note">宇土市・12月26日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-03-31">
+            <p class="near-deadline-date"><b>2027年3月31日（水）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.town.hikawa.kumamoto.jp/kiji0036794/index.html" target="_blank" rel="noopener">氷川町 公費解体・自費解体の費用償還 申請期限（延長後） ↗</a></p>
+            <p class="near-deadline-note">氷川町・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-03-31">
+            <p class="near-deadline-date"><b>2027年3月31日（水）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="hikawa-genmen.html">氷川町 町税・国保・介護保険料の減免 受付期間 →</a></p>
+            <p class="near-deadline-note">氷川町・12月25日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-03-31">
+            <p class="near-deadline-date"><b>2027年3月31日（水）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.kumamoto.jp/kiji00374271/index.html" target="_blank" rel="noopener">熊本市 くらし再建包括支援金 申請期限 ↗</a></p>
+            <p class="near-deadline-note">熊本市・12月25日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-03-31">
+            <p class="near-deadline-date"><b>2027年3月31日（水）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.kumamoto.jp/kiji00372403/index.html" target="_blank" rel="noopener">熊本市 公費解体 新規申請期限（事前予約制） ↗</a></p>
+            <p class="near-deadline-note">熊本市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-03-31">
+            <p class="near-deadline-date"><b>2027年3月31日（水）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.kumamoto.jp/kiji0032451/index.html" target="_blank" rel="noopener">熊本市 り災証明書（住家）申請期限（窓口は16時まで・電子申請は停止中） ↗</a></p>
+            <p class="near-deadline-note">熊本市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-03-31">
+            <p class="near-deadline-date"><b>2027年3月31日（水）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.kumamoto.jp/kiji00372403/index.html" target="_blank" rel="noopener">熊本市 自費解体費用償還 申請・必要書類提出期限 ↗</a></p>
+            <p class="near-deadline-note">熊本市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-03-31">
+            <p class="near-deadline-date"><b>2027年3月31日（水）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="uki-demolition.html">宇城市 公費解体・自費解体費用償還 申請期限 →</a></p>
+            <p class="near-deadline-note">宇城市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-03-31">
+            <p class="near-deadline-date"><b>2027年3月31日（水）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="uto-demolition.html">宇土市 公費解体 申請期限（延長後） →</a></p>
+            <p class="near-deadline-note">宇土市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-03-31" data-near-time="16:00">
+            <p class="near-deadline-date"><b>2027年3月31日（水） 16:00</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.yatsushiro.lg.jp/kiji00326836/index.html" target="_blank" rel="noopener">八代市 被災証明書 新規申請期限（16時まで） ↗</a></p>
+            <p class="near-deadline-note">八代市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-05-31">
+            <p class="near-deadline-date"><b>2027年5月31日（月）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.kumamoto.jp/kiji00372481/index.html" target="_blank" rel="noopener">熊本市 災害援護資金 申込期限（延長後） ↗</a></p>
+            <p class="near-deadline-note">熊本市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-05-31">
+            <p class="near-deadline-date"><b>2027年5月31日（月）</b><span class="near-deadline-type">不足書類提出期限</span></p>
+            <p><a href="https://www.city.kumamoto.jp/kiji00372403/index.html" target="_blank" rel="noopener">熊本市 公費解体 不足書類提出期限（既申請者向け） ↗</a></p>
+            <p class="near-deadline-note">熊本市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-06-30">
+            <p class="near-deadline-date"><b>2027年6月30日（水）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html" target="_blank" rel="noopener">八代市 公費解体 申請期限（12月25日に延長） ↗</a></p>
+            <p class="near-deadline-note">八代市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-08-27">
+            <p class="near-deadline-date"><b>2027年8月27日（金）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.pref.kumamoto.jp/soshiki/27/276299.html" target="_blank" rel="noopener">被災者生活再建支援金（基礎支援金）の申請期限 ↗</a></p>
+            <p class="near-deadline-note">県内共通・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2027-09-30">
+            <p class="near-deadline-date"><b>2027年9月30日（木）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.city.yatsushiro.lg.jp/kiji00327083/index.html" target="_blank" rel="noopener">八代市 自費解体費用償還 申請期限（12月25日に延長） ↗</a></p>
+            <p class="near-deadline-note">八代市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2028-01-27">
+            <p class="near-deadline-date"><b>2028年1月27日（木）</b><span class="near-deadline-type">工事完了期限</span></p>
+            <p><a href="https://www.town.hikawa.kumamoto.jp/kiji0036771/index.html" target="_blank" rel="noopener">氷川町 住宅の応急修理 工事完了期限（完了報告を含む） ↗</a></p>
+            <p class="near-deadline-note">氷川町・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2028-01-27">
+            <p class="near-deadline-date"><b>2028年1月27日（木）</b><span class="near-deadline-type">工事完了期限</span></p>
+            <p><a href="https://www.city.kumamoto.jp/kiji00372104/index.html" target="_blank" rel="noopener">熊本市 住宅の応急修理 工事完了期限（完了報告を含む） ↗</a></p>
+            <p class="near-deadline-note">熊本市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2028-01-27">
+            <p class="near-deadline-date"><b>2028年1月27日（木）</b><span class="near-deadline-type">工事完了期限</span></p>
+            <p><a href="uto-repair.html">宇土市 住宅の応急修理 工事完了期限（延長後） →</a></p>
+            <p class="near-deadline-note">宇土市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2028-01-27">
+            <p class="near-deadline-date"><b>2028年1月27日（木）</b><span class="near-deadline-type">工事完了期限</span></p>
+            <p><a href="https://www.city.yatsushiro.lg.jp/kiji00326747/index.html" target="_blank" rel="noopener">八代市 住宅の応急修理 工事完了期限（延長後） ↗</a></p>
+            <p class="near-deadline-note">八代市・12月27日に確認</p>
+          </li>
+          <li class="near-deadline" data-near-due="2029-08-27">
+            <p class="near-deadline-date"><b>2029年8月27日（月）</b><span class="near-deadline-type">申請期限</span></p>
+            <p><a href="https://www.pref.kumamoto.jp/soshiki/27/276299.html" target="_blank" rel="noopener">被災者生活再建支援金（加算支援金）の申請期限 ↗</a></p>
+            <p class="near-deadline-note">県内共通・12月27日に確認</p>
+          </li>
+        </ol>
+        <p class="near-deadlines-empty" hidden>この一覧に、これから来る期限はありません。市町の窓口へご確認ください。</p>
+        <p class="near-deadlines-more"><a href="my-recovery.html">質問に答えて、使える支援と期限を探す →</a></p>
+      </section>
+      <!-- NEAR_DEADLINES_END -->
 
   <!-- 3. 【被災された方へ】暮らしの再建・支援ナビゲーション -->
   <section class="portal-hub-section affected-hub" id="affected-hub" aria-labelledby="affectedHubTitle">
     <div class="portal-hub-head">
       <p class="kicker">FOR AFFECTED PEOPLE</p>
-      <h2 id="affectedHubTitle">【被災された方へ】暮らしの再建・支援ナビ</h2>
-      <p>いま直面している困りごとや生活再建のステージから、制度や支援窓口を直接探せます。当サイトが独自に作成した制度特化ガイドやシミュレーターを活用してください。</p>
+      <h2 id="affectedHubTitle">住まい・お金・手続きの案内</h2>
+      <p>困りごとから、制度の案内と相談先を探せます。受付状況と期限は市町村ごとに違います。</p>
     </div>
 
     <div class="affected-cat-grid">
       <!-- ① 住まい -->
-      <article class="affected-cat-card">
+      <article class="affected-cat-card" id="home-help">
         <div class="cat-card-header">
           <span class="cat-icon" aria-hidden="true">🏡</span>
           <h3>住まい・家の復旧・再建</h3>
         </div>
         <ul class="cat-links">
           <li>
-            <a href="uto-repair.html">
-              <b>住宅の応急修理・緊急修理ガイド →</b>
-              <small>上限75.7万円の公費修理・緊急修理（10/27まで延長）の手続きと必要書類</small>
+            <a href="priority-support-summary.html#card-repair">
+              <b>住宅の応急修理ガイド（市町村別比較） →</b>
+              <small>上限75.7万円（準半壊36.7万円）の公費修理。市町村ごとの完了期限・相談先を確認</small>
             </a>
           </li>
           <li>
-            <a href="hikawa-demolition.html">
+            <a href="demolition.html">
               <b>公費解体・自費解体費用助成ガイド →</b>
-              <small>半壊特例、部分解体（登記・構造別棟ルール）、残置物配慮の通達と手順</small>
+              <small>市町村ごとの申請期限、半壊特例、部分解体ルールと必要書類</small>
             </a>
           </li>
           <li>
             <a href="temporary-housing.html">
               <b>応急仮設住宅（建設型・みなし仮設） →</b>
-              <small>7市町700戸の入居要件、民間賃貸（みなし仮設）、自宅敷地内設置の仕組み</small>
+              <small>市町村ごとの建設型仮設住宅の募集状況、民間賃貸（みなし仮設）の条件</small>
             </a>
           </li>
           <li>
@@ -228,22 +369,22 @@
       </article>
 
       <!-- ② お金・生活資金 -->
-      <article class="affected-cat-card">
+      <article class="affected-cat-card" id="money-help">
         <div class="cat-card-header">
           <span class="cat-icon" aria-hidden="true">💴</span>
           <h3>生活資金・お金の支援</h3>
         </div>
         <ul class="cat-links">
           <li>
-            <a href="yatsushiro-rebuild.html">
-              <b>被災者生活再建支援金 完全ガイド →</b>
-              <small>基礎支援金（最大100万円）＋加算支援金（最大200万円）の支給要件と申請窓口</small>
+            <a href="priority-support-summary.html#card-rebuild">
+              <b>被災者生活再建支援金（市町村別案内） →</b>
+              <small>基礎支援金（最大100万円・2027年8月27日まで）＋加算支援金（最大200万円・2029年8月27日まで）</small>
             </a>
           </li>
           <li>
-            <a href="yatsushiro-loan.html">
-              <b>災害援護資金貸付（特例貸付は受付終了） →</b>
-              <small>無利子・低利の公的融資（最大350万円）。※緊急小口資金の災害特例貸付は2026年10月30日で受付終了</small>
+            <a href="priority-support-summary.html#card-disaster-loan">
+              <b>災害援護資金の貸付（市町村別の期限） →</b>
+              <small>返済が必要な公的貸付（最大350万円・所得の要件あり）。※緊急小口資金の災害特例貸付は2026年10月30日で受付終了</small>
             </a>
           </li>
           <li>
@@ -254,15 +395,15 @@
           </li>
           <li>
             <a href="reconstruction.html">
-              <b>制度の谷間シミュレーター →</b>
-              <small>住まい・家族構成・被害状況を選んで利用できる全制度を一括判定</small>
+              <b>困りごとから、使える可能性のある制度を探す →</b>
+              <small>住まい・お金・仕事など、困りごと別に制度と相談先を見られます（対象かどうかは窓口で確認）</small>
             </a>
           </li>
         </ul>
       </article>
 
       <!-- ③ 手続き・証明書 -->
-      <article class="affected-cat-card">
+      <article class="affected-cat-card" id="document-help">
         <div class="cat-card-header">
           <span class="cat-icon" aria-hidden="true">📄</span>
           <h3>手続き・り災証明書</h3>
@@ -350,8 +491,8 @@
         <ul class="cat-links">
           <li>
             <a href="kumamoto-saishuppatsu.html">
-              <b>くまもと事業者再出発支援補助金（最大3億〜15億円） →</b>
-              <small>熊本県公式・被災事業者の施設・設備復旧を強力支援（補助率3/4・多重被災10/10）</small>
+              <b>くまもと事業者再出発支援補助金 →</b>
+              <small>被災した事業者の施設・設備・車両の復旧費を補助する熊本県の制度</small>
             </a>
           </li>
           <li>
@@ -396,7 +537,7 @@
         <p style="margin:0 0 16px;font-size:13.5px;color:#173d36;line-height:1.7;">どこに相談すればよいか分からない方、複数の困りごとを抱えている方向けの総合案内です。</p>
         <div style="display:flex;flex-direction:column;gap:10px;margin-top:auto;">
           <a class="hub-action-btn teal" href="affected.html" style="justify-content:center;">被災された方向け困りごと一覧 →</a>
-          <a class="hub-action-btn outline" href="reconstruction.html" style="justify-content:center;background:#fff;">暮らしの再建ポータルを開く →</a>
+          <a class="hub-action-btn outline" href="reconstruction.html" style="justify-content:center;background:#fff;">困りごと別に一覧から探す（暮らしの再建） →</a>
         </div>
       </article>
     </div>
@@ -431,7 +572,7 @@
           <h3 class="muni-name">宇城市</h3>
           <span class="muni-badge">主要57制度・マップ全20拠点</span>
         </div>
-        <p>高校生医療費無償化や創業支援などの平時制度と、熊本地震特別支援（当尾仮設・緊急修理延長等）を収録。支所・美術館・図書館・包括・避難拠点などの公的施設マップも掲載。</p>
+        <p>高校生医療費無償化や創業支援などの平時制度と、熊本地震特別支援（仮設住宅・解体・利子補給など）を収録。支所・美術館・図書館・包括・避難拠点などの公的施設マップも掲載。</p>
         <div class="muni-btn-group">
           <a class="muni-btn primary" href="uki-living-support.html">暮らしの支援・補助金 総合ガイド →</a>
           <a class="muni-btn sub" href="uki-public-services.html">公的施設・市民サービス マップ＆総合ガイド →</a>
@@ -463,7 +604,7 @@
         <div class="muni-btn-group">
           <a class="muni-btn primary" href="yatsushiro-living-support.html">暮らしの支援・補助金 総合ガイド →</a>
           <a class="muni-btn sub" href="yatsushiro-public-services.html">公的施設・市民サービス マップ＆総合ガイド →</a>
-          <a class="muni-btn sub" href="yatsushiro-rebuild.html">八代市 生活再建支援金ガイド →</a>
+          <a class="muni-btn sub" href="yatsushiro-support.html#rebuild">八代市 被災者応援ガイド（令和8年熊本地震） →</a>
           <a class="muni-btn sub" href="yatsushiro-loan.html">八代市 災害援護資金貸付ガイド →</a>
         </div>
       </article>
@@ -474,7 +615,7 @@
           <h3 class="muni-name">熊本市</h3>
           <span class="muni-badge">主要106制度・区役所窓口</span>
         </div>
-        <p>耐震改修・空き家除却、こども医療費高校生まで、おでかけICカードなど平時制度と、仮設住宅（50戸入居開始）・公費解体等の特別支援を網羅。</p>
+        <p>耐震改修・空き家除却、こども医療費高校生まで、おでかけICカードなど平時制度と、り災証明・公費解体などの熊本地震の支援を掲載。</p>
         <div class="muni-btn-group">
           <a class="muni-btn primary" href="kumamoto-living-support.html">暮らしの支援・補助金 総合ガイド →</a>
         </div>
@@ -501,94 +642,15 @@
     </div>
   </section>
 
-  <!-- 5. 【支援者・行政・専門職へ】支援の動きと全体像 -->
+  <!-- 5. 支援者・行政向けは supporters.html へ -->
   <section class="portal-hub-section supporter-hub" id="supporter-hub" aria-labelledby="supporterHubTitle">
     <div class="portal-hub-head">
-      <p class="kicker">FOR SUPPORTERS &amp; GOVERNMENTS</p>
-      <h2 id="supporterHubTitle">【支援者・行政・専門職へ】支援の動きと全体像プラットフォーム</h2>
-      <p>支援団体（NPO・NGO）、ボランティア、社協、行政、研究機関が現場状況を立体的に把握し、効果的な連携を図るための情報ハブです。</p>
+      <h2 id="supporterHubTitle">支援する方・行政・専門職の方へ</h2>
+      <p>議事録、災害ボランティアセンター、対応の記録、災害対策本部の資料は「支援する方へ」にまとめています。</p>
     </div>
-
-    <div class="supporter-hub-grid">
-      <!-- ① 火の国会議 議事録 -->
-      <a class="supporter-hub-card" href="meetings.html">
-        <div class="supporter-card-head">
-          <span class="supporter-card-icon" aria-hidden="true">📖</span>
-          <h3>火の国会議 議事録（全38回）</h3>
-        </div>
-        <p>熊本県災害連携ネットワーク会議の構造化議事録。県の報告、災害VC状況、10分野の被災者課題を原本該当ページつきで全文検索可能。</p>
-        <b>全38回の議事録・全文検索へ →</b>
-      </a>
-
-      <!-- ② 災害ボランティアセンター -->
-      <a class="supporter-hub-card" href="volunteer-centers.html">
-        <div class="supporter-card-head">
-          <span class="supporter-card-icon" aria-hidden="true">🤝</span>
-          <h3>災害VC 稼働・活動実績</h3>
-        </div>
-        <p>11市町村社協の災害VC開設・活動実績（延べ2.7万人超）、熊本市内からのボランティアバス運行、地域支え合いセンターへの移行状況。</p>
-        <b>VC開設状況・募集一覧を見る →</b>
-      </a>
-
-      <!-- ③ 5つの対応の流れ -->
-      <a class="supporter-hub-card" href="official-response-tracks.html">
-        <div class="supporter-card-head">
-          <span class="supporter-card-icon" aria-hidden="true">📈</span>
-          <h3>5つの対応の流れ（Response Tracks）</h3>
-        </div>
-        <p>断水対応、罹災証明、VC・応急修理、災害ごみ、相談窓口の推移を、節目60件と自治体公式発信216件で体系的に整理。</p>
-        <b>対応の流れと節目を追う →</b>
-      </a>
-
-      <!-- ④ 水の復旧記録 -->
-      <a class="supporter-hub-card" href="official-water-recovery.html">
-        <div class="supporter-card-head">
-          <span class="supporter-card-icon" aria-hidden="true">🚰</span>
-          <h3>水の復旧記録と現場の実態</h3>
-        </div>
-        <p>上水道本管の応急復旧推移と、八代市約3,500件をはじめとする井戸水の濁り・受水槽・宅内配管など「統計に出ない水課題」の記録。</p>
-        <b>水の復旧記録を見る →</b>
-      </a>
-
-      <!-- ⑤ 災害対策本部会議資料アーカイブ -->
-      <div class="supporter-hub-card" style="cursor:default;">
-        <div class="supporter-card-head">
-          <span class="supporter-card-icon" aria-hidden="true">🏛️</span>
-          <h3>市の災害対策本部会議資料</h3>
-        </div>
-        <p>市が開く災害対策本部会議の公式発表資料原本アーカイブ。被害状況、避難者数、住家被害認定の推移を原資料から確認できます。</p>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;">
-          <a class="hub-action-btn outline" href="hq-kumamoto.html" style="padding:4px 10px;font-size:12px;">熊本市本部資料 →</a>
-          <a class="hub-action-btn outline" href="hq-yatsushiro.html" style="padding:4px 10px;font-size:12px;">八代市本部資料 →</a>
-          <a class="hub-action-btn outline" href="hq-uto.html" style="padding:4px 10px;font-size:12px;">宇土市本部資料 →</a>
-        </div>
-      </div>
-
-      <!-- ⑥ 助成金・支援者向け情報 -->
-      <a class="supporter-hub-card" href="meetings.html#sec-other">
-        <div class="supporter-card-head">
-          <span class="supporter-card-icon" aria-hidden="true">🎁</span>
-          <h3>助成金・支援プロジェクト</h3>
-        </div>
-        <p>日本郵便年賀寄付金、ウェスレー財団、ボラGO交通費補助、スポーツ安全協会大学ボランティア助成など支援団体向け助成・公募情報。</p>
-        <b>支援団体向け助成情報を確認 →</b>
-      </a>
-
-      <!-- ⑦ 災害法制・支援のしくみ早わかりガイド -->
-      <a class="supporter-hub-card" href="disaster-laws.html" style="border-left:4px solid #0d9488;">
-        <div class="supporter-card-head">
-          <span class="supporter-card-icon" aria-hidden="true">⚖️</span>
-          <h3>災害関連法と支援のしくみ早わかりガイド</h3>
-        </div>
-        <p>災害救助法・生活再建支援法・激甚災害法・災対法を図解解説。国庫負担率、現物と現金の違い、災害VC運営費公費補助の仕組みを網羅。</p>
-        <b style="color:#0d9488;">法律と支援のしくみを見る →</b>
-      </a>
-    </div>
-
     <div class="hub-bottom-actions supporter-needs">
-      <a class="hub-action-btn amber" href="supporters.html">支援者・支援団体向け総合案内を開く →</a>
+      <a class="hub-action-btn amber" href="supporters.html#records">支援する方への案内と記録を見る →</a>
       <a class="hub-action-btn outline" href="join.html#donation">よか隊ネット熊本への寄付で支援 →</a>
-      <a class="hub-action-btn outline" href="volunteer-centers.html">各地の災害ボランティアセンター情報 →</a>
     </div>
   </section>
 
@@ -597,7 +659,7 @@
     <div class="situation-heading">
       <div>
         <p class="kicker">CURRENT SITUATION &amp; TIMELINE</p>
-        <h2 id="situationTitle">保存資料で見る被災地の状況と推移</h2>
+        <h2 id="situationTitle">会議資料で見る被災地の状況（過去の記録）</h2>
         <p>保存済みの火の国会議で報告された数値から、資料時点の値と発災後の推移を確認できます。数値の基になった県災害対策本部会議資料もあわせて確認できます。</p>
       </div>
       <div class="situation-asof">
@@ -654,8 +716,8 @@
     <div class="hq-section-head">
       <div>
         <p class="kicker">OFFICIAL / PREFECTURE</p>
-        <h2>県の公式集計（市町村別）</h2>
-        <p>上の数値の大元にあたる、熊本県災害対策本部会議の資料です。県の会議は1日2回開かれるため、火の国会議の報告より新しい時点になることがあり、上と数字が違って見えるのはそのためです。この資料には市町村ごとの内訳があり、<a href="municipalities.html">自治体別ページ</a>で1市町村ずつ確認できます。</p>
+        <h2>県の公式集計（市町村別・過去の時点の記録）</h2>
+        <p><b>いまの人数や戸数ではありません。右の「資料の時点」の数字です。</b>上の数値の大元にあたる、熊本県災害対策本部会議の資料です。資料の時点が違うため、上の数字とは一致しません。いま開いている避難所は<a href="shelters.html">避難所マップ</a>で確認してください。この資料には市町村ごとの内訳があり、<a href="municipalities.html">自治体別ページ</a>で1市町村ずつ確認できます。</p>
       </div>
       <div class="hq-asof">
         <span>資料の時点</span>
@@ -737,8 +799,36 @@
 <script src="data/generated/hq-latest.js"></script>
 <script src="data/generated/hq-damage-data.js"></script>
 <script src="data/generated/official-topics.js"></script>
-<script src="org-site.js?v=20261215-3"></script>
-<script src="app.js?v=20261225-2"></script>
+<script src="org-site.js?v=20261227-1"></script>
+<script src="app.js?v=20261227-1"></script>
 <script src="hq.js"></script>
+<script type="module" src="assets/js/pages/near-deadlines.mjs?v=20261227-1"></script>
+<script>
+(function () {
+  var el = document.getElementById("portalDayCounter");
+  if (!el) return;
+  var base = el.getAttribute("data-disaster-date");
+  if (!base || !/^\d{4}-\d{2}-\d{2}$/.test(base)) return;
+  try {
+    var parts = new Intl.DateTimeFormat("ja-JP", {
+      timeZone: "Asia/Tokyo",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(new Date());
+    var get = function (t) {
+      var p = parts.find(function (x) { return x.type === t; });
+      return p ? Number(p.value) : NaN;
+    };
+    var b = base.split("-").map(Number);
+    var todayUtc = Date.UTC(get("year"), get("month") - 1, get("day"));
+    var baseUtc = Date.UTC(b[0], b[1] - 1, b[2]);
+    var days = Math.floor((todayUtc - baseUtc) / 86400000) + 1;
+    if (Number.isFinite(days) && days >= 1) {
+      el.textContent = "発災" + days + "日目（2026年7月28日 16:27 発生）";
+    }
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>

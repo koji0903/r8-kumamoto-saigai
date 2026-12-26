@@ -6,7 +6,7 @@ import path from "node:path";
 import { buildPageInventory, isOfficialUrl, REPORT_PATH } from "./page-monitoring-coverage.mjs";
 
 const args = process.argv.slice(2);
-const unknown = args.filter(argument => !["--check", "--dry-run", "--json"].includes(argument));
+const unknown = args.filter(argument => !["--check", "--dry-run", "--json"].includes(argument) && !argument.startsWith("--findings="));
 if (unknown.length) {
   console.error(`不明な引数です: ${unknown.join(", ")}`);
   process.exit(2);
@@ -67,6 +67,7 @@ const links = {};
 const findings = [];
 let okCount = 0;
 let unavailableCount = 0;
+const undetermined = [];
 
 for (let index = 0; index < urls.length; index++) {
   const url = urls[index];
@@ -79,7 +80,7 @@ for (let index = 0; index < urls.length; index++) {
   const unavailableStreak = repeatableFailure ? Number(old?.unavailableStreak || 0) + 1 : 0;
   const externalRedirect = result.status >= 200 && result.status < 400 && !isOfficialUrl(result.finalUrl);
   if (!hardDead && !unavailable && !externalRedirect) okCount++;
-  if (unavailable) unavailableCount++;
+  if (unavailable) { unavailableCount++; undetermined.push(url); }
 
   links[url] = {
     pages: urlPages.get(url),
@@ -129,6 +130,19 @@ else {
     console.log(`- [${finding.status}] ${finding.reason}: ${finding.url}`);
     console.log(`  掲載ページ: ${finding.pages.join(", ")}`);
   }
+}
+
+// 検出結果を、URLごとに1件のIssueへまとめる（scripts/sync-monitor-issues.mjs が読む）
+const findingsPath = args.find(arg => arg.startsWith("--findings="))?.slice("--findings=".length);
+if (findingsPath) {
+  fs.writeFileSync(findingsPath, `${JSON.stringify([
+    // 403・429・5xxなど判定できなかったURLは、新しいIssueを作らず、開いているIssueも閉じない
+    ...undetermined.filter(url => !findings.some(finding => finding.url === url)).map(url => ({ key: `link:${url}`, state: "open", existingOnly: true })),
+    ...findings.map(finding => ({
+    key: `link:${finding.url}`, state: "open", once: true,
+    title: `【要確認】公式リンクに異常（${finding.reason}）：${finding.pages[0]}${finding.pages.length > 1 ? ` ほか${finding.pages.length - 1}ページ` : ""}`,
+    body: `- URL：${finding.url}\n- 状態：${finding.status}（${finding.reason}）\n- 掲載ページ：${finding.pages.map(page => `\`${page}\``).join("、")}\n\n現在の公式ページを探して差し替えてください。403・429・5xxはリンク切れと断定せず、ここには載せていません。検出されなくなると、次の監視でこのIssueを自動で閉じます。`
+  }))], null, 2)}\n`);
 }
 
 if (checkMode && findings.length) process.exit(1);

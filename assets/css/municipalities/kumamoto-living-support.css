@@ -31,7 +31,7 @@
 }
 .uto-sup-hero-inner .breadcrumb-nav {
   margin-bottom: 20px;
-  font-size: 0.85rem;
+  font-size: var(--text-caption);
   color: #cbd5e1;
 }
 .uto-sup-hero-inner .breadcrumb-nav a {
@@ -123,7 +123,7 @@
   display: inline-block;
   background: var(--uto-accent);
   color: #ffffff;
-  font-size: 0.8rem;
+  font-size: var(--text-caption);
   font-weight: 700;
   padding: 2px 8px;
   border-radius: 4px;
@@ -180,7 +180,7 @@
   gap: 6px;
   background: #ffffff;
   color: var(--uto-primary-dark);
-  font-size: 0.825rem;
+  font-size: var(--text-caption);
   font-weight: 700;
   padding: 5px 14px;
   border-radius: 999px;
@@ -258,7 +258,7 @@
 }
 
 .hl-point-label {
-  font-size: 0.75rem;
+  font-size: var(--text-caption);
   font-weight: 800;
   color: var(--uto-primary-dark);
   text-transform: uppercase;
@@ -272,7 +272,7 @@
   display: inline-block;
   background: var(--uto-primary);
   color: #ffffff;
-  font-size: 0.75rem;
+  font-size: var(--text-caption);
   font-weight: 700;
   padding: 3px 8px;
   border-radius: 6px;
@@ -520,7 +520,7 @@
   color: #854d0e;
 }
 .uto-badge-match {
-  font-size: 0.75rem;
+  font-size: var(--text-caption);
   font-weight: 700;
   padding: 3px 8px;
   border-radius: 4px;
@@ -712,7 +712,7 @@
   display: inline-block;
   background: var(--uto-primary);
   color: #ffffff;
-  font-size: 0.825rem;
+  font-size: var(--text-caption);
   font-weight: 700;
   padding: 4px 10px;
   border-radius: 6px;
@@ -750,7 +750,7 @@
 }
 .uto-sim-privacy-note {
   display: block;
-  font-size: 0.825rem;
+  font-size: var(--text-caption);
   color: #64748b;
   margin-top: 6px;
 }
@@ -807,7 +807,7 @@
   overflow-wrap: anywhere;
 }
 .uto-sim-preset-btn .preset-desc {
-  font-size: 0.75rem;
+  font-size: var(--text-caption);
   color: #64748b;
   line-height: 1.35;
   overflow-wrap: anywhere;
@@ -889,7 +889,7 @@
   color: #ffffff;
 }
 .uto-sim-summary-sub {
-  font-size: 0.85rem;
+  font-size: var(--text-caption);
   color: #475569;
   font-weight: 500;
 }

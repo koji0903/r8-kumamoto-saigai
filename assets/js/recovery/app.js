@@ -1,4 +1,4 @@
-import { createInitialState, loadSavedState, saveState, clearSavedState } from "./storage.js";
+import { createInitialState, loadSavedState, saveState, clearSavedState } from "./storage.js?v=20261227-1";
 import {
   buildIcsCalendar,
   getMunicipalityLabel,
@@ -6,20 +6,20 @@ import {
   buildMonthGrid,
   toJstYmd,
   deadlineAppliesToMunicipality,
-} from "./eligibility.js";
+} from "./eligibility.js?v=20261227-1";
 import {
   CHECKLIST_STATUSES,
   normalizeStatus,
   getProgressKey,
-} from "./progress.js";
-import { buildRecoveryViewModel } from "./view-model.js";
+} from "./progress.js?v=20261227-1";
+import { buildRecoveryViewModel } from "./view-model.js?v=20261227-1";
 import {
   WEEKDAYS,
   esc,
   statusBadge,
   formatDateWithWeekday,
   renderProgramCard as renderProgramCardBase,
-} from "./components.js";
+} from "./components.js?v=20261227-1";
 
 const $ = (sel) => document.querySelector(sel);
 

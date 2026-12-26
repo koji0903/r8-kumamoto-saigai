@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-26T08:43:37.112Z",
+  "generatedAt": "2026-12-26T21:47:41.043Z",
   "viewport": 375,
   "pageCount": 83,
   "unreachablePages": [],
@@ -22,10 +22,10 @@
         {
           "from": "index.html",
           "to": "priority-support-summary.html",
-          "text": "📞 電話で相談したい（市町の総合相談窓口の電話番号）",
+          "text": "電話で相談する 5市町の相談窓口",
           "hash": "#contacts",
           "hiddenInMenu": false,
-          "screensDown": 2,
+          "screensDown": 0,
           "taps": 1
         }
       ],
@@ -38,9 +38,9 @@
       "readability": [
         {
           "page": "index.html",
-          "textNodes": 71,
-          "smallText": 9,
-          "targets": 35,
+          "textNodes": 84,
+          "smallText": 0,
+          "targets": 36,
           "smallTargets": 0,
           "baseFontSize": 16
         },
@@ -67,17 +67,17 @@
       "route": [
         {
           "from": "index.html",
-          "to": "priority-support-summary.html",
-          "text": "📞 電話で相談したい（市町の総合相談窓口の電話番号）",
-          "hash": "#contacts",
+          "to": "reconstruction-search.html",
+          "text": "制度名や知りたい言葉から探す（公式情報の検索） →",
+          "hash": "",
           "hiddenInMenu": false,
           "screensDown": 2,
           "taps": 1
         },
         {
-          "from": "priority-support-summary.html",
+          "from": "reconstruction-search.html",
           "to": "uto-repair.html",
-          "text": "宇土市応急修理ガイド →",
+          "text": "住宅の応急修理ガイド",
           "hash": "",
           "hiddenInMenu": false,
           "screensDown": 3,
@@ -108,7 +108,7 @@
           "text": "仮設住宅・住まいを探したい",
           "hash": "",
           "hiddenInMenu": false,
-          "screensDown": 3,
+          "screensDown": 2,
           "taps": 1
         }
       ],
@@ -159,10 +159,10 @@
         {
           "from": "index.html",
           "to": "priority-support-summary.html",
-          "text": "📞 電話で相談したい（市町の総合相談窓口の電話番号）",
+          "text": "電話で相談する 5市町の相談窓口",
           "hash": "#contacts",
           "hiddenInMenu": false,
-          "screensDown": 2,
+          "screensDown": 0,
           "taps": 1
         },
         {
@@ -175,7 +175,7 @@
           "taps": 1
         }
       ],
-      "telCount": 35,
+      "telCount": 34,
       "telSamples": [
         "0964-27-8002（0964278002）",
         "0964-32-1798（0964321798）",
@@ -296,10 +296,10 @@
         {
           "from": "index.html",
           "to": "priority-support-summary.html",
-          "text": "📞 電話で相談したい（市町の総合相談窓口の電話番号）",
+          "text": "電話で相談する 5市町の相談窓口",
           "hash": "#contacts",
           "hiddenInMenu": false,
-          "screensDown": 2,
+          "screensDown": 0,
           "taps": 1
         }
       ],
@@ -324,10 +324,10 @@
         {
           "from": "index.html",
           "to": "municipalities.html",
-          "text": "お住まいの地域から探す 県内21市町村の支援・窓口",
+          "text": "地域から探す 県内21市町村の窓口",
           "hash": "",
           "hiddenInMenu": false,
-          "screensDown": 2,
+          "screensDown": 0,
           "taps": 1
         }
       ],
@@ -348,10 +348,10 @@
         {
           "from": "index.html",
           "to": "my-recovery.html",
-          "text": "質問に答えて支援を探す わたしの生活再建ナビ（期限・相談シート）",
+          "text": "質問に答えて探す わたしの生活再建ナビ",
           "hash": "",
           "hiddenInMenu": false,
-          "screensDown": 2,
+          "screensDown": 0,
           "taps": 1
         }
       ],

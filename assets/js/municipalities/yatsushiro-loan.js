@@ -177,7 +177,7 @@
           </div>
           <div class="result-item">
             <dt>申請期限</dt>
-            <dd style="color: #dc2626;">令和8年11月2日（月）</dd>
+            <dd style="color: #dc2626;">令和9年（2027年）2月1日（月）</dd>
           </div>
         </div>
 
