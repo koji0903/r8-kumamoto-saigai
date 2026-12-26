@@ -5,8 +5,19 @@
   const status=form.querySelector('[data-contact-status]');
   const submit=form.querySelector('button[type="submit"]');
   const category=form.querySelector('[name="category"]');
-  const requested=new URLSearchParams(location.search).get('type');
+  const messageField=form.querySelector('[name="message"]');
+  const params=new URLSearchParams(location.search);
+  const requested=params.get('type');
   if(requested&&[...category.options].some(option=>option.value===requested))category.value=requested;
+  const targetPage=params.get('page');
+  const targetTitle=params.get('title');
+  if(messageField&&!messageField.value.trim()&&(targetPage||targetTitle)){
+    const lines=[];
+    if(targetTitle)lines.push(`【対象ページ】${targetTitle.slice(0,120)}`);
+    if(targetPage)lines.push(`【URL】${targetPage.slice(0,240)}`);
+    lines.push('【ご報告内容】（リンク切れ・内容の誤り・古い情報・分かりにくい点などをご記入ください）','');
+    messageField.value=lines.join('\n');
+  }
 
   const setStatus=(message,type='')=>{
     status.textContent=message;
