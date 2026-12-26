@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 公式ページ監視の判定と、Issueのまとめ方を検査する（通信しない）
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { classifyStatus, diffKeyLines, groupReviewQueue, isDateOnlyNoise } from "./monitor-signals.mjs";
 import { marker, planIssueActions } from "./sync-monitor-issues.mjs";
 
@@ -47,5 +47,24 @@ assert.ok(!watch.includes("/article/view/1307/16406.html"), "404になった宇�
 for (const file of ["monitor-guide-official-sources", "monitor-guide-editions", "monitor-all-page-official-links", "monitor-living-support-coverage"]) {
   const workflow = readFileSync(`.github/workflows/${file}.yml`, "utf8");
   assert.ok(workflow.includes("scripts/sync-monitor-issues.mjs monitor-findings.json") && !workflow.includes("gh issue create"), `${file}.yml は対象ごとに1件のIssueへまとめてください`);
+}
+// 引用符のない1行の値に「: 」や行末の「:」があると、GitHubがWorkflow全体を読めず監視が止まる
+const unsafePlainValue = (line) => {
+  const value = line.match(/^\s*(?:- )?[\w-]+:\s+(.*)$/)?.[1]?.replace(/\s+#.*$/, "").trimEnd() ?? "";
+  return !/^["'|>[{&*]/.test(value) && /:(?:\s|$)/.test(value);
+};
+assert.ok(unsafePlainValue("        run: node a.mjs --resolve-missing=link:"));
+assert.ok(unsafePlainValue("        run: echo a: b"));
+assert.ok(!unsafePlainValue("        run: node a.mjs https://example.jp/"));
+for (const file of readdirSync(".github/workflows").filter((name) => /\.ya?ml$/.test(name))) {
+  let blockIndent = -1;
+  readFileSync(`.github/workflows/${file}`, "utf8").split("\n").forEach((line, index) => {
+    if (!line.trim()) return;
+    const indent = line.search(/\S/);
+    if (blockIndent >= 0 && indent > blockIndent) return;
+    blockIndent = /:\s*[|>][+-]?\d*\s*$/.test(line) ? indent : -1;
+    if (line.trim().startsWith("#")) return;
+    assert.ok(!unsafePlainValue(line), `${file}:${index + 1} の値はYAMLとして読めません。「run: |」で次の行に書くか引用符で囲んでください`);
+  });
 }
 console.log(`監視の判定・Issueのまとめ方 OK（確認待ち ${queue.items.length}回 → ${groups.length}資料）`);
