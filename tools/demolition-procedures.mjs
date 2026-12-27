@@ -27,7 +27,7 @@ export function renderProcedures(data, esc) {
     + ' ' + esc(p.phoneNote || '');
   function line(p) {
     const checked = p.checked ? p.checked.replaceAll('-', '/') : '確認日不明';
-    const scope = p.inheritedDate ? '（旧一覧の一括確認日）' : '';
+    const scope = p.inheritedDate ? '（市町村の案内ページを開いた日）' : '';
     const source = `<small>公式案内を確認：${checked}${scope} · <a href="${esc(p.url)}">公式案内 ↗</a></small>`;
     let value = p.abolished ? '契約期限を撤廃' : '公式窓口へ確認';
     if (p.relativeRule) {

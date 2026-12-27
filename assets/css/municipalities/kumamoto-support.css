@@ -17,3 +17,6 @@
 .organization-site .kms-source p{color:#e6f0ef}
 .kms-section-title>span{color:#4f8b83}
 .organization-site .kms-callout p{color:#d7e7e4}
+.kms-catalog-grid li .kms-apply{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-4);margin:var(--space-3) 0 var(--space-2)}
+.kms-catalog-grid li .kms-apply .ds-button{display:inline-flex;color:#fff}
+.kms-catalog-grid li .kms-apply-source{display:inline-flex;align-items:center;min-height:var(--touch-target-min);color:var(--color-brand-primary-dark);font-weight:700;text-decoration:underline}
