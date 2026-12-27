@@ -28,6 +28,8 @@ if (fix) {
   run("node", ["tools/build-risai-certificate.mjs"], "り災証明書ガイドの生成");
   run("node", ["tools/build-public-services-noscript.mjs"], "公的施設マップ noscript 静的一覧の生成");
   run("node", ["tools/build-near-deadlines.mjs"], "期限が近い手続きの生成");
+  run("node", ["tools/build-pictograms.mjs"], "ピクトグラムの生成");
+  run("node", ["tools/build-visual-guide.mjs"], "「絵で分かる」図の生成");
   run("node", ["tools/build-page-freshness.mjs"], "参照基準（資料・確認日）の生成");
   run("node", ["tools/build-seo.mjs"], "SEO・サイト内検索の生成");
 }
@@ -38,6 +40,8 @@ run("node", ["tools/build-temporary-housing.mjs", "--check"], "仮設住宅ガ�
 run("node", ["tools/build-risai-certificate.mjs", "--check"], "り災証明書ガイド生成物");
 run("node", ["tools/build-public-services-noscript.mjs", "--check"], "公的施設マップ noscript 静的一覧生成物");
 run("node", ["tools/build-near-deadlines.mjs", "--check"], "期限が近い手続き生成物");
+run("node", ["tools/build-pictograms.mjs", "--check"], "ピクトグラム生成物");
+run("node", ["tools/build-visual-guide.mjs", "--check"], "「絵で分かる」図の生成物");
 run("node", ["tools/build-page-freshness.mjs", "--check"], "参照基準（資料・確認日）");
 run("node", ["tools/build-seo.mjs", "--check"], "SEO生成物");
 run("node", ["tools/check-data.mjs"], "HTML・災害データ");

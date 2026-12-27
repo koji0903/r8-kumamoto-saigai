@@ -12,7 +12,7 @@ const rootFiles = readdirSync(".").filter(name => statSync(name).isFile());
 // 追加する場合は、本当に複数ページで共有するかを確かめてからここへ足す。
 const SHARED_ROOT_ASSETS = new Set([
   // 全ページ共通の基盤
-  "styles.css", "design-system.css", "org-site.css", "org-site.js",
+  "styles.css", "design-system.css", "org-site.css", "visual-guide.css", "org-site.js", "visual-guide.js",
   "site-search.css", "site-search.js", "app.js",
   // 生成データ（tools/fetch-municipality-updates.mjs, scripts/build-site-phase.mjs が書き出す）
   "municipality-updates.js", "site-phase.js",
