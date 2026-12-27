@@ -1,6 +1,6 @@
 # 利用シナリオ到達確認
 
-`npm run audit:scenarios` が生成（2026-12-26・画面幅 375px・トップページから）。シナリオの定義は [sources/user-scenarios.json](../sources/user-scenarios.json)。
+`npm run audit:scenarios` が生成（2026-12-27・画面幅 375px・トップページから）。シナリオの定義は [sources/user-scenarios.json](../sources/user-scenarios.json)。
 
 タップ回数は、画面に出ているリンクを1回、メニュー・タブ等を開いて押すリンクを2回として数えた最少値（スクロールは数えない）。同じ回数なら、メニュー等を開かずに進める経路を示す。
 
@@ -45,7 +45,7 @@
 ### 4. 公費解体を検討している八代市民
 
 - 目的：八代市の公費解体の対象・申請窓口を知る
-- 経路：index.html → 「八代市 公費解体・自費解体の申請期限を延長（公費 6月30日・自費 9月30日） →」（メニュー・タブ等を開いて）→ yatsushiro-demolition.html
+- 経路：index.html → 「家を解体したい・片付けたい」→ demolition.html → 「八代市の解体ガイド」→ yatsushiro-demolition.html
 - 電話リンク：2件（例：0965-37-7550（0965377550））
 - 問題なし
 
