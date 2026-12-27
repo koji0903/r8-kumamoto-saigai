@@ -104,11 +104,11 @@
       address: "宇城市松橋町大野85",
       lat: 32.654812,
       lng: 130.690823,
-      hours: "平日 8:30〜17:15（毎週木曜窓口延長 19:00まで）",
+      hours: "平日 9:00〜16:00（地震後の受付時間）",
       closed: "土曜・日曜・祝日・年末年始",
       openDays: [1, 2, 3, 4, 5],
-      openTime: "08:30",
-      closeTime: "17:15",
+      openTime: "09:00",
+      closeTime: "16:00",
       holidayRule: "closed_holidays_and_year_end",
       isFree: false,
       quickTags: ["#証明窓口", "#マイナンバー", "#無料駐車場完備", "#総合窓口"],
@@ -116,8 +116,8 @@
       parking: "あり（市役所敷地内駐車場 無料）",
       phone: "0964-32-1111",
       phoneDept: "代表窓口（各課おつなぎ）",
-      url: "https://www.city.uki.kumamoto.jp/",
-      urlLabel: "宇城市公式：庁舎・各課案内 ↗",
+      url: "https://www.city.uki.kumamoto.jp/toppage/important/2606668",
+      urlLabel: "宇城市公式：市役所窓口の再開状況 ↗",
       desc: "市民生活のあらゆる公的届出・手続き・総合相談が集約された行政中枢拠点です。",
       services: [
         "住民票・戸籍謄抄本・印鑑証明の発行、マイナンバーカード交付・暗証番号再設定",
@@ -128,7 +128,7 @@
         "被災者生活再建支援金・災害援護資金・住宅応急修理・公費解体総合窓口",
         "上下水道使用開始・休止手続き、ごみ収集・環境衛生相談"
       ],
-      note: "平日8:30〜17:15。1階総合案内、バリアフリー完備。ウイングまつばせ隣接。"
+      note: "出入りは正面玄関のみです。会計課の派出所は12:00〜13:00が休みで15:00まで。窓口ごとの受付状況は市の公式ページでご確認ください（2026年12月27日確認）。"
     },
     {
       id: "uki_ogawa_branch",
@@ -142,11 +142,11 @@
       address: "宇城市小川町小川85",
       lat: 32.593741,
       lng: 130.709321,
-      hours: "平日 8:30〜17:15",
+      hours: "平日 9:00〜16:00（地震後の受付時間）",
       closed: "土曜・日曜・祝日・年末年始",
       openDays: [1, 2, 3, 4, 5],
-      openTime: "08:30",
-      closeTime: "17:15",
+      openTime: "09:00",
+      closeTime: "16:00",
       holidayRule: "closed_holidays_and_year_end",
       isFree: false,
       quickTags: ["#証明窓口", "#小川地区", "#マイナンバー", "#福祉窓口"],
@@ -154,16 +154,15 @@
       parking: "あり（小川支所駐車場 無料）",
       phone: "0964-43-1111",
       phoneDept: "小川支所 総合窓口課",
-      url: "https://www.city.uki.kumamoto.jp/gyousei/shisetsu/shiyakusho/",
-      urlLabel: "宇城市公式：市役所・支所案内 ↗",
-      desc: "小川地区の行政サービス中核拠点。本庁舎と同じく各種証明発行や公的届出が可能です。",
+      url: "https://www.city.uki.kumamoto.jp/toppage/important/2606668",
+      urlLabel: "宇城市公式：市役所窓口の再開状況 ↗",
+      desc: "2026年12月18日に窓口を再開しました。熊本地震の支援の手続きは、本庁だけで受け付けています。",
       services: [
         "住民票・戸籍証明・印鑑証明・税証明の交付",
         "マイナンバーカード手続き・転出入受付",
-        "国保・年金・高齢者福祉・児童手当申請受付",
-        "生活再建相談・各種公的申請書類の配布・受付"
+        "国保・年金・高齢者福祉・児童手当申請受付"
       ],
-      note: "小川町中心部に位置し、駐車場も広くアクセスしやすい拠点です。"
+      note: "地震の支援の手続きは、市役所本庁へお越しください（2026年12月27日確認）。"
     },
     {
       id: "uki_shiranuhi_branch",
@@ -177,27 +176,27 @@
       address: "宇城市不知火町高良2273-1",
       lat: 32.650812,
       lng: 130.665123,
-      hours: "平日 8:30〜17:15",
-      closed: "土曜・日曜・祝日・年末年始",
+      hours: "窓口は閉鎖中（通常は平日 8:30〜17:15）",
+      closed: "地震のため窓口を閉鎖中。再開日は確認できていません",
       openDays: [1, 2, 3, 4, 5],
       openTime: "08:30",
       closeTime: "17:15",
-      holidayRule: "closed_holidays_and_year_end",
+      holidayRule: "suspended",
       isFree: false,
       quickTags: ["#証明窓口", "#不知火地区", "#福祉相談", "#図書館近接"],
       fee: "窓口相談無料（証明発行手数料所定料金）",
       parking: "あり（無料）",
       phone: "0964-33-1111",
       phoneDept: "不知火支所 総合窓口課",
-      url: "https://www.city.uki.kumamoto.jp/gyousei/shisetsu/shiyakusho/",
-      urlLabel: "宇城市公式：市役所・支所案内 ↗",
-      desc: "不知火地区の行政総合拠点。各種公的証明の発行や市民生活の届出を受け付けます。",
+      url: "https://www.city.uki.kumamoto.jp/toppage/important/2606668",
+      urlLabel: "宇城市公式：市役所窓口の再開状況 ↗",
+      desc: "熊本地震のため、窓口を閉鎖しています。証明書や届出の手続きは、市役所本庁などへお越しください。下のサービスは通常時の内容です。",
       services: [
         "住民票・戸籍謄抄本・印鑑証明書の発行",
         "国民健康保険・年金・税関係証明・マイナンバー受付",
         "福祉・介護・子育て関連の申請受付・取次"
       ],
-      note: "不知火美術館・図書館や不知火体育館の近くに位置しています。"
+      note: "行く前に市の代表電話（0964-32-1111）でご確認ください（2026年12月27日確認）。"
     },
     {
       id: "uki_misumi_branch",
@@ -223,15 +222,15 @@
       parking: "あり（無料）",
       phone: "0964-53-1111",
       phoneDept: "三角支所 総合窓口課",
-      url: "https://www.city.uki.kumamoto.jp/gyousei/shisetsu/shiyakusho/",
-      urlLabel: "宇城市公式：市役所・支所案内 ↗",
-      desc: "三角地区の行政拠点。市民課業務・税・福祉の各種申請・証明書発行に対応しています。",
+      url: "https://www.city.uki.kumamoto.jp/toppage/important/2606668",
+      urlLabel: "宇城市公式：市役所窓口の再開状況 ↗",
+      desc: "2026年11月30日に窓口を再開しました。熊本地震の支援の手続きは、本庁だけで受け付けています。",
       services: [
         "住民票・戸籍・印鑑証明・各種税証明の交付",
         "転入・転出届出・マイナンバーカード手続き",
         "福祉・保険・年金の各種届出受付"
       ],
-      note: "JR三角駅や三角港からアクセス良好な立地です。"
+      note: "地震の支援の手続きは、市役所本庁へお越しください（2026年12月27日確認）。"
     },
     {
       id: "uki_toyono_branch",
@@ -245,27 +244,27 @@
       address: "宇城市豊野町糸石3516-1",
       lat: 32.637812,
       lng: 130.771234,
-      hours: "平日 8:30〜17:15",
-      closed: "土曜・日曜・祝日・年末年始",
+      hours: "窓口は閉鎖中（通常は平日 8:30〜17:15）",
+      closed: "地震のため窓口を閉鎖中。再開日は確認できていません",
       openDays: [1, 2, 3, 4, 5],
       openTime: "08:30",
       closeTime: "17:15",
-      holidayRule: "closed_holidays_and_year_end",
+      holidayRule: "suspended",
       isFree: false,
       quickTags: ["#証明窓口", "#豊野地区", "#山間地域窓口"],
       fee: "窓口相談無料（証明発行手数料所定料金）",
       parking: "あり（無料）",
       phone: "0964-45-2111",
       phoneDept: "豊野支所 総合窓口課",
-      url: "https://www.city.uki.kumamoto.jp/gyousei/shisetsu/shiyakusho/",
-      urlLabel: "宇城市公式：市役所・支所案内 ↗",
-      desc: "豊野地区の行政サービス拠点。証明発行から地域包括相談まで身近に対応します。",
+      url: "https://www.city.uki.kumamoto.jp/toppage/important/2606668",
+      urlLabel: "宇城市公式：市役所窓口の再開状況 ↗",
+      desc: "熊本地震のため、窓口を閉鎖しています。証明書や届出の手続きは、市役所本庁などへお越しください。下のサービスは通常時の内容です。",
       services: [
         "住民票・戸籍・印鑑証明の発行",
         "税金関係証明・国保・年金窓口",
         "福祉・農政・地域振興の各種相談"
       ],
-      note: "豊野公民館に隣接しています。"
+      note: "行く前に市の代表電話（0964-32-1111）でご確認ください（2026年12月27日確認）。"
     },
 
     // 2. 子育て・母子
@@ -495,28 +494,28 @@
       address: "宇城市不知火町高良2352",
       lat: 32.650212,
       lng: 130.667823,
-      hours: "9:00〜21:00（年中無休）",
-      closed: "年中無休（館内整理日を除く）",
+      hours: "本館は休館中／こども絵本のいえは開館（9:00から）",
+      closed: "本館は地震のため休館中。年末年始の開館時間は公式サイトでご確認ください",
       openDays: [0, 1, 2, 3, 4, 5, 6],
       openTime: "09:00",
-      closeTime: "21:00",
-      holidayRule: "always_open",
+      closeTime: "18:00",
+      holidayRule: "suspended",
       isFree: true,
-      quickTags: ["#年中無休", "#夜21時まで開館", "#カフェ併設", "#Wi-Fi完備", "#こども絵本広場"],
+      quickTags: ["#こども絵本広場", "#本の貸出返却"],
       fee: "図書館無料（美術館企画展は所定観覧料）",
       parking: "あり（約150台・無料）",
       phone: "0964-32-6222",
       phoneDept: "不知火美術館・図書館",
       url: "https://www.museum-library-uki.jp/",
       urlLabel: "不知火美術館・図書館 公式サイト ↗",
-      desc: "カフェや子ども絵本スペースを備えた年中無休・夜21時まで開館する文化・交流拠点です。",
+      desc: "熊本地震のため、本館（図書館・美術館）は休館しています。隣の「こども絵本のいえ」は開いていて、本の貸出・返却・予約の受け取りができます。下のサービスは通常時の内容です。",
       services: [
         "図書・雑誌・視聴覚資料の貸出・返却・予約・レファレンス",
         "無料公衆Wi-Fi・電源付き学習デスク・読書ラウンジの利用",
         "美術館企画展・常設展・市民ギャラリー展示",
         "こども絵本読み聞かせ・各種文化ワークショップ"
       ],
-      note: "スターバックスコーヒー併設。平日はもちろん土日祝日も夜遅くまで利用できる大人気施設です。"
+      note: "こども絵本のいえが閉まる時刻は、公式サイトの中で18時と21時の両方の記載があります。行く前に電話でご確認ください。三角・小川・豊野の分館も開いています（2026年12月27日確認）。"
     },
     {
       id: "uki_wing_matsubase",
@@ -654,7 +653,7 @@
         "バドミントン・卓球・バレーボール等の屋内競技利用",
         "指定避難所（ペット同行受け入れトレーラーハウス配備）"
       ],
-      note: "不知火支所・美術館・図書館と一体的な公共ゾーンを形成。"
+      note: "当面は市内在住の方・団体だけが利用できます。床置きエアコンがあるため、できる種目も限られます。電話 0964-27-5688（市の2026年11月30日の案内）。"
     },
 
     // 7. 防災・安全・ライフライン
@@ -862,6 +861,11 @@
 
   // 開館シミュレーション判定
   function getFacilityStatus(f, targetDate) {
+    // 地震などで窓口・本館が閉まっている施設は、曜日や時刻にかかわらず開館中と出さない
+    if (f.holidayRule === "suspended") {
+      return { isOpen: false, badgeClass: "status-closed", text: "⛔ 地震のため閉鎖・休館中", detail: f.closed };
+    }
+
     const d = targetDate || new Date();
     const year = d.getFullYear();
     const month = d.getMonth() + 1;

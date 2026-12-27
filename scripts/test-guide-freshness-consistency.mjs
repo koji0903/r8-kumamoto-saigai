@@ -130,6 +130,13 @@ assert.ok(ukiLivingHtml.includes("令和9年1月29日（金）17時15分必着")
 
 const ukiConsultHtml = stripTags(read("uki-consultation.html"));
 assert.ok(ukiConsultHtml.includes("11月23日"), "uki-consultation.html に11月23日祝日の休止注記がありません");
+assert.ok(ukiConsultHtml.includes("松橋西防災拠点センター") && ukiConsultHtml.includes("行政書士の相談は終了しました"), "uki-consultation.html に1月からの日曜会場・行政書士相談の終了がありません");
+assert.ok(ukiSupportHtml.includes("高齢介護課 0964-32-1406"), "uki-support.html の仮設住宅の問い合わせ先（高齢介護課）がありません");
+const ukiFacilitiesJs = read("assets/js/municipalities/uki-public-services.js");
+for (const id of ["uki_shiranuhi_branch", "uki_toyono_branch", "uki_shiranuhi_museum_lib"]) {
+  const block = ukiFacilitiesJs.slice(ukiFacilitiesJs.indexOf(`id: "${id}"`)).split("\n    }")[0];
+  assert.ok(block.includes('holidayRule: "suspended"'), `${id} が閉鎖・休館中の扱いになっていません（再開した場合は公式で確認のうえ更新）`);
+}
 
 const hikawaDemHtml = stripTags(read("hikawa-demolition.html"));
 assert.ok(hikawaDemHtml.includes("月〜土曜受付（日曜・祝日除く）"), "hikawa-demolition.html に11月以降の月〜土曜受付がありません");

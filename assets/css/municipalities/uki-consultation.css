@@ -216,6 +216,14 @@
   text-align: left;
 }
 
+.schedule-table tbody th {
+  white-space: nowrap;
+}
+
+.schedule-notes {
+  margin-block: var(--space-4) var(--space-6);
+}
+
 .schedule-table thead th {
   background: #f8fafc;
   font-weight: 700;
