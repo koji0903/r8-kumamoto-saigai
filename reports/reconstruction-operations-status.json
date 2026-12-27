@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T15:57:37.906Z",
+  "generatedAt": "2026-12-27T16:33:33.482Z",
   "status": "ACTION_REQUIRED",
-  "sitePhase": "emergency",
+  "sitePhase": "transition",
   "collection": {
-    "generatedAt": "2026-12-26T15:45:56.205Z",
-    "inputCount": 881,
-    "classifiedPageCount": 744,
-    "displayCandidateCount": 635,
+    "generatedAt": "2026-12-27T16:21:36.127Z",
+    "inputCount": 880,
+    "classifiedPageCount": 743,
+    "displayCandidateCount": 633,
     "deltaFromPrevious": {
-      "inputCount": 0,
-      "classifiedPageCount": 1,
+      "inputCount": -1,
+      "classifiedPageCount": -1,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 0,
+      "ageHours": 25,
       "limitHours": 336
     }
   },
@@ -36,7 +36,7 @@
         "fallback": true
       },
       "municipality_yatsushiro": {
-        "classified": 147,
+        "classified": 148,
         "displayCandidates": 118,
         "fallback": true
       },
@@ -56,13 +56,13 @@
         "fallback": true
       },
       "municipality_uto": {
-        "classified": 60,
-        "displayCandidates": 56,
+        "classified": 59,
+        "displayCandidates": 55,
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 34,
-        "displayCandidates": 31,
+        "classified": 32,
+        "displayCandidates": 29,
         "fallback": true
       },
       "municipality_uki": {
@@ -101,8 +101,8 @@
         "fallback": true
       },
       "municipality_mifune": {
-        "classified": 18,
-        "displayCandidates": 10,
+        "classified": 19,
+        "displayCandidates": 11,
         "fallback": true
       },
       "municipality_kashima": {
@@ -144,15 +144,15 @@
         "low": 46
       },
       "money": {
-        "total": 286,
+        "total": 285,
         "high": 60,
-        "medium": 85,
+        "medium": 84,
         "low": 141
       },
       "documents": {
-        "total": 168,
+        "total": 167,
         "high": 46,
-        "medium": 32,
+        "medium": 31,
         "low": 90
       },
       "health_care": {
@@ -168,9 +168,9 @@
         "low": 32
       },
       "work_business": {
-        "total": 84,
+        "total": 83,
         "high": 23,
-        "medium": 61,
+        "medium": 60,
         "low": 0
       },
       "agriculture_fishery": {
@@ -182,14 +182,14 @@
       "daily_life": {
         "total": 211,
         "high": 53,
-        "medium": 154,
-        "low": 4
+        "medium": 155,
+        "low": 3
       }
     },
     "confidence": {
       "high": 271,
-      "medium": 364,
-      "low": 109
+      "medium": 362,
+      "low": 110
     },
     "unclassifiedCount": 29,
     "excludedCount": 42,

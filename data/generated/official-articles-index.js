@@ -57,12 +57,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-19T21:51:30.294Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html": {
-    "id": "hikawa-20261225-edaedf97",
-    "htmlPath": "official-articles/hikawa-20261225-edaedf97.html",
+    "id": "hikawa-20261227-edaedf97",
+    "htmlPath": "official-articles/hikawa-20261227-edaedf97.html",
     "title": "令和8年熊本地震関連情報",
     "municipality": "氷川町",
-    "date": "2026-12-25",
-    "retrievedAt": "2026-12-25T03:32:08.656Z"
+    "date": "2026-12-27",
+    "retrievedAt": "2026-12-27T16:33:03.784Z"
   },
   "https://www.city.kumamoto.jp/kiji00373157/index.html": {
     "id": "kumamoto-20261201-6d24c9ba",
@@ -313,12 +313,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-30T04:50:19.744Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/124/6187.html": {
-    "id": "kashima-20261207-4505291e",
-    "htmlPath": "official-articles/kashima-20261207-4505291e.html",
+    "id": "kashima-20261228-4505291e",
+    "htmlPath": "official-articles/kashima-20261228-4505291e.html",
     "title": "【事業者向け】セーフティネット保証4号の認定について(令和8年熊本地震) - 企画情報課",
     "municipality": "嘉島町",
-    "date": "2026-12-07",
-    "retrievedAt": "2026-12-10T11:55:36.917Z"
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-27T16:32:58.651Z"
   },
   "https://www.city.uto.lg.jp/article/view/1302/16888.html": {
     "id": "uto-20261020-78d3f4f3",
@@ -505,12 +505,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-26T00:26:39.563Z"
   },
   "https://www.city.uto.lg.jp/article/view/1302/17272.html": {
-    "id": "uto-20261026-fef0f93e",
-    "htmlPath": "official-articles/uto-20261026-fef0f93e.html",
-    "title": "避難所の閉鎖について",
+    "id": "uto-20261227-fef0f93e",
+    "htmlPath": "official-articles/uto-20261227-fef0f93e.html",
+    "title": "令和８年熊本地震に伴う避難所の閉鎖について",
     "municipality": "宇土市",
-    "date": "2026-10-26",
-    "retrievedAt": "2026-10-26T00:26:41.235Z"
+    "date": "2026-12-27",
+    "retrievedAt": "2026-12-27T16:33:04.868Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/123/6142.html": {
     "id": "kashima-20261026-0879875a",
@@ -601,12 +601,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-26T20:54:28.221Z"
   },
   "https://www.city.yamaga.kumamoto.jp/kinkyu.html": {
-    "id": "yamaga-20261225-ed5178f4",
-    "htmlPath": "official-articles/yamaga-20261225-ed5178f4.html",
-    "title": "震度速報 12月25日 21時50分",
+    "id": "yamaga-20261227-ed5178f4",
+    "htmlPath": "official-articles/yamaga-20261227-ed5178f4.html",
+    "title": "震度速報 12月27日 22時16分",
     "municipality": "山鹿市",
-    "date": "2026-12-25",
-    "retrievedAt": "2026-12-25T16:07:22.932Z"
+    "date": "2026-12-27",
+    "retrievedAt": "2026-12-27T16:33:00.477Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036841/index.html": {
     "id": "hikawa-20261028-f6d3a0a0",
@@ -2423,5 +2423,37 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "益城町",
     "date": "2026-12-27",
     "retrievedAt": "2026-12-26T15:57:19.698Z"
+  },
+  "https://www.city.yatsushiro.lg.jp/kiji00327090/index.html": {
+    "id": "yatsushiro-20261228-b859f3a3",
+    "htmlPath": "official-articles/yatsushiro-20261228-b859f3a3.html",
+    "title": "④八代市農業用機械・施設等復旧支援事業（令和8年熊本地震）",
+    "municipality": "八代市",
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-27T16:32:54.916Z"
+  },
+  "https://www.city.uki.kumamoto.jp/kurashi/sumai/jogesuido/2626086": {
+    "id": "uki-20261228-8d8fed19",
+    "htmlPath": "official-articles/uki-20261228-8d8fed19.html",
+    "title": "令和8年熊本地震 水道の宅内配管工事コールセンターが開設されました",
+    "municipality": "宇城市",
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-27T16:32:57.069Z"
+  },
+  "https://www.town.mifune.kumamoto.jp/page9599.html?type=top": {
+    "id": "mifune-20261227-0b2fa8dd",
+    "htmlPath": "official-articles/mifune-20261227-0b2fa8dd.html",
+    "title": "避難所閉鎖のお知らせ",
+    "municipality": "御船町",
+    "date": "2026-12-27",
+    "retrievedAt": "2026-12-27T16:33:02.475Z"
+  },
+  "https://www.city.kumamoto.jp/kiji00372104/index.html": {
+    "id": "kumamoto-20261225-1ff2e635",
+    "htmlPath": "official-articles/kumamoto-20261225-1ff2e635.html",
+    "title": "＜ 2026年7月熊本地震 ＞ 災害救助法「被災した住宅の応急修理」制度の案内",
+    "municipality": "熊本市",
+    "date": "2026-12-25",
+    "retrievedAt": "2026-12-27T16:33:07.185Z"
   }
 };

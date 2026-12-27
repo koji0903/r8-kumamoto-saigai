@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T15:45:56.205Z",
+  "generatedAt": "2026-12-27T16:21:36.127Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 881,
-  "displayCandidateCount": 635,
-  "classifiedPageCount": 744,
+  "inputCount": 880,
+  "displayCandidateCount": 633,
+  "classifiedPageCount": 743,
   "categoryReport": {
     "home": {
       "total": 186,
@@ -13,15 +13,15 @@
       "low": 46
     },
     "money": {
-      "total": 286,
+      "total": 285,
       "high": 60,
-      "medium": 85,
+      "medium": 84,
       "low": 141
     },
     "documents": {
-      "total": 168,
+      "total": 167,
       "high": 46,
-      "medium": 32,
+      "medium": 31,
       "low": 90
     },
     "health_care": {
@@ -37,9 +37,9 @@
       "low": 32
     },
     "work_business": {
-      "total": 84,
+      "total": 83,
       "high": 23,
-      "medium": 61,
+      "medium": 60,
       "low": 0
     },
     "agriculture_fishery": {
@@ -51,8 +51,8 @@
     "daily_life": {
       "total": 211,
       "high": 53,
-      "medium": 154,
-      "low": 4
+      "medium": 155,
+      "low": 3
     }
   },
   "municipalityReport": {
@@ -62,7 +62,7 @@
       "fallback": true
     },
     "municipality_yatsushiro": {
-      "classified": 147,
+      "classified": 148,
       "displayCandidates": 118,
       "fallback": true
     },
@@ -82,13 +82,13 @@
       "fallback": true
     },
     "municipality_uto": {
-      "classified": 60,
-      "displayCandidates": 56,
+      "classified": 59,
+      "displayCandidates": 55,
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 34,
-      "displayCandidates": 31,
+      "classified": 32,
+      "displayCandidates": 29,
       "fallback": true
     },
     "municipality_uki": {
@@ -127,8 +127,8 @@
       "fallback": true
     },
     "municipality_mifune": {
-      "classified": 18,
-      "displayCandidates": 10,
+      "classified": 19,
+      "displayCandidates": 11,
       "fallback": true
     },
     "municipality_kashima": {
@@ -164,8 +164,8 @@
   },
   "confidence": {
     "high": 271,
-    "medium": 364,
-    "low": 109
+    "medium": 362,
+    "low": 110
   },
   "unclassifiedCount": 29,
   "unclassifiedItems": [
@@ -317,7 +317,7 @@
   ],
   "outOfScopeCount": 66,
   "outOfScopeByRule": {
-    "donation_appeal": 3,
+    "donation_appeal": 2,
     "disaster_preparedness": 10,
     "facility_notice": 11,
     "assembly_petition": 1,
@@ -325,7 +325,7 @@
     "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
-    "index_page": 14,
+    "index_page": 15,
     "mutual_aid": 1,
     "weather_warning": 2,
     "mayor_message": 1,
@@ -448,15 +448,15 @@
     },
     {
       "municipalityName": "八代市",
-      "title": "熊本県八代市",
-      "url": "https://www.city.yatsushiro.lg.jp/default.html",
+      "title": "令和8年熊本地震 関連情報",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "八代市",
-      "title": "令和8年熊本地震 関連情報",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "ruleId": "index_page",
       "ruleLabel": "入口・一覧のページ"
     },
@@ -480,6 +480,13 @@
       "url": "https://www.city.yamaga.kumamoto.jp/kiji0033173/index.html",
       "ruleId": "disaster_preparedness",
       "ruleLabel": "平時の防災・今後への備え"
+    },
+    {
+      "municipalityName": "山鹿市",
+      "title": "震度速報 12月27日 22時16分",
+      "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "菊池市",
@@ -566,13 +573,6 @@
       "ruleLabel": "被災者向けの総合案内"
     },
     {
-      "municipalityName": "上天草市",
-      "title": "令和8年熊本地震からの復旧・復興のための「企業版ふるさと納税」を受け付けています",
-      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/290/23317.html",
-      "ruleId": "donation_appeal",
-      "ruleLabel": "寄付・ふるさと納税の受付"
-    },
-    {
       "municipalityName": "宇城市",
       "title": "04_報道資料（令和8年熊本地震の発災から1週間を受けて：令和8年8月3日） (PDF 264KB)",
       "url": "https://www.city.uki.kumamoto.jp/resource.php?e=47f88b653c8282ff4e755b97eab14a07486b5d3f5594b37e551d7a8daaf856bedebab382912a44e233560d46f130c342",
@@ -623,17 +623,17 @@
     },
     {
       "municipalityName": "宇城市",
-      "title": "2026年12月25日 令和8年熊本地震 関連情報 （12月26日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
-    },
-    {
-      "municipalityName": "宇城市",
       "title": "2026年12月25日 【報道機関の皆さまへ】令和8年熊本地震の取材・撮影について",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2608181",
       "ruleId": "press",
       "ruleLabel": "報道機関向け"
+    },
+    {
+      "municipalityName": "宇城市",
+      "title": "2026年12月27日 令和8年熊本地震 関連情報 （12月27日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "天草市",
@@ -952,5 +952,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 743
+  "previousClassifiedPageCount": 744
 }
