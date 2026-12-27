@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-26T21:47:41.043Z",
+  "generatedAt": "2026-12-27T00:24:50.624Z",
   "viewport": 375,
   "pageCount": 83,
   "unreachablePages": [],
@@ -132,12 +132,21 @@
       "route": [
         {
           "from": "index.html",
-          "to": "yatsushiro-demolition.html",
-          "text": "八代市 公費解体・自費解体の申請期限を延長（公費 6月30日・自費 9月30日） →",
+          "to": "demolition.html",
+          "text": "家を解体したい・片付けたい",
           "hash": "",
-          "hiddenInMenu": true,
-          "screensDown": null,
-          "taps": 2
+          "hiddenInMenu": false,
+          "screensDown": 2,
+          "taps": 1
+        },
+        {
+          "from": "demolition.html",
+          "to": "yatsushiro-demolition.html",
+          "text": "八代市の解体ガイド",
+          "hash": "",
+          "hiddenInMenu": false,
+          "screensDown": 1,
+          "taps": 1
         }
       ],
       "telCount": 2,

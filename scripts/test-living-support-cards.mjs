@@ -4,7 +4,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 
-const pages = { "kumamoto-living-support.html": 106, "uto-support.html": 72, "uki-living-support.html": 57, "yatsushiro-living-support.html": 49, "hikawa-living-support.html": 48 };
+const pages = { "kumamoto-living-support.html": 106, "uto-support.html": 72, "uki-living-support.html": 57, "yatsushiro-living-support.html": 53, "hikawa-living-support.html": 48 };
 const text = html => html.replace(/<svg[\s\S]*?<\/svg>/g, "").replace(/<[^>]+>/g, "");
 // 期限ではない「○月○日まで」（子どもの年齢の区切りなど）
 const NOT_DEADLINE = /18歳|高校生|小学校入学前|12歳|納期限延長|まで利用できます/;
@@ -30,4 +30,4 @@ for (const [page, count] of Object.entries(pages)) {
     }
   }
 }
-console.log("暮らしの支援カード: 5ページ・332枚 / 地震の支援が先頭 / 期限と受付終了は折りたたみの外 OK");
+console.log("暮らしの支援カード: 5ページ・336枚 / 地震の支援が先頭 / 期限と受付終了は折りたたみの外 OK");
