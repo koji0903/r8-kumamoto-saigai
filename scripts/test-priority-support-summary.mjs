@@ -153,12 +153,18 @@ assert.equal(taxProg.data["uto"]?.status, "active", "宇土市の税減免は受
 // 9. 受付を終えた制度を「公式で受付中」と表示しない（2026年12月25日 各市町ガイドと照合）
 //    各市町の特設ガイド（公式資料の版・基準日を明記）に終了・締切が書かれている制度
 const statusOf = (id, key) => matrixData.programs.find(p => p.id === id)?.data[key]?.status;
-for (const key of Object.values(MUNI_KEYS)) {
-  assert.equal(statusOf("emergency-repair", key), "closed", `住家の緊急修理（${key}）は5市町とも申込受付を終了しています`);
+for (const key of ["kumamoto", "uto", "uki"]) {
+  assert.equal(statusOf("emergency-repair", key), "closed", `住家の緊急修理（${key}）は申込受付を終了しています`);
+}
+// 氷川町の受付と八代市の完了報告は2026年12月27日が最終日。当日に「受付終了」と出さない
+assert.equal(statusOf("emergency-repair", "hikawa"), "active");
+assert.equal(statusOf("emergency-repair", "yatsushiro"), "report", "八代市は新規申込が終了し、完了報告だけを受付");
+for (const key of ["hikawa", "yatsushiro"]) {
+  assert.equal(matrixData.programs.find(p => p.id === "emergency-repair").data[key].lastDay, "2026-12-27");
 }
 const emergencyRepairRow = html.match(/<tr data-program="emergency-repair">[\s\S]*?<\/tr>/)?.[0];
 assert.ok(emergencyRepairRow);
-assert.doesNotMatch(emergencyRepairRow, /公式で受付中/, "住家の緊急修理の行に「公式で受付中」が残っています");
+assert.equal(emergencyRepairRow.match(/公式で受付中/g)?.length, 1, "住家の緊急修理で「公式で受付中」は氷川町だけです");
 assert.equal(statusOf("const-housing", "kumamoto"), "closed", "熊本市の建設型応急住宅は第10版で受付終了");
 assert.equal(statusOf("const-housing", "uki"), "closed", "宇城市の建設型応急住宅は11月30日で受付終了");
 assert.equal(statusOf("const-housing", "hikawa"), "closed", "氷川町の建設型応急住宅2次募集は12月18日で締切");
@@ -206,7 +212,7 @@ for (const program of matrixData.programs) {
     if (!cell.lastDay) continue;
     lastDayCells.push({ program: program.id, key, ...cell });
     assert.match(cell.lastDay, /^\d{4}-\d{2}-\d{2}$/, `${program.id}（${key}）の lastDay`);
-    assert.equal(cell.status, "active", `${program.id}（${key}）: lastDay は受付中の欄にだけ付けます`);
+    assert.ok(["active", "report"].includes(cell.status), `${program.id}（${key}）: lastDay は受付中・完了報告のみの欄にだけ付けます`);
     const [year, month, day] = cell.lastDay.split("-").map(Number);
     const lastOfMonth = new Date(Date.UTC(year, month, 0)).getUTCDate() === day;
     assert.ok(cell.desc.includes(`${month}月${day}日`) || (lastOfMonth && (cell.desc.includes(`${month}月利用分`) || cell.desc.includes(`${month}月診療分`))),
@@ -229,8 +235,15 @@ assert.equal(isPastLastDay("2026-12-25", new Date("2026-12-26T00:00:00+09:00")),
     return { cell, badge, el: { dataset: { lastDay: cell.lastDay }, querySelector: () => badge } };
   });
   const root = { querySelectorAll: () => fakeCells.map(c => c.el) };
+  closeExpiredCells(root, new Date("2026-12-24T23:59:00+09:00"));
+  assert.ok(fakeCells.every(c => c.badge.textContent === "公式で受付中"), "最終日の前日までは受付中のまま");
   closeExpiredCells(root, new Date("2026-12-25T23:59:00+09:00"));
-  assert.ok(fakeCells.every(c => c.badge.textContent === "公式で受付中"), "最終日のうちは受付中のまま");
+  assert.equal(fakeCells.find(c => c.cell === sample).badge.textContent, "本日12月25日まで", "最終日の当日は、本日までと分かること");
+  const report = { className: "", textContent: "完了報告のみ受付中" };
+  const reportRoot = { querySelectorAll: () => [{ dataset: { lastDay: "2026-12-25" }, querySelector: () => report }] };
+  for (let i = 0; i < 2; i += 1) closeExpiredCells(reportRoot, new Date("2026-12-25T12:00:00+09:00"));
+  assert.equal(report.textContent, "完了報告は本日まで", "完了報告だけの欄は、新しい申込ができるように見せない");
+  assert.ok(fakeCells.filter(c => c.cell !== sample).every(c => c.badge.textContent === "公式で受付中"));
   closeExpiredCells(root, new Date("2026-12-26T00:00:00+09:00"));
   for (const c of fakeCells) {
     const expected = c.cell.lastDay <= "2026-12-25" ? "受付終了" : "公式で受付中";

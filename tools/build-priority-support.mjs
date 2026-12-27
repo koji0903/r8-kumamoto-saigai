@@ -54,12 +54,16 @@ if (nav && Array.isArray(nav.municipalities)) {
 }
 
 // 2. HTMLの生成ロジック
-// lastDay（受付の最終日）がある「受付中」の欄は、翌日（日本時間）からブラウザ側で「受付終了」に切り替える
+// lastDay（受付の最終日）がある「受付中」「完了報告だけ受付中（report）」の欄は、最終日の当日に「本日○月○日まで」、
+// 翌日（日本時間）から「受付終了」に、ブラウザ側で切り替える
 // （assets/js/pages/priority-support-closing.mjs）。生成物は日付で変わらないため --check が日をまたいでも安定する。
 function lastDayAttr(mData) {
-  if (!mData.lastDay) return "";
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(mData.lastDay) || mData.status !== "active") {
-    throw new Error(`lastDay は「受付中（active）」の欄に YYYY-MM-DD で指定してください: ${mData.lastDay}`);
+  if (!mData.lastDay) {
+    if (mData.status === "report") throw new Error("完了報告だけ受付中（report）の欄には lastDay が必要です");
+    return "";
+  }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(mData.lastDay) || !["active", "report"].includes(mData.status)) {
+    throw new Error(`lastDay は「受付中（active）」「完了報告のみ（report）」の欄に YYYY-MM-DD で指定してください: ${mData.lastDay}`);
   }
   return ` data-last-day="${mData.lastDay}"`;
 }
@@ -86,6 +90,8 @@ function renderStatusBadge(status) {
       return '<span class="status-badge status-guide">特設ガイドあり</span>';
     case "active":
       return '<span class="status-badge status-active">公式で受付中</span>';
+    case "report":
+      return '<span class="status-badge status-pending">完了報告のみ受付中</span>';
     case "closed":
       return '<span class="status-badge status-closed">受付終了</span>';
     case "pending":
@@ -153,7 +159,11 @@ function generateDetailsSection(matrix) {
       lines.push(`          <!-- ${prog.name} -->`);
       lines.push(`          <article class="program-card" id="card-${prog.id}">`);
       lines.push(`            <header class="card-header">`);
-      lines.push(`              <div class="card-badge-row">`);
+      // 5市町すべてが終了か最終日つきなら、いちばん遅い最終日の翌日に、制度全体のバッジも「受付終了」にする
+      const cells = matrix.municipalities.map(m => prog.data[m.key]);
+      const lastDays = cells.map(c => c?.lastDay).filter(Boolean).sort();
+      const cardLastDay = lastDays.length && cells.every(c => c?.status === "closed" || c?.lastDay) ? ` data-last-day="${lastDays.at(-1)}"` : "";
+      lines.push(`              <div class="card-badge-row"${cardLastDay}>`);
       lines.push(`                <span class="cat-pill">${cat.shortName}</span>`);
       
       // 代表ステータスバッジ

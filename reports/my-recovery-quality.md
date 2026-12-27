@@ -1,10 +1,10 @@
 # わたしの生活再建ナビ 品質確認レポート（自動生成）
 
-- 生成日時: 2026-12-26T21:04:40.337Z
+- 生成日時: 2026-12-27T05:58:37.452Z
 - 公開URL: `/my-recovery.html`
 - 質問数: **7件**
 - 登録制度数: **39件**（うち共通制度 11件 / 自治体限定 28件）
-- 期限データ数: **51件**（孤立参照 0件）
+- 期限データ数: **53件**（孤立参照 2件）
 - チェックリスト項目数: **16件**
 - 複数回・複数期限対応制度: **uki-einou-saikai(4件), yatsushiro-temp-housing(2件), yatsushiro-agri-recovery(2件), common-risai-certificate(7件), uto-public-demolition(3件), kumamoto-public-demolition(3件), yatsushiro-public-demolition(2件), kumamoto-daily-necessities(2件), common-seikatsu-saiken(2件), common-saigai-engo-loan(4件), common-emergency-repair(2件), uto-jizokuka-disaster(2件)**
 
