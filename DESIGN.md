@@ -94,8 +94,8 @@
 | トークン | 値 | 用途 |
 |---|---:|---|
 | `--text-display` | `clamp(2.75rem,5vw,4.375rem)` | 特大数値・トップ装飾 |
-| `--text-h1` | `clamp(2.25rem,4.5vw,3.75rem)` | ページ主見出し |
-| `--text-h2` | `clamp(1.875rem,3.6vw,3rem)` | セクション見出し |
+| `--text-h1` | `clamp(1.75rem,3.2vw,2.625rem)` | ページ主見出し |
+| `--text-h2` | `clamp(1.5rem,2.6vw,2.125rem)` | セクション見出し |
 | `--text-h3` | `clamp(1.25rem,2vw,1.5rem)` | カード・小見出し |
 | `--text-h4` | `1.125rem`（18px） | グループ見出し |
 | `--text-body-lg` | `1.125rem`（18px） | リード文・重要案内 |
@@ -142,6 +142,27 @@
 - `.ds-bar-chart` / `.ds-progress` / `.ds-donut`（純CSSチャート）
 - `.ds-callout`（要点コールアウト） / `.ds-empty`（空状態）
 - `.ds-status[data-status="..."]`（受付状況バッジ・必ずテキスト併用）
+
+---
+
+## 4.5 絵と図（ひと目で分かる表現）
+
+文字だけに頼らず、「何の話か」は絵で、「どのくらいか・どう変わったか」は図で伝える。部品は全ページ共通。
+
+| 使う場面 | 部品 | 直す場所 |
+|---|---|---|
+| 見出し（h2・h3）の前の絵 | `visual-guide.js` が見出しの言葉から自動で付ける | 言葉と絵の対応は `visual-guide.js` の `RULES` |
+| ページ冒頭の「このページで分かること」「おおまかな流れ」 | `.vg-hero` | `sources/visual-guide.json` |
+| 金額・割合・期間・推移の図 | `.vg-fig`（横棒 `bars`、積み上げ `stack`、2時点の比較 `pairs`、推移 `trend`、期間 `period`、流れ `flow`） | `tools/lib/visual-guide-figures.mjs` |
+| 絵そのもの（64×64・2色調） | `assets/icons/pictograms.svg` | `tools/build-pictograms.mjs` |
+
+- 変更したら `node tools/build-visual-guide.mjs`（絵を足したときは先に `node tools/build-pictograms.mjs`）。`npm run preflight` にも含まれる。HTMLの `VISUAL_GUIDE_START`〜`END` の中は手で直さない。
+- 新しいページを作ったら `sources/visual-guide.json` に主題の絵（`theme`）と冒頭の絵を登録する。
+- 絵のことばは短い名詞だけ。条件・金額・期限を絵の説明に書かない。
+- **図の数字は、必ず文字でも出す**。本文や元データにある数字だけを使い、図のために計算した推測値を作らない。固定の数字には根拠になる本文の文字列（`facts`）を付ける。本文が変わるとテストが止まる。
+- 過去の記録の図には、いつの時点かと「いまの数字ではない」ことを添える。自治体どうしの優劣に見える並べ方をしない。
+- 図の色は `--vg-tone-1`〜`3`（色の見え方の違いを検証済み）。過去・受付終了は `--vg-past`。色だけで区別せず、凡例か文字を添える。
+- 見出しは大きさ・太さを抑え（h1・h2 とも太さ700）、強調は本当に大事な1か所に絞る。
 
 ---
 

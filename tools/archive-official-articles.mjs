@@ -362,9 +362,9 @@ function renderArticleHtml(article) {
   <link rel="canonical" href="${esc(url)}">
   <link rel="icon" href="../favicon.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../styles.css?v=20261227-1">
-  <link rel="stylesheet" href="../design-system.css?v=20260810-1">
-  <link rel="stylesheet" href="../org-site.css?v=20261227-1">
+  <link rel="stylesheet" href="../styles.css?v=20261227-5">
+  <link rel="stylesheet" href="../design-system.css?v=20261227-5">
+  <link rel="stylesheet" href="../org-site.css?v=20261227-5">
   <link rel="stylesheet" href="official-article.css?v=20261020-1">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ja_JP">
@@ -559,9 +559,9 @@ function renderArchiveIndexHtml(articles) {
   <script type="application/ld+json">${JSON.stringify(archiveGraph)}</script>
   <link rel="icon" href="../favicon.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../styles.css?v=20261227-1">
-  <link rel="stylesheet" href="../design-system.css?v=20260810-1">
-  <link rel="stylesheet" href="../org-site.css?v=20261227-1">
+  <link rel="stylesheet" href="../styles.css?v=20261227-5">
+  <link rel="stylesheet" href="../design-system.css?v=20261227-5">
+  <link rel="stylesheet" href="../org-site.css?v=20261227-5">
   <link rel="stylesheet" href="official-article.css?v=20261020-1">
   <style>
     .archive-hub-header { margin-bottom: 2rem; border-left: 5px solid #0f766e; padding-left: 1.25rem; }
