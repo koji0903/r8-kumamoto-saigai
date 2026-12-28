@@ -27,6 +27,9 @@ const ENDED = /終了|締め切ら|締め切り済|締切済|受付は終わ|過
 // 発表日・更新日・基準日・開始日など、期限ではない日付
 const NOT_DEADLINE = /^(?:[（(][^）)]*[）)])?(?:に|の|、)?\s*(?:公式)?(?:更新|発表|公表|公開|現在|時点|以降|から|より|付|改定|改正|延長|申請期限が延長|申請期限を延長|発生|発災|確認|に開いて|に公式|開始|までに?の?契約|(?!まで)[^。]{0,14}延長)/u;
 
+// 「公式案内を確認：2026/12/27」のように、直前の語で確認日・更新日・受付開始日と分かる日付も期限ではない
+const NOT_DEADLINE_BEFORE = /(?:(?:確認|更新)(?:日)?[：:]|受付開始)\s*$/u;
+
 const pad = (n) => String(n).padStart(2, "0");
 const toHalf = (s) => s.replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0));
 
@@ -38,7 +41,7 @@ export function datesIn(sentence, { all = false } = {}) {
   const text = toHalf(sentence);
   const out = [];
   let year = null;
-  const push = (m, date) => { if (all || !NOT_DEADLINE.test(text.slice(m.index + m[0].length))) out.push(date); };
+  const push = (m, date) => { if (all || !(NOT_DEADLINE.test(text.slice(m.index + m[0].length)) || NOT_DEADLINE_BEFORE.test(text.slice(0, m.index)))) out.push(date); };
   const re = /(?:(20\d\d)年|令和(\d+|元)年|R(\d+)[.．／/])?(?:（20\d\d年）)?\s*(\d{1,2})(?:月|[.．])\s*(\d{1,2})(?:日|(?=[^\d.．]|$))|(20\d\d)[-/](\d{1,2})[-/](\d{1,2})/gu;
   for (const m of text.matchAll(re)) {
     if (m[6]) { push(m, `${m[6]}-${pad(m[7])}-${pad(m[8])}`); year = Number(m[6]); continue; }
