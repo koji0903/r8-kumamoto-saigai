@@ -34,6 +34,17 @@ const [, asOfMonth, asOfDay] = progress.asOf.split('-').map(Number);
 assert.ok(html.includes(`<b>${asOfMonth}月${asOfDay}日の県資料で確認した主な動き</b>`), '「主な動き」の日付が県資料とそろっていません');
 assert.ok(html.split('PRIMARY SOURCES')[1].includes(progress.source), '「確認した一次情報」の県資料が古いままです');
 assert.ok(block.includes('完成戸数は、建物ができた戸数です。') && html.includes('実際に入居している戸数で'), '完成・募集・入居の戸数の区別がありません');
+// 氷川町ガイドの団地一覧も、同じ正本の戸数・入居日とそろえる
+const hikawa = progress.municipalities.find(({ id }) => id === 'hikawa');
+const hikawaCard = fs.readFileSync('hikawa-support.html', 'utf8').split('data-deadline-ref="temp-built:hikawa"')[1].split('</article>')[0];
+const hikawaRows = [...hikawaCard.matchAll(/<tr><td>[\s\S]*?<\/tr>/g)].map(([row]) => row);
+assert.equal(hikawaRows.length, hikawa.sites.length, '氷川町ガイドの団地数');
+hikawa.sites.forEach(([name, units, , entry, status], index) => {
+  const [site] = name.split(' ');
+  const text = entry + (status.endsWith('完成') ? '入居開始' : '予定');
+  assert.ok(hikawaRows[index].includes(site + '仮設団地') && hikawaRows[index].includes(`<td>${units}戸</td><td>${text}</td>`), `氷川町ガイドの${name}が県資料とそろっていません`);
+});
+assert.ok(hikawaCard.includes(progress.source) && hikawaCard.includes(`${hikawa.units}戸で、${hikawa.completedUnits}戸が完成`), '氷川町ガイドの合計戸数・出典');
 assert.ok(html.includes('過去の工程表（10月15日時点）'), '10月15日時点の履歴表がありません');
 assert.ok(!html.includes('仮設施設整備支援事業'), '仮設店舗の募集が住宅の一覧に混入しています');
 
