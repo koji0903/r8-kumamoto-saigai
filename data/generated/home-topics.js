@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-27T16:32:46.598Z",
-  "officialCheckedAt": "12/28 01:32",
+  "retrievedAt": "2026-12-28T03:25:05.729Z",
+  "officialCheckedAt": "12/28 12:25",
   "siteTopics": [
     {
       "date": "2026-12-27",
@@ -96,34 +96,44 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "④八代市農業用機械・施設等復旧支援事業（令和8年熊本地震）",
-      "url": "https://www.city.yatsushiro.lg.jp/kiji00327090/index.html",
+      "title": "支援をご検討いただいている方へ",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036787/index.html",
       "date": "2026-12-28",
-      "time": null,
-      "category": "施設・学校",
+      "time": "10:40",
+      "category": "支援・制度",
+      "municipality": "氷川町",
+      "archiveId": "hikawa-20261228-f8fae150",
+      "archiveUrl": "official-articles/hikawa-20261228-f8fae150.html"
+    },
+    {
+      "title": "令和8年熊本地震 関連情報",
+      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
+      "date": "2026-12-28",
+      "time": "09:40",
+      "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261228-b859f3a3",
-      "archiveUrl": "official-articles/yatsushiro-20261228-b859f3a3.html"
+      "archiveId": "yatsushiro-20261228-ad77f47a",
+      "archiveUrl": "official-articles/yatsushiro-20261228-ad77f47a.html"
     },
     {
-      "title": "令和8年熊本地震 水道の宅内配管工事コールセンターが開設されました",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/sumai/jogesuido/2626086",
+      "title": "2026年12月28日 令和8年熊本地震 関連情報 （12月28日9時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
       "date": "2026-12-28",
-      "time": null,
-      "category": "ライフライン",
+      "time": "09:00",
+      "category": "その他",
       "municipality": "宇城市",
-      "archiveId": "uki-20261228-8d8fed19",
-      "archiveUrl": "official-articles/uki-20261228-8d8fed19.html"
+      "archiveId": "uki-20261228-7912efae",
+      "archiveUrl": "official-articles/uki-20261228-7912efae.html"
     },
     {
-      "title": "【事業者向け】セーフティネット保証4号の認定について(令和8年熊本地震) - 企画情報課",
-      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/124/6187.html",
+      "title": "熊本地震に伴う解体工事等に便乗した不審な勧誘にご注意ください",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23961.html",
       "date": "2026-12-28",
       "time": null,
       "category": "その他",
-      "municipality": "嘉島町",
-      "archiveId": "kashima-20261228-4505291e",
-      "archiveUrl": "official-articles/kashima-20261228-4505291e.html"
+      "municipality": "上天草市",
+      "archiveId": "kamiamakusa-20261228-14324be3",
+      "archiveUrl": "official-articles/kamiamakusa-20261228-14324be3.html"
     },
     {
       "title": "震度速報 12月27日 22時16分",
@@ -144,16 +154,6 @@ window.HOME_TOPICS = {
       "municipality": "御船町",
       "archiveId": "mifune-20261227-0b2fa8dd",
       "archiveUrl": "official-articles/mifune-20261227-0b2fa8dd.html"
-    },
-    {
-      "title": "令和8年熊本地震関連情報",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
-      "date": "2026-12-27",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "氷川町",
-      "archiveId": "hikawa-20261227-edaedf97",
-      "archiveUrl": "official-articles/hikawa-20261227-edaedf97.html"
     },
     {
       "title": "令和８年熊本地震に伴う避難所の閉鎖について",
@@ -206,6 +206,16 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/kumamoto-20261225-1ff2e635.html"
     },
     {
+      "title": "令和8年熊本地震で被災した井戸の応急修理について",
+      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6318.html",
+      "date": "2026-12-25",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "嘉島町",
+      "archiveId": "kashima-20261225-b6db1690",
+      "archiveUrl": "official-articles/kashima-20261225-b6db1690.html"
+    },
+    {
       "title": "公費解体の相談・申込受付は12月25日(金)をもって終了します",
       "url": "https://www.town.kosa.lg.jp/q/aview/179/13994.html",
       "date": "2026-12-25",
@@ -234,16 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "菊陽町",
       "archiveId": "kikuyo-20261221-38fffbd8",
       "archiveUrl": "official-articles/kikuyo-20261221-38fffbd8.html"
-    },
-    {
-      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月21日9時更新）",
-      "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
-      "date": "2026-12-21",
-      "time": "09:00",
-      "category": "その他",
-      "municipality": "美里町",
-      "archiveId": "misato-20261221-a8f621b2",
-      "archiveUrl": "official-articles/misato-20261221-a8f621b2.html"
     }
   ],
   "prefectureUpdates": [

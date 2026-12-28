@@ -1,12 +1,12 @@
 // 生成物・直接編集しない。生成: node tools/archive-official-articles.mjs
 window.OFFICIAL_ARTICLES_INDEX = {
   "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html": {
-    "id": "yatsushiro-20261225-ad77f47a",
-    "htmlPath": "official-articles/yatsushiro-20261225-ad77f47a.html",
+    "id": "yatsushiro-20261228-ad77f47a",
+    "htmlPath": "official-articles/yatsushiro-20261228-ad77f47a.html",
     "title": "令和8年熊本地震 関連情報",
     "municipality": "八代市",
-    "date": "2026-12-25",
-    "retrievedAt": "2026-12-25T11:12:11.870Z"
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T03:25:13.482Z"
   },
   "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699": {
     "id": "uki-20261209-7d9d4e13",
@@ -377,12 +377,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-22T17:36:11.066Z"
   },
   "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699": {
-    "id": "uki-20261225-7912efae",
-    "htmlPath": "official-articles/uki-20261225-7912efae.html",
-    "title": "2026年12月25日 令和8年熊本地震 関連情報 （12月25日8時00分更新）",
+    "id": "uki-20261228-7912efae",
+    "htmlPath": "official-articles/uki-20261228-7912efae.html",
+    "title": "2026年12月28日 令和8年熊本地震 関連情報 （12月28日9時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-12-25",
-    "retrievedAt": "2026-12-25T03:32:16.141Z"
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T03:25:15.524Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036849/index.html": {
     "id": "hikawa-20261023-2e7c12ab",
@@ -2225,12 +2225,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-12-21T11:17:17.378Z"
   },
   "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23961.html": {
-    "id": "kamiamakusa-20261221-14324be3",
-    "htmlPath": "official-articles/kamiamakusa-20261221-14324be3.html",
+    "id": "kamiamakusa-20261228-14324be3",
+    "htmlPath": "official-articles/kamiamakusa-20261228-14324be3.html",
     "title": "熊本地震に伴う解体工事等に便乗した不審な勧誘にご注意ください",
     "municipality": "上天草市",
-    "date": "2026-12-21",
-    "retrievedAt": "2026-12-21T11:17:20.744Z"
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T03:25:17.063Z"
   },
   "https://www.city.koshi.lg.jp/kiji00325787/index.html": {
     "id": "koshi-20261214-2c6d646e",
@@ -2455,5 +2455,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "熊本市",
     "date": "2026-12-25",
     "retrievedAt": "2026-12-27T16:33:07.185Z"
+  },
+  "https://www.town.hikawa.kumamoto.jp/kiji0036787/index.html": {
+    "id": "hikawa-20261228-f8fae150",
+    "htmlPath": "official-articles/hikawa-20261228-f8fae150.html",
+    "title": "支援をご検討いただいている方へ",
+    "municipality": "氷川町",
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T03:25:12.511Z"
   }
 };

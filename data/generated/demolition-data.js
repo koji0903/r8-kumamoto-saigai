@@ -4,8 +4,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-27T16:32:46.598Z",
-    "officialCheckedAt": "12/28 01:32"
+    "retrievedAt": "2026-12-28T03:25:05.729Z",
+    "officialCheckedAt": "12/28 12:25"
   },
   "alerts": [
     "kashima",
@@ -39,6 +39,16 @@ window.DEMOLITION_DATA = {
     }
   ],
   "recentOfficialUpdates": [
+    {
+      "municipality": "上天草市",
+      "date": "2026-12-28",
+      "time": null,
+      "title": "熊本地震に伴う解体工事等に便乗した不審な勧誘にご注意ください",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23961.html",
+      "category": "その他",
+      "archiveId": "kamiamakusa-20261228-14324be3",
+      "archiveUrl": "official-articles/kamiamakusa-20261228-14324be3.html"
+    },
     {
       "municipality": "八代市",
       "date": "2026-12-25",
@@ -98,16 +108,6 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": "yamaga-20261210-97ec42e1",
       "archiveUrl": "official-articles/yamaga-20261210-97ec42e1.html"
-    },
-    {
-      "municipality": "上天草市",
-      "date": "2026-12-10",
-      "time": null,
-      "title": "熊本地震に伴う解体工事等に便乗した不審な勧誘にご注意ください",
-      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23961.html",
-      "category": "その他",
-      "archiveId": null,
-      "archiveUrl": null
     },
     {
       "municipality": "上天草市",
