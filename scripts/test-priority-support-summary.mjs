@@ -153,18 +153,14 @@ assert.equal(taxProg.data["uto"]?.status, "active", "宇土市の税減免は受
 // 9. 受付を終えた制度を「公式で受付中」と表示しない（2026年12月25日 各市町ガイドと照合）
 //    各市町の特設ガイド（公式資料の版・基準日を明記）に終了・締切が書かれている制度
 const statusOf = (id, key) => matrixData.programs.find(p => p.id === id)?.data[key]?.status;
-for (const key of ["kumamoto", "uto", "uki"]) {
+for (const key of Object.values(MUNI_KEYS)) {
   assert.equal(statusOf("emergency-repair", key), "closed", `住家の緊急修理（${key}）は申込受付を終了しています`);
 }
-// 氷川町の受付と八代市の完了報告は2026年12月27日が最終日。当日に「受付終了」と出さない
-assert.equal(statusOf("emergency-repair", "hikawa"), "active");
-assert.equal(statusOf("emergency-repair", "yatsushiro"), "report", "八代市は新規申込が終了し、完了報告だけを受付");
-for (const key of ["hikawa", "yatsushiro"]) {
-  assert.equal(matrixData.programs.find(p => p.id === "emergency-repair").data[key].lastDay, "2026-12-27");
-}
+// 氷川町の受付と八代市の完了報告は2026年12月27日で終了。JavaScriptが動かなくても「受付終了」と読めること
 const emergencyRepairRow = html.match(/<tr data-program="emergency-repair">[\s\S]*?<\/tr>/)?.[0];
 assert.ok(emergencyRepairRow);
-assert.equal(emergencyRepairRow.match(/公式で受付中/g)?.length, 1, "住家の緊急修理で「公式で受付中」は氷川町だけです");
+assert.doesNotMatch(emergencyRepairRow, /公式で受付中|完了報告のみ受付中/, "住家の緊急修理は5市町とも受付終了です");
+assert.equal(emergencyRepairRow.match(/status-closed">受付終了/g)?.length, 5);
 assert.equal(statusOf("const-housing", "kumamoto"), "closed", "熊本市の建設型応急住宅は第10版で受付終了");
 assert.equal(statusOf("const-housing", "uki"), "closed", "宇城市の建設型応急住宅は11月30日で受付終了");
 assert.equal(statusOf("const-housing", "hikawa"), "closed", "氷川町の建設型応急住宅2次募集は12月18日で締切");

@@ -56,7 +56,7 @@ function renderProgress({ asOf, source, municipalities }) {
   const completed = total("completedUnits");
   const date = asOf.slice(0, 4) + "年" + formatDate(asOf);
   const cards = municipalities.map(({ id, name, districts, units, completedUnits }) =>
-    `      <a href="#progress-${esc(id)}"><b>${esc(name)}</b><strong>${number(units)}戸</strong><span>${districts}団地（完成${completedUnits}戸）</span></a>`
+    `      <a href="#progress-${esc(id)}"><b>${esc(name)}</b><strong>${number(units)}戸</strong><span>${districts}団地（うち完成${completedUnits}戸）</span></a>`
   ).join("\n");
   const tables = municipalities.map(({ id, name, districts, units, sites }) => {
     const rows = sites.map(([site, homes, start, entry, status]) =>
@@ -77,13 +77,14 @@ ${rows}
   <section class="th-section" id="overview">
     <header class="th-heading"><h2>建設型応急住宅の整備状況</h2><p>${date}の熊本県資料。3市3町の合計で、熊本市分は別集計です。</p></header>
     <div class="th-metrics" aria-label="整備状況の概要">
-      <article><strong>${number(units)}<small>戸</small></strong><span>整備計画</span><small>${total("districts")}団地</small></article>
+      <article><strong>${number(units)}<small>戸</small></strong><span>整備戸数</span><small>${total("districts")}団地</small></article>
       <article class="complete"><strong>${number(completed)}<small>戸</small></strong><span>完成</span><small>${total("completedDistricts")}団地</small></article>
-      <article><strong>${number(units - completed)}<small>戸</small></strong><span>未完成</span><small>着手予定を含む</small></article>
+      <article><strong>${number(units - completed)}<small>戸</small></strong><span>未完成</span><small>工事中</small></article>
     </div>
     <div class="th-municipality-summary">
 ${cards}
     </div>
+    <p class="th-map-note"><b>完成戸数は、建物ができた戸数です。</b>入居者を<a href="#applications">募集している戸数</a>や、<a href="#occupancy">実際に入居している戸数</a>とは違います。完成した団地の数には、第1期だけ完成した団地も含みます。2つの市町で使う団地（鏡わかあゆ・豊福）は、それぞれの市町で1団地と数えています。</p>
   </section>
 
   <section class="th-section th-districts" id="current-districts">

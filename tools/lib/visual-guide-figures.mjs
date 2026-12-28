@@ -101,10 +101,10 @@ export function buildFigures({ json, read }) {
 
   const housingDone = {
     id: "housing-progress", type: "bars", icon: "house-temporary",
-    title: "仮設住宅は、どこまでできた？", lead: `完成した戸数／計画の戸数（${Number(housing.asOf.slice(0, 4))}年${Number(housing.asOf.slice(5, 7))}月${Number(housing.asOf.slice(8))}日の県資料）`,
+    title: "仮設住宅は、どこまでできた？", lead: `完成した戸数／整備する戸数（${Number(housing.asOf.slice(0, 4))}年${Number(housing.asOf.slice(5, 7))}月${Number(housing.asOf.slice(8))}日の県資料）`,
     max: 100, rest: ["完成", "これから"],
     rows: housing.municipalities.map((item) => ({ icon: "house-temporary", label: item.name, value: (item.completedUnits / item.units) * 100, text: `${item.completedUnits}／${item.units}戸` })),
-    note: "熊本市の分は別の集計のため、含みません。空き部屋の数ではありません。",
+    note: "熊本市の分は別の集計のため、含みません。完成した戸数は、募集中の戸数や入居している戸数とは違います。",
     source: `出典：<a href="${housing.source}" target="_blank" rel="noopener">熊本県の資料（PDF） ↗</a>`,
   };
 

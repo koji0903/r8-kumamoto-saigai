@@ -20,7 +20,21 @@ for (const municipality of progress.municipalities) {
   assert.equal(sum(completed), municipality.completedUnits, municipality.name + 'の完成戸数');
   assert.ok(html.includes('id="progress-' + municipality.id + '"'));
 }
-assert.ok(html.includes(progress.source), '団地別進捗の出典がありません');
+const districtsOf = sites => new Set(sites.map(([name]) => name.split(' ')[0])).size;
+for (const municipality of progress.municipalities) {
+  assert.equal(districtsOf(municipality.sites), municipality.districts, municipality.name + 'の団地数');
+  // 県の集計は、第1期だけ完成した団地も完成団地に数える
+  assert.equal(districtsOf(municipality.sites.filter(([, , , , status]) => status.endsWith('完成'))), municipality.completedDistricts, municipality.name + 'の完成団地数');
+}
+const block = html.split('<!-- HOUSING_PROGRESS_START -->')[1].split('<!-- HOUSING_PROGRESS_END -->')[0];
+assert.ok(block.includes(progress.source), '団地別進捗の出典がありません');
+assert.ok(!block.includes('博物館ネットワークセンター'), '豊福仮設団地の旧表示が団地別一覧に残っています');
+// 現況の出典・見出しの日付は、すべて正本の資料にそろえる（手書き部分の更新漏れを防ぐ）
+const [, asOfMonth, asOfDay] = progress.asOf.split('-').map(Number);
+assert.ok(html.includes(`<b>${asOfMonth}月${asOfDay}日の県資料で確認した主な動き</b>`), '「主な動き」の日付が県資料とそろっていません');
+assert.ok(html.split('PRIMARY SOURCES')[1].includes(progress.source), '「確認した一次情報」の県資料が古いままです');
+assert.ok(block.includes('完成戸数は、建物ができた戸数です。') && html.includes('実際に入居している戸数で'), '完成・募集・入居の戸数の区別がありません');
+assert.ok(html.includes('過去の工程表（10月15日時点）'), '10月15日時点の履歴表がありません');
 assert.ok(!html.includes('仮設施設整備支援事業'), '仮設店舗の募集が住宅の一覧に混入しています');
 
 console.log('仮設住宅・みなし仮設ガイド テスト OK');
