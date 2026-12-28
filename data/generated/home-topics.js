@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-28T03:25:05.729Z",
-  "officialCheckedAt": "12/28 12:25",
+  "retrievedAt": "2026-12-28T12:28:16.403Z",
+  "officialCheckedAt": "12/28 21:28",
   "siteTopics": [
     {
       "date": "2026-12-28",
@@ -96,24 +96,54 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "支援をご検討いただいている方へ",
-      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036787/index.html",
+      "title": "熊本県八代市",
+      "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "date": "2026-12-28",
-      "time": "10:40",
-      "category": "支援・制度",
-      "municipality": "氷川町",
-      "archiveId": "hikawa-20261228-f8fae150",
-      "archiveUrl": "official-articles/hikawa-20261228-f8fae150.html"
-    },
-    {
-      "title": "令和8年熊本地震 関連情報",
-      "url": "https://www.city.yatsushiro.lg.jp/bousai/kiji00326750/index.html",
-      "date": "2026-12-28",
-      "time": "09:40",
+      "time": "18:06",
       "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261228-ad77f47a",
-      "archiveUrl": "official-articles/yatsushiro-20261228-ad77f47a.html"
+      "archiveId": "yatsushiro-20261228-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261228-bad1de7e.html"
+    },
+    {
+      "title": "令和8年熊本地震関連情報",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html",
+      "date": "2026-12-28",
+      "time": "17:48",
+      "category": "その他",
+      "municipality": "氷川町",
+      "archiveId": "hikawa-20261228-edaedf97",
+      "archiveUrl": "official-articles/hikawa-20261228-edaedf97.html"
+    },
+    {
+      "title": "【令和8年熊本地震】 総合相談窓口について",
+      "url": "https://www.city.kumamoto.jp/kiji00372590/index.html",
+      "date": "2026-12-28",
+      "time": "16:36",
+      "category": "支援・制度",
+      "municipality": "熊本市",
+      "archiveId": "kumamoto-20261228-6f6cbc3d",
+      "archiveUrl": "official-articles/kumamoto-20261228-6f6cbc3d.html"
+    },
+    {
+      "title": "御船町令和8年熊本地震に関する中小企業者等利子補給補助金について",
+      "url": "https://www.town.mifune.kumamoto.jp/page9583.html?type=top",
+      "date": "2026-12-28",
+      "time": "16:36",
+      "category": "その他",
+      "municipality": "御船町",
+      "archiveId": "mifune-20261228-d67cda3d",
+      "archiveUrl": "official-articles/mifune-20261228-d67cda3d.html"
+    },
+    {
+      "title": "罹災証明書・被災証明書について",
+      "url": "https://www.city.koshi.lg.jp/kiji00324674/index.html",
+      "date": "2026-12-28",
+      "time": "13:39",
+      "category": "住まい・証明",
+      "municipality": "合志市",
+      "archiveId": "koshi-20261228-8400f762",
+      "archiveUrl": "official-articles/koshi-20261228-8400f762.html"
     },
     {
       "title": "2026年12月28日 令和8年熊本地震 関連情報 （12月28日9時00分更新）",
@@ -126,14 +156,24 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uki-20261228-7912efae.html"
     },
     {
-      "title": "熊本地震に伴う解体工事等に便乗した不審な勧誘にご注意ください",
-      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23961.html",
+      "title": "【令和8年熊本地震】地震により被災した住宅の応急修理について",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23163.html",
       "date": "2026-12-28",
       "time": null,
-      "category": "その他",
+      "category": "住まい・証明",
       "municipality": "上天草市",
-      "archiveId": "kamiamakusa-20261228-14324be3",
-      "archiveUrl": "official-articles/kamiamakusa-20261228-14324be3.html"
+      "archiveId": "kamiamakusa-20261228-1dfcb800",
+      "archiveUrl": "official-articles/kamiamakusa-20261228-1dfcb800.html"
+    },
+    {
+      "title": "令和8年熊本地震で被災した井戸の応急修理について",
+      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6318.html",
+      "date": "2026-12-28",
+      "time": null,
+      "category": "住まい・証明",
+      "municipality": "嘉島町",
+      "archiveId": "kashima-20261228-a4c74815",
+      "archiveUrl": "official-articles/kashima-20261228-a4c74815.html"
     },
     {
       "title": "震度速報 12月27日 22時16分",
@@ -144,16 +184,6 @@ window.HOME_TOPICS = {
       "municipality": "山鹿市",
       "archiveId": "yamaga-20261227-ed5178f4",
       "archiveUrl": "official-articles/yamaga-20261227-ed5178f4.html"
-    },
-    {
-      "title": "避難所閉鎖のお知らせ",
-      "url": "https://www.town.mifune.kumamoto.jp/page9599.html?type=top",
-      "date": "2026-12-27",
-      "time": "09:00",
-      "category": "避難・安全",
-      "municipality": "御船町",
-      "archiveId": "mifune-20261227-0b2fa8dd",
-      "archiveUrl": "official-articles/mifune-20261227-0b2fa8dd.html"
     },
     {
       "title": "令和８年熊本地震に伴う避難所の閉鎖について",
@@ -176,16 +206,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/mashiki-20261227-cb8c0df8.html"
     },
     {
-      "title": "罹災（りさい）証明及び罹災届出証明の申請手続き",
-      "url": "https://localcms.city.minamata.lg.jp/page1924.html?type=top",
-      "date": "2026-12-25",
-      "time": "13:09",
-      "category": "住まい・証明",
-      "municipality": "水俣市",
-      "archiveId": "minamata-20261225-46f204ea",
-      "archiveUrl": "official-articles/minamata-20261225-46f204ea.html"
-    },
-    {
       "title": "農地利用最適化推進委員の推薦及び募集について（欠員補充）",
       "url": "https://www.vill.nishihara.kumamoto.jp/kiji0032089/index.html",
       "date": "2026-12-25",
@@ -194,26 +214,6 @@ window.HOME_TOPICS = {
       "municipality": "西原村",
       "archiveId": "nishihara-20261225-50c34a23",
       "archiveUrl": "official-articles/nishihara-20261225-50c34a23.html"
-    },
-    {
-      "title": "＜ 2026年7月熊本地震 ＞ 災害救助法「被災した住宅の応急修理」制度の案内",
-      "url": "https://www.city.kumamoto.jp/kiji00372104/index.html",
-      "date": "2026-12-25",
-      "time": "00:00",
-      "category": "住まい・証明",
-      "municipality": "熊本市",
-      "archiveId": "kumamoto-20261225-1ff2e635",
-      "archiveUrl": "official-articles/kumamoto-20261225-1ff2e635.html"
-    },
-    {
-      "title": "令和8年熊本地震で被災した井戸の応急修理について",
-      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/55/6318.html",
-      "date": "2026-12-25",
-      "time": null,
-      "category": "住まい・証明",
-      "municipality": "嘉島町",
-      "archiveId": "kashima-20261225-b6db1690",
-      "archiveUrl": "official-articles/kashima-20261225-b6db1690.html"
     },
     {
       "title": "公費解体の相談・申込受付は12月25日(金)をもって終了します",

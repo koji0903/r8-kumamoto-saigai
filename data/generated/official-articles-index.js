@@ -57,12 +57,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-19T21:51:30.294Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036768/index.html": {
-    "id": "hikawa-20261227-edaedf97",
-    "htmlPath": "official-articles/hikawa-20261227-edaedf97.html",
+    "id": "hikawa-20261228-edaedf97",
+    "htmlPath": "official-articles/hikawa-20261228-edaedf97.html",
     "title": "令和8年熊本地震関連情報",
     "municipality": "氷川町",
-    "date": "2026-12-27",
-    "retrievedAt": "2026-12-27T16:33:03.784Z"
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T12:28:24.327Z"
   },
   "https://www.city.kumamoto.jp/kiji00373157/index.html": {
     "id": "kumamoto-20261201-6d24c9ba",
@@ -113,12 +113,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-19T21:51:35.949Z"
   },
   "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23163.html": {
-    "id": "kamiamakusa-20261210-1dfcb800",
-    "htmlPath": "official-articles/kamiamakusa-20261210-1dfcb800.html",
+    "id": "kamiamakusa-20261228-1dfcb800",
+    "htmlPath": "official-articles/kamiamakusa-20261228-1dfcb800.html",
     "title": "【令和8年熊本地震】地震により被災した住宅の応急修理について",
     "municipality": "上天草市",
-    "date": "2026-12-10",
-    "retrievedAt": "2026-12-10T01:57:46.315Z"
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T12:28:29.356Z"
   },
   "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html": {
     "id": "misato-20261221-a8f621b2",
@@ -297,12 +297,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-05T11:29:29.079Z"
   },
   "https://www.city.yatsushiro.lg.jp/default.html": {
-    "id": "yatsushiro-20261225-bad1de7e",
-    "htmlPath": "official-articles/yatsushiro-20261225-bad1de7e.html",
+    "id": "yatsushiro-20261228-bad1de7e",
+    "htmlPath": "official-articles/yatsushiro-20261228-bad1de7e.html",
     "title": "熊本県八代市",
     "municipality": "八代市",
-    "date": "2026-12-25",
-    "retrievedAt": "2026-12-25T03:32:13.874Z"
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T12:28:23.082Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -1673,12 +1673,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-11-30T22:00:33.877Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6318.html": {
-    "id": "kashima-20261201-a4c74815",
-    "htmlPath": "official-articles/kashima-20261201-a4c74815.html",
+    "id": "kashima-20261228-a4c74815",
+    "htmlPath": "official-articles/kashima-20261228-a4c74815.html",
     "title": "令和8年熊本地震で被災した井戸の応急修理について",
     "municipality": "嘉島町",
-    "date": "2026-12-01",
-    "retrievedAt": "2026-11-30T22:00:36.860Z"
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T12:28:30.711Z"
   },
   "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=532": {
     "id": "tsunagi-20261201-9957a80e",
@@ -2463,5 +2463,29 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "氷川町",
     "date": "2026-12-28",
     "retrievedAt": "2026-12-28T03:25:12.511Z"
+  },
+  "https://www.city.kumamoto.jp/kiji00372590/index.html": {
+    "id": "kumamoto-20261228-6f6cbc3d",
+    "htmlPath": "official-articles/kumamoto-20261228-6f6cbc3d.html",
+    "title": "【令和8年熊本地震】 総合相談窓口について",
+    "municipality": "熊本市",
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T12:28:25.264Z"
+  },
+  "https://www.town.mifune.kumamoto.jp/page9583.html?type=top": {
+    "id": "mifune-20261228-d67cda3d",
+    "htmlPath": "official-articles/mifune-20261228-d67cda3d.html",
+    "title": "御船町令和8年熊本地震に関する中小企業者等利子補給補助金について",
+    "municipality": "御船町",
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T12:28:26.748Z"
+  },
+  "https://www.city.koshi.lg.jp/kiji00324674/index.html": {
+    "id": "koshi-20261228-8400f762",
+    "htmlPath": "official-articles/koshi-20261228-8400f762.html",
+    "title": "罹災証明書・被災証明書について",
+    "municipality": "合志市",
+    "date": "2026-12-28",
+    "retrievedAt": "2026-12-28T12:28:28.000Z"
   }
 };
