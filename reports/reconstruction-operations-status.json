@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-28T12:28:48.828Z",
+  "generatedAt": "2026-12-28T19:34:55.700Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "transition",
   "collection": {
-    "generatedAt": "2026-12-28T12:16:49.340Z",
-    "inputCount": 894,
-    "classifiedPageCount": 756,
-    "displayCandidateCount": 645,
+    "generatedAt": "2026-12-28T19:23:17.555Z",
+    "inputCount": 890,
+    "classifiedPageCount": 753,
+    "displayCandidateCount": 642,
     "deltaFromPrevious": {
-      "inputCount": 12,
-      "classifiedPageCount": 13,
+      "inputCount": -4,
+      "classifiedPageCount": -3,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 45,
+      "ageHours": 52,
       "limitHours": 336
     }
   },
@@ -76,8 +76,8 @@
         "fallback": true
       },
       "municipality_koshi": {
-        "classified": 11,
-        "displayCandidates": 10,
+        "classified": 10,
+        "displayCandidates": 9,
         "fallback": true
       },
       "municipality_misato": {
@@ -111,8 +111,8 @@
         "fallback": true
       },
       "municipality_mashiki": {
-        "classified": 54,
-        "displayCandidates": 51,
+        "classified": 52,
+        "displayCandidates": 49,
         "fallback": true
       },
       "municipality_kosa": {
@@ -138,22 +138,22 @@
     },
     "categoryReport": {
       "home": {
-        "total": 189,
-        "high": 68,
-        "medium": 74,
+        "total": 186,
+        "high": 67,
+        "medium": 72,
         "low": 47
       },
       "money": {
-        "total": 288,
+        "total": 287,
         "high": 61,
-        "medium": 86,
+        "medium": 85,
         "low": 141
       },
       "documents": {
-        "total": 169,
+        "total": 168,
         "high": 48,
         "medium": 30,
-        "low": 91
+        "low": 90
       },
       "health_care": {
         "total": 66,
@@ -168,8 +168,8 @@
         "low": 33
       },
       "work_business": {
-        "total": 86,
-        "high": 24,
+        "total": 87,
+        "high": 25,
         "medium": 62,
         "low": 0
       },
@@ -188,7 +188,7 @@
     },
     "confidence": {
       "high": 278,
-      "medium": 367,
+      "medium": 364,
       "low": 111
     },
     "unclassifiedCount": 31,
@@ -343,7 +343,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 4
+      "count": 5
     },
     {
       "code": "HTTP_404_CANDIDATE",

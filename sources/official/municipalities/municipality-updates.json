@@ -2,7 +2,7 @@
   "metadata": {
     "event": "令和8年熊本地震",
     "disasterDate": "2026-07-28",
-    "retrievedAt": "2026-12-28T12:16:49.340Z",
+    "retrievedAt": "2026-12-28T19:23:17.555Z",
     "scope": "各市町村の公式トップページ、確認済みの地震情報集約ページ、そのページに掲載された個別記事、および集約ページのページ送りを確認。令和8年7月28日以降の日付を公式ページ上で確認できた記事リンク",
     "caveat": "公式サイトの構造・公開方式・検索可否により網羅性は保証できません。未検出は情報が存在しないことを意味しません。内容と最新状況はリンク先の一次情報で確認してください。",
     "categoryNote": "分類は記事タイトルに基づく閲覧用の便宜的な分類です。"
@@ -11,7 +11,7 @@
     {
       "name": "熊本市",
       "officialUrl": "https://www.city.kumamoto.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -214,7 +214,7 @@
           "title": "令和8年熊本地震に係る災害見舞金等の支給について",
           "url": "https://www.city.kumamoto.jp/kiji00372220/index.html",
           "date": "2026-08-16",
-          "time": null,
+          "time": "00:00",
           "category": "その他"
         },
         {
@@ -548,9 +548,7 @@
         "https://www.city.kumamoto.jp/list04004.html",
         "https://www.city.kumamoto.jp/list04006.html",
         "https://www.city.kumamoto.jp/list04670.html",
-        "https://www.city.kumamoto.jp/dynamic/hpkiji/pub/hpkijilistpagerhandler.ashx?c_id=3&class_id=4670&class_set_id=1&pg=2&kbn=newlist&top_id=0",
         "https://www.city.kumamoto.jp/list04836.html",
-        "https://www.city.kumamoto.jp/dynamic/hpkiji/pub/hpkijilistpagerhandler.ashx?c_id=3&class_id=4836&class_set_id=1&pg=2&kbn=newlist&top_id=0",
         "https://www.city.kumamoto.jp/kiji00373148/index.html",
         "https://www.city.kumamoto.jp/kiji00372216/index.html",
         "https://www.city.kumamoto.jp/kiji00372691/index.html",
@@ -584,7 +582,7 @@
         "https://www.city.kumamoto.jp/list04843.html",
         "https://www.city.kumamoto.jp/list04844.html",
         "https://www.city.kumamoto.jp/kiji00372403/index.html",
-        "https://www.city.kumamoto.jp/kiji00372073/index.html",
+        "https://www.city.kumamoto.jp/kiji00372154/index.html",
         "https://www.city.kumamoto.jp/kiji00374271/index.html",
         "https://www.city.kumamoto.jp/kiji00373712/index.html",
         "https://www.city.kumamoto.jp/kiji00373278/index.html",
@@ -595,7 +593,6 @@
         "https://www.city.kumamoto.jp/list04212.html",
         "https://www.city.kumamoto.jp/list04213.html",
         "https://www.city.kumamoto.jp/list04215.html",
-        "https://www.city.kumamoto.jp/kiji00372154/index.html",
         "https://www.city.kumamoto.jp/kiji00373095/index.html",
         "https://www.city.kumamoto.jp/kiji00373033/index.html",
         "https://www.city.kumamoto.jp/kiji00372110/",
@@ -605,6 +602,7 @@
         "https://www.city.kumamoto.jp/kiji00316526/index.html",
         "https://www.city.kumamoto.jp/kiji00372533/index.html",
         "https://www.city.kumamoto.jp/kiji00372399/index.html",
+        "https://www.city.kumamoto.jp/kiji00372073/index.html",
         "https://www.city.kumamoto.jp/kiji00372114/index.html",
         "https://www.city.kumamoto.jp/kiji00372078/index.html",
         "https://www.city.kumamoto.jp/kiji00372343/index.html",
@@ -621,7 +619,9 @@
         "https://www.city.kumamoto.jp/kiji00372340/index.html",
         "https://www.city.kumamoto.jp/kiji00372124/index.html",
         "https://www.city.kumamoto.jp/kiji00328060/index.html",
-        "https://www.city.kumamoto.jp/kiji00372460/index.html"
+        "https://www.city.kumamoto.jp/kiji00372460/index.html",
+        "https://www.city.kumamoto.jp/kiji00372220/index.html",
+        "https://www.city.kumamoto.jp/kiji00372481/index.html"
       ],
       "pagesFetched": 80,
       "errors": [
@@ -631,7 +631,7 @@
     {
       "name": "八代市",
       "officialUrl": "https://www.city.yatsushiro.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -1531,6 +1531,13 @@
           "category": "支援・制度"
         },
         {
+          "title": "令和8年熊本地震に伴う住宅の応急修理について(申請受付中)",
+          "url": "https://www.city.yatsushiro.lg.jp/kiji00326747/index.html",
+          "date": "2026-11-30",
+          "time": "16:00",
+          "category": "住まい・証明"
+        },
+        {
           "title": "【令和8年熊本地震】ふるさと納税による支援寄附金の受付について",
           "url": "https://www.city.yatsushiro.lg.jp/kiji00324662/index.html",
           "date": "2026-11-30",
@@ -1916,13 +1923,6 @@
           "category": "避難・安全"
         },
         {
-          "title": "令和8年熊本地震に伴う住宅の応急修理について(申請受付中)",
-          "url": "https://www.city.yatsushiro.lg.jp/kiji00326747/index.html",
-          "date": "2026-12-28",
-          "time": "16:00",
-          "category": "住まい・証明"
-        },
-        {
           "title": "建築士による電話相談窓口の開設について（1月まで延長）",
           "url": "https://www.city.yatsushiro.lg.jp/kiji00326997/index.html",
           "date": "2026-12-28",
@@ -1937,18 +1937,18 @@
           "category": "住まい・証明"
         },
         {
-          "title": "熊本県八代市",
-          "url": "https://www.city.yatsushiro.lg.jp/default.html",
-          "date": "2026-12-28",
-          "time": "18:06",
-          "category": "その他"
-        },
-        {
           "title": "令和８年熊本地震ボランティア活動助成事業に伴うクラウドファンディング型ふるさと納税の実施について",
           "url": "https://www.city.yatsushiro.lg.jp/kiji00327543/index.html",
           "date": "2026-12-28",
           "time": "18:06",
           "category": "支援・制度"
+        },
+        {
+          "title": "熊本県八代市",
+          "url": "https://www.city.yatsushiro.lg.jp/default.html",
+          "date": "2026-12-29",
+          "time": "00:00",
+          "category": "その他"
         }
       ],
       "sourcesChecked": [
@@ -2192,7 +2192,7 @@
     {
       "name": "水俣市",
       "officialUrl": "https://localcms.city.minamata.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "not-found-by-collector",
       "updates": [],
       "sourcesChecked": [
@@ -2246,7 +2246,7 @@
     {
       "name": "山鹿市",
       "officialUrl": "https://www.city.yamaga.kumamoto.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -2360,13 +2360,6 @@
           "date": "2026-12-11",
           "time": "16:08",
           "category": "住まい・証明"
-        },
-        {
-          "title": "震度速報 12月27日 22時16分",
-          "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
-          "date": "2026-12-27",
-          "time": "22:16",
-          "category": "避難・安全"
         }
       ],
       "sourcesChecked": [
@@ -2457,7 +2450,7 @@
     {
       "name": "菊池市",
       "officialUrl": "https://www.city.kikuchi.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -2573,7 +2566,7 @@
     {
       "name": "宇土市",
       "officialUrl": "https://www.city.uto.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -2778,13 +2771,6 @@
           "date": "2026-09-03",
           "time": null,
           "category": "その他"
-        },
-        {
-          "title": "【R8.9.7更新】地震に伴う宇土市内体育施設の利用制限について",
-          "url": "https://www.city.uto.lg.jp/article/view/1305/16620.html",
-          "date": "2026-09-07",
-          "time": null,
-          "category": "施設・学校"
         },
         {
           "title": "令和８年熊本地震で被災した事業者等への支援パッケージについて",
@@ -3128,6 +3114,13 @@
           "date": "2026-12-27",
           "time": null,
           "category": "ごみ・生活"
+        },
+        {
+          "title": "【R8.12.28更新】地震に伴う宇土市内体育施設の利用制限について",
+          "url": "https://www.city.uto.lg.jp/article/view/1305/16620.html",
+          "date": "2026-12-28",
+          "time": null,
+          "category": "施設・学校"
         }
       ],
       "sourcesChecked": [
@@ -3218,8 +3211,8 @@
         "https://www.city.uto.lg.jp/article/view/1310/16359.html",
         "https://www.city.uto.lg.jp/article/view/1229/1368.html",
         "https://www.city.uto.lg.jp/article/view/1014/16416.html",
-        "https://www.city.uto.lg.jp/article/view/1014/16807.html",
         "https://www.city.uto.lg.jp/article/view/1014/16620.html",
+        "https://www.city.uto.lg.jp/article/view/1014/16807.html",
         "https://www.city.uto.lg.jp/article/view/1243/16865.html",
         "https://www.city.uto.lg.jp/article/view/1244/17272.html",
         "https://www.city.uto.lg.jp/article/view/1244/16820.html",
@@ -3258,7 +3251,7 @@
     {
       "name": "上天草市",
       "officialUrl": "https://www.city.kamiamakusa.kumamoto.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -3318,6 +3311,13 @@
           "category": "住まい・証明"
         },
         {
+          "title": "女性のための就活イベント「お悩み相談Cafe」の参加者募集中",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/357/23482.html",
+          "date": "2026-08-27",
+          "time": null,
+          "category": "支援・制度"
+        },
+        {
           "title": "被災者生活再建支援金申請書(PDF 約206KB)",
           "url": "https://www.city.kamiamakusa.kumamoto.jp/dl?q=124022_filelib_59b50c3a6b8d5f857551f6c8631c6bb6.pdf",
           "date": "2026-08-27",
@@ -3339,13 +3339,6 @@
           "category": "その他"
         },
         {
-          "title": "女性のための就活イベント「お悩み相談Cafe」の参加者募集中",
-          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/357/23482.html",
-          "date": "2026-09-01",
-          "time": null,
-          "category": "支援・制度"
-        },
-        {
           "title": "地域子育て支援拠点事業について",
           "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/81/10418.html",
           "date": "2026-09-01",
@@ -3353,15 +3346,15 @@
           "category": "支援・制度"
         },
         {
-          "title": "令和8年熊本地震の被災者における定期報告(労災保険年金・特別遺族年金)の取扱いについて",
-          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/357/23581.html",
+          "title": "上天草市令和8年熊本地震利子補給について",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/357/23456.html",
           "date": "2026-09-01",
           "time": null,
           "category": "その他"
         },
         {
-          "title": "上天草市令和8年熊本地震利子補給について",
-          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/357/23456.html",
+          "title": "令和8年熊本地震に伴う中小企業者及び小規模事業者向け融資のご案内",
+          "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/357/23433.html",
           "date": "2026-09-01",
           "time": null,
           "category": "その他"
@@ -3526,8 +3519,8 @@
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/22481.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/21176.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/123/9487.html",
-        "https://www.city.kamiamakusa.kumamoto.jp/q/aview/357/23581.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/357/23456.html",
+        "https://www.city.kamiamakusa.kumamoto.jp/q/aview/357/23433.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23163.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23366.html",
         "https://www.city.kamiamakusa.kumamoto.jp/q/aview/77/23149.html",
@@ -3553,7 +3546,7 @@
     {
       "name": "宇城市",
       "officialUrl": "https://www.city.uki.kumamoto.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -3823,6 +3816,13 @@
           "category": "避難・安全"
         },
         {
+          "title": "水道の宅内配管工事コールセンターが開設されました（令和8年9月11日更新）",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/sumai/jogesuido/2626086",
+          "date": "2026-09-11",
+          "time": null,
+          "category": "ライフライン"
+        },
+        {
           "title": "不知火温水プールの休館（令和8年9月15日更新）",
           "url": "https://www.city.uki.kumamoto.jp/gyousei/shisetsu/shogaisports/2009742",
           "date": "2026-09-15",
@@ -4033,8 +4033,8 @@
           "category": "避難・安全"
         },
         {
-          "title": "2026年10月27日 宇城市地域支え合いセンターにご相談ください（令和8年熊本地震）",
-          "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2647425",
+          "title": "宇城市地域支え合いセンターにご相談ください（令和8年熊本地震）",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/sumai/sonota_sumai/2647425",
           "date": "2026-10-27",
           "time": null,
           "category": "支援・制度"
@@ -4258,7 +4258,7 @@
         },
         {
           "title": "2026年12月21日 令和8年熊本地震の罹災証明・被災証明・罹災届出証明について",
-          "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/sonota_bousai/2515854",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/sonota_kurashi/2515854",
           "date": "2026-12-21",
           "time": null,
           "category": "住まい・証明"
@@ -4321,7 +4321,7 @@
         },
         {
           "title": "2026年12月24日 災害子ども教育支援事業「被災地の子どもに対する支援（奨学金支援）」 について",
-          "url": "https://www.city.uki.kumamoto.jp/kosodate/gakkokyoiku/2667188",
+          "url": "https://www.city.uki.kumamoto.jp/kurashi/sonota_kurashi/2667188",
           "date": "2026-12-24",
           "time": null,
           "category": "支援・制度"
@@ -4353,13 +4353,6 @@
           "date": "2026-12-28",
           "time": null,
           "category": "その他"
-        },
-        {
-          "title": "令和8年熊本地震 水道の宅内配管工事コールセンターが開設されました",
-          "url": "https://www.city.uki.kumamoto.jp/kurashi/sumai/jogesuido/2626086",
-          "date": "2026-12-28",
-          "time": null,
-          "category": "ライフライン"
         },
         {
           "title": "冬場の水道管には注意が必要です",
@@ -4519,10 +4512,11 @@
         "https://www.city.uki.kumamoto.jp/toppage/important/2651637",
         "https://www.city.uki.kumamoto.jp/toppage/important/2651507"
       ],
-      "pagesFetched": 109,
+      "pagesFetched": 108,
       "errors": [
         "https://www.city.uki.kumamoto.jp/resource.php?e=559da064e5a50d91af32d05fd1f83817d6e8d9299424bb0c96efb6d554c066debd355d31fde1ce0150ba65098d3bffe8: HTMLではありません: application/pdf",
         "https://www.city.uki.kumamoto.jp/toppage/important/2663357: 404 ",
+        "https://www.city.uki.kumamoto.jp/kurashi/sumai/jogesuido/2626086: 404 ",
         "https://www.city.uki.kumamoto.jp/resource.php?e=b59cac1a91337a89d9596251e49815bd25660d8eb2268926b6b2067ce7488cd754f5b324860749b496c9cf380ff80a81: HTMLではありません: application/pdf",
         "https://www.city.uki.kumamoto.jp/resource.php?e=1d4dda29caa36622d0a149828aa9a9f2414f3d372d517c49c1c20122ae91c23c8d3031199054cd1195b7295c85f36def: HTMLではありません: application/pdf"
       ]
@@ -4530,7 +4524,7 @@
     {
       "name": "天草市",
       "officialUrl": "https://www.city.amakusa.kumamoto.jp/default.html?site=1",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -4743,7 +4737,7 @@
     {
       "name": "合志市",
       "officialUrl": "https://www.city.koshi.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -4815,13 +4809,6 @@
           "date": "2026-12-03",
           "time": "14:59",
           "category": "支援・制度"
-        },
-        {
-          "title": "令和8年熊本地震で被災した家屋等の解体・撤去（公費解体）について",
-          "url": "https://www.city.koshi.lg.jp/kiji00325787/index.html",
-          "date": "2026-12-14",
-          "time": null,
-          "category": "その他"
         },
         {
           "title": "罹災証明書・被災証明書について",
@@ -4922,7 +4909,7 @@
     {
       "name": "美里町",
       "officialUrl": "https://www.town.kumamoto-misato.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -5185,7 +5172,7 @@
     {
       "name": "大津町",
       "officialUrl": "https://www.town.ozu.kumamoto.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "not-found-by-collector",
       "updates": [],
       "sourcesChecked": [
@@ -5200,7 +5187,7 @@
     {
       "name": "菊陽町",
       "officialUrl": "https://www.town.kikuyo.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -5530,7 +5517,7 @@
     {
       "name": "西原村",
       "officialUrl": "https://www.vill.nishihara.kumamoto.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -5714,7 +5701,7 @@
     {
       "name": "御船町",
       "officialUrl": "https://www.town.mifune.kumamoto.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -5930,7 +5917,7 @@
     {
       "name": "嘉島町",
       "officialUrl": "https://www.town.kumamoto-kashima.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -6165,9 +6152,16 @@
     {
       "name": "益城町",
       "officialUrl": "https://www.town.mashiki.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
+        {
+          "title": "潮井自然公園について",
+          "url": "https://www.town.mashiki.lg.jp/kiji0035566/index.html",
+          "date": "2026-07-30",
+          "time": null,
+          "category": "その他"
+        },
         {
           "title": "小中学校体育施設の貸出を停止しています",
           "url": "https://www.town.mashiki.lg.jp/kiji0038068/index.html",
@@ -6176,25 +6170,11 @@
           "category": "施設・学校"
         },
         {
-          "title": "潮井自然公園について",
-          "url": "https://www.town.mashiki.lg.jp/kiji0035566/index.html",
-          "date": "2026-08-03",
-          "time": null,
-          "category": "その他"
-        },
-        {
           "title": "令和８年熊本地震による漏水が発生した場合の上下水道料金減免",
           "url": "https://www.town.mashiki.lg.jp/kiji0038091/index.html",
           "date": "2026-08-05",
           "time": null,
           "category": "ライフライン"
-        },
-        {
-          "title": "「令和８年熊本地震」修理業者の皆様へ（市町村用）（PDF：413.2キロバイト）",
-          "url": "https://www.town.mashiki.lg.jp/kiji0038081/3_8081_27057_up_0k0c1rks.pdf",
-          "date": "2026-08-05",
-          "time": null,
-          "category": "その他"
         },
         {
           "title": "大規模災害による旅券（パスポート）手数料の減免について【令和８年熊本地震】",
@@ -6491,13 +6471,6 @@
           "category": "その他"
         },
         {
-          "title": "（令和8年11月27日受付終了）被災した住宅の「緊急修理」の支援について【令和８年熊本地震】",
-          "url": "https://www.town.mashiki.lg.jp/kiji0038081/index.html",
-          "date": "2026-11-30",
-          "time": null,
-          "category": "住まい・証明"
-        },
-        {
           "title": "【１１月３０日受付終了】罹災証明書の申請について（２次調査）【令和８年熊本地震】",
           "url": "https://www.town.mashiki.lg.jp/kiji0038063/index.html",
           "date": "2026-11-30",
@@ -6613,19 +6586,16 @@
         "https://www.town.mashiki.lg.jp/list00634.html",
         "https://www.town.mashiki.lg.jp/list00669.html",
         "https://www.town.mashiki.lg.jp/list01385.html",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/hpkijilistpagerhandler.ashx?c_id=3&class_id=1385&class_set_id=1&pg=2&kbn=newlist&top_id=0",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/hpkijilistpagerhandler.ashx?c_id=3&class_id=1385&class_set_id=1&pg=2&kbn=kijilist&top_id=0",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1385&kbn=kijilist&top_id=0&pg=3",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1385&kbn=kijilist&top_id=0&pg=4",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1385&kbn=kijilist&top_id=0&pg=5",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1385&kbn=kijilist&top_id=0&pg=6",
         "https://www.town.mashiki.lg.jp/list01357.html",
         "https://www.town.mashiki.lg.jp/kiji0038312/index.html",
         "https://www.town.mashiki.lg.jp/kiji0038086/index.html",
         "https://www.town.mashiki.lg.jp/kiji0038190/index.html",
         "https://www.town.mashiki.lg.jp/kiji0038276/index.html",
         "https://www.town.mashiki.lg.jp/list01386.html",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/hpkijilistpagerhandler.ashx?c_id=3&class_id=1386&class_set_id=1&pg=2&kbn=newlist&top_id=0",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/hpkijilistpagerhandler.ashx?c_id=3&class_id=1386&class_set_id=1&pg=2&kbn=kijilist&top_id=0",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1386&kbn=kijilist&top_id=0&pg=3",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/HpKijiListPagerHandler.ashx?c_id=3&class_set_id=1&class_id=1386&kbn=kijilist&top_id=0&pg=4",
@@ -6638,7 +6608,6 @@
         "https://www.town.mashiki.lg.jp/bousai/list01014.html",
         "https://www.town.mashiki.lg.jp/list00305.html",
         "https://www.town.mashiki.lg.jp/kiji0038293/index.html",
-        "https://www.town.mashiki.lg.jp/kiji0038081/index.html",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=3&class_id=304",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=542",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=564",
@@ -6649,7 +6618,11 @@
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=558",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=559",
         "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=560",
-        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=561"
+        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=561",
+        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=571",
+        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=572",
+        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=573",
+        "https://www.town.mashiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=580"
       ],
       "pagesFetched": 80,
       "errors": [
@@ -6659,7 +6632,7 @@
     {
       "name": "甲佐町",
       "officialUrl": "https://www.town.kosa.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -7140,7 +7113,7 @@
     {
       "name": "氷川町",
       "officialUrl": "https://www.town.hikawa.kumamoto.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -7816,7 +7789,7 @@
     {
       "name": "芦北町",
       "officialUrl": "https://www.town.ashikita.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {
@@ -7880,7 +7853,7 @@
     {
       "name": "津奈木町",
       "officialUrl": "https://www.town.tsunagi.lg.jp/",
-      "checkedAt": "2026-12-28T12:16:49.340Z",
+      "checkedAt": "2026-12-28T19:23:17.555Z",
       "status": "confirmed",
       "updates": [
         {

@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-28T12:28:16.403Z",
-  "officialCheckedAt": "12/28 21:28",
+  "retrievedAt": "2026-12-28T19:34:26.598Z",
+  "officialCheckedAt": "12/29 04:34",
   "siteTopics": [
     {
       "date": "2026-12-28",
@@ -98,12 +98,12 @@ window.HOME_TOPICS = {
     {
       "title": "熊本県八代市",
       "url": "https://www.city.yatsushiro.lg.jp/default.html",
-      "date": "2026-12-28",
-      "time": "18:06",
+      "date": "2026-12-29",
+      "time": "00:00",
       "category": "その他",
       "municipality": "八代市",
-      "archiveId": "yatsushiro-20261228-bad1de7e",
-      "archiveUrl": "official-articles/yatsushiro-20261228-bad1de7e.html"
+      "archiveId": "yatsushiro-20261229-bad1de7e",
+      "archiveUrl": "official-articles/yatsushiro-20261229-bad1de7e.html"
     },
     {
       "title": "令和8年熊本地震関連情報",
@@ -156,6 +156,16 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uki-20261228-7912efae.html"
     },
     {
+      "title": "【R8.12.28更新】地震に伴う宇土市内体育施設の利用制限について",
+      "url": "https://www.city.uto.lg.jp/article/view/1305/16620.html",
+      "date": "2026-12-28",
+      "time": null,
+      "category": "施設・学校",
+      "municipality": "宇土市",
+      "archiveId": "uto-20261228-b328571b",
+      "archiveUrl": "official-articles/uto-20261228-b328571b.html"
+    },
+    {
       "title": "【令和8年熊本地震】地震により被災した住宅の応急修理について",
       "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23163.html",
       "date": "2026-12-28",
@@ -174,26 +184,6 @@ window.HOME_TOPICS = {
       "municipality": "嘉島町",
       "archiveId": "kashima-20261228-a4c74815",
       "archiveUrl": "official-articles/kashima-20261228-a4c74815.html"
-    },
-    {
-      "title": "震度速報 12月27日 22時16分",
-      "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
-      "date": "2026-12-27",
-      "time": "22:16",
-      "category": "避難・安全",
-      "municipality": "山鹿市",
-      "archiveId": "yamaga-20261227-ed5178f4",
-      "archiveUrl": "official-articles/yamaga-20261227-ed5178f4.html"
-    },
-    {
-      "title": "令和８年熊本地震に伴う避難所の閉鎖について",
-      "url": "https://www.city.uto.lg.jp/article/view/1302/17272.html",
-      "date": "2026-12-27",
-      "time": null,
-      "category": "避難・安全",
-      "municipality": "宇土市",
-      "archiveId": "uto-20261227-fef0f93e",
-      "archiveUrl": "official-articles/uto-20261227-fef0f93e.html"
     },
     {
       "title": "落石による全面通行止めのお知らせ（袴野・福原線）",
@@ -244,6 +234,16 @@ window.HOME_TOPICS = {
       "municipality": "菊陽町",
       "archiveId": "kikuyo-20261221-38fffbd8",
       "archiveUrl": "official-articles/kikuyo-20261221-38fffbd8.html"
+    },
+    {
+      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月21日9時更新）",
+      "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
+      "date": "2026-12-21",
+      "time": "09:00",
+      "category": "その他",
+      "municipality": "美里町",
+      "archiveId": "misato-20261221-a8f621b2",
+      "archiveUrl": "official-articles/misato-20261221-a8f621b2.html"
     }
   ],
   "prefectureUpdates": [

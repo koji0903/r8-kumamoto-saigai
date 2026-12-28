@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-28T12:16:49.340Z",
+  "generatedAt": "2026-12-28T19:23:17.555Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 894,
-  "displayCandidateCount": 645,
-  "classifiedPageCount": 756,
+  "inputCount": 890,
+  "displayCandidateCount": 642,
+  "classifiedPageCount": 753,
   "categoryReport": {
     "home": {
-      "total": 189,
-      "high": 68,
-      "medium": 74,
+      "total": 186,
+      "high": 67,
+      "medium": 72,
       "low": 47
     },
     "money": {
-      "total": 288,
+      "total": 287,
       "high": 61,
-      "medium": 86,
+      "medium": 85,
       "low": 141
     },
     "documents": {
-      "total": 169,
+      "total": 168,
       "high": 48,
       "medium": 30,
-      "low": 91
+      "low": 90
     },
     "health_care": {
       "total": 66,
@@ -37,8 +37,8 @@
       "low": 33
     },
     "work_business": {
-      "total": 86,
-      "high": 24,
+      "total": 87,
+      "high": 25,
       "medium": 62,
       "low": 0
     },
@@ -102,8 +102,8 @@
       "fallback": true
     },
     "municipality_koshi": {
-      "classified": 11,
-      "displayCandidates": 10,
+      "classified": 10,
+      "displayCandidates": 9,
       "fallback": true
     },
     "municipality_misato": {
@@ -137,8 +137,8 @@
       "fallback": true
     },
     "municipality_mashiki": {
-      "classified": 54,
-      "displayCandidates": 51,
+      "classified": 52,
+      "displayCandidates": 49,
       "fallback": true
     },
     "municipality_kosa": {
@@ -164,7 +164,7 @@
   },
   "confidence": {
     "high": 278,
-    "medium": 367,
+    "medium": 364,
     "low": 111
   },
   "unclassifiedCount": 31,
@@ -325,7 +325,7 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 66,
+  "outOfScopeCount": 65,
   "outOfScopeByRule": {
     "donation_appeal": 2,
     "disaster_preparedness": 10,
@@ -335,7 +335,7 @@
     "event_notice": 1,
     "overall_guide": 5,
     "hq_meeting_material": 3,
-    "index_page": 15,
+    "index_page": 14,
     "mutual_aid": 1,
     "weather_warning": 2,
     "mayor_message": 1,
@@ -490,13 +490,6 @@
       "url": "https://www.city.yamaga.kumamoto.jp/kiji0033173/index.html",
       "ruleId": "disaster_preparedness",
       "ruleLabel": "平時の防災・今後への備え"
-    },
-    {
-      "municipalityName": "山鹿市",
-      "title": "震度速報 12月27日 22時16分",
-      "url": "https://www.city.yamaga.kumamoto.jp/kinkyu.html",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "菊池市",
@@ -882,7 +875,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_uki",
-      "count": 4
+      "count": 5
     },
     {
       "code": "HTTP_404_CANDIDATE",
@@ -976,5 +969,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 743
+  "previousClassifiedPageCount": 756
 }
