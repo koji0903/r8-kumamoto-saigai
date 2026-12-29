@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T04:54:08.716Z",
+  "generatedAt": "2026-12-29T11:31:46.314Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 892,
-  "displayCandidateCount": 644,
-  "classifiedPageCount": 755,
+  "inputCount": 891,
+  "displayCandidateCount": 643,
+  "classifiedPageCount": 754,
   "categoryReport": {
     "home": {
-      "total": 187,
+      "total": 186,
       "high": 67,
-      "medium": 73,
+      "medium": 72,
       "low": 47
     },
     "money": {
@@ -19,10 +19,10 @@
       "low": 141
     },
     "documents": {
-      "total": 169,
+      "total": 168,
       "high": 48,
       "medium": 30,
-      "low": 91
+      "low": 90
     },
     "health_care": {
       "total": 66,
@@ -92,8 +92,8 @@
       "fallback": true
     },
     "municipality_uki": {
-      "classified": 109,
-      "displayCandidates": 95,
+      "classified": 108,
+      "displayCandidates": 94,
       "fallback": true
     },
     "municipality_amakusa": {
@@ -164,7 +164,7 @@
   },
   "confidence": {
     "high": 279,
-    "medium": 365,
+    "medium": 364,
     "low": 111
   },
   "unclassifiedCount": 31,
@@ -969,5 +969,5 @@
     }
   ],
   "errors": [],
-  "previousClassifiedPageCount": 753
+  "previousClassifiedPageCount": 755
 }
