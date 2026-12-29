@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-28T21:46:02.986Z",
+  "generatedAt": "2026-12-29T05:07:08.612Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "transition",
   "collection": {
-    "generatedAt": "2026-12-28T21:34:36.448Z",
-    "inputCount": 890,
-    "classifiedPageCount": 753,
-    "displayCandidateCount": 642,
+    "generatedAt": "2026-12-29T04:54:08.716Z",
+    "inputCount": 892,
+    "classifiedPageCount": 755,
+    "displayCandidateCount": 644,
     "deltaFromPrevious": {
-      "inputCount": 0,
-      "classifiedPageCount": 0,
+      "inputCount": 2,
+      "classifiedPageCount": 2,
       "unclassifiedCount": 0
     }
   },
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 54,
+      "ageHours": 61,
       "limitHours": 336
     }
   },
@@ -31,8 +31,8 @@
     "municipalityFallbackRate": "21/21",
     "municipalityReport": {
       "municipality_kumamoto": {
-        "classified": 69,
-        "displayCandidates": 60,
+        "classified": 70,
+        "displayCandidates": 61,
         "fallback": true
       },
       "municipality_yatsushiro": {
@@ -66,8 +66,8 @@
         "fallback": true
       },
       "municipality_uki": {
-        "classified": 108,
-        "displayCandidates": 94,
+        "classified": 109,
+        "displayCandidates": 95,
         "fallback": true
       },
       "municipality_amakusa": {
@@ -138,9 +138,9 @@
     },
     "categoryReport": {
       "home": {
-        "total": 186,
+        "total": 187,
         "high": 67,
-        "medium": 72,
+        "medium": 73,
         "low": 47
       },
       "money": {
@@ -150,10 +150,10 @@
         "low": 141
       },
       "documents": {
-        "total": 168,
+        "total": 169,
         "high": 48,
         "medium": 30,
-        "low": 90
+        "low": 91
       },
       "health_care": {
         "total": 66,
@@ -180,15 +180,15 @@
         "low": 0
       },
       "daily_life": {
-        "total": 216,
-        "high": 55,
+        "total": 217,
+        "high": 56,
         "medium": 158,
         "low": 3
       }
     },
     "confidence": {
-      "high": 278,
-      "medium": 364,
+      "high": 279,
+      "medium": 365,
       "low": 111
     },
     "unclassifiedCount": 31,

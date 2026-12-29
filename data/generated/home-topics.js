@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-28T21:45:33.990Z",
-  "officialCheckedAt": "12/29 06:45",
+  "retrievedAt": "2026-12-29T05:06:31.276Z",
+  "officialCheckedAt": "12/29 14:06",
   "siteTopics": [
     {
       "date": "2026-12-28",
@@ -96,6 +96,26 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "熊本西環状道路の夜間通行止め規制について",
+      "url": "https://www.city.kumamoto.jp/kiji00371818/index.html",
+      "date": "2026-12-29",
+      "time": "08:00",
+      "category": "避難・安全",
+      "municipality": "熊本市",
+      "archiveId": "kumamoto-20261229-e17c407a",
+      "archiveUrl": "official-articles/kumamoto-20261229-e17c407a.html"
+    },
+    {
+      "title": "2026年12月29日 令和8年熊本地震 関連情報 （12月29日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-29",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261229-7912efae",
+      "archiveUrl": "official-articles/uki-20261229-7912efae.html"
+    },
+    {
       "title": "熊本県八代市",
       "url": "https://www.city.yatsushiro.lg.jp/default.html",
       "date": "2026-12-29",
@@ -116,16 +136,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/hikawa-20261228-edaedf97.html"
     },
     {
-      "title": "【令和8年熊本地震】 総合相談窓口について",
-      "url": "https://www.city.kumamoto.jp/kiji00372590/index.html",
-      "date": "2026-12-28",
-      "time": "16:36",
-      "category": "支援・制度",
-      "municipality": "熊本市",
-      "archiveId": "kumamoto-20261228-6f6cbc3d",
-      "archiveUrl": "official-articles/kumamoto-20261228-6f6cbc3d.html"
-    },
-    {
       "title": "御船町令和8年熊本地震に関する中小企業者等利子補給補助金について",
       "url": "https://www.town.mifune.kumamoto.jp/page9583.html?type=top",
       "date": "2026-12-28",
@@ -144,16 +154,6 @@ window.HOME_TOPICS = {
       "municipality": "合志市",
       "archiveId": "koshi-20261228-8400f762",
       "archiveUrl": "official-articles/koshi-20261228-8400f762.html"
-    },
-    {
-      "title": "2026年12月28日 令和8年熊本地震 関連情報 （12月28日9時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-28",
-      "time": "09:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261228-7912efae",
-      "archiveUrl": "official-articles/uki-20261228-7912efae.html"
     },
     {
       "title": "【R8.12.28更新】地震に伴う宇土市内体育施設の利用制限について",
