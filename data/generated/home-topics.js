@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-29T19:07:58.685Z",
-  "officialCheckedAt": "12/30 04:07",
+  "retrievedAt": "2026-12-30T03:55:19.850Z",
+  "officialCheckedAt": "12/30 12:55",
   "siteTopics": [
     {
       "date": "2026-12-28",
@@ -96,6 +96,16 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "2026年12月30日 令和8年熊本地震 関連情報 （12月30日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-30",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261230-7912efae",
+      "archiveUrl": "official-articles/uki-20261230-7912efae.html"
+    },
+    {
       "title": "熊本西環状道路の夜間通行止め規制について",
       "url": "https://www.city.kumamoto.jp/kiji00371818/index.html",
       "date": "2026-12-29",
@@ -104,16 +114,6 @@ window.HOME_TOPICS = {
       "municipality": "熊本市",
       "archiveId": "kumamoto-20261229-e17c407a",
       "archiveUrl": "official-articles/kumamoto-20261229-e17c407a.html"
-    },
-    {
-      "title": "2026年12月29日 令和8年熊本地震 関連情報 （12月29日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-29",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261229-7912efae",
-      "archiveUrl": "official-articles/uki-20261229-7912efae.html"
     },
     {
       "title": "熊本県八代市",
