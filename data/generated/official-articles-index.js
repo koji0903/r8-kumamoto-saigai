@@ -302,7 +302,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "熊本県八代市",
     "municipality": "八代市",
     "date": "2026-12-29",
-    "retrievedAt": "2026-12-30T11:21:48.476Z"
+    "retrievedAt": "2026-12-30T16:54:18.993Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -2503,5 +2503,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "熊本市",
     "date": "2026-12-29",
     "retrievedAt": "2026-12-29T05:06:40.705Z"
+  },
+  "https://www.town.kumamoto-misato.lg.jp/soshiki/utsukushisatosose/1/4101.html": {
+    "id": "misato-20261231-ea59ba52",
+    "htmlPath": "official-articles/misato-20261231-ea59ba52.html",
+    "title": "美里町令和8年熊本地震対策中小企業者向け特別融資利子補給金",
+    "municipality": "美里町",
+    "date": "2026-12-31",
+    "retrievedAt": "2026-12-30T16:54:16.824Z"
   }
 };

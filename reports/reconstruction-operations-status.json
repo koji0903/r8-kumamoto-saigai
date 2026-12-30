@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T11:22:09.761Z",
+  "generatedAt": "2026-12-30T16:54:45.107Z",
   "status": "ACTION_REQUIRED",
   "sitePhase": "transition",
   "collection": {
-    "generatedAt": "2026-12-30T11:11:12.552Z",
-    "inputCount": 891,
+    "generatedAt": "2026-12-30T16:41:57.775Z",
+    "inputCount": 890,
     "classifiedPageCount": 754,
-    "displayCandidateCount": 643,
+    "displayCandidateCount": 644,
     "deltaFromPrevious": {
-      "inputCount": 0,
+      "inputCount": -1,
       "classifiedPageCount": 0,
       "unclassifiedCount": 0
     }
@@ -23,7 +23,7 @@
     "strictPrograms": {
       "state": "fresh",
       "status": "OK",
-      "ageHours": 91,
+      "ageHours": 97,
       "limitHours": 336
     }
   },
@@ -36,8 +36,8 @@
         "fallback": true
       },
       "municipality_yatsushiro": {
-        "classified": 148,
-        "displayCandidates": 118,
+        "classified": 149,
+        "displayCandidates": 120,
         "fallback": true
       },
       "municipality_minamata": {
@@ -61,8 +61,8 @@
         "fallback": true
       },
       "municipality_kamiamakusa": {
-        "classified": 32,
-        "displayCandidates": 29,
+        "classified": 31,
+        "displayCandidates": 28,
         "fallback": true
       },
       "municipality_uki": {
@@ -81,8 +81,8 @@
         "fallback": true
       },
       "municipality_misato": {
-        "classified": 26,
-        "displayCandidates": 22,
+        "classified": 27,
+        "displayCandidates": 23,
         "fallback": true
       },
       "municipality_ozu": {
@@ -131,8 +131,8 @@
         "fallback": true
       },
       "municipality_tsunagi": {
-        "classified": 10,
-        "displayCandidates": 8,
+        "classified": 9,
+        "displayCandidates": 7,
         "fallback": true
       }
     },
@@ -144,10 +144,10 @@
         "low": 47
       },
       "money": {
-        "total": 288,
+        "total": 287,
         "high": 61,
-        "medium": 85,
-        "low": 142
+        "medium": 86,
+        "low": 140
       },
       "documents": {
         "total": 168,
@@ -156,20 +156,20 @@
         "low": 90
       },
       "health_care": {
-        "total": 66,
+        "total": 67,
         "high": 22,
-        "medium": 44,
+        "medium": 45,
         "low": 0
       },
       "family_education": {
-        "total": 79,
+        "total": 80,
         "high": 15,
-        "medium": 31,
+        "medium": 32,
         "low": 33
       },
       "work_business": {
-        "total": 87,
-        "high": 25,
+        "total": 88,
+        "high": 26,
         "medium": 62,
         "low": 0
       },
@@ -180,16 +180,16 @@
         "low": 0
       },
       "daily_life": {
-        "total": 217,
-        "high": 56,
-        "medium": 158,
+        "total": 215,
+        "high": 55,
+        "medium": 157,
         "low": 3
       }
     },
     "confidence": {
       "high": 279,
-      "medium": 364,
-      "low": 111
+      "medium": 365,
+      "low": 110
     },
     "unclassifiedCount": 31,
     "excludedCount": 41,
@@ -293,7 +293,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yatsushiro",
-      "count": 5
+      "count": 7
     },
     {
       "code": "HTTP_404_CANDIDATE",

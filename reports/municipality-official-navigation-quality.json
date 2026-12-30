@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T11:11:12.552Z",
+  "generatedAt": "2026-12-30T16:41:57.775Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 891,
-  "displayCandidateCount": 643,
+  "inputCount": 890,
+  "displayCandidateCount": 644,
   "classifiedPageCount": 754,
   "categoryReport": {
     "home": {
@@ -13,10 +13,10 @@
       "low": 47
     },
     "money": {
-      "total": 288,
+      "total": 287,
       "high": 61,
-      "medium": 85,
-      "low": 142
+      "medium": 86,
+      "low": 140
     },
     "documents": {
       "total": 168,
@@ -25,20 +25,20 @@
       "low": 90
     },
     "health_care": {
-      "total": 66,
+      "total": 67,
       "high": 22,
-      "medium": 44,
+      "medium": 45,
       "low": 0
     },
     "family_education": {
-      "total": 79,
+      "total": 80,
       "high": 15,
-      "medium": 31,
+      "medium": 32,
       "low": 33
     },
     "work_business": {
-      "total": 87,
-      "high": 25,
+      "total": 88,
+      "high": 26,
       "medium": 62,
       "low": 0
     },
@@ -49,9 +49,9 @@
       "low": 0
     },
     "daily_life": {
-      "total": 217,
-      "high": 56,
-      "medium": 158,
+      "total": 215,
+      "high": 55,
+      "medium": 157,
       "low": 3
     }
   },
@@ -62,8 +62,8 @@
       "fallback": true
     },
     "municipality_yatsushiro": {
-      "classified": 148,
-      "displayCandidates": 118,
+      "classified": 149,
+      "displayCandidates": 120,
       "fallback": true
     },
     "municipality_minamata": {
@@ -87,8 +87,8 @@
       "fallback": true
     },
     "municipality_kamiamakusa": {
-      "classified": 32,
-      "displayCandidates": 29,
+      "classified": 31,
+      "displayCandidates": 28,
       "fallback": true
     },
     "municipality_uki": {
@@ -107,8 +107,8 @@
       "fallback": true
     },
     "municipality_misato": {
-      "classified": 26,
-      "displayCandidates": 22,
+      "classified": 27,
+      "displayCandidates": 23,
       "fallback": true
     },
     "municipality_ozu": {
@@ -157,15 +157,15 @@
       "fallback": true
     },
     "municipality_tsunagi": {
-      "classified": 10,
-      "displayCandidates": 8,
+      "classified": 9,
+      "displayCandidates": 7,
       "fallback": true
     }
   },
   "confidence": {
     "high": 279,
-    "medium": 364,
-    "low": 111
+    "medium": 365,
+    "low": 110
   },
   "unclassifiedCount": 31,
   "unclassifiedItems": [
@@ -325,11 +325,11 @@
       "url": "https://www.town.hikawa.kumamoto.jp/kiji0036857/index.html"
     }
   ],
-  "outOfScopeCount": 65,
+  "outOfScopeCount": 64,
   "outOfScopeByRule": {
     "donation_appeal": 2,
     "disaster_preparedness": 10,
-    "facility_notice": 11,
+    "facility_notice": 10,
     "assembly_petition": 1,
     "budget_notice": 3,
     "event_notice": 1,
@@ -675,13 +675,6 @@
     },
     {
       "municipalityName": "美里町",
-      "title": "美里町中央公民館の利用再開について（11/16更新）",
-      "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/shakaikyoiku/1/7/4051.html",
-      "ruleId": "facility_notice",
-      "ruleLabel": "公共施設の休止・再開・紹介"
-    },
-    {
-      "municipalityName": "美里町",
       "title": "令和8年熊本地震 広報みさと号外(11/19更新）",
       "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/somu/1/9/2/1/1_2/index.html",
       "ruleId": "public_relations",
@@ -825,7 +818,7 @@
     {
       "code": "RETRIEVAL_ISSUE",
       "municipalityId": "municipality_yatsushiro",
-      "count": 5
+      "count": 7
     },
     {
       "code": "HTTP_404_CANDIDATE",

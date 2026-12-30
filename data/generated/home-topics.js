@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-30T11:21:41.871Z",
-  "officialCheckedAt": "12/30 20:21",
+  "retrievedAt": "2026-12-30T16:54:08.067Z",
+  "officialCheckedAt": "12/31 01:54",
   "siteTopics": [
     {
       "date": "2026-12-28",
@@ -95,6 +95,16 @@ window.HOME_TOPICS = {
     }
   ],
   "municipalityUpdates": [
+    {
+      "title": "美里町令和8年熊本地震対策中小企業者向け特別融資利子補給金",
+      "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/utsukushisatosose/1/4101.html",
+      "date": "2026-12-31",
+      "time": null,
+      "category": "その他",
+      "municipality": "美里町",
+      "archiveId": "misato-20261231-ea59ba52",
+      "archiveUrl": "official-articles/misato-20261231-ea59ba52.html"
+    },
     {
       "title": "2026年12月30日 令和8年熊本地震 関連情報 （12月30日8時00分更新）",
       "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
@@ -234,16 +244,6 @@ window.HOME_TOPICS = {
       "municipality": "菊陽町",
       "archiveId": "kikuyo-20261221-38fffbd8",
       "archiveUrl": "official-articles/kikuyo-20261221-38fffbd8.html"
-    },
-    {
-      "title": "令和8年熊本地震（7月28日発生）に関する情報（12月21日9時更新）",
-      "url": "https://www.town.kumamoto-misato.lg.jp/kurashi_tetsuzuki/gou-saigai_1/index.html",
-      "date": "2026-12-21",
-      "time": "09:00",
-      "category": "その他",
-      "municipality": "美里町",
-      "archiveId": "misato-20261221-a8f621b2",
-      "archiveUrl": "official-articles/misato-20261221-a8f621b2.html"
     }
   ],
   "prefectureUpdates": [
