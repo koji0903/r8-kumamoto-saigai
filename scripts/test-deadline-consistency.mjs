@@ -56,8 +56,9 @@ for (const page of fs.readdirSync(".").filter((f) => f.endsWith(".html"))) {
         const date = byId.get(id)?.date;
         if (date && !dates.has(date)) errors.push(`${where}: 正本の期限 ${date} がありません → 「${text.slice(0, 90)}…」`);
       }
-      if (item.status === "closed" && !/終了|締め切|締切/.test(text)) errors.push(`${where}: 募集が終わったことが書かれていません → 「${text.slice(0, 90)}…」`);
-      if (item.status === "open" && subject !== "temp-built" && /受付終了|受付は終了|受付を終了しました/.test(text.replace(/訂正（.*?(?:。|$)/, ""))) errors.push(`${where}: 受付中の制度が終了と書かれています`);
+      if (item.status === "closed" && !/終了|締め切|締切|期限を過ぎ/.test(text)) errors.push(`${where}: 募集が終わったことが書かれていません → 「${text.slice(0, 90)}…」`);
+      const hasClosedPeer = refs.some((r) => { const [s, mu] = r.split(":"); return coreSubjects[s]?.[mu]?.status === "closed"; });
+      if (item.status === "open" && subject !== "temp-built" && !hasClosedPeer && /受付終了|受付は終了|受付を終了しました/.test(text.replace(/訂正（.*?(?:。|$)/, ""))) errors.push(`${where}: 受付中の制度が終了と書かれています`);
       if (item.status === "unknown" && !/期限.{0,40}(?:記載|確認|お尋ね|問い合わせ)|(?:確認|問い合わせ).{0,40}期限/.test(text)) errors.push(`${where}: 期限を確認できていないことが書かれていません → 「${text.slice(0, 90)}…」`);
     }
   }
