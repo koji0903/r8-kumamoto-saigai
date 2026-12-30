@@ -266,7 +266,9 @@ window.DEMOLITION_DATA = {
         },
         "refund": {
           "deadline": "2026-12-28",
-          "note": "書類がそろわなくても先に申請できます。"
+          "note": "書類がそろわなくても先に申請できます。",
+          "closed": "期限を過ぎています",
+          "checked": "2026-12-30"
         },
         "refundDocs": {
           "deadline": "2027-02-26"
@@ -408,8 +410,9 @@ window.DEMOLITION_DATA = {
         "public": {
           "deadline": "2026-12-28",
           "start": "2026-09-10",
-          "checked": "2026-12-27",
-          "time": "16:00"
+          "checked": "2026-12-30",
+          "time": "16:00",
+          "closed": "期限を過ぎています"
         },
         "contract": {
           "deadline": "2026-09-30",
@@ -486,7 +489,9 @@ window.DEMOLITION_DATA = {
       "procedures": {
         "public": {
           "deadline": "2026-12-28",
-          "start": "2026-10-05"
+          "start": "2026-10-05",
+          "closed": "期限を過ぎています",
+          "checked": "2026-12-30"
         },
         "contract": {
           "deadline": null,
@@ -653,9 +658,10 @@ window.DEMOLITION_DATA = {
         "public": {
           "deadline": "2026-12-28",
           "start": "2026-11-06",
-          "checked": "2026-12-27",
+          "checked": "2026-12-30",
           "time": "16:30",
-          "note": "必要書類が揃う前でも申請できます。まず環境生活課にご相談ください。"
+          "note": "必要書類が揃う前でも申請できます。まず環境生活課にご相談ください。",
+          "closed": "期限を過ぎています"
         },
         "contract": {
           "deadline": null,
