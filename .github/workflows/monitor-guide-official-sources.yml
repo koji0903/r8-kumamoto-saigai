@@ -2,9 +2,8 @@ name: ガイド公式一次情報の変更監視
 
 on:
   schedule:
-    # 毎日 9:15 JST / 17:15 JST（自治体の公式更新を当日中に検知）
+    # 毎日 9:15 JST（Vercelデプロイ回数を抑えるため1日1回に整理）
     - cron: "15 0 * * *"
-    - cron: "15 8 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
