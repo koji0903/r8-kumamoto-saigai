@@ -1,9 +1,9 @@
 # 公式情報変更レビューキュー
 
-生成日時: 2027-01-01T01:51:54+09:00
+生成日時: 2027-01-01T04:05:02+09:00
 
 - 確認待ちの資料: 7件（同じ資料の変化を1件にまとめています）
-- 変化を検知した回数: 174回（うち ACTION_REQUIRED 80回）
+- 変化を検知した回数: 175回（うち ACTION_REQUIRED 80回）
 - needs_review対象: 0件
 
 > 上から高リスク順です。変更内容を一次資料で確認し、人によるレビュー・承認後にのみ verified へ戻してください。1回ごとの記録は `reports/reconstruction-source-review-queue.json` の `items` にあります。
@@ -15,5 +15,5 @@
 | high | ACTION_REQUIRED | [令和8年熊本地震で被災された方に対する支援制度について（氷川町）](https://www.town.hikawa.kumamoto.jp/kiji0036782/3_6782_up_oiwyqqip.pdf) | 2回 | 2026-12-27T00:57:22+09:00 | 2026-08-22T01:11:16+09:00 | 2026-08-09T07:20:05+09:00 | disaster_application / eligibility / application_office / warning / eligible_damage | program_emergency_housing_repair<br>program_livelihood_reconstruction_support_grant | municipality_yatsushiro<br>municipality_minamata<br>municipality_yamaga<br>municipality_kikuchi<br>municipality_uto<br>municipality_kamiamakusa<br>municipality_uki<br>municipality_amakusa<br>municipality_koshi<br>municipality_misato<br>municipality_ozu<br>municipality_kikuyo<br>municipality_nishihara<br>municipality_mifune<br>municipality_kashima<br>municipality_mashiki<br>municipality_kosa<br>municipality_hikawa<br>municipality_ashikita<br>municipality_tsunagi |
 | high | ACTION_REQUIRED | [【令和8年熊本地震】被災した住宅の応急修理について](https://www.pref.kumamoto.jp/soshiki/27/275109.html) | 8回 | 2026-11-26T22:26:44+09:00 | 2026-08-16T11:06:34+09:00 | 2026-08-09T07:20:05+09:00 | disaster_application / other / deadline | program_emergency_housing_repair | municipality_yatsushiro<br>municipality_minamata<br>municipality_yamaga<br>municipality_kikuchi<br>municipality_uto<br>municipality_kamiamakusa<br>municipality_uki<br>municipality_amakusa<br>municipality_koshi<br>municipality_misato<br>municipality_ozu<br>municipality_kikuyo<br>municipality_nishihara<br>municipality_mifune<br>municipality_kashima<br>municipality_mashiki<br>municipality_kosa<br>municipality_hikawa<br>municipality_ashikita<br>municipality_tsunagi |
 | medium | WARNING | [令和8年熊本地震に係る災害救助法の適用について](https://www.pref.kumamoto.jp/soshiki/27/274494.html) | 1回 | 2026-11-26T22:26:44+09:00 | 2026-11-26T22:26:44+09:00 | 未記録 | disaster_application | - | 広域・未特定 |
-| low | WARNING | [支援・申請](https://www.city.uto.lg.jp/article/list/1307.html) | 84回 | 2027-01-01T01:51:54+09:00 | 2026-08-16T11:06:34+09:00 | 2026-08-09T07:20:05+09:00 | other | program_emergency_housing_repair | municipality_yatsushiro<br>municipality_minamata<br>municipality_yamaga<br>municipality_kikuchi<br>municipality_uto<br>municipality_kamiamakusa<br>municipality_uki<br>municipality_amakusa<br>municipality_koshi<br>municipality_misato<br>municipality_ozu<br>municipality_kikuyo<br>municipality_nishihara<br>municipality_mifune<br>municipality_kashima<br>municipality_mashiki<br>municipality_kosa<br>municipality_hikawa<br>municipality_ashikita<br>municipality_tsunagi |
+| low | WARNING | [支援・申請](https://www.city.uto.lg.jp/article/list/1307.html) | 85回 | 2027-01-01T04:05:02+09:00 | 2026-08-16T11:06:34+09:00 | 2026-08-09T07:20:05+09:00 | other | program_emergency_housing_repair | municipality_yatsushiro<br>municipality_minamata<br>municipality_yamaga<br>municipality_kikuchi<br>municipality_uto<br>municipality_kamiamakusa<br>municipality_uki<br>municipality_amakusa<br>municipality_koshi<br>municipality_misato<br>municipality_ozu<br>municipality_kikuyo<br>municipality_nishihara<br>municipality_mifune<br>municipality_kashima<br>municipality_mashiki<br>municipality_kosa<br>municipality_hikawa<br>municipality_ashikita<br>municipality_tsunagi |
 | low | WARNING | [内閣府防災担当からの各都道府県等への通知等](https://www.bousai.go.jp/updates/r8kumamoto_jishin/tsuuchi.html) | 8回 | 2026-12-11T13:50:27+09:00 | 2026-08-16T11:06:34+09:00 | 未記録 | other | - | 広域・未特定 |
