@@ -296,7 +296,7 @@ assert.match(html.match(/id="card-repair"[\s\S]*?<\/article>/)?.[0] || "", /住�
     assert.doesNotMatch(kms, /無料入浴・乳児沐浴・宿泊|ストーマ用品・スポットクーラー|生活必需品・教科書・学用品/, "熊本市ガイド：第10版で終了した制度がメニュー地図に残っています");
     const kls = fs.readFileSync(path.join(root, "kumamoto-living-support.html"), "utf8");
     const necessities = kls.match(/<article class="uto-card"[^>]*>(?:(?!<\/article>)[\s\S])*?<h3>被服・寝具その他生活必需品の支給<\/h3>[\s\S]*?<\/article>/)?.[0] || "";
-    assert.ok(necessities.includes("令和8年12月31日（木）") && necessities.includes("12月28日（月）まで"), "熊本市暮らしガイド：生活必需品の期限と年末の窓口");
+    assert.ok(necessities.includes("令和8年12月31日（木）") && necessities.includes("受付終了"), "熊本市暮らしガイド：生活必需品の期限と受付終了表示");
     const cooler = kls.match(/<article class="uto-card"[^>]*>(?:(?!<\/article>)[\s\S])*?<h3>生活必需品（スポットクーラー）の貸与<\/h3>[\s\S]*?<\/article>/)?.[0] || "";
     assert.ok(cooler.includes("受付終了"), "熊本市暮らしガイド：スポットクーラーの貸与は第10版で終了");
   }
