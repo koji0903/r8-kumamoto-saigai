@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-30T18:43:40.697Z",
-  "officialCheckedAt": "12/31 03:43",
+  "retrievedAt": "2026-12-31T11:41:37.823Z",
+  "officialCheckedAt": "12/31 20:41",
   "siteTopics": [
     {
       "date": "2026-12-28",
@@ -96,6 +96,16 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
+      "title": "2026年12月31日 令和8年熊本地震 関連情報 （12月31日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
+      "date": "2026-12-31",
+      "time": "08:00",
+      "category": "その他",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261231-7912efae",
+      "archiveUrl": "official-articles/uki-20261231-7912efae.html"
+    },
+    {
       "title": "美里町令和8年熊本地震対策中小企業者向け特別融資利子補給金",
       "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/utsukushisatosose/1/4101.html",
       "date": "2026-12-31",
@@ -104,16 +114,6 @@ window.HOME_TOPICS = {
       "municipality": "美里町",
       "archiveId": "misato-20261231-ea59ba52",
       "archiveUrl": "official-articles/misato-20261231-ea59ba52.html"
-    },
-    {
-      "title": "2026年12月30日 令和8年熊本地震 関連情報 （12月30日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-30",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261230-7912efae",
-      "archiveUrl": "official-articles/uki-20261230-7912efae.html"
     },
     {
       "title": "熊本西環状道路の夜間通行止め規制について",

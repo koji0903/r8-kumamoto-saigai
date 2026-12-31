@@ -1,12 +1,12 @@
 # 暮らしの再建 情報品質ステータス
 
-最終監査日時: 2026-08-12（データ生成: 2026-12-30T18:32:08.228Z）
+最終監査日時: 2026-08-12（データ生成: 2026-12-31T11:29:25.035Z）
 
 > 件数の少なさは支援の少なさを意味しません。自治体の発信方法・ページ構造・更新頻度の差として扱います。A/B/Cは品質状態であり自治体評価ではありません。
 
 ## ACTION_REQUIRED
 - 厳密情報source変更 7件
-- 未解決source変更 ACTION_REQUIRED 78件
+- 未解決source変更 ACTION_REQUIRED 80件
 
 ## WARNING（上位）
 - 熊本市: confirmed / 取得エラー 1件
@@ -14,7 +14,7 @@
 - 水俣市: not-found-by-collector / 取得エラー 1件
 - 山鹿市: confirmed / 取得エラー 2件
 - 菊池市: confirmed / 取得エラー 1件
-- 上天草市: confirmed / 取得エラー 1件
+- 上天草市: confirmed / 取得エラー 2件
 - 宇城市: confirmed / 取得エラー 5件
 - 天草市: confirmed / 取得エラー 2件
 - 合志市: confirmed / 取得エラー 1件
@@ -26,8 +26,8 @@
 - 甲佐町: confirmed / 取得エラー 17件
 - 氷川町: confirmed / 取得エラー 1件
 - 未分類 31件。重要語の取りこぼしを週次確認
-- 収集巡回中の404候補 43件。連続失敗回数をまだ永続保持していない
-- 表示候補のうち機械的freshness判定でstale 573件。自動削除せず公式原文を確認
+- 収集巡回中の404候補 44件。連続失敗回数をまだ永続保持していない
+- 表示候補のうち機械的freshness判定でstale 576件。自動削除せず公式原文を確認
 
 ## 現在の公式情報件数
 - collector入力: 890件
@@ -116,7 +116,7 @@ A=自治体個別公式情報あり、B=国・県等の広域情報のみ、C=�
 - PDF: 44件。タイトル・主体・URL・公開日・カテゴリのみ扱い、本文から制度条件を生成しない
 - duplicate: 0件
 - redirect履歴: 0件
-- 404候補: 43件（collector巡回時。表示リンクの継続404判定とは分離）
+- 404候補: 44件（collector巡回時。表示リンクの継続404判定とは分離）
 
 ### 入口・収集漏れリスク
 - 全21自治体で公式トップを収集入口にしている。確認済み災害特設・緊急・重要ページは明示hubとして優先する。
@@ -139,13 +139,13 @@ A=自治体個別公式情報あり、B=国・県等の広域情報のみ、C=�
 - low confidenceは検索index・通常表示から除外済み。mediumは表示対象のため週次サンプル監査を続ける。
 
 ## source・freshness・障害耐性
-- freshness（生成時点の機械判定）: fresh 71 / stale 573 / unknown 0
+- freshness（生成時点の機械判定）: fresh 68 / stale 576 / unknown 0
 - staleは自動削除しない。速報は公式ページで最新状況を確認する前提を維持する。
 - `publishedAt`を`retrievedAt`より優先。日付なしはエラーにしない。
 - LEVEL 2公式リンクの変更は正常。LEVEL 1 verified sourceのhash変更は`needs_review`へ送る。
 - verified source変更: 7件
 - needs_review entity: 0件
-- 未解決source変更: 170件（ACTION_REQUIRED 78件）
+- 未解決source変更: 173件（ACTION_REQUIRED 80件）
 - review queue: `docs/reconstruction/reconstruction-source-review-queue.md`（高リスク順）
 - refreshは自治体別errorsを保持し、空データ・fallback欠落・非公式URLをfailureにする。
 - 1自治体失敗時も既存データを空上書きしない設計を維持。生成は一時ファイルからrenameし、検証不合格時は公開しない。

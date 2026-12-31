@@ -302,7 +302,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "熊本県八代市",
     "municipality": "八代市",
     "date": "2026-12-29",
-    "retrievedAt": "2026-12-30T18:43:47.849Z"
+    "retrievedAt": "2026-12-31T11:41:48.637Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -377,12 +377,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-22T17:36:11.066Z"
   },
   "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699": {
-    "id": "uki-20261230-7912efae",
-    "htmlPath": "official-articles/uki-20261230-7912efae.html",
-    "title": "2026年12月30日 令和8年熊本地震 関連情報 （12月30日8時00分更新）",
+    "id": "uki-20261231-7912efae",
+    "htmlPath": "official-articles/uki-20261231-7912efae.html",
+    "title": "2026年12月31日 令和8年熊本地震 関連情報 （12月31日8時00分更新）",
     "municipality": "宇城市",
-    "date": "2026-12-30",
-    "retrievedAt": "2026-12-30T03:55:30.564Z"
+    "date": "2026-12-31",
+    "retrievedAt": "2026-12-31T11:41:47.268Z"
   },
   "https://www.town.hikawa.kumamoto.jp/kiji0036849/index.html": {
     "id": "hikawa-20261023-2e7c12ab",
