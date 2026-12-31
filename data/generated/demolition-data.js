@@ -4,8 +4,8 @@ window.DEMOLITION_DATA = {
     "confirmedMunicipalitiesCount": 13,
     "acceptingCount": 13,
     "note": "令和8年熊本地震に伴う被災家屋の公費解体および自費解体費用償還の各自治体公式発表マスターデータ。",
-    "retrievedAt": "2026-12-31T11:41:37.823Z",
-    "officialCheckedAt": "12/31 20:41"
+    "retrievedAt": "2026-12-31T16:51:45.289Z",
+    "officialCheckedAt": "1/1 01:51"
   },
   "alerts": [
     "kashima",
@@ -130,16 +130,6 @@ window.DEMOLITION_DATA = {
       "archiveUrl": null
     },
     {
-      "municipality": "益城町",
-      "date": "2026-11-30",
-      "time": null,
-      "title": "【１１月３０日受付終了】公費解体等に要する被災証明書（被害判定記載）の発行について",
-      "url": "https://www.town.mashiki.lg.jp/kiji0038153/index.html",
-      "category": "住まい・証明",
-      "archiveId": "mashiki-20261117-0b7ea06a",
-      "archiveUrl": "official-articles/mashiki-20261117-0b7ea06a.html"
-    },
-    {
       "municipality": "氷川町",
       "date": "2026-11-24",
       "time": "17:01",
@@ -180,16 +170,6 @@ window.DEMOLITION_DATA = {
       "archiveUrl": null
     },
     {
-      "municipality": "菊陽町",
-      "date": "2026-11-06",
-      "time": null,
-      "title": "令和8年熊本地震で被災した家屋等の解体・撤去（公費解体）について",
-      "url": "https://www.town.kikuyo.lg.jp/kiji0035711/index.html",
-      "category": "その他",
-      "archiveId": null,
-      "archiveUrl": null
-    },
-    {
       "municipality": "八代市",
       "date": "2026-11-02",
       "time": "15:52",
@@ -198,6 +178,26 @@ window.DEMOLITION_DATA = {
       "category": "その他",
       "archiveId": null,
       "archiveUrl": null
+    },
+    {
+      "municipality": "氷川町",
+      "date": "2026-10-26",
+      "time": "17:40",
+      "title": "【令和8年熊本地震】被災家屋の解体・撤去に伴う浄化槽の手続きについて",
+      "url": "https://www.town.hikawa.kumamoto.jp/kiji0036865/index.html",
+      "category": "その他",
+      "archiveId": "hikawa-20261026-cf66038b",
+      "archiveUrl": "official-articles/hikawa-20261026-cf66038b.html"
+    },
+    {
+      "municipality": "甲佐町",
+      "date": "2026-10-11",
+      "time": null,
+      "title": "被災家屋等の公費解体について",
+      "url": "https://www.town.kosa.lg.jp/q/aview/182/13632.html",
+      "category": "その他",
+      "archiveId": "kosa-20261130-ec745517",
+      "archiveUrl": "official-articles/kosa-20261130-ec745517.html"
     }
   ],
   "municipalities": [

@@ -302,7 +302,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "熊本県八代市",
     "municipality": "八代市",
     "date": "2026-12-29",
-    "retrievedAt": "2026-12-31T11:41:48.637Z"
+    "retrievedAt": "2026-12-31T16:51:51.400Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",

@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-31T11:41:37.823Z",
-  "officialCheckedAt": "12/31 20:41",
+  "retrievedAt": "2026-12-31T16:51:45.289Z",
+  "officialCheckedAt": "1/1 01:51",
   "siteTopics": [
     {
       "date": "2026-12-28",
@@ -156,16 +156,6 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/mifune-20261228-d67cda3d.html"
     },
     {
-      "title": "罹災証明書・被災証明書について",
-      "url": "https://www.city.koshi.lg.jp/kiji00324674/index.html",
-      "date": "2026-12-28",
-      "time": "13:39",
-      "category": "住まい・証明",
-      "municipality": "合志市",
-      "archiveId": "koshi-20261228-8400f762",
-      "archiveUrl": "official-articles/koshi-20261228-8400f762.html"
-    },
-    {
       "title": "【R8.12.28更新】地震に伴う宇土市内体育施設の利用制限について",
       "url": "https://www.city.uto.lg.jp/article/view/1305/16620.html",
       "date": "2026-12-28",
@@ -244,6 +234,16 @@ window.HOME_TOPICS = {
       "municipality": "菊陽町",
       "archiveId": "kikuyo-20261221-38fffbd8",
       "archiveUrl": "official-articles/kikuyo-20261221-38fffbd8.html"
+    },
+    {
+      "title": "2026年12月18日 【令和８年熊本地震】セーフティネット保証４号の認定について",
+      "url": "https://www.city.kikuchi.lg.jp/article/view/1036/19143.html",
+      "date": "2026-12-18",
+      "time": null,
+      "category": "その他",
+      "municipality": "菊池市",
+      "archiveId": "kikuchi-20261218-cdf5cc43",
+      "archiveUrl": "official-articles/kikuchi-20261218-cdf5cc43.html"
     }
   ],
   "prefectureUpdates": [
