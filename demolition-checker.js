@@ -78,6 +78,7 @@
     }
 
     if (plan === "jihi") {
+      if (config.selfDemolition) return config.selfDemolition;
       return {
         tone: "ok",
         title: "自費解体（費用償還）の対象になる可能性があります",
@@ -173,7 +174,7 @@
     resultContainer.innerHTML = `
       <div class="result-card result-${res.tone}">
         <div class="result-header">
-          <span class="result-badge">${res.tone === "ok" ? "対象見込み" : res.tone === "wait" ? "要確認" : "対象外"}</span>
+          <span class="result-badge">${res.tone === "ok" ? "対象見込み" : res.tone === "wait" ? "要確認" : res.tone === "closed" ? "受付終了" : "対象外"}</span>
           <h3>${res.title}</h3>
         </div>
         <p class="result-body">${res.body}</p>
