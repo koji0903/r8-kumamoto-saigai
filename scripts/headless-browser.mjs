@@ -48,18 +48,27 @@ export async function openBrowser({ root = process.cwd(), loadTimeoutMs = 20000 
   const profile = mkdtempSync(path.join(tmpdir(), "headless-audit-"));
   const chrome = spawn(chromePath, [
     "--headless=new", "--disable-gpu", "--no-first-run", "--no-default-browser-check",
-    "--hide-scrollbars", "--mute-audio", `--user-data-dir=${profile}`, "--remote-debugging-port=0", "about:blank",
+    "--hide-scrollbars", "--mute-audio", "--disable-dev-shm-usage", "--no-sandbox",
+    `--user-data-dir=${profile}`, "--remote-debugging-port=0", "about:blank",
   ], { stdio: ["ignore", "ignore", "pipe"] });
-  const wsUrl = await new Promise((resolve, reject) => {
-    let buffer = "";
-    const timer = setTimeout(() => reject(new Error("Chrome の起動を確認できません")), 15000);
-    chrome.stderr.on("data", chunk => {
-      buffer += chunk;
-      const match = buffer.match(/DevTools listening on (ws:\/\/\S+)/);
-      if (match) { clearTimeout(timer); resolve(match[1]); }
+  let wsUrl;
+  try {
+    wsUrl = await new Promise((resolve, reject) => {
+      let buffer = "";
+      const timer = setTimeout(() => reject(new Error("Chrome の起動を確認できません")), 30000);
+      chrome.stderr.on("data", chunk => {
+        buffer += chunk;
+        const match = buffer.match(/DevTools listening on (ws:\/\/\S+)/);
+        if (match) { clearTimeout(timer); resolve(match[1]); }
+      });
+      chrome.on("exit", code => { clearTimeout(timer); reject(new Error(`Chrome が終了しました (${code})`)); });
     });
-    chrome.on("exit", code => reject(new Error(`Chrome が終了しました (${code})`)));
-  });
+  } catch (error) {
+    chrome.kill("SIGKILL");
+    server.close();
+    rmSync(profile, { recursive: true, force: true });
+    throw error;
+  }
 
   const socket = new WebSocket(wsUrl);
   await new Promise((resolve, reject) => { socket.onopen = resolve; socket.onerror = reject; });
