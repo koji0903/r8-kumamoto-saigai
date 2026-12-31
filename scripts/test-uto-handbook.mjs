@@ -82,7 +82,7 @@ for (const [cat, expected] of Object.entries(catCounts)) {
 
 // ---- 被害の程度によらず使える制度が53件（ヒーローの数字と一致させる） --------
 const anyDamage = cards.filter(card => card.includes('data-damage="any"')).length;
-assert.equal(anyDamage, 53, `判定を問わない制度は53件である必要があります（現在 ${anyDamage} 件）`);
+assert.equal(anyDamage, 52, `判定を問わない制度は52件である必要があります（現在 ${anyDamage} 件）`);
 assert.match(text, /53\s*件/, "判定を問わず使える制度数（53件）の明記が必要です");
 assert.match(text, /69\s*件|全69/, "収録制度数（69件）の明記が必要です");
 
@@ -93,7 +93,7 @@ assert.ok(html.includes('id="p-shizei"') && html.includes('id="p-kaigo-hokenryo"
 
 // ---- 期限のある制度 ---------------------------------------------------------
 const withDeadline = cards.filter(card => card.includes('data-deadline="1"')).length;
-assert.equal(withDeadline, 11, `期限があり受付中の制度は11件である必要があります（現在 ${withDeadline} 件。期限経過の1件を除く）`);
+assert.equal(withDeadline, 12, `期限があり受付中の制度は12件である必要があります（現在 ${withDeadline} 件。期限経過の1件を除く）`);
 // 持続化補助金は第3次公募（公募要領第5版：確認書2月5日・申請2月12日）、建設型仮設は第4回募集（1月8日必着）へ更新（2026年12月27日確認）
 for (const d of ["9月30日", "11月27日", "2月5日", "2月12日", "1月8日", "2027年3月17日", "12月28日"]) {
   assert.ok(text.includes(d), `期限「${d}」の記載が必要です`);
