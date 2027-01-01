@@ -302,7 +302,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "熊本県八代市",
     "municipality": "八代市",
     "date": "2026-12-29",
-    "retrievedAt": "2026-12-31T19:04:59.319Z"
+    "retrievedAt": "2027-01-01T06:40:32.822Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",
@@ -457,12 +457,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-24T05:03:24.859Z"
   },
   "https://www.city.uki.kumamoto.jp/toppage/important/2610320": {
-    "id": "uki-20261112-69c958e4",
-    "htmlPath": "official-articles/uki-20261112-69c958e4.html",
-    "title": "2026年11月12日 避難者数",
+    "id": "uki-20261228-69c958e4",
+    "htmlPath": "official-articles/uki-20261228-69c958e4.html",
+    "title": "2027年01月01日 避難者数",
     "municipality": "宇城市",
-    "date": "2026-11-12",
-    "retrievedAt": "2026-11-12T01:08:05.188Z"
+    "date": "2026-12-28",
+    "retrievedAt": "2027-01-01T06:40:34.855Z"
   },
   "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=533": {
     "id": "tsunagi-20261113-8968f58d",
@@ -2511,5 +2511,13 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "municipality": "美里町",
     "date": "2026-12-31",
     "retrievedAt": "2026-12-30T16:54:16.824Z"
+  },
+  "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23968.html": {
+    "id": "kamiamakusa-20261222-51d847df",
+    "htmlPath": "official-articles/kamiamakusa-20261222-51d847df.html",
+    "title": "新ごみ処理施設整備基本計画の策定について",
+    "municipality": "上天草市",
+    "date": "2026-12-22",
+    "retrievedAt": "2027-01-01T06:40:35.838Z"
   }
 };

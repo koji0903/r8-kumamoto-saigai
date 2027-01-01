@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2026-12-31T19:04:50.634Z",
-  "officialCheckedAt": "1/1 04:04",
+  "retrievedAt": "2027-01-01T06:40:25.185Z",
+  "officialCheckedAt": "1/1 15:40",
   "siteTopics": [
     {
       "date": "2026-12-28",
@@ -96,16 +96,6 @@ window.HOME_TOPICS = {
   ],
   "municipalityUpdates": [
     {
-      "title": "2026年12月31日 令和8年熊本地震 関連情報 （12月31日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "date": "2026-12-31",
-      "time": "08:00",
-      "category": "その他",
-      "municipality": "宇城市",
-      "archiveId": "uki-20261231-7912efae",
-      "archiveUrl": "official-articles/uki-20261231-7912efae.html"
-    },
-    {
       "title": "美里町令和8年熊本地震対策中小企業者向け特別融資利子補給金",
       "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/utsukushisatosose/1/4101.html",
       "date": "2026-12-31",
@@ -166,14 +156,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uto-20261228-b328571b.html"
     },
     {
-      "title": "【令和8年熊本地震】地震により被災した住宅の応急修理について",
-      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/400/23163.html",
+      "title": "2027年01月01日 避難者数",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/important/2610320",
       "date": "2026-12-28",
       "time": null,
-      "category": "住まい・証明",
-      "municipality": "上天草市",
-      "archiveId": "kamiamakusa-20261228-1dfcb800",
-      "archiveUrl": "official-articles/kamiamakusa-20261228-1dfcb800.html"
+      "category": "避難・安全",
+      "municipality": "宇城市",
+      "archiveId": "uki-20261228-69c958e4",
+      "archiveUrl": "official-articles/uki-20261228-69c958e4.html"
     },
     {
       "title": "令和8年熊本地震で被災した井戸の応急修理について",
@@ -214,6 +204,16 @@ window.HOME_TOPICS = {
       "municipality": "甲佐町",
       "archiveId": "kosa-20261225-d5b0810a",
       "archiveUrl": "official-articles/kosa-20261225-d5b0810a.html"
+    },
+    {
+      "title": "新ごみ処理施設整備基本計画の策定について",
+      "url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/73/23968.html",
+      "date": "2026-12-22",
+      "time": null,
+      "category": "ごみ・生活",
+      "municipality": "上天草市",
+      "archiveId": "kamiamakusa-20261222-51d847df",
+      "archiveUrl": "official-articles/kamiamakusa-20261222-51d847df.html"
     },
     {
       "title": "津奈木町令和8年度熊本地震融資資金利子補給補助金交付要綱の制定について",

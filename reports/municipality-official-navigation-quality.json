@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-31T18:52:28.360Z",
+  "generatedAt": "2027-01-01T06:29:32.983Z",
   "sourceFile": "sources/official/municipalities/municipality-updates.json",
   "outputFile": "public-data/reconstruction/municipality-official-navigation.json",
-  "inputCount": 873,
-  "displayCandidateCount": 627,
-  "classifiedPageCount": 736,
+  "inputCount": 870,
+  "displayCandidateCount": 625,
+  "classifiedPageCount": 733,
   "categoryReport": {
     "home": {
-      "total": 177,
-      "high": 66,
+      "total": 176,
+      "high": 65,
       "medium": 67,
       "low": 44
     },
     "money": {
-      "total": 280,
+      "total": 278,
       "high": 60,
-      "medium": 83,
-      "low": 137
+      "medium": 82,
+      "low": 136
     },
     "documents": {
-      "total": 160,
+      "total": 159,
       "high": 44,
       "medium": 30,
-      "low": 86
+      "low": 85
     },
     "health_care": {
       "total": 67,
@@ -37,8 +37,8 @@
       "low": 33
     },
     "work_business": {
-      "total": 86,
-      "high": 25,
+      "total": 85,
+      "high": 24,
       "medium": 61,
       "low": 0
     },
@@ -82,7 +82,7 @@
       "fallback": true
     },
     "municipality_uto": {
-      "classified": 61,
+      "classified": 60,
       "displayCandidates": 56,
       "fallback": true
     },
@@ -132,8 +132,8 @@
       "fallback": true
     },
     "municipality_kashima": {
-      "classified": 24,
-      "displayCandidates": 21,
+      "classified": 22,
+      "displayCandidates": 19,
       "fallback": true
     },
     "municipality_mashiki": {
@@ -163,9 +163,9 @@
     }
   },
   "confidence": {
-    "high": 271,
+    "high": 269,
     "medium": 356,
-    "low": 109
+    "low": 108
   },
   "unclassifiedCount": 31,
   "unclassifiedItems": [
@@ -633,17 +633,17 @@
     },
     {
       "municipalityName": "宇城市",
+      "title": "2027年01月01日 令和8年熊本地震 関連情報 （1月1日8時00分更新）",
+      "url": "https://www.city.uki.kumamoto.jp/toppage/kinkyu/2606699",
+      "ruleId": "index_page",
+      "ruleLabel": "入口・一覧のページ"
+    },
+    {
+      "municipalityName": "宇城市",
       "title": "2026年12月28日 【報道機関の皆さまへ】令和8年熊本地震の取材・撮影について",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2608181",
       "ruleId": "press",
       "ruleLabel": "報道機関向け"
-    },
-    {
-      "municipalityName": "宇城市",
-      "title": "2026年12月31日 令和8年熊本地震 関連情報 （12月31日8時00分更新）",
-      "url": "https://www.city.uki.kumamoto.jp/kurashi/bosaiinfo/earthquake/2606699",
-      "ruleId": "index_page",
-      "ruleLabel": "入口・一覧のページ"
     },
     {
       "municipalityName": "天草市",
