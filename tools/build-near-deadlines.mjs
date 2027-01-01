@@ -35,7 +35,7 @@ const otherTowns = demolition.municipalities.filter(m => !NAMES[m.id]);
 const otherDemolition = otherTowns.flatMap(procedures)
   .filter(p => p.deadline && !p.closed && !p.relativeRule)
   .map(p => ({
-    deadlineId: `demolition-${p.id}-${p.key}`, municipalityId: p.id, title: `${p.name} ${p.label}`, date: p.deadline,
+    deadlineId: `demolition-${p.id}-${p.key}`, municipalityId: p.id, title: `${p.name} ${p.label}${p.contactOnly ? '（役場に要確認）' : ''}`, date: p.deadline,
     endAt: p.time ? `${p.deadline}T${p.time}:00+09:00` : null, deadlineType: /提出$/.test(p.label) ? "不足書類提出期限" : "申請期限",
     officialStatus: "open", url: p.url, verifiedAt: p.checked,
   }));

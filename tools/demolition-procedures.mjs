@@ -8,6 +8,7 @@ export const names = {
 export function procedures(m) {
   return Object.entries(m.procedures).map(([key, p]) => ({
     key, name:m.name, id:m.id, label:p.label || names[key],
+    contactOnly: Boolean(m.contactOnly && (!p.url || p.url === m.officialUrl)),
     url:m.officialUrl, checked:m.checked, inheritedDate:!p.checked,
     desk:m.desk, method:[m.statusLabel,m.statusSub].filter(Boolean).join('・'),
     phones:m.phones, phoneNote:m.phoneNote, ...p
@@ -28,7 +29,9 @@ export function renderProcedures(data, esc) {
   function line(p) {
     const checked = p.checked ? p.checked.replaceAll('-', '/') : '確認日不明';
     const scope = p.inheritedDate ? '（市町村の案内ページを開いた日）' : '';
-    const source = `<small>公式案内を確認：${checked}${scope} · <a href="${esc(p.url)}">公式案内 ↗</a></small>`;
+    const source = p.contactOnly
+      ? `<small>旧記事の確認日：${checked} · 期限は<a href="${esc(p.url)}">役場の窓口 ↗</a>に再確認してください。</small>`
+      : `<small>公式案内を確認：${checked}${scope} · <a href="${esc(p.url)}">公式案内 ↗</a></small>`;
     let value = p.abolished ? '契約期限を撤廃' : '公式窓口へ確認';
     if (p.relativeRule) {
       value = `<b>${displayDate(p.deadline)}と${esc(p.relativeRule)}のいずれか遅い日まで</b>`;

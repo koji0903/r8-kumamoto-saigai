@@ -55,7 +55,24 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 // テンプレートリテラル内のインデントが空行へ残ると git diff --check が
 // 新着記事の追加時だけ失敗するため、すべての生成テキストを保存前に正規化する。
-const normalizeGeneratedText = value => String(value)
+// 保存した原文・出典URL・canonicalは維持し、閲覧用リンクだけを担当課へ案内する。
+const archiveContacts = new Map([
+  ["https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html", ["https://www.vill.nishihara.kumamoto.jp/list00006.html", "西原村保健衛生課"]],
+  ["https://www.town.mashiki.lg.jp/kiji0038121/index.html", ["https://www.town.mashiki.lg.jp/list00010.html", "益城町住民課"]],
+]);
+
+function updateArchiveLinks(html) {
+  return html.replace(/<a\s+href="([^"]+)"([^>]*)>([\s\S]*?)<\/a>/gi, (link, url, attrs, body) => {
+    const contact = archiveContacts.get(url);
+    if (!contact) return link;
+    const [href, desk] = contact;
+    const original = attrs.includes('class="source-link"') ? esc(url) + "（旧記事）<br>" :
+      attrs.includes('class="btn-official-external"') || attrs.includes('title="自治体元リンク"') ? "" : body;
+    return original + `<a href="${href}"${attrs.replace('title="自治体元リンク"', 'title="担当課"')}>旧記事は閲覧不可・${desk}へ ↗</a>`;
+  });
+}
+
+const normalizeGeneratedText = value => updateArchiveLinks(String(value))
   .replace(/\r\n?/g, "\n")
   .replace(/[\t ]+$/gm, "");
 

@@ -404,7 +404,8 @@ window.DEMOLITION_DATA = {
         }
       ],
       "phoneNote": "（代表）",
-      "officialUrl": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
+      "contactOnly": true,
+      "officialUrl": "https://www.town.mashiki.lg.jp/list00010.html",
       "checked": "2026-12-27",
       "procedures": {
         "public": {
@@ -416,13 +417,13 @@ window.DEMOLITION_DATA = {
         },
         "contract": {
           "deadline": "2026-09-30",
-          "url": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
+          "url": "https://www.town.mashiki.lg.jp/list00010.html",
           "checked": "2026-12-13",
           "closed": "期限を過ぎています"
         },
         "refund": {
           "deadline": "2026-12-18",
-          "url": "https://www.town.mashiki.lg.jp/kiji0038121/index.html",
+          "url": "https://www.town.mashiki.lg.jp/list00010.html",
           "checked": "2026-12-13",
           "closed": "期限を過ぎています"
         },
@@ -484,7 +485,8 @@ window.DEMOLITION_DATA = {
         }
       ],
       "phoneNote": "（代表）",
-      "officialUrl": "https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html",
+      "contactOnly": true,
+      "officialUrl": "https://www.vill.nishihara.kumamoto.jp/list00006.html",
       "checked": "2026-12-27",
       "procedures": {
         "public": {
