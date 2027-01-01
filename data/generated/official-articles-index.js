@@ -273,12 +273,12 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "retrievedAt": "2026-10-21T05:16:56.541Z"
   },
   "https://www.town.kumamoto-kashima.lg.jp/q/aview/124/6307.html": {
-    "id": "kashima-20261020-90c6a394",
-    "htmlPath": "official-articles/kashima-20261020-90c6a394.html",
-    "title": "令和8年熊本地震 くまもと事業者再出発支援補助金について",
+    "id": "kashima-20261228-90c6a394",
+    "htmlPath": "official-articles/kashima-20261228-90c6a394.html",
+    "title": "令和8年熊本地震 くまもと事業者再出発支援補助金について - 企画情報課",
     "municipality": "嘉島町",
-    "date": "2026-10-20",
-    "retrievedAt": "2026-10-21T05:17:00.737Z"
+    "date": "2026-12-28",
+    "retrievedAt": "2027-01-01T17:27:35.828Z"
   },
   "https://www.town.kikuyo.lg.jp/bousai/kiji0035799/index.html": {
     "id": "kikuyo-20261021-c0b88852",
@@ -302,7 +302,7 @@ window.OFFICIAL_ARTICLES_INDEX = {
     "title": "熊本県八代市",
     "municipality": "八代市",
     "date": "2026-12-29",
-    "retrievedAt": "2027-01-01T06:40:32.822Z"
+    "retrievedAt": "2027-01-01T17:27:34.217Z"
   },
   "https://www.city.kikuchi.lg.jp/article/view/1040/19566.html": {
     "id": "kikuchi-20261130-f5f1e2ae",

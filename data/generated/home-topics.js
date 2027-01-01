@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2027-01-01T06:40:25.185Z",
-  "officialCheckedAt": "1/1 15:40",
+  "retrievedAt": "2027-01-01T17:27:22.263Z",
+  "officialCheckedAt": "1/2 02:27",
   "siteTopics": [
     {
       "date": "2027-01-01",
@@ -166,14 +166,14 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uki-20261228-69c958e4.html"
     },
     {
-      "title": "令和8年熊本地震で被災した井戸の応急修理について",
-      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/283/6318.html",
+      "title": "令和8年熊本地震 くまもと事業者再出発支援補助金について - 企画情報課",
+      "url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/124/6307.html",
       "date": "2026-12-28",
       "time": null,
-      "category": "住まい・証明",
+      "category": "支援・制度",
       "municipality": "嘉島町",
-      "archiveId": "kashima-20261228-a4c74815",
-      "archiveUrl": "official-articles/kashima-20261228-a4c74815.html"
+      "archiveId": "kashima-20261228-90c6a394",
+      "archiveUrl": "official-articles/kashima-20261228-90c6a394.html"
     },
     {
       "title": "落石による全面通行止めのお知らせ（袴野・福原線）",
