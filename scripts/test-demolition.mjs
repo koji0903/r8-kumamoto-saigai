@@ -27,7 +27,7 @@ assert.ok(html.includes('050-6887-3391'), '氷川町の予約電話2がありま
 assert.ok(html.includes('2026年12月28日（月）まで'), '益城町の最新申請期限（12月28日）がありません');
 assert.ok(!html.includes('本日が原則期限'), '日付経過後に誤解を招く相対日付が残っています');
 assert.ok(html.includes('2026年11月30日（月）まで'), '益城町のり災証明(2次調査)・被災証明の期限案内がありません');
-assert.ok(html.includes('https://www.vill.nishihara.kumamoto.jp/kiji0032036/index.html'), '西原村の公式URLがありません');
+assert.ok(html.includes('https://www.vill.nishihara.kumamoto.jp/list00006.html'), '西原村の公式URLがありません');
 assert.ok(html.includes('223件'), '宇土市の最新申請件数がありません');
 assert.ok(html.includes('265棟'), '宇土市の最新申請棟数がありません');
 assert.ok(html.includes('電話 / Web・月〜土'), '宇城市の現在の受付方式がありません');

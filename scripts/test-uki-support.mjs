@@ -12,7 +12,7 @@ const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
 assert.match(html, /<title>[^<]+<\/title>/);
 assert.match(html, /<meta name="description" content="[^"]+">/);
-assert.match(text, /令和8年12月14日現在/);
+assert.match(text, /令和8年12月21日現在/);
 assert.match(text, /内容は変更される場合/);
 assert.match(text, /宇城市公式PDFの内容を、要点が見つかる形に再構成/);
 assert.match(text, /支援制度等一覧/);
@@ -29,10 +29,13 @@ for (const title of ["罹災証明書", "被災者生活再建支援金", "被�
 for (const warning of ["工事契約・支払い・解体の前に相談してください", "準備中", "罹災証明書の提示は不要", "食費・居住費は対象外"]) {
   assert.ok(text.includes(warning), `重要な注意「${warning}」がありません`);
 }
-assert.equal((html.match(/<ol class="uki-all-menus">[\s\S]*?<\/ol>/)?.[0].match(/<li>/g) || []).length, 48, "11月16日時点の全48メニューを一覧に残す必要があります");
+assert.equal((html.match(/<ol class="uki-all-menus">[\s\S]*?<\/ol>/)?.[0].match(/<li>/g) || []).length, 48, "12月21日時点の全48メニューを一覧に残す必要があります");
 assert.equal((html.match(/<ol class="uki-all-menus">[\s\S]*?<\/ol>/)?.[0].match(/<a href=/g) || []).length, 48, "全48メニューから詳細・関連ページ・窓口へ移動できる必要があります");
+const menus = html.match(/<ol class="uki-all-menus">[\s\S]*?<\/ol>/)[0];
+assert.match(menus, /公費解体ごみの受け入れ[\s\S]*仮置場の特別開場/);
+assert.doesNotMatch(menus, /建設型応急住宅/);
 for (const currentMenu of ["義援金の配分", "被災農業者向け利子補給補助金", "井戸等の応急修理", "水道料金・下水道使用料等の減免", "保育料の減免", "電気料金等の特別措置"]) {
-  assert.ok(html.includes(currentMenu), `11月16日時点の公式メニューがありません: ${currentMenu}`);
+  assert.ok(html.includes(currentMenu), `12月21日時点の公式メニューがありません: ${currentMenu}`);
 }
 assert.match(html, /エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・乾燥機[^\n]*宇城クリーンセンターグラウンド/);
 assert.match(html, /布団、ソファ[^\n]*小型家電[^\n]*稲川グラウンド/);
