@@ -1,7 +1,7 @@
 // 生成物・直接編集しない。生成: node tools/build-home-topics.mjs
 window.HOME_TOPICS = {
-  "retrievedAt": "2027-01-01T17:27:22.263Z",
-  "officialCheckedAt": "1/2 02:27",
+  "retrievedAt": "2027-01-02T06:01:51.045Z",
+  "officialCheckedAt": "1/2 15:01",
   "siteTopics": [
     {
       "date": "2027-01-01",
@@ -156,7 +156,7 @@ window.HOME_TOPICS = {
       "archiveUrl": "official-articles/uto-20261228-b328571b.html"
     },
     {
-      "title": "2027年01月01日 避難者数",
+      "title": "2027年01月02日 避難者数",
       "url": "https://www.city.uki.kumamoto.jp/toppage/important/2610320",
       "date": "2026-12-28",
       "time": null,
