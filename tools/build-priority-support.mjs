@@ -84,12 +84,14 @@ const DEADLINE_SUBJECTS = {
 const deadlineRef = (programId, muniKey) => DEADLINE_SUBJECTS[programId]
   ? ` data-deadline-ref="${DEADLINE_SUBJECTS[programId].map(subject => `${subject}:${muniKey}`).join(" ")}"` : "";
 
-function renderStatusBadge(status) {
+function renderStatusBadge(status, label) {
   switch (status) {
     case "guide":
       return '<span class="status-badge status-guide">特設ガイドあり</span>';
     case "active":
       return '<span class="status-badge status-active">公式で受付中</span>';
+    case "upcoming":
+      return `<span class="status-badge status-pending">${label || "受付開始前"}</span>`;
     case "report":
       return '<span class="status-badge status-pending">完了報告のみ受付中</span>';
     case "closed":
@@ -123,7 +125,7 @@ function generateMatrixTbody(matrix) {
 
       for (const muni of matrix.municipalities) {
         const mData = prog.data[muni.key] || { status: "na", desc: "情報なし" };
-        const badge = renderStatusBadge(mData.status);
+        const badge = renderStatusBadge(mData.status, mData.statusLabel);
         const linkHtml = mData.link ? `<a href="${mData.link}">${mData.linkText || "詳細 →"}</a>` : "";
         lines.push(`                <td class="cell-muni col-${muni.key}"${lastDayAttr(mData)}${deadlineRef(prog.id, muni.key)}>`);
         lines.push(`                  ${badge}`);
@@ -192,7 +194,7 @@ function generateDetailsSection(matrix) {
       for (const muni of matrix.municipalities) {
         const mData = prog.data[muni.key] || { status: "na", desc: "情報なし" };
         const isHighlight = mData.status === "guide";
-        const badge = renderStatusBadge(mData.status);
+        const badge = renderStatusBadge(mData.status, mData.statusLabel);
         const colClass = isHighlight ? `muni-col highlight-col` : `muni-col`;
         const linkHtml = mData.link
           ? `<div class="muni-links"><a href="${mData.link}"${isHighlight ? ' class="primary-btn"' : ""}>${mData.linkText || "詳細を見る →"}</a></div>`
